@@ -18,3 +18,5 @@ if(window.MORNING_EVENING_DATA)window.EXTRA_RECORDS.push(...window.MORNING_EVENI
 if(window.DUA_COLLECTIONS)window.EXTRA_RECORDS.push(...window.DUA_COLLECTIONS.entries.map(e=>({section:"duas",title:e.title,text:e.original,source:window.DUA_COLLECTIONS.collections.find(c=>c.id===e.collection).title+" · Supplied text and references",href:"./dua-collection.html?collection="+e.collection+"#"+e.id,kind:"duas-collection"})));
 
 if(window.LEARN_DATA)window.EXTRA_RECORDS.push(...window.LEARN_DATA);
+
+if(window.URDU_DUAS_DATA)window.EXTRA_RECORDS.push(...window.URDU_DUAS_DATA.map(e=>({section:'duas',title:e.title,text:[e.topic,e.text].join(' '),source:'Urdu Duas · '+(e.origin==='supplied'?'Language-edited supplied prayer':'Additional personal supplication')+(e.reference?' · '+e.reference.label:''),href:'./duas.html#'+e.id,kind:'urdu-dua'})));
