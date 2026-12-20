@@ -8,3 +8,10 @@
 .quran-arabic-flow .quran-opening-ayah{display:block;text-align:center;margin-bottom:.75em}
 .quran-translation-view .quran-opening-ayah .quran-arabic-text{text-align:center}
 @media(max-width:600px){.quran-bismillah{font-size:var(--quran-size,32px);line-height:2.15}}
+
+/* Give the welcome text breathing room and keep the PDF reference unobtrusive. */
+.quran-welcome{padding:1.5rem 1.75rem;background:var(--surface,#fff);border:1px solid var(--line,#d5ddcf);border-radius:8px;box-sizing:border-box}
+.quran-welcome>div{min-width:0}.quran-welcome .eyebrow{line-height:1.8}.quran-welcome h2{margin:.65rem 0}.quran-welcome p{margin:.75rem 0 0}
+.quran-reference-note{margin:2rem 0 .5rem;font:12px/1.8 Arial,sans-serif;color:var(--muted,#64735e);overflow-wrap:anywhere}.quran-reference-note a{text-underline-offset:.2em}
+@media(max-width:600px){.quran-welcome{padding:1.25rem}.quran-reference-note{font-size:12px}}
+@media print{.quran-reference-note{display:none}}

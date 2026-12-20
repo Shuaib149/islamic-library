@@ -1,7 +1,7 @@
 /* Shared form sizing; preserve section layouts, colors and Arabic reading fonts. */
-html body main :is(.quran-jump,.quran-actions,.quran-search,.quran-bookmarks,.medicine-search-panel,.page-toolbar,.page-heading,.searchrow,.search-filters,.backup-controls,.dua-tools,.dhikr-filters,.fortress-tools,.filter-row) :is(select,input[type="search"],input[type="number"],input[type="text"]){box-sizing:border-box;height:44px;min-height:44px;max-height:44px;min-width:0;max-width:100%;margin-block:0;padding:9px 12px;font-size:16px;line-height:24px;vertical-align:middle}
-html body main :is(.quran-jump,.quran-actions,.quran-search,.quran-bookmarks,.medicine-search-panel,.page-toolbar,.page-heading,.searchrow,.search-filters,.backup-controls,.dua-tools,.dhikr-filters,.fortress-tools,.filter-row) select{appearance:none;-webkit-appearance:none;padding-right:36px;background-image:linear-gradient(45deg,transparent 50%,#173c35 50%),linear-gradient(135deg,#173c35 50%,transparent 50%);background-position:calc(100% - 19px) 19px,calc(100% - 13px) 19px;background-size:6px 6px;background-repeat:no-repeat}
-html body main :is(.quran-jump,.quran-actions,.quran-search,.quran-bookmarks,.medicine-search-panel,.page-toolbar,.searchrow,.search-filters,.backup-controls,.dua-tools,.fortress-tools,.filter-row) button{box-sizing:border-box;min-height:44px;max-width:100%;padding:10px 14px;font-size:16px;line-height:22px;vertical-align:middle}
+html body main :is(.quran-jump,.quran-actions,.quran-search,.quran-bookmarks,.medicine-search-panel,.page-toolbar,.page-heading,.searchrow,.search-filters,.backup-controls,.dua-tools,.dhikr-filters,.fortress-tools,.filter-row,.dua-collection-tools,.medicine-search-row) :is(select,input[type="search"],input[type="number"],input[type="text"]){box-sizing:border-box;height:44px!important;min-height:44px!important;max-height:44px!important;min-width:0;max-width:100%;margin-block:0;padding:9px 12px;font-size:16px;line-height:24px;vertical-align:middle}
+html body main :is(.quran-jump,.quran-actions,.quran-search,.quran-bookmarks,.medicine-search-panel,.page-toolbar,.page-heading,.searchrow,.search-filters,.backup-controls,.dua-tools,.dhikr-filters,.fortress-tools,.filter-row,.dua-collection-tools,.medicine-search-row) select{appearance:none;-webkit-appearance:none;padding-right:36px;background-image:linear-gradient(45deg,transparent 50%,#173c35 50%),linear-gradient(135deg,#173c35 50%,transparent 50%);background-position:calc(100% - 19px) 19px,calc(100% - 13px) 19px;background-size:6px 6px;background-repeat:no-repeat}
+html body main :is(.quran-jump,.quran-actions,.quran-search,.quran-bookmarks,.medicine-search-panel,.page-toolbar,.searchrow,.search-filters,.backup-controls,.dua-tools,.dhikr-filters,.fortress-tools,.filter-row,.dua-collection-tools,.medicine-search-row) button{box-sizing:border-box;height:44px!important;min-height:44px!important;max-height:44px!important;max-width:100%;padding:9px 14px;font-size:16px;line-height:22px;vertical-align:middle}
 html body main :is(.quran-jump,.medicine-filters,.fortress-tools,.dua-tools,.dhikr-filters,.search-filters) label{min-width:0;max-width:100%}
 html body main .quran-jump :is(input,select){width:100%}
 html body main :is(.medicine-filters,.dhikr-filters,.search-filters) select{width:100%}
@@ -13,3 +13,14 @@ html body .reader-toolbar :is(.square-btn,.outline-btn,.page-entry input){box-si
 html body .reader-toolbar .square-btn{width:36px;padding:0}
 html body .reader-toolbar .page-entry input{width:72px;min-width:72px;padding:6px}
 html body .reader-toolbar .outline-btn{padding-top:7px;padding-bottom:7px}
+
+/* Align labels and controls along the same baseline, including Urdu topic selects. */
+html body main :is(.dua-tools,.fortress-tools,.dhikr-filters,.search-filters,.dua-collection-tools){align-items:end}
+html body main :is(.dua-tools,.fortress-tools,.dhikr-filters,.search-filters,.dua-collection-tools) form{margin:0;min-width:0}
+html body main :is(.dua-tools,.fortress-tools,.dhikr-filters,.search-filters) label{display:flex;flex-direction:column;gap:8px;margin-block:0!important;line-height:24px}
+html body main :is(.dua-tools,.fortress-tools,.dhikr-filters,.search-filters) button{margin-block:0!important;white-space:nowrap;line-height:24px;padding-block:9px}
+html body main .dua-tools input[type=search]{line-height:24px;padding-block:9px}
+html body main .dua-collection-tools :is(label,form>label){margin:0 0 8px;line-height:24px}
+html body main .adhkar-setup :is(select,input[type=search]){box-sizing:border-box;height:44px;min-height:44px;padding-block:9px;line-height:24px}
+.site-search-fields :is(input,button){box-sizing:border-box;height:46px;min-height:46px;max-height:46px}
+@media(max-width:600px){html body main :is(.dua-tools,.fortress-tools){display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}html body main :is(.dua-tools,.fortress-tools) label{margin:0!important}html body main :is(.dua-tools,.fortress-tools) :is(form,input,select,button){width:100%}html body main .dua-tools button{margin:0!important}}
