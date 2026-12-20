@@ -1,4 +1,4 @@
-// Original supplied Arabic retained alongside reviewed display readings.
+// Original supplied Arabic retained alongside reviewed display readings and English translations.
 window.ARABIC_DUAS_DATA=[
   {
     "id": "arabic-etiquette",
@@ -18,106 +18,114 @@ window.ARABIC_DUAS_DATA=[
     "title": "Praise beloved to Allah",
     "group": "Praises of Allah",
     "arabic": "سُبْحَانَ اللهِ وَبِحَمْدِهِ ، سُبْحَانَ اللهِ الْعَظِيْم",
-    "translation": "",
+    "translation": "Glory and praise be to Allah. Glory be to Allah, the Magnificent.",
     "transliteration": "",
     "source": "Reference not supplied · review pending",
     "notes": [],
     "narration": false,
-    "arabicOnly": true
+    "arabicOnly": true,
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-praise-02",
     "title": "Glorification, praise and declaration of faith",
     "group": "Praises of Allah",
     "arabic": "سُبْحَانَ اللهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللهُ وَاللهُ أَكْبَرُ وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
-    "translation": "",
+    "translation": "Glory be to Allah, and praise belongs to Allah. There is no god but Allah, and Allah is the Greatest. There is no power and no strength except through Allah.",
     "transliteration": "",
     "source": "Reference not supplied · review pending",
     "notes": [],
     "narration": false,
-    "arabicOnly": true
+    "arabicOnly": true,
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-praise-03",
     "title": "Praise by the measure of creation",
     "group": "Praises of Allah",
     "arabic": "سُبْحَانَ اللهِ وَبِحَمْدِهِ ، عَدَدَ خَلْقِهِ ، وَرِضَا نَفْسِهِ ، وَزِنَةَ عَرْشِهِ ، وَمِدَادَ كَلِمَاتِهِ",
-    "translation": "",
+    "translation": "Glory and praise be to Allah, as numerous as His creation, as pleases Him, as weighty as His Throne, and as abundant as the ink of His words.",
     "transliteration": "",
     "source": "Reference not supplied · review pending",
     "notes": [],
     "narration": false,
-    "arabicOnly": true
+    "arabicOnly": true,
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-praise-04",
     "title": "Greatness and abundant praise",
     "group": "Praises of Allah",
     "arabic": "اَللهُ أَكْبَرُ كَبِيْرًا ، وَالْحَمْدُ لِلهِ كَثِيْرًا ، وَسُبْحَانَ اللهِ بُكْرَةً وَّأَصِيْلًا",
-    "translation": "",
+    "translation": "Allah is supremely great; abundant praise belongs to Allah. Glory be to Allah in the morning and the evening.",
     "transliteration": "",
     "source": "Reference not supplied · review pending",
     "notes": [],
     "narration": false,
-    "arabicOnly": true
+    "arabicOnly": true,
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-praise-05",
     "title": "Calling upon Allah by His oneness",
     "group": "Praises of Allah",
     "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنِّي أَشْهَدُ أَنَّكَ أَنْتَ اللهُ لاَ إِلَهَ إِلاَّ أَنْتَ الأَحَدُ الصَّمَدُ الَّذِي لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
-    "translation": "",
+    "translation": "O Allah, I ask You by my testimony that You are Allah; there is no god but You, the One, the Self-Sufficient, who neither begets nor was begotten, and to whom none is equal.",
     "transliteration": "",
     "source": "Reference not supplied · review pending",
     "notes": [],
     "narration": false,
-    "arabicOnly": true
+    "arabicOnly": true,
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-praise-06",
     "title": "Praise for creation",
     "group": "Praises of Allah",
     "arabic": "اَلۡحَمۡدُ لِلّٰهِ الَّذِىۡ خَلَقَ السَّمٰوٰتِ وَالۡاَرۡضَ وَجَعَلَ الظُّلُمٰتِ وَالنُّوۡرَ ؕ",
-    "translation": "",
+    "translation": "Praise belongs to Allah, who created the heavens and the earth and made darkness and light.",
     "transliteration": "",
     "source": "Quran 6:1 · supplied excerpt",
     "notes": [],
     "narration": false,
     "quranArabic": true,
-    "arabicOnly": true
+    "arabicOnly": true,
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-praise-07",
     "title": "Praise in this life and the Hereafter",
     "group": "Praises of Allah",
     "arabic": "ٱلۡحَمۡدُ لِلّٰهِ ٱلَّذِى لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلۡأَرۡضِ وَلَهُ ٱلۡحَمۡدُ فِى ٱلۡأٓخِرَةِۚ وَهُوَ ٱلۡحَكِيمُ ٱلۡخَبِيرُ",
-    "translation": "",
+    "translation": "Praise belongs to Allah, to whom belongs whatever is in the heavens and whatever is on earth. Praise belongs to Him in the Hereafter, and He is the Wise, the All-Aware.",
     "transliteration": "",
     "source": "Quran 34:1 · supplied passage",
     "notes": [],
     "narration": false,
     "quranArabic": true,
-    "arabicOnly": true
+    "arabicOnly": true,
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-praise-08",
     "title": "Praise for revelation",
     "group": "Praises of Allah",
     "arabic": "اَلْحَمْدُ لِلّٰهِ الَّذِيْ أَنْزَلَ عَلَىٰ عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَلْ لَّهُ عِوَجًا",
-    "translation": "",
+    "translation": "Praise belongs to Allah, who sent down the Book to His servant and placed no crookedness in it.",
     "transliteration": "",
     "source": "Quran 18:1 · supplied passage",
     "notes": [],
     "narration": false,
     "quranArabic": true,
-    "arabicOnly": true
+    "arabicOnly": true,
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-praise-09",
     "title": "Praise for Allah’s oneness",
     "group": "Praises of Allah",
     "arabic": "اَلْحَمْدُ لِلّٰهِ الَّذِيْ لَمْ يَتَّخِذْ وَلَدًا وَّلَمْ يَكُنْ لَّهُ شَرِيْكٌ فِي الْمُلْكِ وَلَمْ يَكُنْ لَّهُ وَلِيٌّ مِّنَ الذُّلِّ...",
-    "translation": "",
+    "translation": "Praise belongs to Allah, who has taken no son, who has no partner in His dominion, and who needs no protector because of weakness…",
     "transliteration": "",
     "source": "Quran 17:111 · incomplete excerpt as supplied",
     "notes": [
@@ -125,65 +133,70 @@ window.ARABIC_DUAS_DATA=[
     ],
     "narration": false,
     "quranArabic": true,
-    "arabicOnly": true
+    "arabicOnly": true,
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-praise-10",
     "title": "All praise belongs to Allah",
     "group": "Praises of Allah",
     "arabic": "اَللّٰهُمَّ لَكَ الْحَمْدُ كُلُّهُ ، اَللّٰهُمَّ لَا قَابِضَ لِمَا بَسَطْتَ ، وَلَا بَاسِطَ لِمَا قَبَضْتَ ، وَلَا هَادِيَ لِمَنْ أَضْلَلْتَ ، وَلَا مُضِلَّ لِمَنْ هَدَيْتَ ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ ، وَلَا مَانِعَ لِمَا أَعْطَيْتَ ، وَلَا مُقَرِّبَ لِمَا بَاعَدْتَ ، وَلَا مُبَاعِدَ لِمَا قَرَّبْتَ",
-    "translation": "",
+    "translation": "O Allah, all praise belongs to You. O Allah, none can withhold what You have extended, nor extend what You have withheld; none can guide whom You have left astray, nor lead astray whom You have guided; none can give what You have withheld, nor withhold what You have given; none can bring near what You have put far away, nor put far away what You have brought near.",
     "transliteration": "",
     "source": "Reference not supplied · review pending",
     "notes": [],
     "narration": false,
-    "arabicOnly": true
+    "arabicOnly": true,
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-praise-11",
     "title": "Knower of the unseen and the seen",
     "group": "Praises of Allah",
     "arabic": "هُوَ اللّٰهُ الَّذِىۡ لَاۤ اِلٰهَ اِلَّا هُوَ​ ۚ عٰلِمُ الۡغَيۡبِ وَالشَّهَادَةِ​ ۚ هُوَ الرَّحۡمٰنُ الرَّحِيۡمُ‏",
-    "translation": "",
+    "translation": "He is Allah; there is no god but Him, the Knower of the unseen and the seen. He is the Most Merciful, the Compassionate.",
     "transliteration": "",
     "source": "Quran 59:22 · supplied passage",
     "notes": [],
     "narration": false,
     "quranArabic": true,
-    "arabicOnly": true
+    "arabicOnly": true,
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-praise-12",
     "title": "Names of greatness and majesty",
     "group": "Praises of Allah",
     "arabic": "هُوَ اللّٰهُ الَّذِىۡ لَاۤ اِلٰهَ اِلَّا هُوَ​ۚ اَلۡمَلِكُ الۡقُدُّوۡسُ السَّلٰمُ الۡمُؤۡمِنُ الۡمُهَيۡمِنُ الۡعَزِيۡزُ الۡجَـبَّارُ الۡمُتَكَبِّرُ​ؕ سُبۡحٰنَ اللّٰهِ عَمَّا يُشۡرِكُوۡنَ‏",
-    "translation": "",
+    "translation": "He is Allah, than Whom there is no other Allah, the Sovereign Lord, the Holy One, Peace, the Keeper of Faith, the Guardian, the Majestic, the Compeller, the Superb. Glorified be Allah from all that they ascribe as partner (unto Him).",
     "transliteration": "",
     "source": "Quran 59:23 · supplied passage",
     "notes": [],
     "narration": false,
     "quranArabic": true,
-    "arabicOnly": true
+    "arabicOnly": true,
+    "translationSource": "Mohammed Marmaduke William Pickthall · Quran 59:23 · local Quran text"
   },
   {
     "id": "arabic-praise-13",
     "title": "The Creator, Originator and Fashioner",
     "group": "Praises of Allah",
     "arabic": "هُوَ اللّٰهُ الۡخَـالِـقُ الۡبَارِئُ الۡمُصَوِّرُ​ لَـهُ الۡاَسۡمَآءُ الۡحُسۡنٰى​ؕ يُسَبِّحُ لَهٗ مَا فِى السَّمٰوٰتِ وَالۡاَرۡضِ​ۚ وَهُوَ الۡعَزِيۡزُ الۡحَكِيۡمُ‏ ﻿﻿",
-    "translation": "",
+    "translation": "He is Allah, the Creator, the Originator, the Fashioner. To Him belong the most beautiful names. Whatever is in the heavens and the earth glorifies Him, and He is the Mighty, the Wise.",
     "transliteration": "",
     "source": "Quran 59:24 · supplied passage",
     "notes": [],
     "narration": false,
     "quranArabic": true,
-    "arabicOnly": true
+    "arabicOnly": true,
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-praise-14",
     "title": "A longer supplication of praise",
     "group": "Praises of Allah",
     "arabic": "يَا مَنْ لآ تَرَاهُ الْعُيُوْنُ، وَلَا تُخَالِطُهُ الظُّنُوْنُ، وَلا يَصِفُهُ الوَاصِفُوْنَ، وَلَا تُغَيِّرُهُ الْحَوَادِثَ، وَلَا يَخْشَى الدَّوَائِرَ، يَعْلَمُ مَثَاقِيْلَ الجِبَالِ، وَمَكَايِيْلَ البِحَارِ، وَعَدَدَ قَطَرِ الأَمْطَارِ، وَعَدَدَ وَرَقِ الْأَشْجَارِ، وَعَدَدَ مَا أَظْلَمَ عَلَيْهِ اللَّيْلُ وَأَشْرَقَ عَلَيْهِ النَّهَارُ، وَلَا تُوَارِيْ مِنْهُ سَمَاءٌ سَمَاءً، وَلَا أَرْضٌ أَرْضاً، وَلا بَحَرٌ مَا فِيْ قَعْرِهِ، وَلَا جَبَلٌ مَا فِيْ وَعْرِهِ، ٱللَّٰهُمَّ اجْعَلْ خَيْرَ عُمْرِيْ آخِرَهُ، وَخَيْرَ عَمَلِيْ خَوَاتِيْمَهُ، وَخَيْرَ أَيَّامِيْ يَوْمَ أَلقَاكَ فِيْهِ.",
-    "translation": "",
+    "translation": "O You whom eyes do not see, whom conjectures cannot encompass, whom those who describe cannot fully describe, whom events do not change, and who fears no reversal of fortune. You know the weights of the mountains, the measures of the seas, the number of raindrops and leaves on the trees, and the number of all that night covers and daylight illuminates. No heaven conceals another heaven from You, nor one earth another earth; no sea conceals what is in its depths, nor a mountain what is in its rugged places. O Allah, make the last part of my life its best part, the endings of my deeds their best, and the best of my days the day on which I meet You.",
     "transliteration": "",
     "source": "Reference not supplied · review pending",
     "notes": [
@@ -191,7 +204,8 @@ window.ARABIC_DUAS_DATA=[
     ],
     "narration": false,
     "arabicOnly": true,
-    "arabicWarning": "رواية مختلف في تصحيحها؛ ضعّفها الألباني، وأثنى الهيثمي على رجال إسنادها."
+    "arabicWarning": "رواية مختلف في تصحيحها؛ ضعّفها الألباني، وأثنى الهيثمي على رجال إسنادها.",
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-durood",
@@ -214,7 +228,7 @@ window.ARABIC_DUAS_DATA=[
     "title": "رَبَّنَا تَقَبَّلۡ مِنَّا ​ؕ اِنَّكَ…",
     "group": "أدعية",
     "arabic": "رَبَّنَا تَقَبَّلۡ مِنَّا  ​ؕ اِنَّكَ اَنۡتَ السَّمِيۡعُ الۡعَلِيۡمُ‏.",
-    "translation": "",
+    "translation": "Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -223,14 +237,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
     "relatedReference": "2:127",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 2:127"
   },
   {
     "id": "arabic-supplied-02",
     "title": "رَبَّنَا وَاجۡعَلۡنَا مُسۡلِمَيۡنِ لَـكَ وَ…",
     "group": "أدعية",
     "arabic": "رَبَّنَا وَاجۡعَلۡنَا مُسۡلِمَيۡنِ لَـكَ وَ مِنۡ ذُرِّيَّتِنَآ اُمَّةً مُّسۡلِمَةً لَّكَ وَاَرِنَا مَنَاسِكَنَا وَتُبۡ عَلَيۡنَا ۚ اِنَّكَ اَنۡتَ التَّوَّابُ الرَّحِيۡمُ‏﻿﻿.",
-    "translation": "",
+    "translation": "Our Lord, and make us Muslims [in submission] to You and from our descendants a Muslim nation [in submission] to You. And show us our rites and accept our repentance. Indeed, You are the Accepting of repentance, the Merciful.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -239,14 +254,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةًۭ مُّسْلِمَةًۭ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيۡنَآ ۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
     "relatedReference": "2:128",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 2:128"
   },
   {
     "id": "arabic-supplied-03",
     "title": "رَبَّنَآ اٰتِنَا فِى الدُّنۡيَا حَسَنَةً…",
     "group": "أدعية",
     "arabic": "رَبَّنَآ اٰتِنَا فِى الدُّنۡيَا حَسَنَةً وَّفِى الۡاٰخِرَةِ حَسَنَةً وَّ قِنَا عَذَابَ النَّارِ‏.",
-    "translation": "",
+    "translation": "Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -255,14 +271,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ",
     "relatedReference": "2:201",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 2:201"
   },
   {
     "id": "arabic-supplied-04",
     "title": "رَبَّنَآ اَفۡرِغۡ عَلَيۡنَا صَبۡرًا وَّثَبِّتۡ…",
     "group": "أدعية",
     "arabic": "رَبَّنَآ اَفۡرِغۡ عَلَيۡنَا صَبۡرًا وَّثَبِّتۡ اَقۡدَامَنَا وَانۡصُرۡنَا عَلَى الۡقَوۡمِ الۡکٰفِرِيۡنَؕ‏.",
-    "translation": "",
+    "translation": "Our Lord, pour upon us patience and plant firmly our feet and give us victory over the disbelieving people.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -271,14 +288,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَآ أَفْرِغْ عَلَيۡنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
     "relatedReference": "2:250",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 2:250"
   },
   {
     "id": "arabic-supplied-05",
     "title": "سَمِعۡنَا وَاَطَعۡنَا​ غُفۡرَانَكَ رَبَّنَا وَاِلَيۡكَ…",
     "group": "أدعية",
     "arabic": "سَمِعۡنَا وَاَطَعۡنَا​ غُفۡرَانَكَ رَبَّنَا وَاِلَيۡكَ الۡمَصِيۡرُ‏.",
-    "translation": "",
+    "translation": "We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -287,14 +305,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ",
     "relatedReference": "2:285",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 2:285"
   },
   {
     "id": "arabic-supplied-06",
     "title": "رَبَّنَا لَا تُؤَاخِذۡنَاۤ اِنۡ نَّسِيۡنَاۤ…",
     "group": "أدعية",
     "arabic": "رَبَّنَا لَا تُؤَاخِذۡنَاۤ اِنۡ نَّسِيۡنَاۤ اَوۡ اَخۡطَاۡنَا ​ۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَاۤ اِصۡرًا كَمَا حَمَلۡتَهٗ عَلَى الَّذِيۡنَ مِنۡ قَبۡلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهٖ​ ۚ وَاعۡفُ عَنَّا وَاغۡفِرۡ لَنَا وَارۡحَمۡنَا اَنۡتَ مَوۡلٰٮنَا فَانۡصُرۡنَا عَلَى الۡقَوۡمِ الۡكٰفِرِيۡنَ‏.",
-    "translation": "",
+    "translation": "Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -303,14 +322,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيۡنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
     "relatedReference": "2:286",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 2:286"
   },
   {
     "id": "arabic-supplied-07",
     "title": "رَبَّنَا لَا تُزِ غۡ قُلُوۡبَنَا…",
     "group": "أدعية",
     "arabic": "رَبَّنَا لَا تُزِ غۡ قُلُوۡبَنَا بَعۡدَ اِذۡ هَدَيۡتَنَا وَهَبۡ لَنَا مِنۡ لَّدُنۡكَ رَحۡمَةً ​ ۚ اِنَّكَ اَنۡتَ الۡوَهَّابُ‏.",
-    "translation": "",
+    "translation": "Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -319,14 +339,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
     "relatedReference": "3:8",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 3:8"
   },
   {
     "id": "arabic-supplied-08",
     "title": "رَبَّنَاۤ اِنَّكَ جَامِعُ النَّاسِ لِيَوۡمٍ…",
     "group": "أدعية",
     "arabic": "رَبَّنَاۤ اِنَّكَ جَامِعُ النَّاسِ لِيَوۡمٍ لَّا رَيۡبَ فِيۡهِ​ؕ اِنَّ اللّٰهَ لَا يُخۡلِفُ الۡمِيۡعَادَ‏.",
-    "translation": "",
+    "translation": "Our Lord, surely You will gather the people for a Day about which there is no doubt. Indeed, Allah does not fail in His promise.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -335,14 +356,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَآ إِنَّكَ جَامِعُ ٱلنَّاسِ لِيَوْمٍۢ لَّا رَيْبَ فِيهِ ۚ إِنَّ ٱللَّهَ لَا يُخْلِفُ ٱلْمِيعَادَ",
     "relatedReference": "3:9",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 3:9"
   },
   {
     "id": "arabic-supplied-09",
     "title": "رَبَّنَاۤ اِنَّنَاۤ اٰمَنَّا فَاغۡفِرۡ لَنَا…",
     "group": "أدعية",
     "arabic": "رَبَّنَاۤ اِنَّنَاۤ اٰمَنَّا فَاغۡفِرۡ لَنَا ذُنُوۡبَنَا وَقِنَا عَذَابَ النَّارِ​ۚ‏.",
-    "translation": "",
+    "translation": "Our Lord, indeed we have believed, so forgive us our sins and protect us from the punishment of the Fire.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -351,14 +373,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ",
     "relatedReference": "3:16",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 3:16"
   },
   {
     "id": "arabic-supplied-10",
     "title": "قُلِ اللّٰهُمَّ مٰلِكَ الۡمُلۡكِ تُؤۡتِى…",
     "group": "أدعية",
     "arabic": "قُلِ اللّٰهُمَّ مٰلِكَ الۡمُلۡكِ تُؤۡتِى الۡمُلۡكَ مَنۡ تَشَآءُ وَتَنۡزِعُ الۡمُلۡكَ مِمَّنۡ تَشَآءُ وَتُعِزُّ مَنۡ تَشَآءُ وَتُذِلُّ مَنۡ تَشَآءُ​ ؕ بِيَدِكَ الۡخَيۡرُ​ؕ اِنَّكَ عَلٰى كُلِّ شَىۡءٍ قَدِيۡرٌ‏.",
-    "translation": "",
+    "translation": "Say, “O Allah, Owner of Sovereignty, You give sovereignty to whom You will and You take sovereignty away from whom You will. You honor whom You will and You humble whom You will. In Your hand is [all] good. Indeed, You are over all things competent.”",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -367,14 +390,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "قُلِ ٱللَّهُمَّ مَٰلِكَ ٱلْمُلْكِ تُؤْتِى ٱلْمُلْكَ مَن تَشَآءُ وَتَنزِعُ ٱلْمُلْكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُ ۖ بِيَدِكَ ٱلْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
     "relatedReference": "3:26",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 3:26"
   },
   {
     "id": "arabic-supplied-11",
     "title": "رَبِّ هَبۡ لِىۡ مِنۡ لَّدُنۡكَ…",
     "group": "أدعية",
     "arabic": "رَبِّ هَبۡ لِىۡ مِنۡ لَّدُنۡكَ ذُرِّيَّةً طَيِّبَةً​ ​ ۚ اِنَّكَ سَمِيۡعُ الدُّعَآءِ‏.",
-    "translation": "",
+    "translation": "My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -383,14 +407,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ هَبْ لِى مِن لَّدُنكَ ذُرِّيَّةًۭ طَيِّبَةً ۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ",
     "relatedReference": "3:38",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 3:38"
   },
   {
     "id": "arabic-supplied-12",
     "title": "رَبَّنَاۤ اٰمَنَّا بِمَاۤ اَنۡزَلۡتَ وَاتَّبَعۡنَا…",
     "group": "أدعية",
     "arabic": "رَبَّنَاۤ اٰمَنَّا بِمَاۤ اَنۡزَلۡتَ وَاتَّبَعۡنَا الرَّسُوۡلَ فَاكۡتُبۡنَا مَعَ الشّٰهِدِيۡنَ‏.",
-    "translation": "",
+    "translation": "Our Lord, we have believed in what You revealed and have followed the messenger [Isa AS], so register us among the witnesses [to truth].",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -399,14 +424,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَآ ءَامَنَّا بِمَآ أَنزَلْتَ وَٱتَّبَعْنَا ٱلرَّسُولَ فَٱكْتُبْنَا مَعَ ٱلشَّٰهِدِينَ",
     "relatedReference": "3:53",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 3:53"
   },
   {
     "id": "arabic-supplied-13",
     "title": "رَبَّنَا اغۡفِرۡ لَنَا ذُنُوۡبَنَا وَاِسۡرَافَنَا…",
     "group": "أدعية",
     "arabic": "رَبَّنَا اغۡفِرۡ لَنَا ذُنُوۡبَنَا وَاِسۡرَافَنَا فِىۡۤ اَمۡرِنَا وَ ثَبِّتۡ اَقۡدَامَنَا وَانۡصُرۡنَا عَلَى الۡقَوۡمِ الۡكٰفِرِيۡنَ‏.",
-    "translation": "",
+    "translation": "Our Lord, forgive us our sins and the excess [committed] in our affairs and plant firmly our feet and give us victory over the disbelieving people.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -415,14 +441,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا ٱغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِىٓ أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
     "relatedReference": "3:147",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 3:147"
   },
   {
     "id": "arabic-supplied-14",
     "title": "رَبَّنَا مَا خَلَقۡتَ هٰذَا بَاطِلًا…",
     "group": "أدعية",
     "arabic": "رَبَّنَا مَا خَلَقۡتَ هٰذَا بَاطِلًا ۚ سُبۡحٰنَكَ فَقِنَا عَذَابَ النَّارِ‏. رَبَّنَاۤ اِنَّكَ مَنۡ تُدۡخِلِ النَّارَ فَقَدۡ اَخۡزَيۡتَهٗ ​ؕ وَمَا لِلظّٰلِمِيۡنَ مِنۡ اَنۡصَارٍ‏.",
-    "translation": "",
+    "translation": "Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire. Our Lord, indeed whoever You admit to the Fire – You have disgraced him, and for the wrongdoers there are no helpers.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -431,14 +458,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا مَا خَلَقْتَ هَٰذَا بَٰطِلًۭا سُبْحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ رَبَّنَآ إِنَّكَ مَن تُدْخِلِ ٱلنَّارَ فَقَدْ أَخْزَيْتَهُۥ ۖ وَمَا لِلظَّٰلِمِينَ مِنْ أَنصَارٍۢ",
     "relatedReference": "3:191-192",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 3:191-192"
   },
   {
     "id": "arabic-supplied-15",
     "title": "رَبَّنَاۤ اِنَّنَا سَمِعۡنَا مُنَادِيًا يُّنَادِىۡ…",
     "group": "أدعية",
     "arabic": "رَبَّنَاۤ اِنَّنَا سَمِعۡنَا مُنَادِيًا يُّنَادِىۡ لِلۡاِيۡمَانِ اَنۡ اٰمِنُوۡا بِرَبِّكُمۡ فَاٰمَنَّا  ۖ رَبَّنَا فَاغۡفِرۡ لَنَا ذُنُوۡبَنَا وَكَفِّرۡ عَنَّا سَيِّاٰتِنَا وَتَوَفَّنَا مَعَ الۡاَبۡرَارِ​ۚ‏.",
-    "translation": "",
+    "translation": "Our Lord, indeed we have heard a caller calling to faith, [saying], ‘Believe in your Lord,’ and we have believed. Our Lord, so forgive us our sins and remove from us our misdeeds and cause us to die with the righteous.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -447,14 +475,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَّبَّنَآ إِنَّنَا سَمِعْنَا مُنَادِيًۭا يُنَادِى لِلْإِيمَٰنِ أَنْ ءَامِنُوا۟ بِرَبِّكُمْ فَـَٔامَنَّا ۚ رَبَّنَا فَٱغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلْأَبْرَارِ",
     "relatedReference": "3:193",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 3:193"
   },
   {
     "id": "arabic-supplied-16",
     "title": "رَبَّنَا وَاٰتِنَا مَا وَعَدْتَّنَا عَلٰى…",
     "group": "أدعية",
     "arabic": "رَبَّنَا وَاٰتِنَا مَا وَعَدْتَّنَا عَلٰى رُسُلِكَ وَلَا تُخۡزِنَا يَوۡمَ الۡقِيٰمَةِ ​ؕ اِنَّكَ لَا تُخۡلِفُ الۡمِيۡعَادَ.",
-    "translation": "",
+    "translation": "Our Lord, and grant us what You promised us through Your messengers and do not disgrace us on the Day of Resurrection. Indeed, You do not fail in [Your] promise.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -463,14 +492,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ ٱلْقِيَٰمَةِ ۗ إِنَّكَ لَا تُخْلِفُ ٱلْمِيعَادَ",
     "relatedReference": "3:194",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 3:194"
   },
   {
     "id": "arabic-supplied-17",
     "title": "رَبَّنَاۤ اَخۡرِجۡنَا مِنۡ هٰذِهِ الۡـقَرۡيَةِ…",
     "group": "أدعية",
     "arabic": "رَبَّنَاۤ اَخۡرِجۡنَا مِنۡ هٰذِهِ الۡـقَرۡيَةِ الظَّالِمِ اَهۡلُهَا​ ۚ وَاجۡعَلْ لَّـنَا مِنۡ لَّدُنۡكَ وَلِيًّا ۙۚ وَّاجۡعَلْ لَّـنَا مِنۡ لَّدُنۡكَ نَصِيۡرًا ؕ‏",
-    "translation": "",
+    "translation": "Our Lord, take us out of this city of oppressive people and appoint for us from Yourself a protector and appoint for us from Yourself a helper?",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -479,14 +509,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَآ أَخْرِجْنَا مِنْ هَٰذِهِ ٱلْقَرْيَةِ ٱلظَّالِمِ أَهْلُهَا وَٱجْعَل لَّنَا مِن لَّدُنكَ وَلِيًّۭا وَٱجْعَل لَّنَا مِن لَّدُنكَ نَصِيرًا",
     "relatedReference": "4:75",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 4:75"
   },
   {
     "id": "arabic-supplied-18",
     "title": "رَبَّنَاۤ اٰمَنَّا فَاكۡتُبۡنَا مَعَ الشّٰهِدِيۡنَ‏.…",
     "group": "أدعية",
     "arabic": "رَبَّنَاۤ اٰمَنَّا فَاكۡتُبۡنَا مَعَ الشّٰهِدِيۡنَ‏.",
-    "translation": "",
+    "translation": "Our Lord, we have believed, so register us among the witnesses.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -495,14 +526,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَآ ءَامَنَّا فَٱكْتُبْنَا مَعَ ٱلشَّٰهِدِينَ",
     "relatedReference": "5:83",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 5:83"
   },
   {
     "id": "arabic-supplied-19",
     "title": "رَبَّنَا ظَلَمۡنَاۤ اَ نۡفُسَنَا وَاِنۡ…",
     "group": "أدعية",
     "arabic": "رَبَّنَا ظَلَمۡنَاۤ اَ نۡفُسَنَا وَاِنۡ لَّمۡ تَغۡفِرۡ لَـنَا وَتَرۡحَمۡنَا لَـنَكُوۡنَنَّ مِنَ الۡخٰسِرِيۡنَ‏.",
-    "translation": "",
+    "translation": "Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -511,14 +543,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَٰسِرِينَ",
     "relatedReference": "7:23",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 7:23"
   },
   {
     "id": "arabic-supplied-20",
     "title": "رَبَّنَا لَا تَجۡعَلۡنَا مَعَ الۡقَوۡمِ…",
     "group": "أدعية",
     "arabic": "رَبَّنَا لَا تَجۡعَلۡنَا مَعَ الۡقَوۡمِ الظّٰلِمِيۡنَ‏.",
-    "translation": "",
+    "translation": "Our Lord, do not place us with the wrongdoing people.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -527,14 +560,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّٰلِمِينَ",
     "relatedReference": "7:47",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 7:47"
   },
   {
     "id": "arabic-supplied-21",
     "title": "رَبَّنَا افۡتَحۡ بَيۡنَنَا وَبَيۡنَ قَوۡمِنَا…",
     "group": "أدعية",
     "arabic": "رَبَّنَا افۡتَحۡ بَيۡنَنَا وَبَيۡنَ قَوۡمِنَا بِالۡحَـقِّ وَاَنۡتَ خَيۡرُ الۡفٰتِحِيۡنَ‏.",
-    "translation": "",
+    "translation": "Our Lord, decide between us and our people in truth, and You are the best of those who give decision.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -543,14 +577,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا ٱفْتَحْ بَيْنَنَا وَبَيْنَ قَوْمِنَا بِٱلْحَقِّ وَأَنتَ خَيْرُ ٱلْفَٰتِحِينَ",
     "relatedReference": "7:89",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 7:89"
   },
   {
     "id": "arabic-supplied-22",
     "title": "رَبَّنَاۤ اَفۡرِ غۡ عَلَيۡنَا صَبۡرًا…",
     "group": "أدعية",
     "arabic": "رَبَّنَاۤ اَفۡرِ غۡ عَلَيۡنَا صَبۡرًا وَّتَوَفَّنَا مُسۡلِمِيۡنَ‏.",
-    "translation": "",
+    "translation": "Our Lord, pour upon us patience and let us die as Muslims [in submission to You].",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -559,14 +594,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَآ أَفْرِغْ عَلَيۡنَا صَبْرًۭا وَتَوَفَّنَا مُسْلِمِينَ",
     "relatedReference": "7:126",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 7:126"
   },
   {
     "id": "arabic-supplied-23",
     "title": "رَبِّ اغۡفِرۡ لِىۡ وَلِاَخِىۡ وَ…",
     "group": "أدعية",
     "arabic": "رَبِّ اغۡفِرۡ لِىۡ وَلِاَخِىۡ وَ اَدۡخِلۡنَا فِىۡ رَحۡمَتِكَ ​ۖ  وَاَنۡتَ اَرۡحَمُ الرّٰحِمِيۡنَ‏.",
-    "translation": "",
+    "translation": "My Lord, forgive me and my brother and admit us into Your mercy, for You are the most merciful of the merciful.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -575,14 +611,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ ٱغْفِرْ لِى وَلِأَخِى وَأَدْخِلْنَا فِى رَحْمَتِكَ ۖ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
     "relatedReference": "7:151",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 7:151"
   },
   {
     "id": "arabic-supplied-24",
     "title": "اَنۡتَ وَلِيُّنَا فَاغۡفِرۡ لَـنَا وَارۡحَمۡنَا​…",
     "group": "أدعية",
     "arabic": "اَنۡتَ وَلِيُّنَا فَاغۡفِرۡ لَـنَا وَارۡحَمۡنَا​ وَاَنۡتَ خَيۡرُ الۡغَافِرِيۡنَ‏.",
-    "translation": "",
+    "translation": "You are our Protector, so forgive us and have mercy upon us; and You are the best of forgivers.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -591,14 +628,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "أَنتَ وَلِيُّنَا فَٱغْفِرْ لَنَا وَٱرْحَمْنَا ۖ وَأَنتَ خَيْرُ ٱلْغَٰفِرِينَ",
     "relatedReference": "7:155",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 7:155"
   },
   {
     "id": "arabic-supplied-25",
     "title": "رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةً لِّـلۡقَوۡمِ…",
     "group": "أدعية",
     "arabic": "رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةً لِّـلۡقَوۡمِ الظّٰلِمِيۡنَۙ‏. وَنَجِّنَا بِرَحۡمَتِكَ مِنَ الۡقَوۡمِ الۡكٰفِرِيۡنَ‏.",
-    "translation": "",
+    "translation": "Our Lord, make us not [objects of] trial for the wrongdoing people. And save us by Your mercy from the disbelieving people.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -607,14 +645,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةًۭ لِّلْقَوْمِ ٱلظَّٰلِمِينَ وَنَجِّنَا بِرَحْمَتِكَ مِنَ ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
     "relatedReference": "10:85-86",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 10:85-86"
   },
   {
     "id": "arabic-supplied-26",
     "title": "بِسۡمِ اللّٰهِ مَجْرٖٮٰھَا وَمُرۡسٰٮهَا ​ؕ…",
     "group": "أدعية",
     "arabic": "بِسۡمِ اللّٰهِ مَجْرٖٮٰھَا وَمُرۡسٰٮهَا ​ؕ اِنَّ رَبِّىۡ لَـغَفُوۡرٌ رَّحِيۡمٌ ‏.",
-    "translation": "",
+    "translation": "In the name of Allah is its course and its anchorage. Indeed, my Lord is Forgiving and Merciful.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -623,14 +662,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌۭ رَّحِيمٌۭ",
     "relatedReference": "11:41",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 11:41"
   },
   {
     "id": "arabic-supplied-27",
     "title": "رَبِّ اِنِّىۡۤ اَعُوۡذُ بِكَ اَنۡ…",
     "group": "أدعية",
     "arabic": "رَبِّ اِنِّىۡۤ اَعُوۡذُ بِكَ اَنۡ اَسۡــَٔلَكَ مَا لَـيۡسَ لِىۡ بِهٖ عِلۡمٌ​ؕ وَاِلَّا تَغۡفِرۡ لِىۡ وَتَرۡحَمۡنِىۡۤ اَكُنۡ مِّنَ الۡخٰسِرِيۡنَ‏.",
-    "translation": "",
+    "translation": "My Lord, I seek refuge in You from asking that of which I have no knowledge. And unless You forgive me and have mercy upon me, I will be among the losers.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -639,14 +679,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ إِنِّىٓ أَعُوذُ بِكَ أَنْ أَسْـَٔلَكَ مَا لَيْسَ لِى بِهِۦ عِلْمٌۭ ۖ وَإِلَّا تَغْفِرْ لِى وَتَرْحَمْنِىٓ أَكُن مِّنَ ٱلْخَٰسِرِينَ",
     "relatedReference": "11:47",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 11:47"
   },
   {
     "id": "arabic-supplied-28",
     "title": "(اَللّٰهُمَّ يَا) فَاطِرَ السَّمٰوٰتِ وَالۡاَرۡضِ…",
     "group": "أدعية",
     "arabic": "(اَللّٰهُمَّ يَا) فَاطِرَ السَّمٰوٰتِ وَالۡاَرۡضِ اَنۡتَ وَلِىّٖ فِى الدُّنۡيَا وَالۡاٰخِرَةِ​ ۚ تَوَفَّنِىۡ مُسۡلِمًا وَّاَلۡحِقۡنِىۡ بِالصّٰلِحِيۡنَ‏.",
-    "translation": "",
+    "translation": "Creator of the heavens and earth, You are my protector in this world and in the Hereafter. Cause me to die a Muslim and join me with the righteous.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -655,14 +696,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ أَنتَ وَلِىِّۦ فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ ۖ تَوَفَّنِى مُسْلِمًۭا وَأَلْحِقْنِى بِٱلصَّٰلِحِينَ",
     "relatedReference": "12:101",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 12:101"
   },
   {
     "id": "arabic-supplied-29",
     "title": "رَبِّ اجۡعَلۡ هٰذَا الۡبَلَدَ اٰمِنًا…",
     "group": "أدعية",
     "arabic": "رَبِّ اجۡعَلۡ هٰذَا الۡبَلَدَ اٰمِنًا وَّاجۡنُبۡنِىۡ وَبَنِىَّ اَنۡ نَّـعۡبُدَ الۡاَصۡنَامَؕ‏.",
-    "translation": "",
+    "translation": "My Lord, make this city [Makkah] secure and keep me and my sons away from worshipping idols.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -671,14 +713,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ ٱجْعَلْ هَٰذَا ٱلْبَلَدَ ءَامِنًۭا وَٱجْنُبْنِى وَبَنِىَّ أَن نَّعْبُدَ ٱلْأَصْنَامَ",
     "relatedReference": "14:35",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 14:35"
   },
   {
     "id": "arabic-supplied-30",
     "title": "رَبَّنَاۤ اِنَّكَ تَعۡلَمُ مَا نُخۡفِىۡ…",
     "group": "أدعية",
     "arabic": "رَبَّنَاۤ اِنَّكَ تَعۡلَمُ مَا نُخۡفِىۡ وَمَا نُعۡلِنُ​ ؕ وَمَا يَخۡفٰى عَلَى اللّٰهِ مِنۡ شَىۡءٍ فِى الۡاَرۡضِ وَلَا فِى السَّمَآءِ‏.",
-    "translation": "",
+    "translation": "Our Lord, indeed You know what we conceal and what we declare, and nothing is hidden from Allah on the earth or in the heaven.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -687,14 +730,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَآ إِنَّكَ تَعْلَمُ مَا نُخْفِى وَمَا نُعْلِنُ ۗ وَمَا يَخْفَىٰ عَلَى ٱللَّهِ مِن شَىْءٍۢ فِى ٱلْأَرْضِ وَلَا فِى ٱلسَّمَآءِ",
     "relatedReference": "14:38",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 14:38"
   },
   {
     "id": "arabic-supplied-31",
     "title": "رَبِّ اجۡعَلۡنِىۡ مُقِيۡمَ الصَّلٰوةِ وَمِنۡ…",
     "group": "أدعية",
     "arabic": "رَبِّ اجۡعَلۡنِىۡ مُقِيۡمَ الصَّلٰوةِ وَمِنۡ ذُرِّيَّتِىۡ​​ ۖ  رَبَّنَا وَتَقَبَّلۡ دُعَآءِ‏.",
-    "translation": "",
+    "translation": "My Lord, make me an establisher of prayer, and [many] from my descendants. Our Lord, and accept my supplication.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -703,14 +747,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ ٱجْعَلْنِى مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِى ۚ رَبَّنَا وَتَقَبَّلْ دُعَآءِ",
     "relatedReference": "14:40",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 14:40"
   },
   {
     "id": "arabic-supplied-32",
     "title": "رَبَّنَا اغۡفِرۡ لِىۡ وَلـِوَالِدَىَّ وَلِلۡمُؤۡمِنِيۡنَ…",
     "group": "أدعية",
     "arabic": "رَبَّنَا اغۡفِرۡ لِىۡ وَلـِوَالِدَىَّ وَلِلۡمُؤۡمِنِيۡنَ يَوۡمَ يَقُوۡمُ الۡحِسَابُ﻿﻿.",
-    "translation": "",
+    "translation": "Our Lord, forgive me and my parents and the believers the Day the account is established.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -719,14 +764,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ",
     "relatedReference": "14:41",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 14:41"
   },
   {
     "id": "arabic-supplied-33",
     "title": "رَّبِّ ارۡحَمۡهُمَا كَمَا رَبَّيٰنِىۡ صَغِيۡرًا…",
     "group": "أدعية",
     "arabic": "رَّبِّ ارۡحَمۡهُمَا كَمَا رَبَّيٰنِىۡ صَغِيۡرًا ؕ‏.",
-    "translation": "",
+    "translation": "My Lord, have mercy upon them [my parents] as they brought me up [when I was] small.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -735,14 +781,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًۭا",
     "relatedReference": "17:24",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 17:24"
   },
   {
     "id": "arabic-supplied-34",
     "title": "رَّبِّ اَدۡخِلۡنِىۡ مُدۡخَلَ صِدۡقٍ وَّ…",
     "group": "أدعية",
     "arabic": "رَّبِّ اَدۡخِلۡنِىۡ مُدۡخَلَ صِدۡقٍ وَّ اَخۡرِجۡنِىۡ مُخۡرَجَ صِدۡقٍ وَّاجۡعَلْ لِّىۡ مِنۡ لَّدُنۡكَ سُلۡطٰنًا نَّصِيۡرًا‏.",
-    "translation": "",
+    "translation": "My Lord, cause me to enter a sound entrance and to exit a sound exit and grant me from Yourself a supporting authority.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -751,14 +798,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَّبِّ أَدْخِلْنِى مُدْخَلَ صِدْقٍۢ وَأَخْرِجْنِى مُخْرَجَ صِدْقٍۢ وَٱجْعَل لِّى مِن لَّدُنكَ سُلْطَٰنًۭا نَّصِيرًۭا",
     "relatedReference": "17:80",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 17:80"
   },
   {
     "id": "arabic-supplied-35",
     "title": "رَبَّنَاۤ اٰتِنَا مِنۡ لَّدُنۡكَ رَحۡمَةً…",
     "group": "أدعية",
     "arabic": "رَبَّنَاۤ اٰتِنَا مِنۡ لَّدُنۡكَ رَحۡمَةً وَّهَيِّئۡ لَـنَا مِنۡ اَمۡرِنَا رَشَدًا‏‏.",
-    "translation": "",
+    "translation": "Our Lord, grant us from Yourself mercy and prepare for us from our affair, right guidance.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -767,14 +815,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
     "relatedReference": "18:10",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 18:10"
   },
   {
     "id": "arabic-supplied-36",
     "title": "رَبِّ اشۡرَحۡ لِىۡ صَدۡرِىْ ۙ‏.…",
     "group": "أدعية",
     "arabic": "رَبِّ اشۡرَحۡ لِىۡ صَدۡرِىْ ۙ‏. وَيَسِّرۡ لِىۡۤ اَمۡرِىْ ۙ‏. وَاحۡلُلۡ عُقۡدَةً مِّنۡ لِّسَانِیْ ۙ‏. يَفۡقَهُوۡا قَوۡلِیْ ‏.",
-    "translation": "",
+    "translation": "My Lord, expand for me my breast [with assurance]. And ease for me my task. And untie the knot from my tongue. That they may understand my speech.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -783,14 +832,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ ٱشْرَحْ لِى صَدْرِى وَيَسِّرْ لِىٓ أَمْرِى وَٱحْلُلْ عُقْدَةًۭ مِّن لِّسَانِى يَفْقَهُوا۟ قَوْلِى",
     "relatedReference": "20:25-28",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 20:25-28"
   },
   {
     "id": "arabic-supplied-37",
     "title": "رَبَّنَاۤ اِنَّـنَا نَخَافُ اَنۡ يَّفۡرُطَ…",
     "group": "أدعية",
     "arabic": "رَبَّنَاۤ اِنَّـنَا نَخَافُ اَنۡ يَّفۡرُطَ عَلَيۡنَاۤ اَوۡ اَنۡ يَّطۡغٰى﻿﻿.",
-    "translation": "",
+    "translation": "Our Lord, indeed we are afraid that he will hasten [punishment] against us or that he will transgress.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -799,14 +849,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَآ إِنَّنَا نَخَافُ أَن يَفْرُطَ عَلَيۡنَآ أَوْ أَن يَطْغَىٰ",
     "relatedReference": "20:45",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 20:45"
   },
   {
     "id": "arabic-supplied-38",
     "title": "رَّبِّ زِدۡنِىۡ عِلۡمًا‏.…",
     "group": "أدعية",
     "arabic": "رَّبِّ زِدۡنِىۡ عِلۡمًا‏.",
-    "translation": "",
+    "translation": "My Lord, increase me in knowledge.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -815,14 +866,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَّبِّ زِدْنِى عِلْمًۭا",
     "relatedReference": "20:114",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 20:114"
   },
   {
     "id": "arabic-supplied-39",
     "title": "(رَبِّ) اَنِّىۡ مَسَّنِىَ الضُّرُّ وَاَنۡتَ…",
     "group": "أدعية",
     "arabic": "(رَبِّ) اَنِّىۡ مَسَّنِىَ الضُّرُّ وَاَنۡتَ اَرۡحَمُ الرّٰحِمِيۡنَ​ ۖ​ۚ‏.",
-    "translation": "",
+    "translation": "Indeed, adversity has touched me, and you are the Most Merciful of the merciful.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -831,14 +883,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
     "relatedReference": "21:83",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 21:83"
   },
   {
     "id": "arabic-supplied-40",
     "title": "لَّاۤ اِلٰهَ اِلَّاۤ اَنۡتَ سُبۡحٰنَكَ…",
     "group": "أدعية",
     "arabic": "لَّاۤ اِلٰهَ اِلَّاۤ اَنۡتَ سُبۡحٰنَكَ ​ۖ اِنِّىۡ كُنۡتُ مِنَ الظّٰلِمِيۡنَ​ ۖ  ​ۚ‏.",
-    "translation": "",
+    "translation": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -847,14 +900,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ",
     "relatedReference": "21:87",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 21:87"
   },
   {
     "id": "arabic-supplied-41",
     "title": "رَبِّ لَا تَذَرۡنِىۡ فَرۡدًا وَّاَنۡتَ…",
     "group": "أدعية",
     "arabic": "رَبِّ لَا تَذَرۡنِىۡ فَرۡدًا وَّاَنۡتَ خَيۡرُ الۡوٰرِثِيۡنَ​ ۖ​ۚ‏.",
-    "translation": "",
+    "translation": "My Lord, do not leave me alone [with no heir], while you are the best of inheritors.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -863,14 +917,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ لَا تَذَرْنِى فَرْدًۭا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ",
     "relatedReference": "21:89",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 21:89"
   },
   {
     "id": "arabic-supplied-42",
     "title": "رَبِّ اَنۡزِلۡنِىۡ مُنۡزَلًا مُّبٰـرَكًا وَّاَنۡتَ…",
     "group": "أدعية",
     "arabic": "رَبِّ اَنۡزِلۡنِىۡ مُنۡزَلًا مُّبٰـرَكًا وَّاَنۡتَ خَيۡرُ الۡمُنۡزِلِيۡنَ‏ ﻿﻿.",
-    "translation": "",
+    "translation": "My Lord, let me land at a blessed landing place, and You are the best to accommodate [us].",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -879,14 +934,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَّبِّ أَنزِلْنِى مُنزَلًۭا مُّبَارَكًۭا وَأَنتَ خَيْرُ ٱلْمُنزِلِينَ",
     "relatedReference": "23:29",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 23:29"
   },
   {
     "id": "arabic-supplied-43",
     "title": "رَبِّ فَلَا تَجۡعَلۡنِىۡ فِى الۡقَوۡمِ…",
     "group": "أدعية",
     "arabic": "رَبِّ فَلَا تَجۡعَلۡنِىۡ فِى الۡقَوۡمِ الظّٰلِمِيۡنَ‏.",
-    "translation": "",
+    "translation": "My Lord, then do not place me among the wrongdoing people.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -895,14 +951,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ فَلَا تَجْعَلْنِى فِى ٱلْقَوْمِ ٱلظَّٰلِمِينَ",
     "relatedReference": "23:94",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 23:94"
   },
   {
     "id": "arabic-supplied-44",
     "title": "رَبِّ اَعُوۡذُ بِكَ مِنۡ هَمَزٰتِ…",
     "group": "أدعية",
     "arabic": "رَبِّ اَعُوۡذُ بِكَ مِنۡ هَمَزٰتِ الشَّيٰطِيۡنِۙ‏. وَاَعُوۡذُ بِكَ رَبِّ اَنۡ يَّحۡضُرُوۡنِ‏.",
-    "translation": "",
+    "translation": "My Lord, I seek refuge in You from the incitements of the devils, And I seek refuge in You, my Lord, lest they be present with me.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -911,14 +968,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَٰتِ ٱلشَّيَٰطِينِ وَأَعُوذُ بِكَ رَبِّ أَن يَحْضُرُونِ",
     "relatedReference": "23:97-98",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 23:97-98"
   },
   {
     "id": "arabic-supplied-45",
     "title": "رَبَّنَاۤ اٰمَنَّا فَاغۡفِرۡ لَـنَا وَارۡحَمۡنَا…",
     "group": "أدعية",
     "arabic": "رَبَّنَاۤ اٰمَنَّا فَاغۡفِرۡ لَـنَا وَارۡحَمۡنَا وَاَنۡتَ خَيۡرُ الرّٰحِمِيۡنَ  ​​ۖ​ۚ‏.",
-    "translation": "",
+    "translation": "Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -927,14 +985,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا وَٱرْحَمْنَا وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
     "relatedReference": "23:109",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 23:109"
   },
   {
     "id": "arabic-supplied-46",
     "title": "رَبِّ اغۡفِرۡ وَارۡحَمۡ وَاَنۡتَ خَيۡرُ…",
     "group": "أدعية",
     "arabic": "رَبِّ اغۡفِرۡ وَارۡحَمۡ وَاَنۡتَ خَيۡرُ الرّٰحِمِيۡنَ‏.",
-    "translation": "",
+    "translation": "My Lord, forgive and have mercy, and You are the best of the merciful.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -943,14 +1002,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَّبِّ ٱغْفِرْ وَٱرْحَمْ وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
     "relatedReference": "23:118",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 23:118"
   },
   {
     "id": "arabic-supplied-47",
     "title": "رَبَّنَا اصۡرِفۡ عَنَّا عَذَابَ جَهَـنَّمَ…",
     "group": "أدعية",
     "arabic": "رَبَّنَا اصۡرِفۡ عَنَّا عَذَابَ جَهَـنَّمَ  ​ۖ اِنَّ عَذَابَهَا كَانَ غَرَامًا  ​ۖ‏. اِنَّهَا سَآءَتۡ مُسۡتَقَرًّا وَّمُقَامًا‏.",
-    "translation": "",
+    "translation": "Our Lord, avert from us the punishment of Hell. Indeed, its punishment is ever adhering; Indeed, it is evil as a settlement and residence.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -959,14 +1019,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا ٱصْرِفْ عَنَّا عَذَابَ جَهَنَّمَ ۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا إِنَّهَا سَآءَتْ مُسْتَقَرًّۭا وَمُقَامًۭا",
     "relatedReference": "25:65-66",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 25:65-66"
   },
   {
     "id": "arabic-supplied-48",
     "title": "رَبَّنَا هَبۡ لَـنَا مِنۡ اَزۡوَاجِنَا…",
     "group": "أدعية",
     "arabic": "رَبَّنَا هَبۡ لَـنَا مِنۡ اَزۡوَاجِنَا وَذُرِّيّٰتِنَا قُرَّةَ اَعۡيُنٍ وَّاجۡعَلۡنَا لِلۡمُتَّقِيۡنَ اِمَامًا‏.",
-    "translation": "",
+    "translation": "Our Lord, grant us from among our wives and offspring comfort to our eyes and make us an example for the righteous.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -975,14 +1036,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعْيُنٍۢ وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
     "relatedReference": "25:74",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 25:74"
   },
   {
     "id": "arabic-supplied-49",
     "title": "وَاِذَا مَرِضۡتُ فَهُوَ يَشۡفِيۡنِ ۙ‏.…",
     "group": "أدعية",
     "arabic": "وَاِذَا مَرِضۡتُ فَهُوَ يَشۡفِيۡنِ ۙ‏.",
-    "translation": "",
+    "translation": "And when I am ill, it is He [Allah] who cures me.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -991,14 +1053,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
     "relatedReference": "26:80",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 26:80"
   },
   {
     "id": "arabic-supplied-50",
     "title": "رَبِّ هَبۡ لِىۡ حُكۡمًا وَّاَلۡحِقۡنِىۡ…",
     "group": "أدعية",
     "arabic": "رَبِّ هَبۡ لِىۡ حُكۡمًا وَّاَلۡحِقۡنِىۡ بِالصّٰلِحِيۡنَۙ‏. وَاجۡعَلْ لِّىۡ لِسَانَ صِدۡقٍ فِى الۡاٰخِرِيۡنَۙ‏. وَاجۡعَلۡنِىۡ مِنۡ وَّرَثَةِ جَنَّةِ النَّعِيۡمِۙ‏.",
-    "translation": "",
+    "translation": "My Lord, grant me authority and join me with the righteous. And grant me a reputation of honor among later generations. And place me among the inheritors of the Garden of Pleasure.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1007,14 +1070,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ هَبْ لِى حُكْمًۭا وَأَلْحِقْنِى بِٱلصَّٰلِحِينَ وَٱجْعَل لِّى لِسَانَ صِدْقٍۢ فِى ٱلْءَاخِرِينَ وَٱجْعَلْنِى مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ",
     "relatedReference": "26:83-85",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 26:83-85"
   },
   {
     "id": "arabic-supplied-51",
     "title": "وَلَا تُخۡزِنِىۡ يَوۡمَ يُبۡعَثُوۡنَۙ‏. يَوۡمَ…",
     "group": "أدعية",
     "arabic": "وَلَا تُخۡزِنِىۡ يَوۡمَ يُبۡعَثُوۡنَۙ‏. يَوۡمَ لَا يَنۡفَعُ مَالٌ وَّلَا بَنُوۡنَۙ‏. اِلَّا مَنۡ اَتَى اللّٰهَ بِقَلۡبٍ سَلِيۡمٍؕ‏.",
-    "translation": "",
+    "translation": "And do not disgrace me on the Day they are [all] resurrected – The Day when there will not benefit [anyone] wealth or children, But only one who comes to Allah with a sound heart.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1023,14 +1087,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "وَلَا تُخْزِنِى يَوْمَ يُبْعَثُونَ يَوْمَ لَا يَنفَعُ مَالٌۭ وَلَا بَنُونَ إِلَّا مَنْ أَتَى ٱللَّهَ بِقَلْبٍۢ سَلِيمٍۢ",
     "relatedReference": "26:87-89",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 26:87-89"
   },
   {
     "id": "arabic-supplied-52",
     "title": "رَبِّ نَجِّنِىۡ وَاَهۡلِىۡ مِمَّا يَعۡمَلُوۡنَ‏.…",
     "group": "أدعية",
     "arabic": "رَبِّ نَجِّنِىۡ وَاَهۡلِىۡ مِمَّا يَعۡمَلُوۡنَ‏.",
-    "translation": "",
+    "translation": "My Lord, save me and my family from [the consequence of] what they do.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1039,14 +1104,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ نَجِّنِى وَأَهْلِى مِمَّا يَعْمَلُونَ",
     "relatedReference": "26:169",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 26:169"
   },
   {
     "id": "arabic-supplied-53",
     "title": "الۡحَمۡدُ لِلّٰهِ الَّذِىۡ فَضَّلَنَا عَلٰى…",
     "group": "أدعية",
     "arabic": "الۡحَمۡدُ لِلّٰهِ الَّذِىۡ فَضَّلَنَا عَلٰى كَثِيۡرٍ مِّنۡ عِبَادِهِ الۡمُؤۡمِنِيۡنَ‏.",
-    "translation": "",
+    "translation": "Praise [is due] to Allah, who has favored us over many of His believing servants.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1055,14 +1121,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "ٱلْحَمْدُ لِلَّهِ ٱلَّذِى فَضَّلَنَا عَلَىٰ كَثِيرٍۢ مِّنْ عِبَادِهِ ٱلْمُؤْمِنِينَ",
     "relatedReference": "27:15",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 27:15"
   },
   {
     "id": "arabic-supplied-54",
     "title": "رَبِّ اَوۡزِعۡنِىۡۤ اَنۡ اَشۡكُرَ نِعۡمَتَكَ…",
     "group": "أدعية",
     "arabic": "رَبِّ اَوۡزِعۡنِىۡۤ اَنۡ اَشۡكُرَ نِعۡمَتَكَ الَّتِىۡۤ اَنۡعَمۡتَ عَلَىَّ وَعَلٰى وَالِدَىَّ وَاَنۡ اَعۡمَلَ صَالِحًـا تَرۡضٰٮهُ وَاَدۡخِلۡنِىۡ بِرَحۡمَتِكَ فِىۡ عِبَادِكَ الصّٰلِحِيۡنَ‏.",
-    "translation": "",
+    "translation": "My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents and to do righteousness of which You approve. And admit me by Your mercy into [the ranks of] Your righteous servants.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1071,14 +1138,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَٰلِحًۭا تَرْضَىٰهُ وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّٰلِحِينَ",
     "relatedReference": "27:19",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 27:19"
   },
   {
     "id": "arabic-supplied-55",
     "title": "رَبِّ اِنِّىۡ ظَلَمۡتُ نَفۡسِىۡ فَاغۡفِرۡ…",
     "group": "أدعية",
     "arabic": "رَبِّ اِنِّىۡ ظَلَمۡتُ نَفۡسِىۡ فَاغۡفِرۡ لِىۡ‏.",
-    "translation": "",
+    "translation": "My Lord, indeed I have wronged myself, so forgive me.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1087,14 +1155,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ إِنِّى ظَلَمْتُ نَفْسِى فَٱغْفِرْ لِى",
     "relatedReference": "28:16",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 28:16"
   },
   {
     "id": "arabic-supplied-56",
     "title": "رَبِّ نَجِّنِىۡ مِنَ الۡقَوۡمِ الظّٰلِمِيۡنَ‏.…",
     "group": "أدعية",
     "arabic": "رَبِّ نَجِّنِىۡ مِنَ الۡقَوۡمِ الظّٰلِمِيۡنَ‏.",
-    "translation": "",
+    "translation": "My Lord, save me from the wrongdoing people.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1103,14 +1172,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ نَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّٰلِمِينَ",
     "relatedReference": "28:21",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 28:21"
   },
   {
     "id": "arabic-supplied-57",
     "title": "رَبِّ اِنِّىۡ لِمَاۤ اَنۡزَلۡتَ اِلَىَّ…",
     "group": "أدعية",
     "arabic": "رَبِّ اِنِّىۡ لِمَاۤ اَنۡزَلۡتَ اِلَىَّ مِنۡ خَيۡرٍ فَقِيۡرٌ‏.",
-    "translation": "",
+    "translation": "My Lord, indeed I am, for whatever good You would send down to me, in need.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1119,14 +1189,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍۢ فَقِيرٌۭ",
     "relatedReference": "28:24",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 28:24"
   },
   {
     "id": "arabic-supplied-58",
     "title": "رَبِّ انْصُرۡنِىۡ عَلَى الۡقَوۡمِ الۡمُفۡسِدِيۡنَ‏.…",
     "group": "أدعية",
     "arabic": "رَبِّ انْصُرۡنِىۡ عَلَى الۡقَوۡمِ الۡمُفۡسِدِيۡنَ‏.",
-    "translation": "",
+    "translation": "My Lord, support me against the corrupting people.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1135,14 +1206,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ ٱنصُرْنِى عَلَى ٱلْقَوْمِ ٱلْمُفْسِدِينَ",
     "relatedReference": "29:30",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 29:30"
   },
   {
     "id": "arabic-supplied-59",
     "title": "الۡحَمۡدُ لِلّٰهِ الَّذِىۡۤ اَذۡهَبَ عَـنَّا…",
     "group": "أدعية",
     "arabic": "الۡحَمۡدُ لِلّٰهِ الَّذِىۡۤ اَذۡهَبَ عَـنَّا الۡحَزَنَ ؕ اِنَّ رَبَّنَا لَـغَفُوۡرٌ شَكُوۡرُ ۙ‏.",
-    "translation": "",
+    "translation": "Praise belongs to Allah, who has removed sorrow from us. Our Lord is indeed Forgiving and Appreciative.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1151,14 +1223,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "ٱلْحَمْدُ لِلَّهِ ٱلَّذِىٓ أَذْهَبَ عَنَّا ٱلْحَزَنَ ۖ إِنَّ رَبَّنَا لَغَفُورٌۭ شَكُورٌ",
     "relatedReference": "35:34",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English translation of the displayed Arabic excerpt"
   },
   {
     "id": "arabic-supplied-60",
     "title": "رَبِّ هَبۡ لِىۡ مِنَ الصّٰلِحِيۡنَ‏.…",
     "group": "أدعية",
     "arabic": "رَبِّ هَبۡ لِىۡ مِنَ الصّٰلِحِيۡنَ‏.",
-    "translation": "",
+    "translation": "My Lord, grant me [a child] from among the righteous.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1167,14 +1240,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ هَبْ لِى مِنَ ٱلصَّٰلِحِينَ",
     "relatedReference": "37:100",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 37:100"
   },
   {
     "id": "arabic-supplied-61",
     "title": "رَبَّنَا وَسِعۡتَ كُلَّ شَىۡءٍ رَّحۡمَةً…",
     "group": "أدعية",
     "arabic": "رَبَّنَا وَسِعۡتَ كُلَّ شَىۡءٍ رَّحۡمَةً وَّعِلۡمًا فَاغۡفِرۡ لِلَّذِيۡنَ تَابُوۡا وَاتَّبَعُوۡا سَبِيۡلَكَ وَقِهِمۡ عَذَابَ الۡجَحِيۡمِ‏.",
-    "translation": "",
+    "translation": "Our Lord, You have encompassed all things in mercy and knowledge, so forgive those who have repented and followed Your way and protect them from the punishment of Hellfire.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1183,14 +1257,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا وَسِعْتَ كُلَّ شَىْءٍۢ رَّحْمَةًۭ وَعِلْمًۭا فَٱغْفِرْ لِلَّذِينَ تَابُوا۟ وَٱتَّبَعُوا۟ سَبِيلَكَ وَقِهِمْ عَذَابَ ٱلْجَحِيمِ",
     "relatedReference": "40:7",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 40:7"
   },
   {
     "id": "arabic-supplied-62",
     "title": "رَبَّنَا وَاَدۡخِلۡهُمۡ جَنّٰتِ عَدۡنِ اۨلَّتِىۡ…",
     "group": "أدعية",
     "arabic": "رَبَّنَا وَاَدۡخِلۡهُمۡ جَنّٰتِ عَدۡنِ اۨلَّتِىۡ وَعَدْتَّهُمۡ وَمَنۡ صَلَحَ مِنۡ اٰبَآٮِٕهِمۡ وَاَزۡوَاجِهِمۡ وَذُرِّيّٰتِهِمۡ ؕ اِنَّكَ اَنۡتَ الۡعَزِيۡزُ الۡحَكِيۡمُ ۙ‏‏.وَقِهِمُ السَّيِّاٰتِ ؕ وَمَنۡ تَقِ السَّيِّاٰتِ يَوۡمَٮِٕذٍ فَقَدۡ رَحِمۡتَهٗ ؕ وَذٰ لِكَ هُوَ الۡفَوۡزُ الۡعَظِيۡمُ‏‏.",
-    "translation": "",
+    "translation": "Our Lord, and admit them to gardens of perpetual residence which You have promised them and whoever was righteous among their fathers, their spouses and their offspring. Indeed, it is You who is the Exalted in Might, the Wise. And protect them from the evil consequences [of their deeds]. And he whom You protect from evil consequences that Day – You will have given him mercy. And that is the great attainment.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1199,14 +1274,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا وَأَدْخِلْهُمْ جَنَّٰتِ عَدْنٍ ٱلَّتِى وَعَدتَّهُمْ وَمَن صَلَحَ مِنْ ءَابَآئِهِمْ وَأَزْوَٰجِهِمْ وَذُرِّيَّٰتِهِمْ ۚ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ وَقِهِمُ ٱلسَّيِّـَٔاتِ ۚ وَمَن تَقِ ٱلسَّيِّـَٔاتِ يَوْمَئِذٍۢ فَقَدْ رَحِمْتَهُۥ ۚ وَذَٰلِكَ هُوَ ٱلْفَوْزُ ٱلْعَظِيمُ",
     "relatedReference": "40:8-9",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 40:8-9"
   },
   {
     "id": "arabic-supplied-63",
     "title": "سُبۡحٰنَ الَّذِىۡ سَخَّرَ لَنَا هٰذَا…",
     "group": "أدعية",
     "arabic": "سُبۡحٰنَ الَّذِىۡ سَخَّرَ لَنَا هٰذَا وَمَا كُنَّا لَهٗ مُقۡرِنِيۡنَۙ﻿﻿. وَاِنَّاۤ اِلٰى رَبِّنَا لَمُنۡقَلِبُوۡنَ‏.",
-    "translation": "",
+    "translation": "Exalted is He who has subjected this to us, and we could not have [otherwise] subdued it. And indeed we, to our Lord, will [surely] return.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1215,14 +1291,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "سُبْحَٰنَ ٱلَّذِى سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقْرِنِينَ وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ",
     "relatedReference": "43:13-14",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 43:13-14"
   },
   {
     "id": "arabic-supplied-64",
     "title": "رَبِّ اَوۡزِعۡنِىۡۤ اَنۡ اَشۡكُرَ نِعۡمَتَكَ…",
     "group": "أدعية",
     "arabic": "رَبِّ اَوۡزِعۡنِىۡۤ اَنۡ اَشۡكُرَ نِعۡمَتَكَ الَّتِىۡۤ اَنۡعَمۡتَ عَلَىَّ وَعَلٰى وَالِدَىَّ وَاَنۡ اَعۡمَلَ صَالِحًا تَرۡضٰٮهُ وَاَصۡلِحۡ لِىۡ فِىۡ ذُرِّيَّتِىۡ ؕۚ اِنِّىۡ تُبۡتُ اِلَيۡكَ وَاِنِّىۡ مِنَ الۡمُسۡلِمِيۡنَ‏.",
-    "translation": "",
+    "translation": "My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents and to work righteousness of which You will approve and make righteous for me my offspring. Indeed, I have repented to You, and indeed, I am of the Muslims.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1231,14 +1308,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَٰلِحًۭا تَرْضَىٰهُ وَأَصْلِحْ لِى فِى ذُرِّيَّتِىٓ ۖ إِنِّى تُبْتُ إِلَيْكَ وَإِنِّى مِنَ ٱلْمُسْلِمِينَ",
     "relatedReference": "46:15",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 46:15"
   },
   {
     "id": "arabic-supplied-65",
     "title": "رَبَّنَا اغۡفِرۡ لَـنَا وَلِاِخۡوَانِنَا الَّذِيۡنَ…",
     "group": "أدعية",
     "arabic": "رَبَّنَا اغۡفِرۡ لَـنَا وَلِاِخۡوَانِنَا الَّذِيۡنَ سَبَقُوۡنَا بِالۡاِيۡمَانِ وَلَا تَجۡعَلۡ فِىۡ قُلُوۡبِنَا غِلًّا لِّلَّذِيۡنَ اٰمَنُوۡا رَبَّنَاۤ اِنَّكَ رَءُوۡفٌ رَّحِيۡمٌ‏.",
-    "translation": "",
+    "translation": "Our Lord, forgive us and our brothers who preceded us in faith and put not in our hearts [any] resentment toward those who have believed. Our Lord, indeed You are Kind and Merciful.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1247,14 +1325,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّۭا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌۭ رَّحِيمٌ",
     "relatedReference": "59:10",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 59:10"
   },
   {
     "id": "arabic-supplied-66",
     "title": "رَبَّنَا عَلَيۡكَ تَوَكَّلۡنَا وَاِلَيۡكَ اَنَـبۡنَا…",
     "group": "أدعية",
     "arabic": "رَبَّنَا عَلَيۡكَ تَوَكَّلۡنَا وَاِلَيۡكَ اَنَـبۡنَا وَاِلَيۡكَ الۡمَصِيۡرُ‏.",
-    "translation": "",
+    "translation": "Our Lord, upon You we have relied, and to You we have returned, and to You is the destination.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1263,14 +1342,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَّبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ ٱلْمَصِيرُ",
     "relatedReference": "60:4",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 60:4"
   },
   {
     "id": "arabic-supplied-67",
     "title": "رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةً لِّلَّذِيۡنَ…",
     "group": "أدعية",
     "arabic": "رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةً لِّلَّذِيۡنَ كَفَرُوۡا وَاغۡفِرۡ لَـنَا رَبَّنَا​ ۚ اِنَّكَ اَنۡتَ الۡعَزِيۡزُ الۡحَكِيۡمُ‏.",
-    "translation": "",
+    "translation": "Our Lord, make us not [objects of] torment for the disbelievers and forgive us, our Lord. Indeed, it is You who is the Exalted in Might, the Wise.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1279,14 +1359,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةًۭ لِّلَّذِينَ كَفَرُوا۟ وَٱغْفِرْ لَنَا رَبَّنَآ ۖ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
     "relatedReference": "60:5",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 60:5"
   },
   {
     "id": "arabic-supplied-68",
     "title": "رَبَّنَاۤ اَ تۡمِمۡ لَـنَا نُوۡرَنَا…",
     "group": "أدعية",
     "arabic": "رَبَّنَاۤ اَ تۡمِمۡ لَـنَا نُوۡرَنَا وَاغۡفِرۡ لَـنَا​ ۚ اِنَّكَ عَلٰى كُلِّ شَىۡءٍ قَدِيۡرٌ‏.",
-    "translation": "",
+    "translation": "Our Lord, perfect for us our light and forgive us. Indeed, You are over all things competent.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1295,14 +1376,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبَّنَآ أَتْمِمْ لَنَا نُورَنَا وَٱغْفِرْ لَنَآ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
     "relatedReference": "66:8",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 66:8"
   },
   {
     "id": "arabic-supplied-69",
     "title": "رَبِّ ابۡنِ لِىۡ عِنۡدَكَ بَيۡتًا…",
     "group": "أدعية",
     "arabic": "رَبِّ ابۡنِ لِىۡ عِنۡدَكَ بَيۡتًا فِى الۡجَـنَّةِ.",
-    "translation": "",
+    "translation": "My Lord, build for me near You a house in Paradise.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1311,14 +1393,15 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ",
     "relatedReference": "66:11",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 66:11"
   },
   {
     "id": "arabic-supplied-70",
     "title": "رَبِّ اغۡفِرۡ لِىۡ وَلِـوَالِدَىَّ وَلِمَنۡ…",
     "group": "أدعية",
     "arabic": "رَبِّ اغۡفِرۡ لِىۡ وَلِـوَالِدَىَّ وَلِمَنۡ دَخَلَ بَيۡتِىَ مُؤۡمِنًا وَّلِلۡمُؤۡمِنِيۡنَ وَالۡمُؤۡمِنٰتِؕ وَلَا تَزِدِ الظّٰلِمِيۡنَ اِلَّا تَبَارًا‏.",
-    "translation": "",
+    "translation": "My Lord, forgive me and my parents and whoever enters my house a believer and the believing men and believing women. And do not increase the wrongdoers except in destruction.",
     "transliteration": "",
     "source": "نصّ مقدَّم من المستخدم",
     "notes": [],
@@ -1327,6 +1410,7 @@ window.ARABIC_DUAS_DATA=[
     "quranArabic": true,
     "displayArabic": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًۭا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارًۢا",
     "relatedReference": "71:28",
-    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive"
+    "displaySource": "Reviewed Arabic wording for the corresponding supplied passage; original paste retained in arabic and source archive",
+    "translationSource": "English meaning retained from the existing Quranic Duas collection, Quran 71:28"
   }
 ];

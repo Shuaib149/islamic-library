@@ -20,7 +20,10 @@ html body main :is(.dua-tools,.fortress-tools,.dhikr-filters,.search-filters,.du
 html body main :is(.dua-tools,.fortress-tools,.dhikr-filters,.search-filters) label{display:flex;flex-direction:column;gap:8px;margin-block:0!important;line-height:24px}
 html body main :is(.dua-tools,.fortress-tools,.dhikr-filters,.search-filters) button{margin-block:0!important;white-space:nowrap;line-height:24px;padding-block:9px}
 html body main .dua-tools input[type=search]{line-height:24px;padding-block:9px}
-html body main .dua-collection-tools :is(label,form>label){margin:0 0 8px;line-height:24px}
+html body main .dua-collection-tools>form,html body main .dua-collection-tools>label{display:flex;flex-direction:column;justify-content:flex-end;gap:8px;margin:0!important;min-width:0}
+html body main .dua-collection-tools>form>label{margin:0!important;line-height:24px}
+html body main .dua-collection-tools>label{line-height:24px}
+html body main .dua-collection-tools :is(input[type=search],select){display:block;box-sizing:border-box;height:44px!important;min-height:44px!important;max-height:44px!important;margin:0!important;padding-block:9px;line-height:24px}
 html body main .adhkar-setup :is(select,input[type=search]){box-sizing:border-box;height:44px;min-height:44px;padding-block:9px;line-height:24px}
 .site-search-fields :is(input,button){box-sizing:border-box;height:46px;min-height:46px;max-height:46px}
 @media(max-width:600px){html body main :is(.dua-tools,.fortress-tools){display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}html body main :is(.dua-tools,.fortress-tools) label{margin:0!important}html body main :is(.dua-tools,.fortress-tools) :is(form,input,select,button){width:100%}html body main .dua-tools button{margin:0!important}}
