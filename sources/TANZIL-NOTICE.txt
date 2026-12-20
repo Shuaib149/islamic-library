@@ -1,0 +1,14 @@
+Tanzil Quran Text — Copyright Tanzil Project.
+Licensed under Creative Commons Attribution 3.0.
+Source: https://tanzil.net
+Text license and conditions: https://tanzil.net/docs/text_license
+Updates: https://tanzil.net/updates/
+
+Arabic Uthmani excerpts supplied via Al Quran Cloud, quran-uthmani edition:
+https://api.alquran.cloud/v1/quran/quran-uthmani
+
+These selected source excerpts are reproduced verbatim and attributed to Tanzil.
+The text is not to be changed. Original user-supplied texts are separately archived.
+For complete current source terms, consult the linked text license.
+
+Presentation update: five Quranic readings display the user-requested عَلَيۡنَا mark variant, also confirmed in the Quran document distributed with the official KFGQPC Hafs v3 font (https://qurancomplex.gov.sa/fonts/hafs). The verbatim Tanzil reference fields remain unchanged; displayArabic records the independently supplied display spelling. The Arabic-only reading collection uses corresponding reviewed excerpts; its expanded 35:34 passage is also a verbatim source excerpt. Original pasted material is archived separately.

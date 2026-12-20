@@ -1,0 +1,15 @@
+/* Shared form sizing; preserve section layouts, colors and Arabic reading fonts. */
+html body main :is(.quran-jump,.quran-actions,.quran-search,.quran-bookmarks,.medicine-search-panel,.page-toolbar,.page-heading,.searchrow,.search-filters,.backup-controls,.dua-tools,.dhikr-filters,.fortress-tools,.filter-row) :is(select,input[type="search"],input[type="number"],input[type="text"]){box-sizing:border-box;height:44px;min-height:44px;max-height:44px;min-width:0;max-width:100%;margin-block:0;padding:9px 12px;font-size:16px;line-height:24px;vertical-align:middle}
+html body main :is(.quran-jump,.quran-actions,.quran-search,.quran-bookmarks,.medicine-search-panel,.page-toolbar,.page-heading,.searchrow,.search-filters,.backup-controls,.dua-tools,.dhikr-filters,.fortress-tools,.filter-row) select{appearance:none;-webkit-appearance:none;padding-right:36px;background-image:linear-gradient(45deg,transparent 50%,#173c35 50%),linear-gradient(135deg,#173c35 50%,transparent 50%);background-position:calc(100% - 19px) 19px,calc(100% - 13px) 19px;background-size:6px 6px;background-repeat:no-repeat}
+html body main :is(.quran-jump,.quran-actions,.quran-search,.quran-bookmarks,.medicine-search-panel,.page-toolbar,.searchrow,.search-filters,.backup-controls,.dua-tools,.fortress-tools,.filter-row) button{box-sizing:border-box;min-height:44px;max-width:100%;padding:10px 14px;font-size:16px;line-height:22px;vertical-align:middle}
+html body main :is(.quran-jump,.medicine-filters,.fortress-tools,.dua-tools,.dhikr-filters,.search-filters) label{min-width:0;max-width:100%}
+html body main .quran-jump :is(input,select){width:100%}
+html body main :is(.medicine-filters,.dhikr-filters,.search-filters) select{width:100%}
+html body main :is(.quran-actions,.backup-controls,.search-filters,.fortress-tools){row-gap:12px}
+@media(max-width:600px){html body main .quran-actions button{flex:1 1 140px}html body main :is(.dua-tools,.fortress-tools) label{width:100%}html body main .quran-search form>div{flex-wrap:wrap}html body main .quran-search input{flex:1 1 180px}html body main .quran-bookmarks>button{margin-top:8px}html body main .page-toolbar{align-items:center}}
+html body main .page-heading #medicineZoom{min-width:100px}
+/* Keep the original scanned-book toolbar compact, with room for three digits. */
+html body .reader-toolbar :is(.square-btn,.outline-btn,.page-entry input){box-sizing:border-box;height:36px;min-height:36px;line-height:20px}
+html body .reader-toolbar .square-btn{width:36px;padding:0}
+html body .reader-toolbar .page-entry input{width:72px;min-width:72px;padding:6px}
+html body .reader-toolbar .outline-btn{padding-top:7px;padding-bottom:7px}

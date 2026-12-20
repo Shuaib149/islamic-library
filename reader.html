@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Al-Lu’lu’ wal-Marjān · Digital Library</title>
+<meta name="description" content="Read and search both volumes of the Arabic-English Al-Lu’lu’ wal-Marjān in the original scanned edition.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reader-additions.css?v=4">
+<link rel="stylesheet" href="sections.css?v=38"><link rel="stylesheet" href="arabic-font.css?v=17"><link rel="stylesheet" href="go-top.css?v=39"><link rel="stylesheet" href="form-controls.css?v=29"><link rel="stylesheet" href="theme.css?v=39"><script src="theme.js?v=39"></script><link rel="stylesheet" href="site-shell.css?v=45"></head>
+<body>
+<a href="./index.html" style="display:block;padding:10px 24px;background:#173c35;color:white">Islamic Digital Library · All sections</a>
+<header class="topbar">
+  <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <a class="brand" href="./books.html" aria-label="Return to library">
+    <span class="brand-icon" aria-hidden="true">✦</span>
+    <div><strong>Al-Lu’lu’ wal-Marjān</strong><small>THE DIGITAL COLLECTION</small></div>
+  </a>
+  <form class="global-search" id="searchForm" role="search">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input id="searchBox" aria-label="Search book content" type="search" placeholder="Search both volumes or hadith no." autocomplete="off">
+    <button class="search-submit" type="submit">Search</button>
+  </form>
+  <div class="top-actions">
+    <button class="icon-btn" id="savedBtn" aria-label="Saved pages" title="Saved pages">☆</button>
+    <button class="icon-btn" id="themeBtn" aria-label="Switch to dark mode" title="Toggle dark mode">☾</button>
+  </div>
+</header>
+<div class="app">
+<aside class="sidebar" id="sidebar" aria-label="Book navigation">
+  <div class="sidebar-inner">
+    <div class="nav-caption">LIBRARY</div>
+    <a class="nav-home" href="./books.html"><span>⌂</span> Collection overview</a>
+    <div class="nav-caption">VOLUMES</div>
+    <div id="volumeNav"></div>
+    <div class="side-bottom"><span class="mini-star">✧</span><p>Original Arabic & English edition<br><small>Dar-us-Salam Publications</small></p></div>
+  </div>
+</aside>
+<main id="main">
+  <section id="homeView">
+    <div class="hero">
+      <div class="hero-pattern"></div><div class="arch-glow"></div>
+      <div class="hero-content">
+        <p class="arabic-title" lang="ar" dir="rtl">اللُّؤْلُؤُ وَالْمَرْجَانُ</p>
+        <div class="ornament"><i></i><span>✦</span><i></i></div>
+        <h1>Al-Lu’lu’ wal-Marjān</h1>
+        <p class="hero-subtitle">A Collection of Agreed upon Ahadith<br>from Al-Bukhari and Muslim</p>
+        <p class="hero-meta">Compiled by Fu’ad Abdul Baqi <span>·</span> Translated by Dr. Muhammad Muhsin Khan</p>
+        <a class="hero-button" href="./reader.html#v1-p40">Begin reading <span aria-hidden="true">›</span></a>
+      </div>
+    </div>
+    <div class="home-content">
+      <div class="section-head"><div><p class="eyebrow">THE COLLECTION</p><h2>Explore the two volumes</h2></div><span class="count">1,010 original pages</span></div>
+      <div class="volume-cards" id="volumeCards"></div>
+      <div class="resume" id="resumeCard" hidden></div>
+      <div class="note"><span aria-hidden="true">ⓘ</span><p><strong>Preserving the original edition.</strong> Every page is shown from the source scan, with its Arabic, English, references and typography intact. Search uses the PDFs’ English OCR; some words may not be recognized correctly.</p></div>
+    </div>
+  </section>
+  <section id="readerView" hidden>
+    <div class="reader-head">
+      <div><a class="back-link" href="./books.html">Collection</a><span class="crumb-sep">/</span><span id="volumeCrumb"></span><h2 id="readerTitle"></h2></div>
+      <button class="outline-btn" id="bookmarkBtn">☆ Save page</button>
+    </div>
+    <div class="reader-toolbar">
+      <button class="square-btn" id="prevBtn" aria-label="Previous page" title="Previous page (Left arrow)">‹</button>
+      <label class="page-entry"><span>PDF page</span><input type="number" id="pageInput" min="1" aria-label="PDF page number"><span id="pageTotal"></span></label>
+      <button class="square-btn" id="nextBtn" aria-label="Next page" title="Next page (Right arrow)">›</button>
+      <div class="toolbar-spacer"></div>
+      <button class="square-btn" id="zoomOut" aria-label="Zoom out">−</button><span id="zoomLabel">100%</span><button class="square-btn" id="zoomIn" aria-label="Zoom in">+</button>
+      <button class="outline-btn fit-btn" id="fitBtn">Fit</button>
+      <button class="outline-btn" id="copyLink">Copy link</button>
+    </div>
+    <div class="progress-track"><div id="progressBar"></div></div>
+    <div class="document-wrap" id="documentWrap">
+      <div class="page-frame" id="pageFrame"><img id="pageImage" alt="Original scanned page" draggable="false"></div>
+    </div>
+    <div class="reader-footer"><button id="prevBottom" class="outline-btn">‹ Previous page</button><span id="footerPage"></span><button id="nextBottom" class="outline-btn">Next page ›</button></div>
+  </section>
+  <section id="searchView" class="list-view" hidden>
+    <p class="eyebrow">SEARCH THE COLLECTION</p><h1 id="searchHeading">Search results</h1>
+    <div class="filter-row"><label for="volumeFilter">Volume</label><select id="volumeFilter"><option value="all">Both volumes</option><option value="1">Volume I</option><option value="2">Volume II</option></select><span id="resultCount" aria-live="polite"></span></div>
+    <p class="search-note">Matches come from the original PDFs’ unverified English OCR. Open a result to verify the exact wording on the original page. Arabic OCR is not reliable in these scans.</p>
+    <div id="searchResults"></div><button id="moreResults" class="outline-btn" hidden>Load more results</button>
+  </section>
+  <section id="savedView" class="list-view" hidden><p class="eyebrow">YOUR READING</p><h1>Saved pages</h1><p class="muted">Bookmarks are stored on this device.</p><div id="readerBackup"><p class="muted">Back up bookmarks as a file, or restore a backup from another device. Restore keeps existing bookmarks.</p><div class="backup-controls"><button type="button" data-export>Back up bookmarks</button><button type="button" data-import>Restore bookmarks</button><input type="file" accept=".json,application/json" hidden aria-label="Choose bookmark backup"><p data-backup-status role="status" aria-live="polite"></p></div></div><div id="savedList"></div></section>
+</main>
+</div>
+<div class="mobile-shade" id="mobileShade" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script><script src="reading-state.js?v=4"></script><script src="search-tools.js?v=10"></script><script src="app.js?v=14"></script>
+<script src="arabic-font.js?v=9"></script><script src="go-top.js?v=44"></script><footer class="site-footer"><div class="site-footer-inner"><div><a class="brand" href="./index.html">MuslimDuas<small>ISLAMIC DIGITAL LIBRARY</small></a><p>A personal space for knowledge, remembrance and reflection.</p></div><div><h2>Explore the library</h2><nav aria-label="Footer sections"><a href="./books.html">Books</a><a href="./duas.html">Duas</a><a href="./fortress.html">Fortress</a><a href="./dhikr.html">Adkhar</a><a href="./quran.html">Quran</a></nav></div><div><h2>Your reading</h2><nav aria-label="Footer reading links"><a href="./reader.html#saved">Saved book pages</a><a href="./dhikr.html">Adkhar reading plans</a><a href="./quran.html">Continue Quran reading</a><a href="./index.html#collection">Search the library</a></nav><p>Bookmarks and reading progress are saved on this browser.</p></div></div><div class="site-footer-bottom"><span>MuslimDuas · Knowledge · Remembrance · Guidance</span><a href="./index.html">Return to home</a></div></footer><script src="site-shell.js?v=47"></script><script src="passage-search.js?v=45"></script></body></html>

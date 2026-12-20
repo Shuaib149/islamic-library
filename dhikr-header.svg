@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="460" viewBox="0 0 1440 460">
+<defs>
+ <linearGradient id="ground" x2="1" y2="1"><stop stop-color="#0c302a"/><stop offset=".5" stop-color="#164b3e"/><stop offset="1" stop-color="#0a2b26"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#83652f"/><stop offset=".22" stop-color="#d9c184"/><stop offset=".52" stop-color="#f1e0a9"/><stop offset=".78" stop-color="#c6a45e"/><stop offset="1" stop-color="#83652f"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#56836b" stop-opacity=".32"/><stop offset="1" stop-color="#133c32" stop-opacity="0"/></radialGradient>
+ <pattern id="lattice" width="120" height="120" patternUnits="userSpaceOnUse"><g stroke="#c9ad6a" stroke-width=".8" fill="none"><path d="M60 7 72 30 98 22 90 48 113 60 90 72 98 98 72 90 60 113 48 90 22 98 30 72 7 60 30 48 22 22 48 30Z"/><path d="M60 30 69 51 90 60 69 69 60 90 51 69 30 60 51 51Z M0 0H30L0 30M120 0H90L120 30M0 120V90L30 120M120 120H90L120 90 M0 60H30M90 60H120M60 0V30M60 90V120"/><path d="M60 42 73 47 78 60 73 73 60 78 47 73 42 60 47 47Z"/><path d="M0 0 22 22M120 0 98 22M0 120 22 98M120 120 98 98"/></g></pattern>
+ <linearGradient id="fade"><stop stop-color="#fff"/><stop offset=".28" stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset=".72" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff"/></linearGradient>
+ <mask id="edgePattern"><rect width="1440" height="460" fill="url(#fade)"/></mask>
+</defs>
+<path fill="url(#ground)" d="M0 0H1440V460H0Z"/>
+<ellipse cx="720" cy="200" rx="700" ry="360" fill="url(#glow)"/>
+<path fill="url(#lattice)" opacity=".7" mask="url(#edgePattern)" d="M0 0H1440V460H0Z"/>
+<path fill="url(#gold)" opacity=".8" d="M0 0H1440V7H0ZM0 453H1440V460H0Z"/>
+<path stroke="url(#gold)" stroke-width="1" fill="none" opacity=".6" d="M0 16H1440M0 444H1440"/>
+<path fill="url(#gold)" opacity=".5" d="M0 192H185L222 230 185 268H0ZM1440 192H1255L1218 230 1255 268H1440Z"/>
+<path d="M285 55H1155Q1185 55 1185 85V135Q1235 135 1255 175L1300 230 1255 285Q1235 325 1185 325V375Q1185 405 1155 405H285Q255 405 255 375V325Q205 325 185 285L140 230 185 175Q205 135 255 135V85Q255 55 285 55Z" fill="#123d34" stroke="url(#gold)" stroke-width="2"/>
+<path d="M291 65H1149Q1175 65 1175 91V145Q1228 145 1246 182L1287 230 1246 278Q1228 315 1175 315V369Q1175 395 1149 395H291Q265 395 265 369V315Q212 315 194 278L153 230 194 182Q212 145 265 145V91Q265 65 291 65Z" fill="none" stroke="#c9ad6a" stroke-width=".6" opacity=".45"/>
+</svg>

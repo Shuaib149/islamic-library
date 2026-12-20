@@ -1,0 +1,122 @@
+[
+  {
+    "entry": "194",
+    "before": "Reference: Sahih Ibn Majah 2/321. See also Al-Albani, Sahih At-Tirmidhi 3/153.",
+    "after": "Reference: Jami` at-Tirmidhi 3432. See also 3431 (a different route).",
+    "reason": "Replace the misassigned reference with the directly matched report."
+  },
+  {
+    "entry": "195",
+    "before": "Reference: At-Tirmidhi 5/493,4. See also Al-Albani, Sahih At-Tirmidhi 3/153.",
+    "after": "Reference: Jami` at-Tirmidhi 3434; Sunan Ibn Majah 3814 (wording variant: at-Tawwaabur-Raheem).",
+    "reason": "Direct identifiers distinguish the Ghafoor and Raheem wording variants."
+  },
+  {
+    "entry": "4",
+    "before": "vua",
+    "after": "wa",
+    "reason": "Correct a copying error against Arabic and the collection comparator."
+  },
+  {
+    "entry": "4",
+    "before": "rain 'ansaar",
+    "after": "min 'ansaar",
+    "reason": "Correct a copying error against Arabic and the collection comparator."
+  },
+  {
+    "entry": "4",
+    "before": "'aanulim-minkum",
+    "after": "'aamilim-minkum",
+    "reason": "Correct a copying error against Arabic and the collection comparator."
+  },
+  {
+    "entry": "4",
+    "before": "lahumjannaatun",
+    "after": "lahum jannaatun",
+    "reason": "Correct a copying error against Arabic and the collection comparator."
+  },
+  {
+    "entry": "19",
+    "before": "wafal lee",
+    "after": "waj'al lee",
+    "reason": "Transliteration aligned with the supplied Arabic; collection comparator consulted."
+  },
+  {
+    "entry": "19",
+    "before": "lisaaanee",
+    "after": "lisaanee",
+    "reason": "Transliteration aligned with the supplied Arabic; collection comparator consulted."
+  },
+  {
+    "entry": "32",
+    "before": "noon samaawaati",
+    "after": "noorus-samaawaati",
+    "reason": "Transliteration aligned with the supplied Arabic; collection comparator consulted."
+  },
+  {
+    "entry": "32",
+    "before": "wannabiyy oona",
+    "after": "wannabiyyoona",
+    "reason": "Transliteration aligned with the supplied Arabic; collection comparator consulted."
+  },
+  {
+    "entry": "208",
+    "before": "wa shard maa",
+    "after": "wa sharri maa",
+    "reason": "Transliteration aligned with the supplied Arabic; collection comparator consulted."
+  },
+  {
+    "entry": "247",
+    "before": "faajimn",
+    "after": "faajirun",
+    "reason": "Transliteration aligned with the supplied Arabic; collection comparator consulted."
+  },
+  {
+    "entry": "224",
+    "before": "awwala adullukum",
+    "after": "awalaa adullukum",
+    "reason": "Transliteration aligned with the supplied Arabic; collection comparator consulted."
+  },
+  {
+    "entry": "31",
+    "before": "'A 'oothu",
+    "after": "'A'oothu",
+    "reason": "Repair a split transliteration word."
+  },
+  {
+    "entry": "75",
+    "before": "'A 'oothu",
+    "after": "'A'oothu",
+    "reason": "Repair a split transliteration word."
+  },
+  {
+    "entry": "133",
+    "before": "'A 'oothu",
+    "after": "'A'oothu",
+    "reason": "Repair a split transliteration word."
+  },
+  {
+    "entry": "138",
+    "before": "'A 'oothu",
+    "after": "'A'oothu",
+    "reason": "Repair a split transliteration word."
+  },
+  {
+    "entry": "141",
+    "before": "'A 'oothu",
+    "after": "'A'oothu",
+    "reason": "Repair a split transliteration word."
+  },
+  {
+    "entry": "228",
+    "before": "'A 'oothu",
+    "after": "'A'oothu",
+    "reason": "Repair a split transliteration word."
+  },
+  {
+    "entry": "229",
+    "before": "'A 'oothu",
+    "after": "'A'oothu",
+    "reason": "Repair a split transliteration word."
+  }
+]

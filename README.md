@@ -1,0 +1,62 @@
+# Islamic Digital Library — local workspace
+
+Recovered from the original private Site source commit dcf2ef93dc59fc8ee646fed7256af93578eb73d3. This is a new package; the earlier ZIP and hosted Site were not modified.
+
+## Deployment
+
+1. Copy the contents of this folder into your NAS website document root (currently web/muslim_duas). No new ZIP is needed. See UPDATE.md for the changed-file list.
+2. In your installed Synology Web Station, configure a static website whose document root is this folder (the folder containing index.html). Use a free local portal port. Exact screens depend on your DSM/Web Station version.
+3. Open that portal using your NAS local hostname or LAN IP. Keep the portal limited to your local network; no internet publication or port forwarding is required.
+4. Open both volumes, try search, save a page, reload, and check that the bookmark persists.
+
+All assets are local. Internet is unnecessary while the NAS is reachable. For use without the NAS, copy the complete folder to your computer and open index.html. This package does not cache the entire library in a browser service worker.
+
+## Existing bookmarks and links
+
+The original reader remains in reader.html with its original app.js, data.js, style.css and pages. Original localStorage keys remain unchanged. Bookmarks belong to a browser and origin (scheme, hostname and port). A different NAS address or port does not automatically inherit them. Keep the old portal available until bookmarks have been migrated. Old root hash links now need reader.html before the hash. Bookmark backup and restore are available on the homepage and the reader Saved pages view. Backups contain bookmark page references only. Restore merges and deduplicates entries; it does not replace bookmarks or move the reading position.
+
+## Content and extension
+
+The five top-level sections are Books, Duas, Fortress of the Muslim, Daily Dhikr and Quran. Daily Dhikr now contains 18 user-supplied entries, with attributed reference assessments and approved corrections applied. Duas, Fortress of the Muslim, and Quran remain pending source material. Search covers the two original volumes and the supplied dhikr entries through EXTRA_RECORDS. OCR is imperfect and is not an exact transcription; consult the scans.
+
+catalog.js defines sections and EXTRA_RECORDS. Each additional search entry uses section, title, text, source and href fields; href must point to a local content page. Supply and verify that page separately. Keep future books in their own subdirectories with their original scans. Do not mix their volume numbering into the legacy two-volume reader. Update the collection cards in library.js when adding a new book or activating a pending section. Future import tooling remains to be built.
+
+## Verification limits
+
+JavaScript syntax, backup validation/merge behavior, normalized excerpt offsets, and browser search/filter/Continue Reading flows were checked locally. The current update has not been installed on your Synology NAS; check it there after copying the changed files.
+
+## Design agreement
+
+Preserve the current emerald/gold colors, five-section navigation, homepage layout, and existing reader structure unless the user explicitly requests a format change. Decorative additions use original local geometric linework inspired by the supplied references, without copying their images. No external fonts, scripts, or services. Do not generate a ZIP for routine updates.
+
+## Arabic typography and reference reviews
+
+Use the locally bundled Noto Naskh Arabic as the standard for editable Arabic text going forward; CSS exposes --arabic-reading-font. Do not silently substitute device fonts as the first choice. The screenshot's exact typeface has not been identified. Preserve text access and diacritic spacing; never stretch Arabic letter spacing. Original scanned book pages remain images.
+
+The dhikr review is in dhikr-review.js and REFERENCE-REVIEW.md. It is separate from original dhikr-data.js: source corrections have been approved and applied; the original supplied wording is retained inside each entry archive. Avoid rerunning the earlier import scripts as an update process; they are scratch scripts and may overwrite later manual changes. New entries should use stable IDs and retain provenance, original text and attributed grading evidence.
+
+The current Daily Dhikr header uses dhikr-header.svg. The approved correction log is REFERENCE-REVIEW.md. Retain the local Naskh font, stable entry IDs and source provenance when extending the collection. Original-text archives are historical, uncorrected versions and must remain visually distinguished from active reading text.
+
+## Current Arabic font standard — supersedes earlier Noto-first guidance
+
+Use KFGQPC Uthman Taha Naskh Regular version 2.0, downloaded from the Complex's official Unicode Naskh font page. All pages load arabic-font.css and arabic-font.js. Keep this as the first choice for Arabic, including mixed-language dynamic content. Keep fonts/NotoNaskhArabic.ttf only as fallback for source characters missing from the primary face (currently U+0671, U+06E2 and U+06E5). Do not modify/subset/convert the King Fahd font. Preserve its bundled license and attribution. Existing reading sizes, English fonts and structure are unchanged. Scanned book pages retain their printed typography. See FONT-NOTE.md and UPDATE-FONT.md.
+
+## Current Quranic text rendering — supersedes Naskh-only guidance
+
+Use the unchanged KFGQPC Uthman Taha Naskh v2 for general Arabic and the unchanged KFGQPC Hafs v3 for whole Quran quotations, via the quran-arabic class in arabic-font.css. The Hafs face fixes Quranic mark placement; do not strip source marks, edit font files or position individual marks by hand. Preserve both local font licenses and the Quran source attribution. All 70 Quranic excerpts have approved corrections applied, with original English meanings unchanged. See reviews/QURAN-70-REVIEW.md and UPDATE-DUAS.md. Preserve the existing theme, colors, structure and these King Fahd faces in future changes unless the user requests a change.
+
+## Current Arabic font — user-selected Scheherazade New
+
+This supersedes earlier King Fahd Naskh/Hafs typography guidance. Use locally bundled Scheherazade New 4.500 consistently for all editable Arabic, including Quran quotations. Keep the existing 36px desktop/32px phone reading sizes, theme, colors, structure and religious text. Do not switch fonts in future edits unless the user requests it. Keep the bundled SIL OFL license. The old King Fahd assets are retained for history but are not the current faces. See UPDATE-SCHEHERAZADE.md and FONT-NOTE.md.
+
+## The Prophetic Medicine addition
+
+See UPDATE-MEDICINE.md for the changed-file list and source limitations. The Books section now includes the supplied 653-page edition, with original scans, separate automatic English/Arabic OCR, contents, ingredient navigation and editorial topic/benefit filters. The current font remains Scheherazade New; Arabic Duas and Quranic Duas use identical 36px desktop / 32px phone reading sizes.
+
+## Fortress of the Muslim
+
+Now populated from the supplied 132-chapter, 268-entry text. See UPDATE-FORTRESS.md and FORTRESS-REVIEW.md. Editorial occasion categories and review notes are separate from supplied wording. All pages now load the single floating Go to top control. Current working site: Documents/Codex/Islamic/islamic-library.
+
+## Quran reader
+
+Quran now contains all four supplied text layers and the later 15-line reference PDF. The reader follows 610 source-specific verse groups and preserves 6,236 original verse records. It adds search, optional meanings/transliteration, bookmarks and reading memory. See UPDATE-QURAN.md and quran/SOURCES.md. The responsive text layout reflows; the original PDF preserves exact printed lines.

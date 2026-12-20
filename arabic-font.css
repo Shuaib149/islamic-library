@@ -1,0 +1,11 @@
+/* Scheherazade New 4.500 from SIL Global. Official webfonts, bundled unmodified. */
+@font-face{font-family:'Scheherazade New';src:url('fonts/ScheherazadeNew-Regular.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'Scheherazade New';src:url('fonts/ScheherazadeNew-Bold.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF}
+/* Retained local fallback; current Arabic source characters are covered by Scheherazade. */
+@font-face{font-family:'Arabic Quran Supplement';src:url('fonts/NotoNaskhArabic.ttf') format('truetype');font-style:normal;font-weight:400 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF}
+:root{--arabic-reading-font:'Scheherazade New','Arabic Quran Supplement','Traditional Arabic',serif}
+:lang(ar),.arabic-title,.dhikr-arabic,.archive-arabic{font-family:var(--arabic-reading-font)!important;font-synthesis:none;letter-spacing:normal;word-spacing:normal}
+input,textarea{font-family:'Scheherazade New',Arial,sans-serif}
+.ocr-excerpt{font-family:'Scheherazade New',Arial,sans-serif!important}
+/* Quran quotations use the same face as other Arabic, with all source marks intact. */
+.quran-arabic:lang(ar),.quran-arabic :lang(ar){font-family:var(--arabic-reading-font)!important;font-weight:400;font-synthesis:none;font-feature-settings:'mark' 1,'mkmk' 1,'ccmp' 1,'rlig' 1;letter-spacing:normal;word-spacing:normal}
