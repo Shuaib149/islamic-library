@@ -20,3 +20,5 @@ if(window.DUA_COLLECTIONS)window.EXTRA_RECORDS.push(...window.DUA_COLLECTIONS.en
 if(window.LEARN_DATA)window.EXTRA_RECORDS.push(...window.LEARN_DATA);
 
 if(window.URDU_DUAS_DATA)window.EXTRA_RECORDS.push(...window.URDU_DUAS_DATA.map(e=>({section:'duas',title:e.title,text:[e.topic,e.text].join(' '),source:'Urdu Duas · '+(e.origin==='supplied'?'Language-edited supplied prayer':'Additional personal supplication')+(e.reference?' · '+e.reference.label:''),href:'./duas.html#'+e.id,kind:'urdu-dua'})));
+
+if(window.HEART_DUAS_DATA)window.EXTRA_RECORDS.push(...window.HEART_DUAS_DATA.categories.flatMap(c=>c.entries.map(id=>{const e=window.HEART_DUAS_DATA.entries.find(e=>e.id===id);return {section:'duas',title:'Duas for the Heart · '+c.title,text:[e.arabic,e.transliteration,e.translation,e.reference,e.note||''].join(' '),source:'Duas for the Heart · '+c.title+' · '+e.reference,href:'./duas.html#heart-'+c.id+'-'+id,kind:'heart-dua'}})));

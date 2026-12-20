@@ -96,3 +96,5 @@ mark.passage-search-mark.is-current-match{background:#e8c66c;color:#10241e;outli
 html[data-theme=dark] mark.passage-search-mark.is-current-match{background:#f2d783;color:#10241e;outline-color:#f0d79a}
 @media(max-width:600px){.passage-search-tools{gap:.5rem;padding:.65rem .75rem}.passage-search-label{flex:1}.passage-match-controls{order:3;flex:0 0 100%;gap:.5rem}.passage-search-tools .passage-clear{font-size:12px}.passage-search-tools .passage-match-controls button{flex:1}.passage-match-count{min-width:78px}}
 @media print{.passage-search-tools{display:none}}
+
+.site-footer .site-last-updated{margin:0;padding:0 max(5%,calc((100% - 1296px)/2)) 1rem;font:12px/1.8 Arial,sans-serif;color:var(--muted,#64735e)}

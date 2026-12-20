@@ -19,7 +19,7 @@ const destinations=[
  {title:'In Salah',section:'duas',text:'During prayer Qunut opening supplications',href:'./dua-collection.html?collection=in-salah'},
  {title:'Before Sleep',section:'duas',text:'Bedtime night sleeping duas',href:'./dua-collection.html?collection=before-sleep'},
  {title:'Ruqyah & Illness',section:'duas',text:'Healing protection sickness',href:'./dua-collection.html?collection=ruqyah'},
- {title:'Duas for the Heart',section:'duas',text:'Emotions feelings sadness anxiety gratitude hope',source:'Awaiting your content',href:'./duas.html#heart'},
+ {title:'Duas for the Heart',section:'duas',text:'Emotions feelings sadness anxiety gratitude hope',source:'8 feelings · 18 prayers',href:'./duas.html#heart'},
  {title:'Fortress',section:'fortress',text:'Hisn al Muslim Fortress of the Muslim occasions',href:'./fortress.html'},
  {title:'Adkhar',section:'dhikr',text:'Dhikr adhkar morning evening custom remembrance',href:'./dhikr.html'},
  {title:'Quran',section:'quran',text:'Surahs ayahs Arabic Urdu English translation',href:'./quran.html'}
@@ -27,7 +27,7 @@ const destinations=[
 let indexPromise=null,timer,request=0;
 function prepare(r){return {...r,normal:norm(r.title+' '+r.text+' '+(r.source||'')),titleNormal:norm(r.title)}}
 const shortcuts=destinations.map(prepare),input=dialog.querySelector('input'),scope=dialog.querySelector('select'),status=live.querySelector('.site-search-status'),matches=live.querySelector('.site-search-matches'),all=live.querySelector('.site-search-all');
-async function loadIndex(){if(!indexPromise)indexPromise=fetch('./search-index.json?v=52').then(r=>{if(!r.ok)throw Error('Search index unavailable');return r.json()}).then(data=>data.records.map(prepare)).catch(e=>{indexPromise=null;throw e});return indexPromise}
+async function loadIndex(){if(!indexPromise)indexPromise=fetch('./search-index.json?v=53').then(r=>{if(!r.ok)throw Error('Search index unavailable');return r.json()}).then(data=>data.records.map(prepare)).catch(e=>{indexPromise=null;throw e});return indexPromise}
 // Keep normalized matching offsets tied to original letters and their marks.
 function mappedText(raw){let text='',offsets=[];for(const match of raw.matchAll(/\P{M}\p{M}*|\p{M}+/gu)){const cluster=match[0],start=match.index,end=start+cluster.length,normalized=cluster.normalize('NFKD').replace(/[\p{M}\u0640\u200b-\u200f\ufeff]/gu,'').replace(/[ٱأإآ]/g,'ا').toLowerCase().replace(/[’‘]/g,"'");for(const char of normalized){const part=/\s/u.test(char)?' ':char;if(part===' '&&text.endsWith(' ')){offsets[offsets.length-1].end=end;continue}text+=part;for(let i=0;i<part.length;i++)offsets.push({start,end})}}return {text,offsets}}
 function matchingRanges(raw,q){if(!q)return [];const mapped=mappedText(raw),ranges=[];for(const word of [...new Set(norm(q).split(' ').filter(Boolean))]){let from=0,pos;while((pos=mapped.text.indexOf(word,from))!==-1){ranges.push([mapped.offsets[pos].start,mapped.offsets[pos+word.length-1].end]);from=pos+word.length}}ranges.sort((a,b)=>a[0]-b[0]);const merged=[];for(const range of ranges){const previous=merged.at(-1);if(previous&&range[0]<=previous[1])previous[1]=Math.max(previous[1],range[1]);else merged.push(range)}return merged}
