@@ -256,5 +256,58 @@ window.STORIES_DATA=[
       "alt": "A mountain cave entrance blocked by a large boulder",
       "position": "0 0"
     }
+  },
+  {
+    "id": "thousand-dinars-sea",
+    "title": "The Thousand Dinars Across the Sea",
+    "topic": "Honesty & trust in Allah",
+    "summary": "A borrower unable to find a boat strives to repay his loan, entrusting a thousand dinars to Allah across the sea.",
+    "narrator": "Abu Hurairah رضي الله عنه",
+    "authenticity": "Sahih (authentic)",
+    "references": [
+      {
+        "label": "Sahih al-Bukhari — Hadith 2291",
+        "url": "https://sunnah.com/bukhari:2291"
+      }
+    ],
+    "narration": [
+      "The Prophet ﷺ told a story about two men from the Children of Israel. One of them needed to borrow a thousand dinars, so he approached the other man and asked for a loan.",
+      "Before lending him the money, the man asked for witnesses who could confirm the agreement. The borrower replied that Allah was sufficient as his witness.",
+      "The lender then asked for someone who would guarantee the repayment. Once again, the borrower answered that Allah was sufficient as his guarantor.",
+      "The lender accepted his answer. He gave him the thousand dinars, and the two agreed upon a time when the money would be returned.",
+      "The borrower then traveled across the sea. After completing his work, he began looking for a boat to take him back in time to repay his debt. But despite his efforts, he could not find one.",
+      "How could he return the money if he could not find a boat? The borrower took a piece of wood and made a hollow space inside it. Into that space he placed a thousand dinars along with a letter for the lender. Then he carefully sealed the opening.",
+      "He carried the wood to the sea and called upon Allah. In his supplication, he recalled the loan and how the lender had accepted Allah as both his guarantor and his witness. He explained that he had tried to find a boat to deliver the money but had been unable to do so. He entrusted the money to Allah.",
+      "He cast the sealed wood into the sea until it drifted away. But he did not stop trying to return. He continued searching for a boat that could take him back to the lender's country.",
+      "Meanwhile, the lender went out to see whether a ship had arrived with his money. There, he found a piece of wood. He took it home to use as firewood.",
+      "When the lender sawed the wood open, he discovered the very money he was waiting for, together with the letter.",
+      "Later, the borrower finally arrived by boat, carrying another thousand dinars. He explained that he had kept searching for a way to return, but this was the first boat he had managed to find.",
+      "The lender asked whether he had sent anything to him. The borrower repeated that he had not been able to find an earlier boat.",
+      "Then the lender told him that Allah had already delivered the money he had sent inside the wood. He allowed the borrower to keep the second thousand dinars and go on his way."
+    ],
+    "moral": [
+      "Trusting Allah means relying upon Him while sincerely doing what is within our ability. The borrower continued trying to fulfill his promise, even after entrusting the money to Allah. The lender, too, acted honestly by acknowledging that his money had been returned.",
+      "When we make a promise or receive something that belongs to another person, we should take that responsibility seriously. The story teaches us to be truthful, make a genuine effort and place our trust in Allah."
+    ],
+    "lessons": [
+      "Keep your promises and fulfill your responsibilities.",
+      "Return what belongs to someone else.",
+      "Trust Allah while making your best effort.",
+      "Turn to Allah in dua when you face difficulties.",
+      "Do not give up when something becomes difficult.",
+      "Be honest even when you could benefit from dishonesty."
+    ],
+    "href": "./the-thousand-dinars-across-the-sea.html#story",
+    "reflection": [
+      "Why did the borrower continue searching for a boat after sending the money?",
+      "How did the lender show honesty when the borrower returned?",
+      "What can you do to keep a promise when fulfilling it becomes difficult?"
+    ],
+    "sourceNote": "This story is a child-friendly retelling of the cited authentic narration, not a word-for-word translation. Its moral, lessons and reflection questions are separate educational reflections. The illustrations are artistic interpretations of the setting, not verified historical depictions.",
+    "image": {
+      "src": "./story-art/the-thousand-dinars-across-the-sea.webp",
+      "alt": "Two men arranging a loan beside an ancient harbour",
+      "position": "0 0"
+    }
   }
 ];

@@ -28,3 +28,9 @@ For every future story, add its local illustration to story-art/ and its image m
 The fourth story uses the newly supplied HTML and illustration, preserving the narration, morals, lessons, reflection questions and references. It shares the existing theme, vertical contents menu and responsive story layout. Its illustrated card is on the parent Stories page and its text is included in the search index. Include the new HTML file and story-art/the-three-men-trapped-in-a-cave.webp when uploading, as well as the changed story data, parent page, search index and shared search cache references.
 
 Checked that the supplied story content and image are preserved, local links and section anchors resolve, and all four illustrated cards and search entries are present. Browser preview was unavailable in this session.
+
+## Added: The Thousand Dinars Across the Sea
+
+The fifth story uses the supplied HTML and illustration, preserving the narration, morals, lessons, reflection questions and Sahih al-Bukhari 2291 reference. It follows the existing shared theme, favicon and vertical contents menu. The parent Stories page now has five illustrated cards, and all five stories are included in search.
+
+Include the new the-thousand-dinars-across-the-sea.html and story-art/the-thousand-dinars-across-the-sea.webp files when uploading, together with the changed story data, parent page, search index and shared search cache references. Story text, local assets, anchors, card count and search records passed checks. Browser preview was unavailable in this session.
