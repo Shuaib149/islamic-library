@@ -7,9 +7,9 @@
 .story-detail .painting{display:block;aspect-ratio:16/9;background-image:var(--story-art);background-size:200% 200%;background-repeat:no-repeat;border-radius:9px;background-color:var(--surface)}
 .story-detail .cover{background-position:0 0}.story-detail .frame-one{background-position:100% 0}.story-detail .frame-two{background-position:0 100%}.story-detail .frame-three{background-position:100% 100%}
 .story-layout{display:grid;grid-template-columns:210px minmax(0,1fr);gap:2rem;align-items:start}
-.story-detail .toc{order:0;position:sticky;top:calc(var(--site-header-height,110px) + 1rem);padding:1.5rem;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px}
+.story-detail .toc{display:flex;flex-direction:column;flex-wrap:nowrap;align-items:stretch;justify-content:flex-start;gap:0;min-width:0;overflow:visible;order:0;position:sticky;top:calc(var(--site-header-height,110px) + 1rem);padding:1.5rem;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px}
 .story-detail .toc h2{font:600 12px/1.6 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 .75rem}
-.story-detail .toc a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line);font:14px/1.5 Arial,sans-serif;color:var(--ink);text-decoration:none}
+.story-detail .toc a{display:block;white-space:normal;overflow-wrap:break-word;min-width:0;padding:.75rem 0;border-bottom:1px solid var(--line);font:14px/1.5 Arial,sans-serif;color:var(--ink);text-decoration:none}
 .story-detail .toc a:last-child{border:0}.story-detail .toc a:hover{text-decoration:underline;text-underline-offset:.2em}
 .story-detail .story-article{min-width:0;margin:0;padding:0;border:0;background:transparent!important;grid-column:auto}
 .story-detail .card{padding:2rem;margin:0 0 1.5rem;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:11px;scroll-margin-top:calc(var(--site-header-height,110px) + 1.5rem)}
@@ -27,6 +27,9 @@
 .story-detail .reference a,.story-detail .story-return{color:var(--ink);text-underline-offset:.2em}
 .story-detail .reference .note{font:12px/1.8 Arial,sans-serif;color:var(--muted);border-top:1px solid var(--line);padding-top:1rem;margin-top:1.5rem}
 .story-detail .story-return{display:inline-block;font:14px/1.8 Arial,sans-serif;margin:.5rem 0 1.5rem}
-@media(max-width:850px){.stories-grid{grid-template-columns:1fr}.story-card h3{font-size:1.4rem}.story-layout{grid-template-columns:minmax(0,1fr);gap:1.5rem}.story-detail .toc{position:static;display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}.story-detail .toc h2{width:100%;margin:0}.story-detail .toc a{border:0;padding:.25rem 0}}
+@media(max-width:850px){.stories-grid{grid-template-columns:1fr}.story-card h3{font-size:1.4rem}.story-layout{grid-template-columns:minmax(0,1fr);gap:1.5rem}.story-detail .toc{position:static;flex-direction:column;flex-wrap:nowrap;gap:0}.story-detail .toc h2{width:100%;margin:0}.story-detail .toc a{padding:.75rem 0}}
 @media(max-width:600px){.stories-content,.story-detail{padding:1.5rem 6% 2.5rem}.stories-grid{gap:1rem}.stories-grid .story-card{padding:1.25rem}.story-detail .card{padding:1.5rem 1.25rem}.story-detail .toc{padding:1.25rem}.story-detail .hadith-meaning{padding:1.25rem}.story-detail .cover-wrap{margin:1.5rem 0}.story-detail-page .section-banner h1{overflow-wrap:break-word}}
 @media print{.story-detail .toc,.story-detail>.back-link,.story-return{display:none}.story-detail{padding:0}.story-layout{display:block}.story-detail .card{border:0;padding:0}.story-detail figure,.story-detail .reference{break-inside:avoid}.story-detail .painting{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+/* Every story card uses a related quadrant from its own illustration. */
+.stories-grid .story-card-image{flex:none;width:100%;aspect-ratio:16/9;margin-bottom:1.25rem;background-size:200% 200%;background-repeat:no-repeat;background-color:var(--page);border:1px solid var(--line);border-radius:8px}

@@ -61,7 +61,12 @@ window.STORIES_DATA=[
       "Why did the angel return to the three men?",
       "What made the third man’s response different from the first two?",
       "What blessing in your own life could you use to help someone else?"
-    ]
+    ],
+    "image": {
+      "src": "./story-art/the-three-men-and-the-test-of-gratitude.webp",
+      "alt": "A herd of camels in a sunlit valley",
+      "position": "100% 0"
+    }
   },
   {
     "id": "thirsty-dog",
@@ -116,7 +121,12 @@ window.STORIES_DATA=[
       "What did the man do to help the dog, and why did it require effort?",
       "What is one safe, practical way you could show kindness to an animal today?"
     ],
-    "sourceNote": "This story is a child-friendly retelling of the cited authentic narrations, not a word-for-word translation. Its moral, lessons and reflection questions are separate educational reflections. The illustrations are artistic interpretations of the setting, not verified historical depictions."
+    "sourceNote": "This story is a child-friendly retelling of the cited authentic narrations, not a word-for-word translation. Its moral, lessons and reflection questions are separate educational reflections. The illustrations are artistic interpretations of the setting, not verified historical depictions.",
+    "image": {
+      "src": "./story-art/the-man-and-the-thirsty-dog.webp",
+      "alt": "A thirsty dog drinking water from a traveler’s leather shoe",
+      "position": "100% 100%"
+    }
   },
   {
     "id": "sick-young-boy",
@@ -168,6 +178,11 @@ window.STORIES_DATA=[
       "What did the boy’s father say when the boy looked towards him?",
       "How can you show kindness to someone who is sick or needs care?"
     ],
-    "sourceNote": "This story is a child-friendly retelling of the cited authentic narrations, not a word-for-word translation. Its moral, lessons and reflection questions are separate educational reflections. The detail that the Prophet ﷺ stood up is reported in Sunan Abi Dawud 3095. No people or sacred personalities are depicted. The illustrations are artistic interpretations of the setting, not verified historical depictions."
+    "sourceNote": "This story is a child-friendly retelling of the cited authentic narrations, not a word-for-word translation. Its moral, lessons and reflection questions are separate educational reflections. The detail that the Prophet ﷺ stood up is reported in Sunan Abi Dawud 3095. No people or sacred personalities are depicted. The illustrations are artistic interpretations of the setting, not verified historical depictions.",
+    "image": {
+      "src": "./story-art/the-prophet-and-the-sick-young-boy.webp",
+      "alt": "An ancient Arabian settlement with mud-brick houses and date palms",
+      "position": "0 0"
+    }
   }
 ];

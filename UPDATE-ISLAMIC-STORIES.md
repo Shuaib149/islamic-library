@@ -16,3 +16,9 @@ New files to include when uploading:
 Also upload all changed root HTML files, stories.css, stories-data.js, catalog.js, site-shell.js, library.js and search-index.json, along with any earlier uncommitted website updates. No ZIP is needed.
 
 Content and source links are carried over from the supplied HTML. They are labelled as retellings and educational reflections, rather than verbatim hadith translations.
+
+## Illustrated cards and vertical contents menus
+
+All story contents menus stack vertically on desktop and mobile. Every parent-page story card has a related illustration from that story, with equal image proportions.
+
+For every future story, add its local illustration to story-art/ and its image metadata to stories-data.js: image.src, image.alt and image.position. Position selects a quadrant of the supplied four-panel illustration (0 0, 100% 0, 0 100%, or 100% 100%). Then run `python3 scripts/build-story-cards.py`. This builds the card grid for all stories and refuses to build if a story lacks its image or description. Keep the existing theme and include the new page in the search index when adding its story data.
