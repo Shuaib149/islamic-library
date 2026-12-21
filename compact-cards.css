@@ -1,0 +1,60 @@
+/* Shared compact card spacing. Keep reading fonts, sizes, line heights and controls intact. */
+body.library-shell :is(.dua-entry,.dua-collection-entry,.dhikr-entry,.fortress-entry,.adhkar-card){padding:1rem 1.25rem;border-radius:9px;min-width:0}
+.dua-entry::before,.dhikr-entry::before{display:none}
+#duaEntries,#arabicEntries,#fortressEntries,#dhikrEntries{gap:.9rem}
+.dua-collection-entry{margin:.9rem 0}
+#heart .heart-prayer{margin:.9rem 0}
+
+/* Close up the space between metadata, Arabic, translation and source details. */
+:is(.dua-entry,.dua-collection-entry,.dhikr-entry,.fortress-entry,.adhkar-card)>:is(h2,h3){margin:.6rem 0 .7rem}
+:is(.dua-entry,.dua-collection-entry,.dhikr-entry,.fortress-entry,.adhkar-card) p{margin:.45rem 0 .7rem}
+.dua-entry .dua-arabic,.dua-collection-entry .dua-arabic,.dhikr-entry .dhikr-arabic,.fortress-entry .fortress-arabic,.adhkar-card .adhkar-arabic{padding:.65rem .9rem;margin:.7rem 0;border-radius:5px}
+:is(.dua-entry,.dua-collection-entry,.dhikr-entry,.fortress-entry,.adhkar-card) :is(h4,.text-label){margin:.65rem 0 .3rem}
+:is(.dua-entry,.dua-collection-entry,.dhikr-entry,.fortress-entry,.adhkar-card) details{padding:.25rem 0;margin:.35rem 0}
+:is(.dua-entry,.dua-collection-entry,.dhikr-entry,.fortress-entry,.adhkar-card) details>summary{margin:0;padding:.2rem 0;min-height:32px}
+:is(.dua-entry,.dua-collection-entry,.dhikr-entry,.fortress-entry,.adhkar-card) details>p{margin:.4rem 0 .6rem}
+.dua-entry .dua-reference,.dhikr-entry .dhikr-source,.fortress-entry .fortress-reference,.adhkar-card .adhkar-source{margin:.65rem 0 0;padding-top:.6rem}
+.dua-entry .dua-note,.dhikr-entry .dhikr-note,.adhkar-card .adhkar-review-note,.fortress-entry .fortress-findings{margin:.65rem 0;padding:.6rem .8rem}
+#heart .heart-prayer h3{margin:.6rem 0 .25rem}
+#heart .heart-prayer-meta{gap:.5rem .75rem}
+
+/* Daily reading retains its full-size counters and navigation buttons. */
+.adhkar-card .adhkar-reading-help{margin-top:.65rem;padding-top:.5rem}
+.adhkar-card .adhkar-reading-help :is(.adhkar-roman,.adhkar-meaning){margin:.5rem 0}
+.adhkar-card .adhkar-counter{margin:1rem 0 .5rem}
+.adhkar-card .adhkar-count-hint{margin:.4rem 0 .8rem}
+.adhkar-card .adhkar-navigation{margin:.5rem 0 .75rem}
+.dhikr-entry .phrase-part{margin-top:.8rem;padding-top:.65rem}
+
+/* Urdu prayers remain one continuous, comfortably spaced reading collection. */
+#urduEntries{padding:1rem 1.25rem}
+#urdu .urdu-prayer{padding:.4rem 0}
+
+/* Leaner collection choices and other site cards, with equal grid alignment retained. */
+body.library-shell :is(.dua-hub-card,.dhikr-directory-card,.dhikr-progress-card,.landing-library-card,.story-card,.collection-door),body.library-shell .dhikr-starts>a,body.library-shell .book-shelf article,body.library-shell #results>article{padding:1rem 1.15rem;border-radius:10px}
+:is(.dua-hub-card,.dhikr-directory-card,.dhikr-progress-card,.landing-library-card,.story-card,.collection-door) :is(h2,h3),.dhikr-starts h2{margin:.5rem 0}
+:is(.dua-hub-card,.dhikr-directory-card,.landing-library-card,.story-card,.collection-door) p,.dhikr-starts p{margin:.45rem 0 .75rem}
+.dua-hub-symbol{margin-bottom:.4rem}
+.landing-card-top{margin-bottom:.4rem}
+.landing-card-action{margin-top:.8rem;padding-top:.7rem}
+.stories-grid .story-card-image{margin-bottom:.8rem}
+.story-card>span{padding-top:.7rem}
+.dhikr-progress-card progress{margin:.65rem 0}
+.dhikr-progress-card .dhikr-progress-resume{margin-bottom:.65rem}
+.dua-hub-grid,.dhikr-progress-cards,#dhikrEntries.dhikr-directory,.stories-grid{gap:.9rem}
+body.library-shell .fortress-category{padding:.7rem .8rem;gap:.65rem}
+.fortress-category img{width:44px;height:44px}
+body.library-shell .story-detail .card{padding:1.5rem;margin-bottom:1rem}
+
+@media(max-width:600px){
+ body.library-shell :is(.dua-entry,.dua-collection-entry,.dhikr-entry,.fortress-entry,.adhkar-card){padding:.85rem 1rem}
+ .dua-entry .dua-arabic,.dua-collection-entry .dua-arabic,.dhikr-entry .dhikr-arabic,.fortress-entry .fortress-arabic,.adhkar-card .adhkar-arabic{padding:.55rem .7rem}
+ body.library-shell :is(.dua-hub-card,.dhikr-directory-card,.dhikr-progress-card,.landing-library-card,.story-card,.collection-door),body.library-shell .dhikr-starts>a,body.library-shell .book-shelf article,body.library-shell #results>article{padding:.9rem 1rem}
+ body.library-shell .story-detail .card{padding:1.25rem}
+ #urduEntries{padding:.85rem 1rem}
+}
+/* Session setup choices use the same compact rhythm without reducing control heights. */
+body.library-shell .adhkar-setup{padding:1rem 1.15rem;margin:1.25rem 0 1.5rem}
+.adhkar-setup .adhkar-plans{margin:.8rem 0;gap:.6rem}
+.adhkar-setup .adhkar-plans button{padding:.75rem .65rem}
+.adhkar-setup>details{padding-top:.5rem}
