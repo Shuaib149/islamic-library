@@ -23,3 +23,6 @@ body.landing-home>main>.reading-place{margin:1.25rem 7% .5rem;padding:1.75rem cl
 .landing-read-more{display:inline-flex;align-items:center;gap:1.5rem;margin-top:1.4rem;padding:.7rem 1rem;border:1px solid var(--gold);border-radius:8px;background:var(--surface);color:var(--ink);font:600 13px/1.7 Arial;text-decoration:none}
 .landing-read-more:hover{background:var(--page)}
 @media(max-width:700px){body.landing-home>main>.reading-place{margin:1rem 6% .5rem;padding:1.25rem 1rem}.landing-home #continueReading{padding:1rem}.landing-home #homeBackup{padding:1rem}.landing-home .reading-place .landing-heading{margin-bottom:1.25rem}}
+
+/* Six library destinations keep even rows at each breakpoint. */
+body.landing-home .landing-library-grid>.landing-library-card{grid-column:span 2}@media(max-width:1000px){body.landing-home .landing-library-grid>.landing-library-card{grid-column:span 3}}@media(max-width:700px){body.landing-home .landing-library-grid>.landing-library-card{grid-column:auto}}
