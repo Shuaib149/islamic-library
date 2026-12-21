@@ -1,32 +1,18 @@
-# Islamic Stories
+# Stories update
 
-Added `stories.html`, available from Islamic Stories in the header menus and footers on all 14 root pages. The homepage now includes a matching Stories card and six library destinations. Islamic Stories is also a separate group/filter in live search and full library search. Story links preserve destination highlights and match navigation.
+The Stories section now uses the three supplied illustrated HTML pages, adapted to the existing MuslimDuas header, navigation, fonts, emerald/gold palette, theme settings and footer.
 
-The page contains all three supplied stories, each with Story Narration, Moral of the Story, Lessons to Remember, narrator and linked hadith references:
+The parent stories.html page contains three equal-height choices and a small closing note explaining the adaptations for children and young people and referring readers to the cited hadith or Quran ayah for exact wording. Each choice opens one story only, including its illustrations, narration, moral, lessons, reflection questions and supplied references. Previous stories.html#… bookmarks redirect to the corresponding new page, preserving search highlights.
 
-- The Three Men and the Test of Gratitude — Bukhari 3464; Muslim 2964.
-- The Man and the Thirsty Dog — Bukhari 2363; Muslim 2244.
-- The Prophet ﷺ and the Sick Young Boy — Bukhari 1356.
+“Islamic Stories” is now labelled “Stories” throughout the website and shared search. The searchable story text and links have been refreshed.
 
-The stories are clearly identified as retellings; morals and lessons are reflections rather than verbatim hadith text. The supplied content is archived in `sources/islamic-stories-supplied.json`. In the first story, “pregnant sheep” was simplified to “a sheep” because the Arabic report describes a sheep that had given birth. The reference note also acknowledges the narrator's uncertainty about which of the first two men requested camels or cattle. The original supplied wording is retained in the archive.
+New files to include when uploading:
+- the-three-men-and-the-test-of-gratitude.html
+- the-man-and-the-thirsty-dog.html
+- the-prophet-and-the-sick-young-boy.html
+- stories.js
+- story-art/ (three local WebP illustrations)
 
-Reference checks:
-- https://sunnah.com/bukhari:3464
-- https://sunnah.com/muslim:2964
-- https://sunnah.com/bukhari:2363
-- https://sunnah.com/muslim:2244
-- https://sunnah.com/bukhari:1356
+Also upload all changed root HTML files, stories.css, stories-data.js, catalog.js, site-shell.js, library.js and search-index.json, along with any earlier uncommitted website updates. No ZIP is needed.
 
-The existing theme, local fonts, sticky header, footer and back/top controls are retained. The story content is static HTML and remains readable without JavaScript. All changed pages show the fixed revision date 21 December 2026.
-
-Validation: three complete stories, 19 supplied lessons and five hadith links confirmed; all 14 header/footer menus include Stories; the local search index now has 8,558 records including all three stories. Browser checks passed for story navigation, equal-height desktop story cards, live search grouping/filtering, matching-word links, full library search and 390px mobile layouts. No horizontal overflow or browser console errors were observed. JavaScript syntax, local asset links and whitespace checks passed.
-
-Upload all changed application files together. New files:
-- `stories.html`
-- `stories.css`
-- `stories-data.js`
-- `sources/islamic-stories-supplied.json`
-
-Also upload the changed root HTML files, `landing.css`, `catalog.js`, `library.js`, `site-shell.js` and `search-index.json`. This update note is optional. Leave `.DS_Store` unchecked.
-
-Local changes only; no commit, push or ZIP was created.
+Content and source links are carried over from the supplied HTML. They are labelled as retellings and educational reflections, rather than verbatim hadith translations.

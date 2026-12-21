@@ -1,4 +1,4 @@
-window.LIBRARY_SECTIONS=[{id:'books',href:'./books.html',title:'Books',description:'Al-Lu’lu’ wal-Marjān · Two volumes'},{id:'duas',href:'./duas.html',title:'Duas'},{id:'fortress',href:'./fortress.html',title:'Fortress'},{id:'dhikr',href:'./dhikr.html',title:'Adkhar',description:'34 entries · Verified placement; disputed reports labelled'},{id:'quran',href:'./quran.html',title:'Quran'},{id:'stories',href:'./stories.html',title:'Islamic Stories'}];
+window.LIBRARY_SECTIONS=[{id:'books',href:'./books.html',title:'Books',description:'Al-Lu’lu’ wal-Marjān · Two volumes'},{id:'duas',href:'./duas.html',title:'Duas'},{id:'fortress',href:'./fortress.html',title:'Fortress'},{id:'dhikr',href:'./dhikr.html',title:'Adkhar',description:'34 entries · Verified placement; disputed reports labelled'},{id:'quran',href:'./quran.html',title:'Quran'},{id:'stories',href:'./stories.html',title:'Stories'}];
 // Distinguish supplied text from the book OCR and retain its provenance.
 window.EXTRA_RECORDS=[];
 
@@ -23,4 +23,4 @@ if(window.URDU_DUAS_DATA)window.EXTRA_RECORDS.push(...window.URDU_DUAS_DATA.map(
 
 if(window.HEART_DUAS_DATA)window.EXTRA_RECORDS.push(...window.HEART_DUAS_DATA.categories.flatMap(c=>c.entries.map(id=>{const e=window.HEART_DUAS_DATA.entries.find(e=>e.id===id);return {section:'duas',title:'Duas for the Heart · '+c.title,text:[e.arabic,e.transliteration,e.translation,e.reference,e.note||''].join(' '),source:'Duas for the Heart · '+c.title+' · '+e.reference,href:'./duas.html#heart-'+c.id+'-'+id,kind:'heart-dua'}})));
 
-if(window.STORIES_DATA)window.EXTRA_RECORDS.push(...window.STORIES_DATA.map(s=>({section:'stories',title:s.title,text:[s.topic,...s.narration,...s.moral,...s.lessons,s.narrator,s.authenticity,...s.references.map(r=>r.label),s.sourceNote||''].join(' '),source:'Islamic Stories · Retelling · '+s.references.map(r=>r.label).join(' · '),href:'./stories.html#'+s.id,kind:'islamic-story'})));
+if(window.STORIES_DATA)window.EXTRA_RECORDS.push(...window.STORIES_DATA.map(s=>({section:'stories',title:s.title,text:[s.topic,...s.narration,...s.moral,...s.lessons,...(s.reflection||[]),s.narrator,s.authenticity,...s.references.map(r=>r.label),s.sourceNote||''].join(' '),source:'Stories · Retelling · '+s.references.map(r=>r.label).join(' · '),href:s.href,kind:'islamic-story'})));
