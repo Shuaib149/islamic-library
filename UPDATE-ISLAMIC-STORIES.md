@@ -22,3 +22,9 @@ Content and source links are carried over from the supplied HTML. They are label
 All story contents menus stack vertically on desktop and mobile. Every parent-page story card has a related illustration from that story, with equal image proportions.
 
 For every future story, add its local illustration to story-art/ and its image metadata to stories-data.js: image.src, image.alt and image.position. Position selects a quadrant of the supplied four-panel illustration (0 0, 100% 0, 0 100%, or 100% 100%). Then run `python3 scripts/build-story-cards.py`. This builds the card grid for all stories and refuses to build if a story lacks its image or description. Keep the existing theme and include the new page in the search index when adding its story data.
+
+## Added: The Three Men Trapped in a Cave
+
+The fourth story uses the newly supplied HTML and illustration, preserving the narration, morals, lessons, reflection questions and references. It shares the existing theme, vertical contents menu and responsive story layout. Its illustrated card is on the parent Stories page and its text is included in the search index. Include the new HTML file and story-art/the-three-men-trapped-in-a-cave.webp when uploading, as well as the changed story data, parent page, search index and shared search cache references.
+
+Checked that the supplied story content and image are preserved, local links and section anchors resolve, and all four illustrated cards and search entries are present. Browser preview was unavailable in this session.

@@ -184,5 +184,77 @@ window.STORIES_DATA=[
       "alt": "An ancient Arabian settlement with mud-brick houses and date palms",
       "position": "0 0"
     }
+  },
+  {
+    "id": "three-men-cave",
+    "title": "The Three Men Trapped in a Cave",
+    "topic": "Sincerity & righteous deeds",
+    "summary": "Three travelers trapped by a boulder turn to Allah, recalling deeds done sincerely for His sake.",
+    "narrator": "Abdullah ibn Umar رضي الله عنهما",
+    "authenticity": "Sahih · Muttafaqun Alayh (agreed upon by al-Bukhari and Muslim)",
+    "references": [
+      {
+        "label": "Sahih al-Bukhari — Hadith 2272",
+        "url": "https://sunnah.com/bukhari:2272"
+      },
+      {
+        "label": "Sahih al-Bukhari — Hadith 5974",
+        "url": "https://sunnah.com/bukhari:5974"
+      },
+      {
+        "label": "Sahih Muslim — Hadith 2743a",
+        "url": "https://sunnah.com/muslim:2743a"
+      }
+    ],
+    "narration": [
+      "Three men from a time before Prophet Muhammad ﷺ were traveling together. Rain overtook them on their journey, so they sought shelter in a cave in a mountain.",
+      "While they were inside, a huge rock came down from the mountain and blocked the opening of the cave. The three men could no longer get out.",
+      "What could they do? They agreed to turn to Allah in dua, remembering deeds they had done sincerely for His sake. Each man would mention one such deed and ask Allah to relieve their difficulty.",
+      "The first man prayed to Allah and began to tell the story of his elderly parents. He had a wife and young children, and he earned his living by tending livestock. When he returned in the evening, he would milk the animals and give his parents their milk before serving the rest of his family.",
+      "One day, he had traveled far in search of a place for his animals to graze. By the time he reached home, it was late, and both of his parents were already asleep.",
+      "As usual, he prepared their milk. He went to them with the vessel in his hands, but he did not want to wake them. He also did not want to serve the milk to the rest of his family before his parents.",
+      "His children were crying at his feet. He remained beside his sleeping parents with the milk until dawn. When they awoke, he gave them their milk.",
+      "Remembering this deed, he asked Allah: if he had done it only to seek Allah's pleasure, then may Allah ease their hardship and open a way out of the cave.",
+      "The rock moved a little. An opening appeared through which they could see the sky, but they still could not leave the cave.",
+      "The second man began his dua. He had a cousin whom he loved deeply, and he had tried to persuade her to have an intimate relationship with him outside marriage. She had refused.",
+      "During a time of famine, she came to him in need of financial help. He offered her 120 dinars on the wrongful condition that she agree to what he had wanted. She agreed to the condition.",
+      "But just before he acted, she reminded him to fear Allah and not to do what was forbidden.",
+      "He stopped. He left her alone, and he let her keep all the money he had given her.",
+      "In the cave, the man asked Allah to relieve their trouble if his decision to turn away from that wrongdoing had been made sincerely for Allah's sake.",
+      "The rock shifted again, making the opening wider. But the men were still unable to escape.",
+      "The third man recalled a time when he had employed people to work for him. He had paid the other workers, but one worker left without taking the wages he was owed.",
+      "Rather than keep the wages for himself, the man used the worker's rice as seed and planted it. He continued cultivating the crop, and the wealth grew until there were herds of animals and shepherds to tend them.",
+      "When the worker eventually returned, he asked for the wages that belonged to him.",
+      "The employer told him that the wealth which had grown from those wages was his to take. The worker thought the employer was making fun of him. But the employer explained that he was serious and told him to take it.",
+      "So the worker took the wealth that was rightfully given to him and went away.",
+      "The third man asked Allah to remove the remaining obstruction if he had done that deed sincerely to seek Allah's pleasure.",
+      "Allah removed the obstruction that remained. The three men could finally leave the cave, and they walked out."
+    ],
+    "moral": [
+      "The three men faced a hardship they could not overcome on their own. They turned to Allah alone, remembering moments when they had sought His pleasure through their actions.",
+      "The first man's account shows the importance of caring for and honouring our parents. The second reminds us that walking away from wrongdoing for Allah's sake matters: we must never take advantage of another person's vulnerability, and stopping a wrong does not excuse the harm that came before it. The third teaches us to protect the rights of others and deal honestly with what belongs to them.",
+      "All three accounts teach us to purify our intentions. We should do what is right because Allah knows our deeds, even when nobody else sees them. In difficult times, we can make dua to Allah with sincerity and hope, trusting His wisdom in how He answers."
+    ],
+    "lessons": [
+      "Make dua to Allah when you face a difficulty.",
+      "Do good deeds sincerely for Allah's sake, not for praise.",
+      "Honour your parents and care for the needs of your family.",
+      "Never exploit someone who needs your help.",
+      "Turn away from wrongdoing when you recognise it.",
+      "Be honest and protect what belongs to others.",
+      "Trust Allah's wisdom and never lose hope in His mercy."
+    ],
+    "href": "./the-three-men-trapped-in-a-cave.html#story",
+    "reflection": [
+      "Why did the three men mention their past deeds when making dua to Allah?",
+      "How did the third man demonstrate honesty when the worker returned?",
+      "What is one good deed you could do sincerely for Allah, even if nobody else knows about it?"
+    ],
+    "sourceNote": "This story is an age-appropriate retelling of the cited authentic narrations, not a word-for-word translation. The descriptions of rain, the milk and the worker's rice follow al-Bukhari 5974 and Muslim 2743a. The amount of 120 dinars follows al-Bukhari 2272; other authentic versions mention 100 dinars. The second account has been expressed non-graphically while retaining its meaning. The morality of the earlier wrongdoing is not excused. The moral, lessons and reflection questions are separate educational reflections. Illustrations are artistic impressions, not verified historical depictions.",
+    "image": {
+      "src": "./story-art/the-three-men-trapped-in-a-cave.webp",
+      "alt": "A mountain cave entrance blocked by a large boulder",
+      "position": "0 0"
+    }
   }
 ];
