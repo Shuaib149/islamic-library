@@ -309,5 +309,56 @@ window.STORIES_DATA=[
       "alt": "Two men arranging a loan beside an ancient harbour",
       "position": "0 0"
     }
+  },
+  {
+    "id": "cloud-garden",
+    "title": "The Cloud That Watered a Garden",
+    "topic": "Charity & gratitude",
+    "summary": "A man follows rainwater to a garden and discovers how its owner shares his harvest through charity, family provision and care for the land.",
+    "narrator": "Abu Hurairah رضي الله عنه",
+    "authenticity": "Sahih (authentic)",
+    "references": [
+      {
+        "label": "Sahih Muslim — Hadith 2984a",
+        "url": "https://sunnah.com/muslim:2984a"
+      }
+    ],
+    "narration": [
+      "The Prophet Muhammad ﷺ told a story about a man who was in a wilderness. While he was there, something extraordinary happened.",
+      "The man heard a voice in a cloud instructing it to water the garden of a particular person. The voice mentioned the garden owner's name.",
+      "The cloud moved aside and released its rain over a stretch of rocky land. A channel in the ground collected all the water.",
+      "The man followed the flowing water. It led him to a garden, where he found another man working.",
+      "The gardener was using a farming tool to guide the water where it needed to go.",
+      "The visitor asked the gardener his name. It was the same name that he had heard from the cloud.",
+      "The gardener asked why the visitor wanted to know his name. The visitor explained what he had heard: the cloud had been instructed to water this very garden.",
+      "He then asked the gardener what he did with his garden.",
+      "The gardener explained that he divided the produce of his garden into three equal portions. He donated one portion as charity. He and his family lived on another portion. The remaining portion went back into the garden.",
+      "That was how he used the harvest that Allah had provided him."
+    ],
+    "moral": [
+      "The gardener did not keep everything that his land produced for himself. He remembered those who needed help, provided for his family and cared for the garden that supported them.",
+      "This story teaches us that charity is a beautiful way to show gratitude for Allah's blessings. We should share what we have, fulfil our responsibilities and use our resources wisely.",
+      "Allah can provide for His servants in ways they could never have expected. The rain that reached the gardener is a reminder of His power and generosity."
+    ],
+    "lessons": [
+      "Give charity from the blessings Allah grants you.",
+      "Remember the needs of others as well as your own.",
+      "Take care of your family and fulfil your responsibilities.",
+      "Use what you have wisely and avoid waste.",
+      "Be grateful to Allah for your sustenance.",
+      "Trust Allah, without expecting a particular worldly reward in return for charity."
+    ],
+    "href": "./the-cloud-that-watered-a-garden.html#story",
+    "reflection": [
+      "Why did the visitor ask the gardener his name?",
+      "How did the gardener divide the produce from his garden?",
+      "What is something Allah has given you that you could share with someone in need?"
+    ],
+    "sourceNote": "This story is a child-friendly retelling of the cited authentic narration, not a word-for-word translation. Its moral, lessons and reflection questions are separate educational reflections. The gardener's division of his harvest into thirds describes his own practice, not a prescribed charity rate. The illustrations are artistic interpretations of the setting and ordinary people, not verified historical depictions.",
+    "image": {
+      "src": "./story-art/the-cloud-that-watered-a-garden.webp",
+      "alt": "A man watching a raincloud over a rocky valley",
+      "position": "0 0"
+    }
   }
 ];

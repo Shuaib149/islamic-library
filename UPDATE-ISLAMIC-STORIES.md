@@ -34,3 +34,7 @@ Checked that the supplied story content and image are preserved, local links and
 The fifth story uses the supplied HTML and illustration, preserving the narration, morals, lessons, reflection questions and Sahih al-Bukhari 2291 reference. It follows the existing shared theme, favicon and vertical contents menu. The parent Stories page now has five illustrated cards, and all five stories are included in search.
 
 Include the new the-thousand-dinars-across-the-sea.html and story-art/the-thousand-dinars-across-the-sea.webp files when uploading, together with the changed story data, parent page, search index and shared search cache references. Story text, local assets, anchors, card count and search records passed checks. Browser preview was unavailable in this session.
+
+## Added: The Cloud That Watered a Garden
+
+Added the sixth story using the supplied narration, morals, lessons, reflection questions, Sahih Muslim 2984a reference and four-panel illustration. It uses the shared vertical menu, compact styling, favicon and one Cloudflare analytics snippet. Its related image card appears on the parent Stories page and its text is included in search. Upload the new the-cloud-that-watered-a-garden.html and story-art/the-cloud-that-watered-a-garden.webp along with the changed story data, parent page, search index and HTML cache references. Local links, anchors, assets, analytics configuration, story card count, search records and JavaScript syntax passed checks.
