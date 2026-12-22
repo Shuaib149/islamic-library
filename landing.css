@@ -26,3 +26,13 @@ body.landing-home>main>.reading-place{margin:1.25rem 7% .5rem;padding:1.75rem cl
 
 /* Six library destinations keep even rows at each breakpoint. */
 body.landing-home .landing-library-grid>.landing-library-card{grid-column:span 2}@media(max-width:1000px){body.landing-home .landing-library-grid>.landing-library-card{grid-column:span 3}}@media(max-width:700px){body.landing-home .landing-library-grid>.landing-library-card{grid-column:auto}}
+
+/* A single, low-contrast gold sweep behind the homepage banner content. */
+body.landing-home>main>.landing-hero{position:relative;isolation:isolate;overflow:hidden}
+.landing-hero-inner{position:relative}
+.landing-hero-inner>div{position:relative;z-index:2}
+@media(prefers-reduced-motion:no-preference){
+ .landing-hero::after{content:"";position:absolute;inset:0 auto 0 0;width:55%;z-index:1;pointer-events:none;background:linear-gradient(105deg,transparent 15%,rgba(229,207,145,.035) 35%,rgba(229,207,145,.13) 50%,rgba(229,207,145,.035) 65%,transparent 85%);opacity:0;transform:translateX(-120%);animation:landing-gold-shimmer 2.4s ease-in-out .25s 1 both}
+ @keyframes landing-gold-shimmer{0%{transform:translateX(-120%);opacity:0}15%,80%{opacity:1}100%{transform:translateX(200%);opacity:0}}
+}
+@media print{.landing-hero::after{content:none;animation:none}}
