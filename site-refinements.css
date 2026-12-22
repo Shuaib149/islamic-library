@@ -1,0 +1,17 @@
+/* Shared refinements: reading controls, footer and bookmark hub. */
+html body .site-footer .site-last-updated{box-sizing:border-box;display:block;width:100%;max-width:none;min-width:0;white-space:nowrap;word-break:normal;overflow-wrap:normal;padding:0 6% 1rem;margin:0;font:12px/1.8 Arial,sans-serif;color:#d4dfd1}
+html body main .quran-actions button{height:auto!important;max-height:none!important;min-height:44px!important;white-space:normal;line-height:1.4;padding:.65rem .85rem;overflow-wrap:normal}
+html body main #urduTopic{font:16px/24px Arial,sans-serif!important;text-align:left;text-align-last:left;direction:ltr;padding-left:12px;padding-right:40px;min-width:155px}
+html body main #urduTopic option[lang=ur]{font-family:'Scheherazade New',serif}
+.name-allah{color:#947029}.name-muhammad{color:#176b45}
+html[data-theme=dark] .name-allah,:is(.site-footer,.section-banner,.home-intro,.medicine-intro) .name-allah{color:#e5cf91}
+html[data-theme=dark] .name-muhammad,:is(.site-footer,.section-banner,.home-intro,.medicine-intro) .name-muhammad{color:#a8d8b5}
+.bookmarks-content{padding:2rem 5%;font:16px/1.7 Arial,sans-serif}
+.bookmark-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
+.bookmark-group{min-width:0;align-self:stretch;padding:1.25rem;background:var(--surface,#fff);border:1px solid var(--line,#d5ddcf);border-top:3px solid var(--gold,#ad853a);border-radius:8px}
+.bookmark-group h2{margin:0 0 .75rem;font:24px/1.3 Georgia,serif;color:var(--ink,#173c35)}
+.bookmark-group ul{list-style:none;padding:0;margin:0}.bookmark-group li+li{border-top:1px solid var(--line,#d5ddcf)}
+.bookmark-group li a{display:block;padding:.65rem 0;overflow-wrap:anywhere;text-underline-offset:3px}
+.bookmark-group p{margin:.5rem 0;color:var(--muted,#64735e)}
+@media(max-width:700px){.bookmark-groups{grid-template-columns:1fr}html body main .quran-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}html body main .quran-actions label{grid-column:1/-1;width:100%;min-width:0;flex-wrap:wrap}html body main .quran-actions button{width:100%;min-width:0;margin:0;font-size:15px}html body main #quranPrint{grid-column:1/-1}html body .site-footer .site-last-updated{font-size:11px}}
+@media(max-width:700px){html body main .quran-actions{align-items:stretch}html body main .quran-actions button{align-self:stretch}}
