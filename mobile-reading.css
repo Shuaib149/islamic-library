@@ -32,3 +32,14 @@ body.reading-fullscreen .mobile-reading-controls button{flex:0 1 54px;width:54px
 body.reading-fullscreen>*:not(.reading-only-stage):not(.mobile-reading-controls):not(script):not(style){display:none!important}.reading-only-stage .quran-verse-tools,.reading-only-stage label:has(#adhkarFontSize),.reading-only-stage #adhkarFontReset{display:none!important}
 .reading-only-stage img{scroll-margin:0!important}
 @media(orientation:landscape) and (pointer:coarse){body.reading-fullscreen.reading-landscape-width .reading-only-stage img{width:100%!important;max-width:none!important;height:auto!important;max-height:none!important}body.reading-fullscreen.reading-landscape-width .reading-only-stage :is(.page-frame,.scan-stage){width:100%!important;max-width:none!important}body.reading-fullscreen.reading-landscape-width .reading-only-stage>:is(.publication-page-scroll,#documentWrap,#scanScroll){display:block!important;overflow:auto!important}}
+/* Reading actions keep their physical positions in normal and full-screen modes. */
+.mobile-reading-controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+.mobile-reading-controls button{width:100%;max-width:none;min-width:0}
+.mobile-reading-controls [data-reading-action=previous]{grid-column:1;grid-row:1;justify-self:start}
+.mobile-reading-controls [data-reading-action=save]{grid-column:2;grid-row:1}
+.mobile-reading-controls [data-reading-action=fullscreen]{grid-column:3;grid-row:1}
+.mobile-reading-controls [data-reading-action=next]{grid-column:4;grid-row:1;justify-self:end}
+body.reading-fullscreen .mobile-reading-controls{display:grid;grid-template-columns:1fr 54px 54px 1fr;gap:.5rem}
+body.reading-fullscreen .mobile-reading-controls button{width:54px;max-width:54px}
+body.reading-fullscreen .mobile-reading-controls [data-reading-action=previous]{justify-self:start}
+body.reading-fullscreen .mobile-reading-controls [data-reading-action=next]{justify-self:end}
