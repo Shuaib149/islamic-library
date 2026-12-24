@@ -1,0 +1,2 @@
+body>header.header-compact{min-height:0!important;padding-block:6px!important;gap:.4rem!important}body>header.header-compact .brand{font-size:21px!important}body>header.header-compact .brand small,body>header.header-compact #sections{display:none!important}body>header.header-compact .brand-mark{font-size:26px!important}
+@media(prefers-reduced-motion:no-preference){body>header{transition:padding .16s ease}}

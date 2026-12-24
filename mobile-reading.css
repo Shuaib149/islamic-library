@@ -31,3 +31,4 @@ body.reading-fullscreen .mobile-reading-controls button{flex:0 1 54px;width:54px
 #quranFocus{display:none!important}
 body.reading-fullscreen>*:not(.reading-only-stage):not(.mobile-reading-controls):not(script):not(style){display:none!important}.reading-only-stage .quran-verse-tools,.reading-only-stage label:has(#adhkarFontSize),.reading-only-stage #adhkarFontReset{display:none!important}
 .reading-only-stage img{scroll-margin:0!important}
+@media(orientation:landscape) and (pointer:coarse){body.reading-fullscreen.reading-landscape-width .reading-only-stage img{width:100%!important;max-width:none!important;height:auto!important;max-height:none!important}body.reading-fullscreen.reading-landscape-width .reading-only-stage :is(.page-frame,.scan-stage){width:100%!important;max-width:none!important}body.reading-fullscreen.reading-landscape-width .reading-only-stage>:is(.publication-page-scroll,#documentWrap,#scanScroll){display:block!important;overflow:auto!important}}

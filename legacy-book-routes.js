@@ -1,0 +1,2 @@
+/* Preserve existing reading links while sharing one layout for all seven books. */
+(()=>{function route(){const file=location.pathname.split('/').pop();let m;if(file==='reader.html'&&(m=/^#v([12])-p(\d+)$/.exec(location.hash)))location.replace('./publication.html?book=al-lulu-'+m[1]+'#page-'+m[2]);if(file==='prophetic-medicine.html'&&(m=/^#p(\d+)$/.exec(location.hash)))location.replace('./publication.html?book=prophetic-medicine#page-'+m[1])}route();window.addEventListener('hashchange',route)})();
