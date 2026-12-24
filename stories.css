@@ -33,3 +33,8 @@
 
 /* Every story card uses a related quadrant from its own illustration. */
 .stories-grid .story-card-image{flex:none;width:100%;aspect-ratio:16/9;margin-bottom:1.25rem;background-size:200% 200%;background-repeat:no-repeat;background-color:var(--page);border:1px solid var(--line);border-radius:8px}
+/* Story cards are content blocks, even when the shared mobile nav rules apply. */
+body.library-shell .stories-content .stories-grid{display:grid;width:100%;min-width:0;max-width:100%;order:0;flex-basis:auto;overflow:visible;justify-content:stretch;box-sizing:border-box}
+body.library-shell .stories-grid .story-card{width:100%;min-width:0;max-width:100%;box-sizing:border-box;white-space:normal;overflow-wrap:anywhere}
+.stories-grid .story-card>:is(h3,p,small,span){max-width:100%;white-space:normal;overflow-wrap:anywhere}.stories-grid .story-card-image{box-sizing:border-box}
+@media(max-width:850px){body.library-shell .stories-content .stories-grid{grid-template-columns:minmax(0,1fr);margin-inline:0}}
