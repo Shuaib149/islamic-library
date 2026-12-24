@@ -6,6 +6,7 @@ const ayahCounts=[7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,
 function collect(books,quran){
  const bookPages=(Array.isArray(books)?books:[]).filter(m=>m&&[1,2].includes(m.v)&&Number.isInteger(m.p)&&m.p>=1&&m.p<=(m.v===1?501:509)).map(m=>link('Al-Lu’lu’ wal-Marjān · Volume '+(m.v===1?'I':'II')+' · Page '+m.p,'./reader.html#v'+m.v+'-p'+m.p));
  const publications=read('muslimduas:publications:v1',{});for(const book of window.PUBLICATIONS_DATA||[]){const saved=publications?.[book.id]?.bookmarks;if(Array.isArray(saved))for(const page of [...new Set(saved)])if(Number.isInteger(page)&&page>=1&&page<=book.pages)bookPages.push(link(book.title+' · Page '+page,'./publication.html?book='+book.id+'#page-'+page));}
+ const medicine=read('muslimduas:medicine:bookmarks',[]);if(Array.isArray(medicine))for(const page of [...new Set(medicine)])if(Number.isInteger(page)&&page>=1&&page<=653)bookPages.push(link('The Prophetic Medicine · Page '+page,'./prophetic-medicine.html#p'+page));
  const marks=Array.isArray(quran?.bookmarks)?quran.bookmarks:[];
  const pages=marks.filter(m=>m?.type==='page'&&Number.isInteger(m.page)&&m.page>=1&&m.page<=610).map(m=>link('Quran · Reading page '+m.page,'./quran.html#page-'+m.page));
  const ayahs=marks.filter(m=>m?.type==='verse'&&Number.isInteger(m.surah)&&m.surah>=1&&m.surah<=114&&Number.isInteger(m.ayah)&&m.ayah>=1&&m.ayah<=ayahCounts[m.surah-1]).map(m=>link('Quran · Surah '+m.surah+' · Ayah '+m.ayah,'./quran.html#verse-'+m.surah+'-'+m.ayah));
