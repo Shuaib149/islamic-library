@@ -1,0 +1,18 @@
+/* Shared mobile reading controls. Uses existing readers' actions and storage. */
+(()=>{'use strict';const path=location.pathname.split('/').pop(),configs={
+'publication.html':['publicationPrevious','publicationNext','publicationBookmark','publicationReader'],
+'reader.html':['prevBtn','nextBtn','bookmarkBtn','readerView'],
+'prophetic-medicine.html':['medicinePrevious','medicineNext',null,'medicineReader'],
+'quran.html':['quranPrev','quranNext','quranSave','quranReading'],
+'morning-evening.html':['adhkarBack','adhkarNext',null,'adhkarReading'],
+'dhikr.html':[null,null,null,'dhikrEntries']};const config=configs[path];if(!config)return;
+const bar=document.createElement('div');bar.className='mobile-reading-controls';bar.setAttribute('role','region');bar.setAttribute('aria-label','Reading controls');const buttons=[];
+for(const [i,label] of [[0,'← Previous'],[1,'Next →'],[2,'☆ Save']])if(config[i]){const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-label',i===2?'Bookmark current page':label);b.onclick=()=>document.getElementById(config[i])?.click();bar.append(b);buttons.push([b,config[i],i])}
+const toggle=document.createElement('button');toggle.type='button';toggle.textContent='⛶ Full screen';toggle.setAttribute('aria-pressed','false');toggle.title='Distraction-free reading; browser full screen where supported';bar.append(toggle);document.body.append(bar);
+const media=matchMedia('(max-width:700px)');let active=false;
+function sync(){let target=document.getElementById(config[3]),visible=!!target&&!target.closest('[hidden]');bar.hidden=!media.matches&&!active;document.body.classList.toggle('has-mobile-reading-controls',!bar.hidden);for(const [button,id,i] of buttons){const source=document.getElementById(id);const disabled=!visible||!source||source.disabled;if(button.disabled!==disabled)button.disabled=disabled;if(i===2&&source){const saved=source.getAttribute('aria-pressed')==='true'||/★|bookmarked/.test(source.textContent);const label=saved?'★ Saved':'☆ Save';if(button.textContent!==label)button.textContent=label;button.setAttribute('aria-pressed',String(saved))}}}
+function state(value){active=value;document.body.classList.toggle('reading-fullscreen',value);toggle.textContent=value?'✕ Exit full screen':'⛶ Full screen';toggle.setAttribute('aria-pressed',String(value));sync()}
+toggle.onclick=async()=>{if(active){state(false);if(document.fullscreenElement)try{await document.exitFullscreen()}catch{}}else{state(true);if(document.documentElement.requestFullscreen)try{await document.documentElement.requestFullscreen()}catch{/* The distraction-free layout remains available. */}}};
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&active)state(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&active){state(false);if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}});media.addEventListener('change',()=>{if(!media.matches&&active&&!document.fullscreenElement)state(false);sync()});window.addEventListener('hashchange',sync);document.addEventListener('click',()=>setTimeout(sync,0));
+let scheduled=false;new MutationObserver(records=>{if(records.every(r=>bar.contains(r.target)))return;if(!scheduled){scheduled=true;requestAnimationFrame(()=>{scheduled=false;sync()})}}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['disabled','hidden','aria-pressed']});new ResizeObserver(()=>document.documentElement.style.setProperty('--mobile-reading-bar-height',bar.hidden?'0px':bar.getBoundingClientRect().height+'px')).observe(bar);sync();
+})();
