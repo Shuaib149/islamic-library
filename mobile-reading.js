@@ -3,9 +3,7 @@
 'publication.html':['publicationPrevious','publicationNext','publicationBookmark','publicationReader'],
 'reader.html':['prevBtn','nextBtn','bookmarkBtn','readerView'],
 'prophetic-medicine.html':['medicinePrevious','medicineNext','medicineBookmark','medicineReader'],
-'quran.html':['quranPrev','quranNext','quranSave','quranReading'],
-'morning-evening.html':['adhkarBack','adhkarNext',null,'adhkarReading'],
-'dhikr.html':[null,null,null,'dhikrEntries']};const config=configs[path];if(!config)return;
+'quran.html':['quranPrev','quranNext','quranSave','quranReading']};const config=configs[path];if(!config)return;
 const bar=document.createElement('div');bar.className='mobile-reading-controls';bar.setAttribute('role','region');bar.setAttribute('aria-label','Reading controls');const buttons=[];
 for(const [i,label] of [[0,'← Previous'],[1,'Next →'],[2,'☆ Save']])if(config[i]){const b=document.createElement('button');b.type='button';b.dataset.readingAction=['previous','next','save'][i];b.textContent=label;b.setAttribute('aria-label',i===2?'Bookmark current page':label);b.onclick=()=>{document.getElementById(config[i])?.click();setTimeout(resetPage,0)};bar.append(b);buttons.push([b,config[i],i])}
 const toggle=document.createElement('button');toggle.type='button';toggle.dataset.readingAction='fullscreen';toggle.textContent='⛶ Full screen';toggle.setAttribute('aria-pressed','false');toggle.title='Distraction-free reading; browser full screen where supported';bar.append(toggle);document.body.append(bar);

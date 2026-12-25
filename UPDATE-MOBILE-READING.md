@@ -13,3 +13,7 @@ Shared files: mobile-reading.js and mobile-reading.css. Both must be included in
 Fixed the landscape breakpoint so controls remain available on a wide, short touch screen. All supported readers now reserve a content viewport ending above the dock, including Quran and Adkhar. Floating Back/Top controls are hidden while the mobile toolbar is present. Button labels wrap without clipping.
 
 Browser emulation passed for all four publications at 320×568, 390×844, 430×932 and 844×390, before/during/after distraction-free reading. Other supported readers passed viewport and exit checks. Each publication’s page ending was verified reachable above the dock with enlarged 20px control text and simulated additional bottom padding. Native full-screen was unavailable in the emulated mobile browser; the fallback remained fully usable. These checks do not substitute for physical iOS/Safari verification.
+
+## Desktop controls and Adkhar removal
+
+Desktop full-screen navigation is now a compact centered group. Mobile retains Previous and Next at the screen edges with Save and Exit between them. The Adkhar directory and morning/evening pages no longer load the full-screen/mobile-dock module; their standard reading controls remain. The shared module also excludes both Adkhar routes. Browser checks verified desktop centering, unchanged mobile edge placement and removal on both Adkhar pages.

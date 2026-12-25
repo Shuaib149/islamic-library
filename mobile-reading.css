@@ -43,3 +43,5 @@ body.reading-fullscreen .mobile-reading-controls{display:grid;grid-template-colu
 body.reading-fullscreen .mobile-reading-controls button{width:54px;max-width:54px}
 body.reading-fullscreen .mobile-reading-controls [data-reading-action=previous]{justify-self:start}
 body.reading-fullscreen .mobile-reading-controls [data-reading-action=next]{justify-self:end}
+/* Desktop keeps the full-screen navigation together; touch screens retain edge arrows. */
+@media(hover:hover) and (pointer:fine){body.reading-fullscreen .mobile-reading-controls{grid-template-columns:repeat(4,54px);justify-content:center}}
