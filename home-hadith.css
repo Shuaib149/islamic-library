@@ -1,0 +1,25 @@
+#homeHadithPopup{border:0;padding:16px;width:min(900px,calc(100% - 32px));max-height:calc(100dvh - 40px);overflow:auto;border-radius:14px;background:#faf7ef;color:#173c35;box-shadow:0 28px 90px #0006}#homeHadithPopup::backdrop{background:#071d18c9;backdrop-filter:blur(4px)}#homeHadithPopup .hadith-card{position:relative;text-align:center;border:1px solid #dcd1bb;border-radius:8px;padding:38px 44px 30px}#homeHadithPopup .hadith-close-icon{position:absolute;right:13px;top:10px;width:44px;height:44px;border:0;background:transparent;color:#7a7569;font:30px Arial;cursor:pointer}#homeHadithPopup .hadith-eyebrow{font:600 13px/1.6 Arial;letter-spacing:.23em;color:#17624d;margin:0 35px 20px}#homeHadithPopup .hadith-ornament{display:flex;align-items:center;justify-content:center;gap:16px;color:#b29c71;margin:0 auto 24px;max-width:290px}#homeHadithPopup .hadith-ornament:before,#homeHadithPopup .hadith-ornament:after{content:"";height:1px;flex:1;background:#d6c6a9}#homeHadithPopup .hadith-arabic{font-family:'Scheherazade New',serif;font-size:clamp(29px,3.8vw,42px);line-height:2;color:#253b33;margin:14px 0 20px}#homeHadithPopup .hadith-meaning{font:italic 24px/1.6 Georgia,serif;color:#3e4138;margin:0 auto 18px;max-width:690px}#homeHadithPopup .hadith-translation{font:15px/1.8 Arial;color:#667164;margin:0 0 20px}#homeHadithPopup .hadith-reference{font:14px/1.8 Arial;color:#7c7568;margin:0 0 24px}#homeHadithPopup .hadith-reference a{color:#17624d;text-underline-offset:4px}#homeHadithPopup .hadith-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}#homeHadithPopup .hadith-actions :is(button,a){display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.7rem 1.4rem;border:1px solid #123d34;border-radius:6px;background:#123d34;color:#faf7ef;font:600 14px/1.5 Arial;text-decoration:none;cursor:pointer}#homeHadithPopup .hadith-actions button.secondary{background:transparent;color:#173c35;border-color:#cfc4af}#homeHadithPopup .hadith-actions :is(a,button):focus-visible,#homeHadithPopup .hadith-close-icon:focus-visible{outline:3px solid #ad853a;outline-offset:3px}#homeHadithPopup .hadith-footnote{font:12px/1.6 Arial;color:#7b7f71;margin:18px 0 0}#homeHadithPopup .hadith-gold-rule{height:3px;border-radius:3px;background:linear-gradient(90deg,#ad853a,#e5cf91,#ad853a);margin-top:12px}@media(max-width:600px){#homeHadithPopup{padding:10px}#homeHadithPopup .hadith-card{padding:30px 19px 22px}#homeHadithPopup .hadith-eyebrow{font-size:11px;letter-spacing:.18em;margin-top:8px}#homeHadithPopup .hadith-arabic{font-size:32px}#homeHadithPopup .hadith-meaning{font-size:20px}#homeHadithPopup .hadith-translation{font-size:14px}#homeHadithPopup .hadith-actions{gap:8px}#homeHadithPopup .hadith-actions :is(a,button){padding:.65rem 1rem}}
+@media(prefers-reduced-motion:no-preference){#homeHadithPopup[open]{animation:arrive .22s ease-out}@keyframes arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}}
+
+#homeHadithPopup{box-sizing:border-box;margin:auto;font:16px/1.6 Arial,sans-serif;overscroll-behavior:contain;color-scheme:light;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);width:min(900px,calc(100% - 24px));padding:16px;scrollbar-gutter:stable}
+#homeHadithPopup *{box-sizing:border-box}
+#homeHadithPopup .hadith-card{margin:0;min-width:0}
+#homeHadithPopup .hadith-close-icon{padding:0;min-height:44px;min-width:44px;line-height:1;z-index:1}
+#homeHadithPopup .hadith-arabic{font-family:'Scheherazade New',serif;white-space:normal;overflow-wrap:break-word}
+#homeHadithPopup .hadith-meaning{font-size:clamp(18px,2.1vw,24px);overflow-wrap:break-word}
+#homeHadithPopup .hadith-reference{overflow-wrap:anywhere}
+#homeHadithPopup .hadith-actions{margin:0}
+#homeHadithPopup .hadith-actions a{color:#faf7ef}
+#homeHadithPopup .hadith-actions button{background:transparent;color:#173c35;border-color:#cfc4af}
+html.home-hadith-open{overflow:hidden}
+#homeHadithOpen{display:inline-flex;align-items:center;gap:.45rem;background:transparent;color:inherit;border:0;border-bottom:1px solid currentColor;border-radius:0;padding:.3rem 0;font:inherit;cursor:pointer}
+@media(max-width:600px){#homeHadithPopup{padding:10px}#homeHadithPopup .hadith-card{padding:30px 19px 22px}#homeHadithPopup .hadith-arabic{font-size:30px;line-height:1.9}}
+@media(max-height:500px){#homeHadithPopup .hadith-card{padding:20px 24px}#homeHadithPopup .hadith-arabic{margin:4px 0 12px;font-size:28px}#homeHadithPopup .hadith-ornament{margin-bottom:10px}}
+
+
+#homeHadithPopup .hadith-close-icon{background:transparent;color:#7a7569;font:30px Arial}
+#homeHadithPopup .name-allah{color:#947029}
+#homeHadithPopup .name-muhammad{color:#176b45}
+/* Preserve contrast against the ivory card in either site theme. */
+#homeHadithPopup .hadith-actions a{color:#faf7ef!important}
+#homeHadithPopup .hadith-reference a{color:#17624d!important}
