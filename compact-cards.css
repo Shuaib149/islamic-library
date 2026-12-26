@@ -58,3 +58,18 @@ body.library-shell .adhkar-setup{padding:1rem 1.15rem;margin:1.25rem 0 1.5rem}
 .adhkar-setup .adhkar-plans{margin:.8rem 0;gap:.6rem}
 .adhkar-setup .adhkar-plans button{padding:.75rem .65rem}
 .adhkar-setup>details{padding-top:.5rem}
+
+/* Reading cards: remove stacked disclosure padding and share the action row. */
+body.library-shell :is(.dua-entry,.dhikr-entry,.fortress-entry)[hidden]{display:none!important}
+body.library-shell :is(.dua-entry,.dhikr-entry,.fortress-entry){display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:.75rem;align-content:start;padding:.85rem 1rem}
+body.library-shell :is(.dua-entry,.dhikr-entry,.fortress-entry)>*{grid-column:1/-1;min-width:0}
+body.library-shell :is(.dua-entry,.dhikr-entry,.fortress-entry)>:is(h2,h3){margin:.35rem 0 .45rem}
+body.library-shell :is(.dua-entry,.dhikr-entry,.fortress-entry)>details{padding:0;margin:0}
+body.library-shell :is(.dua-entry,.dhikr-entry,.fortress-entry) details>summary{box-sizing:border-box;min-height:44px;width:100%;padding:.55rem 0;margin:0;line-height:1.6}
+body.library-shell :is(.dua-entry,.dhikr-entry,.fortress-entry) details>p{margin:.25rem 0 .65rem}
+body.library-shell :is(.dua-entry,.dhikr-entry,.fortress-entry)>.passage-actions{grid-column:1;margin:.5rem 0 0}
+body.library-shell :is(.dua-entry,.dhikr-entry,.fortress-entry)>.content-correction{grid-column:2;align-self:start;margin-top:.5rem}
+@media(max-width:700px){
+ body.library-shell :is(.dua-entry,.dhikr-entry,.fortress-entry){grid-template-columns:minmax(0,1fr);padding:.75rem .85rem}
+ body.library-shell :is(.dua-entry,.dhikr-entry,.fortress-entry)>.content-correction{grid-column:1;margin-top:.1rem}
+}
