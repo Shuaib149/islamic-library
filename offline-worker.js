@@ -7,7 +7,7 @@ function clean(raw){const url=new URL(raw,base);if(url.origin!==base.origin||!ur
 async function read(){const c=await caches.open(META),r=await c.match(manifestKey);return r?await r.json():[]}
 async function write(items){const c=await caches.open(META);await c.put(manifestKey,new Response(JSON.stringify(items),{headers:{'Content-Type':'application/json'}}))}
 async function prune(items){const keep=new Set(items.flatMap(item=>item.assets)),cache=await caches.open(ASSETS);for(const request of await cache.keys())if(!keep.has(request.url))await cache.delete(request)}
-const SHELL='muslimduas-app-shell-v87';
+const SHELL='muslimduas-app-shell-v88';
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const response=await fetch(new URL('app-shell.json',base),{cache:'no-cache'});if(!response.ok)throw Error('App shell unavailable');const files=await response.json();const cache=await caches.open(SHELL);
  await Promise.all(files.map(async file=>{const url=clean(file),r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw Error('App file unavailable');await cache.put(url,r)}));await self.skipWaiting();
