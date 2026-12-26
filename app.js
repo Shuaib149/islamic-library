@@ -48,7 +48,7 @@ function home(){
 function openReader(v,p){
  if(!vol(v))return home();
  p=Math.max(1,Math.min(vol(v).pages.length,Math.round(Number(p)||1)));
- current={v,p};resume={v,p};set('resume',resume);const V=vol(v), P=V.pages[p-1];
+ current={v,p};resume={v,p,readAt:Date.now()};set('resume',resume);try{if(!document.hidden)localStorage.setItem('muslimduas:last-book:v1',JSON.stringify({book:'al-lulu-'+v,page:p,readAt:Date.now()}))}catch{};const V=vol(v), P=V.pages[p-1];
  show('readerView');$('volumeCrumb').textContent='Volume '+roman(v);$('readerTitle').textContent=P.section;
  $('pageInput').max=V.pages.length;$('pageInput').value=p;$('pageTotal').textContent='/ '+V.pages.length;
  $('footerPage').textContent='Volume '+roman(v)+' · PDF page '+p+' of '+V.pages.length;

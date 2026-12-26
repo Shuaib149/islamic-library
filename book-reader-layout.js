@@ -1,5 +1,5 @@
 /* Window-sized original-page readers with a consistent top menu. */
-(()=>{'use strict';const file=location.pathname.split('/').pop(),c={
+(()=>{'use strict';const file=(window.LibraryRoute?.kind||location.pathname.split('/').pop()),c={
 'publication.html':['.publication-toolbar','.publication-page-scroll','#publicationPageImage','publicationBookmark'],
 'reader.html':['.reader-toolbar','#documentWrap','#pageImage','bookmarkBtn'],
 'prophetic-medicine.html':['.page-toolbar','#scanScroll','#medicinePageImage','medicineBookmark']}[file];if(!c)return;const toolbar=document.querySelector(c[0]),pane=document.querySelector(c[1]),image=document.querySelector(c[2]);if(!toolbar||!pane||!image)return;toolbar.classList.add('book-reader-menu');pane.classList.add('book-page-viewport');const mobile=matchMedia('(max-width:700px), (max-height:500px) and (pointer:coarse)');const landscape=matchMedia('(orientation:landscape) and (pointer:coarse)');let fit=!mobile.matches&&!landscape.matches;let chosen=false;

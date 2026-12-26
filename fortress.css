@@ -2,3 +2,16 @@
 
 /* Keep collection review information below the reading entries. */
 .fortress-review{margin:2rem 0 .5rem;padding:0;border:0;font:12px/1.8 Arial,sans-serif;color:var(--muted,#64735e)}.fortress-review summary{font-size:12px;font-weight:400}.fortress-review p{max-width:90ch}
+
+/* Equal category cards, with a consistent icon/title/count structure. */
+body.library-shell .fortress-categories{grid-auto-rows:1fr;align-items:stretch}
+body.library-shell .fortress-category{box-sizing:border-box;display:grid;grid-template-columns:44px minmax(0,1fr);align-items:stretch;align-content:stretch;min-width:0;gap:.75rem;padding:1rem;background:var(--surface,#fff);color:var(--ink,#173c35)}
+body.library-shell .fortress-category img{display:block;width:44px;height:44px;min-width:44px;align-self:start;margin:0;object-fit:contain}
+.fortress-category-body{display:flex;flex-direction:column;min-width:0;align-self:stretch}
+.fortress-category-title{display:block;font:600 1rem/1.5 Arial,sans-serif;overflow-wrap:normal;word-break:normal}
+body.library-shell .fortress-category small{margin-top:auto;padding-top:.25rem;color:var(--muted,#647365)}
+body.library-shell .fortress-category[aria-pressed=true]{background:#f4f3e8;border-color:var(--gold,#ad853a)}
+html[data-theme=dark] body.library-shell .fortress-category[aria-pressed=true]{background:#284e3b}
+html[data-theme=dark] .fortress-entry .fortress-arabic{background:#10241e;color:var(--ink,#e7ecdf);border-inline-start-color:var(--gold,#d2b579)}
+@media(max-width:650px){body.library-shell .fortress-category{grid-template-columns:minmax(0,1fr);grid-template-rows:44px 1fr;gap:.65rem;padding:.85rem;align-items:start}.fortress-category-title{font-size:.875rem;line-height:1.5}.fortress-category-body{height:100%}}
+html[data-theme=dark] .fortress-findings{background:#1b332a;color:var(--ink,#e7ecdf);border-left-color:var(--gold,#d2b579)}

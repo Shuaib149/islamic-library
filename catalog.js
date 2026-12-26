@@ -15,7 +15,7 @@ if(window.QURAN_DATA)window.EXTRA_RECORDS.push(...window.QURAN_DATA.verses.map(v
 
 if(window.MORNING_EVENING_DATA)window.EXTRA_RECORDS.push(...window.MORNING_EVENING_DATA.entries.map(e=>({section:"dhikr",title:e.title,text:[e.arabic,e.transliteration,e.meaning].join("\n"),source:"Morning and Evening Adhkar · Entry "+e.number+" · Reference: "+e.source,href:"./morning-evening.html#"+e.id,kind:"adhkar-supplied"})));
 
-if(window.DUA_COLLECTIONS)window.EXTRA_RECORDS.push(...window.DUA_COLLECTIONS.entries.map(e=>({section:"duas",title:e.title,text:[e.original,...e.blocks.filter(b=>b.type==='meaning').map(b=>b.text)].join(' '),source:window.DUA_COLLECTIONS.collections.find(c=>c.id===e.collection).title+" · Supplied text and references",href:"./dua-collection.html?collection="+e.collection+"#"+e.id,kind:"duas-collection"})));
+if(window.DUA_COLLECTIONS)window.EXTRA_RECORDS.push(...window.DUA_COLLECTIONS.entries.map(e=>({section:"duas",title:e.title,text:[e.original,...(e.surahs||[]).map(s=>s.title+' '+s.reference),...e.blocks.map(b=>b.text)].join(' '),source:window.DUA_COLLECTIONS.collections.find(c=>c.id===e.collection).title+" · Supplied text and references",href:"./dua-collection.html?collection="+e.collection+"#"+e.id,kind:"duas-collection"})));
 
 if(window.LEARN_DATA)window.EXTRA_RECORDS.push(...window.LEARN_DATA);
 

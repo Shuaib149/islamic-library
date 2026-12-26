@@ -46,7 +46,7 @@ function render(c){
 }
 function scrollReading(target){requestAnimationFrame(()=>(target||$('heartReading')).scrollIntoView({block:'start'}))}
 function route(){
- let hash;try{hash=decodeURIComponent(location.hash.slice(1))}catch{return}
+ let hash;try{hash=decodeURIComponent(location.hash.slice(1))||window.LibraryRoute?.section||''}catch{return}
  if(hash!=='heart'&&!hash.startsWith('heart-'))return;
  const c=[...D.categories].sort((a,b)=>b.id.length-a.id.length).find(c=>hash==='heart-'+c.id||hash.startsWith('heart-'+c.id+'-'));
  if(c){if(major&&major!==c.group)major='';if(!matching().some(g=>g.id===c.id))$('heartQuery').value='';render(c);scrollReading(document.getElementById(hash))}

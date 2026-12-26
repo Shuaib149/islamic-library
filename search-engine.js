@@ -7,7 +7,7 @@
   let pending;
   function prepare(record){return {...record,normal:norm(record.title+' '+record.source+' '+record.text),titleNormal:norm(record.title),sourceNormal:norm(record.source)}}
   async function load(){
-    if(!pending)pending=fetch('./search-index.json?v=80').then(r=>{if(!r.ok)throw Error('Search unavailable');return r.json()}).then(data=>({...data,records:data.records.map(prepare)})).catch(error=>{pending=null;throw error});
+    if(!pending)pending=fetch('./search-index.json?v=82').then(r=>{if(!r.ok)throw Error('Search unavailable');return r.json()}).then(data=>({...data,records:data.records.map(prepare)})).catch(error=>{pending=null;throw error});
     try{return await pending}catch(error){
       if(window.OfflineLibrary){const saved=await OfflineLibrary.list();if(saved.length)return {books:[],offline:true,records:saved.map(item=>prepare({section:item.section||'duas',title:item.title,text:item.text||'',source:'Downloaded favourite',href:item.url,bookId:item.bookId}))}}
       throw error;

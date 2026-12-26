@@ -1,6 +1,16 @@
 "use strict";
 const $=id=>document.getElementById(id);
-function readingPlace(){const target=$('continueReading');target.replaceChildren();target.hidden=true;try{const resume=JSON.parse(localStorage.getItem('al-lulu:resume')||'null');if(!ReadingState.validPage(resume,window.LIBRARY_DATA))return;const v=window.LIBRARY_DATA.find(v=>v.volume===resume.v),page=v.pages[resume.p-1];const text=element('div','');const label=element('small','CONTINUE READING');text.append(label,element(document.body.classList.contains('landing-home')?'h3':'h2','Al-Lu’lu’ wal-Marjān'),element('p','Volume '+resume.v+' · PDF page '+resume.p+' of '+v.pages.length+' · '+page.section));const link=element('a','Continue reading');link.className='primary';link.href='./reader.html#v'+resume.v+'-p'+resume.p;target.append(text,link);target.hidden=false}catch{}}
+function readingPlace(){const target=$('continueReading');target.replaceChildren();target.hidden=true;try{
+ const books=window.PUBLICATIONS_DATA||[],candidates=[],read=key=>{try{return JSON.parse(localStorage.getItem(key)||'null')}catch{return null}};
+ const add=(id,page,readAt)=>{const book=books.find(b=>b.id===id);if(book&&Number.isInteger(page)&&page>=1&&page<=book.pages)candidates.push({book,page,readAt:Number(readAt)||0})};
+ const latest=read('muslimduas:last-book:v1');if(latest)add(latest.book,latest.page,latest.readAt);const primary=candidates[0];
+ const publications=read('muslimduas:publications:v1');for(const book of books){const entry=publications?.[book.id];if(entry?.lastReadAt)add(book.id,entry.page,entry.lastReadAt)}
+ const medicine=read('prophetic-medicine:resume');if(medicine)add('prophetic-medicine',medicine.page,medicine.updated);
+ const legacy=read('al-lulu:resume');if(legacy)add('al-lulu-'+legacy.v,legacy.p,legacy.readAt||legacy.updatedAt);
+ candidates.sort((a,b)=>b.readAt-a.readAt);const latestBook=primary||candidates[0];if(!latestBook)return;const {book,page}=latestBook,text=element('div','');text.append(element('small','CONTINUE READING'),element('h3',book.title),element('p','Page '+page+' of '+book.pages));const link=element('a','Continue reading');link.className='primary';link.href='./publication.html?book='+book.id+'#page-'+page;target.append(text,link);target.hidden=false;
+ }catch{}}
+function storyCount(){const count=window.STORIES_DATA?.length;if(!Number.isInteger(count))return;for(const label of document.querySelectorAll('[data-story-count]'))label.textContent=count+' '+(count===1?'story':'stories')}
+storyCount();window.addEventListener('pageshow',storyCount);
 ReadingState.bind($('homeBackup'),window.LIBRARY_DATA);
 readingPlace();window.addEventListener('pageshow',readingPlace);window.addEventListener('storage',readingPlace);
 

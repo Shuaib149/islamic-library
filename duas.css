@@ -12,3 +12,9 @@
 
 /* Match search and section fields within each collection, including native selects. */
 .dua-collection-tools>form,.dua-collection-tools>label{display:flex;flex-direction:column;justify-content:flex-end;gap:8px;margin:0!important;min-width:0}.dua-collection-tools>form>label{margin:0!important;line-height:24px}.dua-collection-tools>label{line-height:24px}.dua-collection-tools #collectionQuery,.dua-collection-tools #collectionGroup{box-sizing:border-box;display:block;width:100%;height:44px!important;min-height:44px!important;max-height:44px!important;margin:0!important;padding:9px 12px;line-height:24px;font-size:16px}
+
+/* The three Quls form one After Salah entry, with each surah easy to read. */
+.dua-collection-entry .dua-surah{min-width:0;margin:1.25rem 0;padding-top:.85rem;border-top:1px solid var(--line,#d5ddcf)}
+.dua-collection-entry .dua-surah h3{margin:.25rem 0;font:600 1.3rem/1.5 Georgia,serif;color:var(--ink,#173c35)}
+.dua-collection-entry .dua-surah .dua-arabic{white-space:pre-line}
+.dua-collection-entry .dua-surah details{margin:.5rem 0}

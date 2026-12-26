@@ -1,0 +1,248 @@
+{
+  "version": 82,
+  "origin": "https://muslimduas.com/",
+  "pages": [
+    {
+      "file": "duas-after-salah.html",
+      "kind": "dua-collection.html",
+      "params": {
+        "collection": "after-salah"
+      },
+      "name": "After Salah",
+      "title": "After Salah: Arabic, Transliteration & Meaning | MuslimDuas",
+      "description": "Read after salah with Arabic text, available transliterations and meanings, plus supplied references and source notes.",
+      "parent": "duas.html"
+    },
+    {
+      "file": "duas-in-salah.html",
+      "kind": "dua-collection.html",
+      "params": {
+        "collection": "in-salah"
+      },
+      "name": "In Salah",
+      "title": "In Salah: Arabic, Transliteration & Meaning | MuslimDuas",
+      "description": "Read in salah with Arabic text, available transliterations and meanings, plus supplied references and source notes.",
+      "parent": "duas.html"
+    },
+    {
+      "file": "duas-before-sleep.html",
+      "kind": "dua-collection.html",
+      "params": {
+        "collection": "before-sleep"
+      },
+      "name": "Before Sleep",
+      "title": "Before Sleep: Arabic, Transliteration & Meaning | MuslimDuas",
+      "description": "Read before sleep with Arabic text, available transliterations and meanings, plus supplied references and source notes.",
+      "parent": "duas.html"
+    },
+    {
+      "file": "duas-ruqyah.html",
+      "kind": "dua-collection.html",
+      "params": {
+        "collection": "ruqyah"
+      },
+      "name": "Ruqyah & Illness",
+      "title": "Ruqyah & Illness: Arabic, Transliteration & Meaning | MuslimDuas",
+      "description": "Read ruqyah & illness with Arabic text, available transliterations and meanings, plus supplied references and source notes.",
+      "parent": "duas.html"
+    },
+    {
+      "file": "duas-praises-of-allah.html",
+      "kind": "dua-collection.html",
+      "params": {
+        "collection": "praises-of-allah"
+      },
+      "name": "Praises of Allah",
+      "title": "Praises of Allah: Arabic, Transliteration & Meaning | MuslimDuas",
+      "description": "Read praises of allah with Arabic text, available transliterations and meanings, plus supplied references and source notes.",
+      "parent": "duas.html"
+    },
+    {
+      "file": "duas-salawat.html",
+      "kind": "dua-collection.html",
+      "params": {
+        "collection": "salawat"
+      },
+      "name": "Salawāt",
+      "title": "Salawāt: Arabic, Transliteration & Meaning | MuslimDuas",
+      "description": "Read salawāt with Arabic text, available transliterations and meanings, plus supplied references and source notes.",
+      "parent": "duas.html"
+    },
+    {
+      "file": "duas-sunnah.html",
+      "kind": "dua-collection.html",
+      "params": {
+        "collection": "sunnah"
+      },
+      "name": "Sunnah Duas",
+      "title": "Sunnah Duas: Arabic, Transliteration & Meaning | MuslimDuas",
+      "description": "Read sunnah duas with Arabic text, available transliterations and meanings, plus supplied references and source notes.",
+      "parent": "duas.html"
+    },
+    {
+      "file": "duas-istighfar.html",
+      "kind": "dua-collection.html",
+      "params": {
+        "collection": "istighfar"
+      },
+      "name": "Istighfār",
+      "title": "Istighfār: Arabic, Transliteration & Meaning | MuslimDuas",
+      "description": "Read istighfār with Arabic text, available transliterations and meanings, plus supplied references and source notes.",
+      "parent": "duas.html"
+    },
+    {
+      "file": "duas-tahajjud.html",
+      "kind": "dua-collection.html",
+      "params": {
+        "collection": "tahajjud"
+      },
+      "name": "Tahajjud",
+      "title": "Tahajjud: Arabic, Transliteration & Meaning | MuslimDuas",
+      "description": "Read tahajjud with Arabic text, available transliterations and meanings, plus supplied references and source notes.",
+      "parent": "duas.html"
+    },
+    {
+      "file": "quranic-duas.html",
+      "kind": "duas.html",
+      "params": {
+        "section": "quranic"
+      },
+      "name": "70 Quranic Duas",
+      "title": "70 Quranic Duas | MuslimDuas",
+      "description": "Read Quranic supplications with Arabic text, transliteration, English meanings and verse references.",
+      "parent": "duas.html"
+    },
+    {
+      "file": "arabic-duas.html",
+      "kind": "duas.html",
+      "params": {
+        "section": "arabic"
+      },
+      "name": "Arabic Duas",
+      "title": "Arabic Duas | MuslimDuas",
+      "description": "Browse Arabic supplications and narrations with available translations and source notes.",
+      "parent": "duas.html"
+    },
+    {
+      "file": "urdu-duas.html",
+      "kind": "duas.html",
+      "params": {
+        "section": "urdu"
+      },
+      "name": "Urdu Duas",
+      "title": "Urdu Duas | MuslimDuas",
+      "description": "Read Urdu prayers by topic with adjustable text size, search and source notes.",
+      "parent": "duas.html"
+    },
+    {
+      "file": "duas-for-every-feeling.html",
+      "kind": "duas.html",
+      "params": {
+        "section": "heart"
+      },
+      "name": "Duas for Every Feeling",
+      "title": "Duas for Every Feeling | MuslimDuas",
+      "description": "Find supplications by feeling, with Quran passages, reported prayers and personal supplications clearly distinguished.",
+      "parent": "duas.html"
+    },
+    {
+      "file": "book-quran-30-for-30.html",
+      "kind": "publication.html",
+      "params": {
+        "book": "quran-30-for-30"
+      },
+      "name": "Qur’an 30 for 30: Thematic Tafsir",
+      "title": "Qur’an 30 for 30: Thematic Tafsir | MuslimDuas",
+      "description": "Read Qur’an 30 for 30: Thematic Tafsir. A companion to the Quran, organized by juz and drawing on seasons 1–4 of Qur’an 30 for 30.",
+      "parent": "books.html"
+    },
+    {
+      "file": "book-changed-by-the-quran.html",
+      "kind": "publication.html",
+      "params": {
+        "book": "changed-by-the-quran"
+      },
+      "name": "Changed by the Qur’an",
+      "title": "Changed by the Qur’an | MuslimDuas",
+      "description": "Read Changed by the Qur’an. Reflections on understanding, contemplating and living with the Quran.",
+      "parent": "books.html"
+    },
+    {
+      "file": "book-a-dua-away.html",
+      "kind": "publication.html",
+      "params": {
+        "book": "a-dua-away"
+      },
+      "name": "A Dua Away: A Companion Journal",
+      "title": "A Dua Away: A Companion Journal | MuslimDuas",
+      "description": "Read A Dua Away: A Companion Journal. Supplications, reflections and journaling space accompanying A Dua Away.",
+      "parent": "books.html"
+    },
+    {
+      "file": "book-health-and-wellbeing.html",
+      "kind": "publication.html",
+      "params": {
+        "book": "health-and-wellbeing"
+      },
+      "name": "40 Prophetic Hadiths on Health & Well-being",
+      "title": "40 Prophetic Hadiths on Health & Well-being | MuslimDuas",
+      "description": "Read 40 Prophetic Hadiths on Health & Well-being. Forty hadiths with explanations on health and well-being, presented in Arabic and English.",
+      "parent": "books.html"
+    },
+    {
+      "file": "book-al-lulu-1.html",
+      "kind": "publication.html",
+      "params": {
+        "book": "al-lulu-1"
+      },
+      "name": "Al-Lu’lu’ wal-Marjān · Volume 1",
+      "title": "Al-Lu’lu’ wal-Marjān · Volume 1 | MuslimDuas",
+      "description": "Read Al-Lu’lu’ wal-Marjān · Volume 1. A collection of hadith agreed upon by al-Bukhari and Muslim.",
+      "parent": "books.html"
+    },
+    {
+      "file": "book-al-lulu-2.html",
+      "kind": "publication.html",
+      "params": {
+        "book": "al-lulu-2"
+      },
+      "name": "Al-Lu’lu’ wal-Marjān · Volume 2",
+      "title": "Al-Lu’lu’ wal-Marjān · Volume 2 | MuslimDuas",
+      "description": "Read Al-Lu’lu’ wal-Marjān · Volume 2. A collection of hadith agreed upon by al-Bukhari and Muslim.",
+      "parent": "books.html"
+    },
+    {
+      "file": "book-prophetic-medicine.html",
+      "kind": "publication.html",
+      "params": {
+        "book": "prophetic-medicine"
+      },
+      "name": "The Prophetic Medicine",
+      "title": "The Prophetic Medicine | MuslimDuas",
+      "description": "Read The Prophetic Medicine. Healing with the Medicine of the Prophet. Topics, ingredients and benefits remain available in the book explorer.",
+      "parent": "books.html"
+    },
+    {
+      "file": "morning-adhkar.html",
+      "kind": "morning-evening.html",
+      "params": {
+        "occasion": "morning"
+      },
+      "name": "Morning Adhkar",
+      "title": "Morning Adhkar: Arabic, Meanings & Counters | MuslimDuas",
+      "description": "Read morning remembrance with Arabic, transliteration, meanings and references. Choose a reading plan and keep your repetition progress.",
+      "parent": "dhikr.html"
+    },
+    {
+      "file": "evening-adhkar.html",
+      "kind": "morning-evening.html",
+      "params": {
+        "occasion": "evening"
+      },
+      "name": "Evening Adhkar",
+      "title": "Evening Adhkar: Arabic, Meanings & Counters | MuslimDuas",
+      "description": "Read evening remembrance with Arabic, transliteration, meanings and references. Choose a reading plan and keep your repetition progress.",
+      "parent": "dhikr.html"
+    }
+  ]
+}

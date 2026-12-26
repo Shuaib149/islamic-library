@@ -1,5 +1,5 @@
 /* Shared mobile reading controls. Uses existing readers' actions and storage. */
-(()=>{'use strict';const path=location.pathname.split('/').pop(),configs={
+(()=>{'use strict';const path=(window.LibraryRoute?.kind||location.pathname.split('/').pop()),configs={
 'publication.html':['publicationPrevious','publicationNext','publicationBookmark','publicationReader'],
 'reader.html':['prevBtn','nextBtn','bookmarkBtn','readerView'],
 'prophetic-medicine.html':['medicinePrevious','medicineNext','medicineBookmark','medicineReader'],

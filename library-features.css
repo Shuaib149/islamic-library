@@ -34,3 +34,5 @@ html body .bookmark-item h2 a{font:inherit;color:inherit}
 html body .feature-actions a{font:15px/1.5 Arial,sans-serif}
 html body .folder-list{justify-content:flex-start;order:initial;flex-basis:auto;overflow:visible}
 html body .folder-list button{border-radius:24px}
+/* All collection text is in HTML; the existing More control reveals later cards. */
+#collectionEntries>article[hidden],#duaEntries>article[hidden]{display:none!important}
