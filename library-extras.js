@@ -1,6 +1,13 @@
 /* Optional app installation and contextual correction links. No automatic messages. */
 (() => {
  'use strict';
+ // Older downloaded HTML can use the current tools through its cached shared script.
+ if(!window.ReadingPreferences&&!document.querySelector('script[src*="reading-preferences.js"]')){
+  const css=document.createElement('link');css.rel='stylesheet';css.href='./reading-preferences.css?v=84';document.head.append(css);
+  const script=document.createElement('script');script.src='./reading-preferences.js?v=84';document.head.append(script);
+ }
+ if(!window.RecentlyViewed&&!document.querySelector('script[src*="recently-viewed.js"]')){const script=document.createElement('script');script.src='./recently-viewed.js?v=84';document.head.append(script)}
+
  const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
  const file=location.pathname.split('/').pop(),kind=window.LibraryRoute?.kind||file;
  let installPrompt=null;

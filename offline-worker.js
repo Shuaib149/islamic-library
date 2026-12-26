@@ -7,7 +7,7 @@ function clean(raw){const url=new URL(raw,base);if(url.origin!==base.origin||!ur
 async function read(){const c=await caches.open(META),r=await c.match(manifestKey);return r?await r.json():[]}
 async function write(items){const c=await caches.open(META);await c.put(manifestKey,new Response(JSON.stringify(items),{headers:{'Content-Type':'application/json'}}))}
 async function prune(items){const keep=new Set(items.flatMap(item=>item.assets)),cache=await caches.open(ASSETS);for(const request of await cache.keys())if(!keep.has(request.url))await cache.delete(request)}
-const SHELL='muslimduas-app-shell-v83';
+const SHELL='muslimduas-app-shell-v84';
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const response=await fetch(new URL('app-shell.json',base),{cache:'no-cache'});if(!response.ok)throw Error('App shell unavailable');const files=await response.json();const cache=await caches.open(SHELL);
  await Promise.all(files.map(async file=>{const url=clean(file),r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw Error('App file unavailable');await cache.put(url,r)}));await self.skipWaiting();
@@ -40,7 +40,7 @@ self.addEventListener('fetch',event=>{
  event.respondWith((async()=>{
   let key;try{key=clean(url)}catch{return fetch(event.request)}const cache=await caches.open(ASSETS),shell=await caches.open(SHELL),saved=await shell.match(key)||await cache.match(key);
   if(event.request.mode==='navigate'){
-   try{const response=await fetch(event.request);if(response.ok)return response;if(saved)return saved;return response}catch{if(saved)return saved;const fallback=await shell.match(new URL('offline.html',base))||await cache.match(new URL('offline.html',base));return fallback||new Response('This page is not downloaded. Reconnect and open Saved Bookmarks to download favourites.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}})}
+   try{const response=await fetch(event.request);if(response.ok){if(saved){const destination=await shell.match(key)?shell:cache;await destination.put(key,response.clone())}return response}if(saved)return saved;return response}catch{if(saved)return saved;const fallback=await shell.match(new URL('offline.html',base))||await cache.match(new URL('offline.html',base));return fallback||new Response('This page is not downloaded. Reconnect and open Saved Bookmarks to download favourites.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}})}
   }
   try{const response=await fetch(event.request);if(response.ok&&saved){const destination=await shell.match(key)?shell:cache;await destination.put(key,response.clone())}return !response.ok&&saved?saved:response}catch(error){if(saved)return saved;throw error}
  })());
