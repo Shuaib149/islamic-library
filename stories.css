@@ -38,3 +38,6 @@ body.library-shell .stories-content .stories-grid{display:grid;width:100%;min-wi
 body.library-shell .stories-grid .story-card{width:100%;min-width:0;max-width:100%;box-sizing:border-box;white-space:normal;overflow-wrap:anywhere}
 .stories-grid .story-card>:is(h3,p,small,span){max-width:100%;white-space:normal;overflow-wrap:anywhere}.stories-grid .story-card-image{box-sizing:border-box}
 @media(max-width:850px){body.library-shell .stories-content .stories-grid{grid-template-columns:minmax(0,1fr);margin-inline:0}}
+
+/* New stories may use separate scenes instead of a four-panel background sheet. */
+.story-detail .story-illustration{display:block;width:100%;height:auto;max-width:100%;border-radius:9px;background:var(--surface)}

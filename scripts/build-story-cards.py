@@ -18,13 +18,14 @@ def build():
         if not image['alt'].strip() or not (ROOT / image['src']).is_file():
             raise ValueError(f"A related local image and description are required: {story['title']}")
         position = image.get('position', '0 0')
+        sizing = ';background-size:cover' if image.get('layout') == 'single' else ''
         if not re.fullmatch(r'(?:0|100%) (?:0|100%)', position):
             raise ValueError('Use a quadrant from the supplied story illustration')
         href = story['href'].split('#')[0]
         cards.append(
             f'<a class="story-card" href="{escape(href)}">'
             f'<div class="story-card-image" role="img" aria-label="{escape(image["alt"])}" '
-            f'style="background-image:url(\'{escape(image["src"])}\');background-position:{position}"></div>'
+            f'style="background-image:url(\'{escape(image["src"])}\');background-position:{position}{sizing}"></div>'
             f'<small>{escape(story["topic"])}</small><h3>{escape(story["title"])}</h3>'
             f'<p>{escape(story["summary"])}</p><span>Read story →</span></a>'
         )

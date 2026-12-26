@@ -145,5 +145,73 @@
       "Share the message of Islam with kindness.",
       "Thank Allah for the blessing of guidance."
     ]
+  },
+  {
+    "id": "jar-gold-honesty",
+    "title": "The Jar of Gold and the Two Honest Men",
+    "topic": "Honesty & integrity",
+    "summary": "A jar of gold tests two men’s honesty, and a fair-minded adviser suggests a way to benefit their families and others.",
+    "narrator": "Abu Hurairah رضي الله عنه",
+    "authenticity": "Sahih (authentic)",
+    "references": [
+      {
+        "label": "Sahih al-Bukhari — Hadith 3472",
+        "url": "https://sunnah.com/bukhari:3472"
+      }
+    ],
+    "narration": [
+      "The Prophet Muhammad ﷺ told a story about two men who demonstrated remarkable honesty when a jar of gold was discovered on a piece of land.",
+      "A man purchased a piece of land from another man. After purchasing it, he discovered an earthenware jar containing gold.",
+      "Rather than keeping the gold for himself, he approached the previous owner and asked him to take it back. He explained that he had purchased the land, not the gold.",
+      "The previous owner refused to accept the gold. He explained that he had sold the land and everything contained within it.",
+      "Unable to settle the matter, the two men approached another man to resolve their disagreement.",
+      "The man they consulted asked whether they had children. One replied that he had a son, while the other replied that he had a daughter.",
+      "He advised them to arrange a marriage between their children, spend some of the gold on them and give some of it in charity."
+    ],
+    "moral": [
+      "Both men had an opportunity to claim valuable treasure, yet neither wanted to take something that he believed belonged to another person.",
+      "This story teaches us that honesty is more valuable than material wealth. We should respect the rights of others, even when doing so means giving up something valuable.",
+      "Wealth is a blessing from Allah that can be used to fulfil our responsibilities, support our families and help those in need."
+    ],
+    "lessons": [
+      "Be honest, even when no one is watching.",
+      "Never knowingly take something that belongs to another person.",
+      "Do not allow greed to overcome your values.",
+      "Seek fair and peaceful solutions to disagreements.",
+      "Use the wealth Allah has granted you to benefit others.",
+      "Remember that charity is an opportunity to do good."
+    ],
+    "reflection": [
+      "Why did the man who discovered the gold refuse to keep it?",
+      "Why did the previous owner refuse to accept the gold?",
+      "What solution was suggested to the two men?",
+      "What would you do if you found something valuable that might belong to someone else?"
+    ],
+    "sourceNote": "This story is a child-friendly retelling of the cited authentic narration, not a word-for-word translation. Its moral, lessons and reflection questions are separate educational reflections. The narration records the proposed solution but does not confirm whether it was carried out. The illustrations are artistic interpretations of the setting and ordinary people, not verified historical depictions.",
+    "href": "./the-jar-of-gold-and-the-two-honest-men.html#story",
+    "image": {
+      "src": "./story-art/the-jar-of-gold-and-the-two-honest-men/01-discovery.webp",
+      "alt": "The buyer kneels beside an earthenware jar of gold uncovered on his newly purchased land.",
+      "layout": "single",
+      "position": "0 0"
+    },
+    "illustrations": [
+      {
+        "src": "./story-art/the-jar-of-gold-and-the-two-honest-men/01-discovery.webp",
+        "alt": "The buyer kneels beside an earthenware jar of gold uncovered on his newly purchased land."
+      },
+      {
+        "src": "./story-art/the-jar-of-gold-and-the-two-honest-men/02-honest-men.webp",
+        "alt": "The buyer offers the jar of gold to the seller, who gently declines to claim it."
+      },
+      {
+        "src": "./story-art/the-jar-of-gold-and-the-two-honest-men/03-fair-decision.webp",
+        "alt": "The buyer and seller consult a third man, with the jar of gold between them."
+      },
+      {
+        "src": "./story-art/the-jar-of-gold-and-the-two-honest-men/04-wise-advice.webp",
+        "alt": "The third man offers advice while both honest men listen, with the gold still in the jar."
+      }
+    ]
   }
 ]

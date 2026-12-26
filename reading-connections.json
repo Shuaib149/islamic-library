@@ -1,6 +1,7 @@
 {
   "version": 85,
   "topics": {
+    "integrity": "Honesty & integrity",
     "gratitude": "Gratitude",
     "mercy": "Kindness & mercy",
     "health": "Care during illness",
@@ -15,6 +16,16 @@
     "remembrance": "Remembrance"
   },
   "links": [
+    {
+      "id": "quran-4:58",
+      "type": "quran",
+      "title": "Trusts and fair judgement",
+      "reference": "Quran 4:58",
+      "url": "./quran.html#verse-4-58",
+      "topics": [
+        "integrity"
+      ]
+    },
     {
       "id": "quran-14:7",
       "type": "quran",
@@ -288,6 +299,18 @@
       "topics": [
         "provision",
         "gratitude"
+      ]
+    },
+    {
+      "id": "jar-gold-honesty",
+      "type": "stories",
+      "title": "The Jar of Gold and the Two Honest Men",
+      "reference": "Sahih al-Bukhari — Hadith 3472",
+      "url": "./the-jar-of-gold-and-the-two-honest-men.html#story",
+      "topics": [
+        "integrity",
+        "sincerity",
+        "provision"
       ]
     },
     {
@@ -1468,6 +1491,9 @@
     ]
   },
   "verses": {
+    "4:58": [
+      "integrity"
+    ],
     "14:7": [
       "gratitude"
     ],
@@ -1594,6 +1620,11 @@
     "the-cloud-that-watered-a-garden.html": [
       "provision",
       "gratitude"
+    ],
+    "the-jar-of-gold-and-the-two-honest-men.html": [
+      "integrity",
+      "sincerity",
+      "provision"
     ]
   },
   "fallback": [
