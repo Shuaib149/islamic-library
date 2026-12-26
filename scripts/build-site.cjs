@@ -1,3 +1,4 @@
 /* One local, dependency-free rebuild after changing content or templates. */
 require('./build-site-pages.cjs');
 require('./build-search-index.cjs');
+require('./build-app-shell.cjs');

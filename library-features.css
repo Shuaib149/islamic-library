@@ -36,3 +36,15 @@ html body .folder-list{justify-content:flex-start;order:initial;flex-basis:auto;
 html body .folder-list button{border-radius:24px}
 /* All collection text is in HTML; the existing More control reveals later cards. */
 #collectionEntries>article[hidden],#duaEntries>article[hidden]{display:none!important}
+/* Personal notes and installation use the same emerald, gold and theme surfaces. */
+html body :is(.folder-picker,.bookmark-notes) textarea{box-sizing:border-box;display:block;width:100%;min-width:0;max-width:100%;min-height:110px;padding:.7rem;font:16px/1.6 Arial,sans-serif;resize:vertical;border:1px solid var(--line,#d5ddcf);border-radius:7px;background:var(--surface,#fff);color:var(--ink,#173c35)}
+.bookmark-notes{margin-top:1rem;border-top:1px solid var(--line);padding-top:.75rem}.bookmark-notes summary{cursor:pointer;min-height:44px;font:600 15px/1.6 Arial,sans-serif;display:list-item;padding:.5rem 0}.bookmark-notes form{display:grid;gap:.65rem}.bookmark-notes button{justify-self:start}.bookmark-note-text{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.7 Arial,sans-serif;border-left:3px solid var(--gold);padding-left:.8rem}
+.install-app{box-sizing:border-box;padding:1.4rem;margin:0 0 1.5rem;border:1px solid var(--line,#d5ddcf);border-top:3px solid var(--gold,#ad853a);border-radius:10px;background:var(--surface,#fff);color:var(--ink,#173c35);min-width:0;scroll-margin-top:100px}
+html body .install-app h2{font:28px/1.3 Georgia,serif;margin:0 0 .7rem}.install-app p,.install-steps{font:16px/1.7 Arial,sans-serif;overflow-wrap:anywhere}.install-app p{margin:.65rem 0}.install-steps{margin-top:.7rem}.install-steps summary{cursor:pointer;min-height:44px;padding:.5rem 0}.install-steps ol{padding-left:1.4rem}.install-steps li{margin:.6rem 0}
+html body .install-app button{font:600 15px/1.5 Arial,sans-serif;min-height:44px;padding:.7rem 1rem;white-space:normal;max-width:100%;border:1px solid var(--gold,#ad853a);border-radius:7px;background:#173c35;color:#f3e5bf;cursor:pointer}
+html body .content-correction{display:inline-flex;align-items:center;min-height:44px;max-width:100%;padding:.4rem 0;font:14px/1.5 Arial,sans-serif;color:var(--ink,#173c35);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere;direction:ltr}
+.page-correction{margin:1.5rem 5%;font:14px/1.7 Arial,sans-serif;color:var(--muted,#64735e)}.page-correction span{display:inline}.page-correction .content-correction{margin-left:.3rem}
+:is(.bookmark-notes,.install-app,.content-correction) :focus-visible,textarea:focus-visible,a.content-correction:focus-visible{outline:3px solid var(--gold,#ad853a);outline-offset:3px}
+html body .install-app [hidden]{display:none!important}
+@media(max-width:700px){.install-app{padding:1rem}.install-app h2{font-size:25px}}
+@media print{.install-app,.content-correction,.page-correction{display:none!important}}
