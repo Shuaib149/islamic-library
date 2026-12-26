@@ -1,0 +1,23 @@
+/* Service worker communication and dependency discovery for selected favourites. */
+(() => {
+ 'use strict';
+ const base=new URL('./',document.currentScript.src),supported=isSecureContext&&'serviceWorker'in navigator&&'caches'in window;
+ let registering;
+ async function worker(){if(!supported)throw Error('Offline reading needs a supported browser and a secure website address.');if(!registering)registering=navigator.serviceWorker.register(new URL('offline-worker.js',base),{scope:base.pathname,updateViaCache:'none'}).catch(error=>{registering=null;throw error});const reg=await registering;if(reg.active)return reg.active;return new Promise((resolve,reject)=>{const w=reg.installing||reg.waiting;if(!w)return reject(Error('Offline reading could not start. Reload and try again.'));const timer=setTimeout(()=>reject(Error('Offline reading took too long to start. Try again.')),20000);w.addEventListener('statechange',()=>{if(w.state==='activated'){clearTimeout(timer);resolve(w)}else if(w.state==='redundant'){clearTimeout(timer);reject(Error('Offline reading could not start. Try again.'))}})})}
+ async function rpc(action,data={},progress){const active=await worker();return new Promise((resolve,reject)=>{const channel=new MessageChannel(),timer=setTimeout(()=>{channel.port1.close();reject(Error('The download took too long. Check your connection and try again.'))},180000);channel.port1.onmessage=event=>{if('progress'in event.data){progress?.(event.data.progress);return}clearTimeout(timer);channel.port1.close();if(event.data.error)reject(Error(event.data.error));else resolve(event.data.result)};active.postMessage({action,...data},[channel.port2])})}
+ async function list(){if(!supported)return [];return rpc('LIST')}
+ function resource(raw,relative=base){const url=new URL(raw,relative);if(url.origin!==base.origin||!url.pathname.startsWith(base.pathname))return null;url.search='';url.hash='';return url.href}
+ async function dependencies(item){
+  const urls=new Set(),styles=new Set(),documents=[resource(item.url),resource('bookmarks.html'),resource('offline.html')];
+  const add=raw=>{const url=resource(raw);if(url)urls.add(url)};
+  for(const file of ['bookmark-store.js','offline-client.js','favourite-tools.js','library-features.css','search-engine.js'])add(file);
+  for(const docURL of documents){if(!docURL)throw Error('This reading place cannot be downloaded.');const response=await fetch(docURL);if(!response.ok)throw Error('The reading page could not download.');urls.add(docURL);const doc=new DOMParser().parseFromString(await response.text(),'text/html');for(const el of doc.querySelectorAll('script[src],link[rel="stylesheet"][href],link[rel="icon"][href]')){const raw=el.getAttribute(el.tagName==='SCRIPT'?'src':'href'),url=resource(raw,docURL);if(!url)continue;urls.add(url);if(el.rel==='stylesheet')styles.add(url)}}
+  const checked=new Set();while(styles.size){const url=styles.values().next().value;styles.delete(url);if(checked.has(url))continue;checked.add(url);const response=await fetch(url);if(!response.ok)throw Error('A reading style could not download.');const css=await response.text();for(const match of css.matchAll(/url\(\s*['"]?([^'"\s)]+)['"]?\s*\)/g)){if(match[1].startsWith('data:')||match[1].startsWith('#'))continue;const asset=resource(match[1],url);if(asset){urls.add(asset);if(new URL(asset).pathname.endsWith('.css'))styles.add(asset)}}}
+  if(item.bookId){const indexURL=resource('publications/'+item.bookId+'/index.json');const response=await fetch(indexURL);if(!response.ok)throw Error('This book’s page list could not download.');const data=await response.json(),page=data.pages[item.page-1];if(!page)throw Error('Choose a valid book page.');urls.add(indexURL);add(page.image);const book=BookmarkLibrary.books.find(b=>b[0]===item.bookId);const metadata=window.PUBLICATIONS_DATA?.find(b=>b.id===item.bookId);if(metadata?.cover)add(metadata.cover);else if(data.pages[0])add(data.pages[0].image);item.text=page.text||'';item.title=book?book[1]+' · Page '+item.page:item.title}
+  return [...urls];
+ }
+ async function download(original,progress){if(!navigator.onLine)throw Error('Reconnect to download this favourite.');const item={...original};item.assets=await dependencies(item);const result=await rpc('DOWNLOAD',{item},progress);window.dispatchEvent(new Event('muslimduas:offline-changed'));return result}
+ async function remove(id){await rpc('REMOVE',{id});window.dispatchEvent(new Event('muslimduas:offline-changed'))}
+ function bytes(n){return n>=1048576?(n/1048576).toFixed(1)+' MB':Math.max(1,Math.round(n/1024))+' KB'}
+ window.OfflineLibrary={supported,list,download,remove,bytes};
+})();

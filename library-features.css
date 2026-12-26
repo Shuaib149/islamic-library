@@ -1,0 +1,36 @@
+/* Shared library tools: compact emerald/gold controls with no fixed overlays. */
+.search-section-filters,.folder-list{display:flex;flex-wrap:wrap;gap:.5rem;min-width:0}
+html body .search-section-filters button,html body .folder-list button{font:14px/1.5 Arial,sans-serif;padding:.5rem .85rem;min-height:44px;border:1px solid var(--line,#d5ddcf);border-radius:24px;background:var(--surface,#fff);color:var(--ink,#173c35);white-space:normal;overflow-wrap:anywhere;max-width:100%}
+html body .search-section-filters button[aria-pressed=true],html body .folder-list button[aria-current=page]{background:#123d34;color:#f3e5bf;border-color:var(--gold,#ad853a)}
+html body #searchFilters{display:flex;align-items:end;flex-wrap:wrap;gap:1rem;margin:1.25rem 0}#searchFilters .search-section-filters{flex-basis:100%}
+html body #searchFilters[hidden],html body .search-book-filter[hidden],html body .folder-manage[hidden]{display:none}
+.search-book-filter{flex:1;max-width:34rem}.search-book-filter select{display:block;width:100%;margin-top:.4rem}
+.search-result-source{font:13px/1.6 Arial,sans-serif;color:var(--muted,#64735e)}
+html body .search-card h3 a{color:inherit;text-decoration:none}.search-card .ocr-excerpt{white-space:normal;overflow-wrap:anywhere;line-height:1.8}.search-card mark,.site-search-match mark{background:#eee0b1;color:#173c35;border-radius:2px}.search-empty{padding:1.25rem;border:1px dashed var(--line);border-radius:10px}
+.bookmark-controls{display:grid;gap:1.25rem;margin:1.5rem 0}
+.folder-create,.folder-manage{display:flex;flex-wrap:wrap;align-items:end;gap:.65rem}.folder-create label,.folder-manage label{flex-basis:100%;font-weight:600}.folder-create input,.folder-manage input{flex:1;min-width:0;max-width:30rem}.folder-manage .feature-help{flex-basis:100%;margin:0}
+.bookmark-filter-row{display:flex;flex-wrap:wrap;gap:1rem}.bookmark-filter-row>label{flex:1;min-width:min(100%,220px)}.bookmark-filter-row :is(input,select){display:block;width:100%;margin-top:.4rem}
+html body :is(.bookmark-controls,.bookmark-item,.favourite-reading-bar,.folder-picker,.offline-content,.library-backup) :is(input,select,button){font:15px/1.5 Arial,sans-serif;min-height:44px;padding:.6rem .8rem;max-width:100%;border:1px solid var(--line,#d5ddcf);border-radius:7px;background:var(--surface,#fff);color:var(--ink,#173c35)}
+html body :is(.bookmark-controls,.bookmark-item,.favourite-reading-bar,.folder-picker,.offline-content,.library-backup) button{cursor:pointer;white-space:normal}
+html body :is(.bookmark-controls,.bookmark-item,.favourite-reading-bar,.folder-picker,.offline-content,.library-backup) button:hover{border-color:var(--gold,#ad853a)}
+html body :is(.bookmark-controls,.bookmark-item,.favourite-reading-bar,.folder-picker,.offline-content,.library-backup) button:disabled{opacity:.55;cursor:wait}
+.feature-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem}.feature-actions a{padding:.5rem .2rem;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px;overflow-wrap:anywhere}
+.bookmark-item-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.25rem 0}
+.bookmark-item,.feature-empty{min-width:0;padding:1.25rem;background:var(--surface,#fff);border:1px solid var(--line,#d5ddcf);border-radius:10px;border-top:3px solid var(--gold,#ad853a)}
+.bookmark-item h2{font:24px/1.4 Georgia,serif;margin:.5rem 0 1rem;overflow-wrap:anywhere}.bookmark-item h2 a{color:inherit}.bookmark-item label{display:block;font:14px/1.5 Arial}.bookmark-item select{display:block;width:100%;margin:.4rem 0 1rem}.feature-kicker{font:12px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--gold,#ad853a)}
+html body .feature-help{font:14px/1.7 Arial,sans-serif;color:var(--muted,#64735e)}
+.favourite-reading-bar{margin:1rem 0;padding:1rem 1.25rem;border:1px solid var(--line,#d5ddcf);border-left:3px solid var(--gold,#ad853a);border-radius:8px;background:var(--surface,#fff)}
+.favourite-reading-bar .favourite-current{margin:0 0 .65rem;font:600 14px/1.6 Arial,sans-serif;overflow-wrap:anywhere}.favourite-reading-bar .feature-help{margin:.5rem 0 0;min-height:0}.favourite-reading-bar .feature-help:empty{display:none}
+body>main>.favourite-reading-bar{margin:1.5rem 5%}
+.library-backup{padding:1rem 1.25rem;border:1px solid var(--line);border-radius:8px;margin:1.5rem 0}.library-backup summary{font-weight:600;cursor:pointer}
+.folder-picker{box-sizing:border-box;width:min(480px,calc(100% - 24px));max-height:calc(100dvh - 24px);margin:auto;overflow:auto;padding:1.5rem;border:1px solid var(--gold,#ad853a);border-radius:12px;background:var(--surface,#fff);color:var(--ink,#173c35);box-shadow:0 20px 70px #0005}.folder-picker::backdrop{background:#071d18b8}.folder-picker h2{font:28px/1.3 Georgia,serif;margin:0 0 .75rem}.folder-picker p{overflow-wrap:anywhere}.folder-picker form{display:grid;gap:.65rem}.folder-picker label{font-weight:600}.folder-picker select,.folder-picker input{width:100%;min-width:0;box-sizing:border-box}
+.offline-content{padding:2rem 5%;font:16px/1.7 Arial,sans-serif}.offline-content>label{display:block}.offline-content>input{display:block;width:min(100%,36rem);box-sizing:border-box}.offline-link{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;text-underline-offset:4px}
+:where(.bookmark-controls,.bookmark-item,.favourite-reading-bar,.folder-picker,.library-backup,.offline-content,.search-section-filters) :is(a,button,input,select):focus-visible{outline:3px solid var(--gold,#ad853a);outline-offset:3px}
+@media(max-width:700px){.bookmark-item-list{grid-template-columns:1fr}.bookmark-item{padding:1rem}.bookmark-item h2{font-size:22px}.folder-create input,.folder-manage input{flex-basis:100%;max-width:none}.bookmark-filter-row>label{flex-basis:100%}.favourite-reading-bar{padding:1rem}.feature-actions{gap:.5rem}.folder-picker{padding:1.1rem}.offline-content{padding:1.5rem 5%}}
+@media print{.favourite-reading-bar,.bookmark-controls,.feature-actions{display:none!important}}
+/* Reset the older library-wide card/nav rules inside the new tools. */
+html body .bookmark-item{grid-column:auto}
+html body .bookmark-item h2 a{font:inherit;color:inherit}
+html body .feature-actions a{font:15px/1.5 Arial,sans-serif}
+html body .folder-list{justify-content:flex-start;order:initial;flex-basis:auto;overflow:visible}
+html body .folder-list button{border-radius:24px}
