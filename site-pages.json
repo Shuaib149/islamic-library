@@ -223,6 +223,17 @@
       "parent": "books.html"
     },
     {
+      "file": "book-new-muslim-guide.html",
+      "kind": "publication.html",
+      "params": {
+        "book": "new-muslim-guide"
+      },
+      "name": "The New Muslim Guide",
+      "title": "The New Muslim Guide | MuslimDuas",
+      "description": "Read The New Muslim Guide. A practical introduction to the shahada, the five pillars, purification, daily and voluntary prayers, and essential duas. MuslimDuas-stamped edition with internal library links.",
+      "parent": "books.html"
+    },
+    {
       "file": "morning-adhkar.html",
       "kind": "morning-evening.html",
       "params": {
