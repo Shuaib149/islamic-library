@@ -1,0 +1,490 @@
+{
+  "title": "Types of Prayer in Islam",
+  "description": "Understand the five daily prayers, Jumuah, Janazah, Witr, Tahajjud and other prayers, with rulings, reference notes and links to MuslimDuas readings.",
+  "sections": [
+    {
+      "id": "prayer-kinds",
+      "title": "Understanding the different rulings",
+      "group": "Start here",
+      "paragraphs": [
+        "Salah includes prayers that are personally required, duties carried by the community, and additional prayers that are recommended. These categories describe the ruling, not simply the number of people praying together.",
+        "Fard ayn means an individual obligation, such as the five daily prayers. Fard kifayah means a communal obligation: when enough people fulfil it, the remaining community is relieved of that duty. Janazah is an example. Sunnah and nafl refer to additional worship, with some prayers particularly emphasised.",
+        "Some classifications and methods differ between schools of law. Witr is wajib in the Hanafi school and an emphasised sunnah according to most other scholars. Eid also has differing rulings. Follow reliable guidance within the school you practise."
+      ],
+      "links": [
+        {
+          "title": "The place of Salah in Islam",
+          "url": "./islam.html#pillars"
+        },
+        {
+          "title": "Learn the prayer words",
+          "url": "./duas-in-salah.html"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "daily-prayers",
+      "title": "The five daily prayers",
+      "group": "Personally obligatory",
+      "paragraphs": [
+        "Fajr, Dhuhr, Asr, Maghrib and Isha form the daily pattern of obligatory prayer. Each belongs to an appointed time; voluntary worship does not replace these prayers.",
+        "The table lists the usual obligatory rakah counts for a resident. Sunnah prayers are additional. Travel and other valid allowances have their own rules. Use a reliable local mosque timetable for exact times; this page is not a prayer-time calculator."
+      ],
+      "links": [
+        {
+          "title": "Prayer at appointed times · Quran 4:103",
+          "url": "./quran.html#verse-4-103"
+        },
+        {
+          "title": "Duas within Salah",
+          "url": "./duas-in-salah.html"
+        },
+        {
+          "title": "Remembrance after Salah",
+          "url": "./duas-after-salah.html"
+        }
+      ],
+      "references": [
+        "bukhari-8",
+        "muslim-16"
+      ]
+    },
+    {
+      "id": "jumuah",
+      "title": "Jumuah — Friday prayer",
+      "group": "Personally obligatory where its conditions apply",
+      "paragraphs": [
+        "Jumuah is a congregational Friday prayer of two rakahs preceded by the khutbah. For those required to attend, it takes the place of Dhuhr.",
+        "Its obligation generally applies to adult resident Muslim men who can attend and have no valid excuse. Women, travellers and people with qualifying illness or other excuses have different attendance rules. When Jumuah is not performed, Dhuhr remains the relevant obligatory prayer."
+      ],
+      "links": [
+        {
+          "title": "The Friday call to prayer · Quran 62:9",
+          "url": "./quran.html#verse-62-9"
+        },
+        {
+          "title": "Mosque remembrance",
+          "url": "./fortress.html#hisn-19"
+        }
+      ],
+      "references": [
+        "bukhari-881",
+        "bukhari-912"
+      ]
+    },
+    {
+      "id": "janazah",
+      "title": "Janazah — funeral prayer",
+      "group": "Communal obligation",
+      "paragraphs": [
+        "The funeral prayer asks Allah to forgive and show mercy to the deceased. It is a communal duty rather than an individual requirement for every Muslim to attend every funeral.",
+        "Its usual form is performed standing with four takbirs and supplications, without the bowing and prostration of an ordinary prayer. The linked Fortress readings contain funeral supplications; they are not a complete guide to washing, shrouding or burial."
+      ],
+      "links": [
+        {
+          "title": "Supplications in the funeral prayer",
+          "url": "./fortress.html#hisn-156"
+        },
+        {
+          "title": "Supplication for a child in the funeral prayer",
+          "url": "./fortress.html#hisn-160"
+        }
+      ],
+      "references": [
+        "muslim-951",
+        "abudawud-3201",
+        "tirmidhi-1024"
+      ]
+    },
+    {
+      "id": "rawatib",
+      "title": "Rawatib — regular sunnah prayers",
+      "group": "Alongside the daily prayers",
+      "paragraphs": [
+        "Rawatib are additional prayers connected to the obligatory daily prayers. One well-known twelve-rakah pattern is two before Fajr, four before Dhuhr and two after it, two after Maghrib, and two after Isha.",
+        "These are twelve rakahs, not twelve separate daily obligatory prayers. Other reported sunnah patterns also exist; the two before Fajr are especially emphasised."
+      ],
+      "links": [
+        {
+          "title": "Daily prayer overview",
+          "url": "#daily-prayers"
+        },
+        {
+          "title": "Recitations within prayer",
+          "url": "./duas-in-salah.html"
+        }
+      ],
+      "references": [
+        "muslim-728"
+      ]
+    },
+    {
+      "id": "witr",
+      "title": "Witr — an odd-numbered night prayer",
+      "group": "After Isha, before Fajr",
+      "paragraphs": [
+        "Witr closes the night worship with an odd number of rakahs. A person who expects to wake later may leave it until the end of the night; someone concerned about missing it can pray it before sleeping.",
+        "The Hanafi school treats Witr as wajib; most other scholars describe it as an emphasised sunnah. The number of rakahs, the arrangement of salams and the placement of qunut differ by school. Learn one reliable method rather than combining instructions from different methods."
+      ],
+      "links": [
+        {
+          "title": "Qunut of Witr",
+          "url": "./fortress.html#hisn-116"
+        },
+        {
+          "title": "Remembrance after Witr",
+          "url": "./fortress.html#hisn-119"
+        }
+      ],
+      "references": [
+        "bukhari-998",
+        "muslim-751"
+      ]
+    },
+    {
+      "id": "tahajjud",
+      "title": "Tahajjud — prayer during the night",
+      "group": "Recommended night worship",
+      "paragraphs": [
+        "Qiyam al-layl refers broadly to voluntary night prayer. Tahajjud commonly refers to night prayer after sleeping. It offers time for recitation, supplication and reflection before Fajr.",
+        "Reports describe the Prophet’s night prayer, including eleven rakahs with Witr. This should not be read as a universal instruction that every night prayer must have exactly eleven rakahs."
+      ],
+      "links": [
+        {
+          "title": "Tahajjud supplications",
+          "url": "./duas-tahajjud.html"
+        },
+        {
+          "title": "Understanding Witr",
+          "url": "#witr"
+        }
+      ],
+      "references": [
+        "bukhari-1147",
+        "muslim-738"
+      ]
+    },
+    {
+      "id": "duha",
+      "title": "Duha — forenoon prayer",
+      "group": "Recommended daytime worship",
+      "paragraphs": [
+        "Duha is a voluntary prayer offered after the sun has risen sufficiently and before the period immediately around midday when the sun is at its zenith. Two rakahs are a starting point.",
+        "A report in Sahih Muslim connects two rakahs of Duha with the daily charity due from the body’s joints. The timing varies with location and season; check a trustworthy local timetable."
+      ],
+      "links": [
+        {
+          "title": "Voluntary prayers in the beginner’s guide",
+          "url": "./book-new-muslim-guide.html#page-18"
+        }
+      ],
+      "references": [
+        "muslim-720"
+      ]
+    },
+    {
+      "id": "istikharah",
+      "title": "Istikharah — seeking guidance",
+      "group": "When considering a permissible decision",
+      "paragraphs": [
+        "Istikharah combines two voluntary rakahs with a supplication asking Allah to guide a decision toward what is good and turn away what is harmful. It accompanies sensible enquiry and consultation.",
+        "A dream is not required. Nor should a passing feeling be treated as a guaranteed sign. Istikharah is for seeking guidance in permissible choices, not deciding whether to fulfil an established obligation or commit something forbidden."
+      ],
+      "links": [
+        {
+          "title": "Read the Istikharah dua",
+          "url": "./fortress.html#hisn-74"
+        }
+      ],
+      "references": [
+        "bukhari-1166"
+      ]
+    },
+    {
+      "id": "tawbah",
+      "title": "Tawbah — prayer of repentance",
+      "group": "Returning to Allah after wrongdoing",
+      "paragraphs": [
+        "The prayer of repentance consists of purification and two rakahs, followed by seeking Allah’s forgiveness. It accompanies sincere repentance rather than replacing it.",
+        "Repentance includes leaving the wrongdoing, regretting it and resolving not to return. Where another person’s rights have been violated, those rights also need to be addressed."
+      ],
+      "links": [
+        {
+          "title": "Prayer and forgiveness after a sin",
+          "url": "./fortress.html#hisn-140"
+        },
+        {
+          "title": "Istighfar duas",
+          "url": "./duas-istighfar.html"
+        },
+        {
+          "title": "Hope in Allah’s mercy · Quran 39:53",
+          "url": "./quran.html#verse-39-53"
+        }
+      ],
+      "references": [
+        "abudawud-1521",
+        "tirmidhi-406"
+      ]
+    },
+    {
+      "id": "mosque-greeting",
+      "title": "Tahiyyat al-Masjid — greeting the mosque",
+      "group": "On entering a mosque",
+      "paragraphs": [
+        "Tahiyyat al-Masjid is the two-rakah prayer associated with entering a mosque before sitting down. It is generally treated as an emphasised sunnah.",
+        "Questions about restricted prayer times, arriving during the Friday sermon or joining an obligatory congregation have school-specific details. Follow the imam’s guidance in those situations. The linked entry is the mosque-entry dua, which is distinct from these two rakahs."
+      ],
+      "links": [
+        {
+          "title": "Dua when entering the mosque",
+          "url": "./fortress.html#hisn-20"
+        }
+      ],
+      "references": [
+        "bukhari-444",
+        "muslim-714"
+      ]
+    },
+    {
+      "id": "eid",
+      "title": "Eid — the festival prayers",
+      "group": "Eid al-Fitr and Eid al-Adha",
+      "paragraphs": [
+        "Eid prayer is two rakahs with additional takbirs. Its sermon follows the prayer, unlike Jumuah. There is no adhan or iqamah for the Eid prayer.",
+        "Its legal classification differs: Hanafi teaching treats it as wajib for those meeting its conditions; Maliki and Shafii teaching emphasises it as sunnah; Hanbali teaching treats it as a communal obligation. The number and placement of extra takbirs also differ. Follow the method of the congregation you join."
+      ],
+      "links": [
+        {
+          "title": "Compare Eid with Friday prayer",
+          "url": "#jumuah"
+        },
+        {
+          "title": "The foundations of worship",
+          "url": "./islam.html#pillars"
+        }
+      ],
+      "references": [
+        "bukhari-962",
+        "abudawud-1149"
+      ]
+    },
+    {
+      "id": "tarawih",
+      "title": "Tarawih — Ramadan night prayer",
+      "group": "Recommended worship in Ramadan",
+      "paragraphs": [
+        "Tarawih is the Ramadan night prayer, usually offered after Isha in congregation and prayed in pairs of rakahs. It remains voluntary even when a mosque offers it every night.",
+        "Communities follow different established rakah counts. The obligatory Isha prayer remains separate, and Witr is connected to the night’s worship. Follow a reliable local imam for the congregation’s arrangement."
+      ],
+      "links": [
+        {
+          "title": "Witr and qunut",
+          "url": "#witr"
+        },
+        {
+          "title": "Duas for night worship",
+          "url": "./duas-tahajjud.html"
+        }
+      ],
+      "references": [
+        "bukhari-2010",
+        "bukhari-2012"
+      ]
+    },
+    {
+      "id": "rain",
+      "title": "Istisqa — seeking rain",
+      "group": "Prayer in a time of drought",
+      "paragraphs": [
+        "Istisqa is prayer and supplication asking Allah for rain. Reports describe the Prophet leading people in this worship, facing the qiblah and turning his cloak.",
+        "The commonly taught prayer has two rakahs, with details of its arrangement differing among scholars. The Fortress link below provides rain supplications, not a complete set of instructions for organising the communal prayer."
+      ],
+      "links": [
+        {
+          "title": "Supplications asking for rain",
+          "url": "./fortress.html#hisn-169"
+        }
+      ],
+      "references": [
+        "bukhari-1025",
+        "bukhari-1031"
+      ]
+    },
+    {
+      "id": "eclipse",
+      "title": "Kusuf and Khusuf — eclipse prayer",
+      "group": "During a solar or lunar eclipse",
+      "paragraphs": [
+        "An eclipse is an occasion for prayer, remembrance and supplication. The reports reject the idea that an eclipse happens because of someone’s birth or death.",
+        "Most scholars describe the eclipse prayer as an emphasised sunnah. Its method differs from an ordinary two-rakah prayer in well-known reports, and there are juristic differences about details. Learn the method from a qualified teacher or follow the mosque’s imam."
+      ],
+      "links": [
+        {
+          "title": "The sun and moon as signs · Quran 41:37",
+          "url": "./quran.html#verse-41-37"
+        }
+      ],
+      "references": [
+        "bukhari-1043",
+        "bukhari-1046"
+      ]
+    },
+    {
+      "id": "fear",
+      "title": "Salat al-Khawf — prayer during danger",
+      "group": "An adaptation of obligatory prayer",
+      "paragraphs": [
+        "Salat al-Khawf concerns how obligatory prayer is performed under a serious threat. It is not simply another optional prayer added to the day.",
+        "Quran 4:102 describes a form in which groups alternate between praying and keeping watch. Reports describe more than one arrangement according to the circumstances. Its place here illustrates how the obligatory prayer can be adapted to a situation of danger."
+      ],
+      "links": [
+        {
+          "title": "Prayer in danger · Quran 4:102",
+          "url": "./quran.html#verse-4-102"
+        }
+      ],
+      "references": [
+        "bukhari-942"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "bukhari-8",
+      "title": "Sahih al-Bukhari 8",
+      "summary": "Prayer among the five foundations of Islam."
+    },
+    {
+      "id": "muslim-16",
+      "title": "Sahih Muslim 16",
+      "summary": "The five foundations of Islam."
+    },
+    {
+      "id": "bukhari-881",
+      "title": "Sahih al-Bukhari 881",
+      "summary": "Early attendance for Friday prayer."
+    },
+    {
+      "id": "bukhari-912",
+      "title": "Sahih al-Bukhari 912",
+      "summary": "The Friday call to prayer and the additional call introduced during Uthman’s caliphate."
+    },
+    {
+      "id": "muslim-951",
+      "title": "Sahih Muslim 951",
+      "summary": "The funeral prayer for the Negus and four takbirs."
+    },
+    {
+      "id": "abudawud-3201",
+      "title": "Sunan Abi Dawud 3201",
+      "summary": "Supplication for the living and the dead in the funeral prayer."
+    },
+    {
+      "id": "tirmidhi-1024",
+      "title": "Jami at-Tirmidhi 1024",
+      "summary": "A funeral supplication for the community’s living and dead."
+    },
+    {
+      "id": "muslim-728",
+      "title": "Sahih Muslim 728",
+      "summary": "Twelve additional rakahs alongside the obligatory prayers."
+    },
+    {
+      "id": "bukhari-998",
+      "title": "Sahih al-Bukhari 998",
+      "summary": "Witr as the final prayer of the night."
+    },
+    {
+      "id": "muslim-751",
+      "title": "Sahih Muslim 751",
+      "summary": "Night prayer in pairs and an odd final rakah."
+    },
+    {
+      "id": "bukhari-1147",
+      "title": "Sahih al-Bukhari 1147",
+      "summary": "Aisha’s description of the Prophet’s night prayer."
+    },
+    {
+      "id": "muslim-738",
+      "title": "Sahih Muslim 738",
+      "summary": "Reports describing the Prophet’s night worship."
+    },
+    {
+      "id": "muslim-720",
+      "title": "Sahih Muslim 720",
+      "summary": "Two rakahs of Duha and charity due from the body’s joints."
+    },
+    {
+      "id": "bukhari-1166",
+      "title": "Sahih al-Bukhari 1166",
+      "summary": "The prayer and supplication of Istikharah."
+    },
+    {
+      "id": "abudawud-1521",
+      "title": "Sunan Abi Dawud 1521",
+      "summary": "Purification, two rakahs and seeking forgiveness after wrongdoing."
+    },
+    {
+      "id": "tirmidhi-406",
+      "title": "Jami at-Tirmidhi 406",
+      "summary": "The prayer associated with repentance."
+    },
+    {
+      "id": "bukhari-444",
+      "title": "Sahih al-Bukhari 444",
+      "summary": "Two rakahs on entering a mosque before sitting."
+    },
+    {
+      "id": "muslim-714",
+      "title": "Sahih Muslim 714",
+      "summary": "Prayer on entering the mosque."
+    },
+    {
+      "id": "bukhari-962",
+      "title": "Sahih al-Bukhari 962",
+      "summary": "The order of Eid prayer and its sermon."
+    },
+    {
+      "id": "abudawud-1149",
+      "title": "Sunan Abi Dawud 1149",
+      "summary": "A reported arrangement of additional takbirs in Eid prayer."
+    },
+    {
+      "id": "bukhari-2010",
+      "title": "Sahih al-Bukhari 2010",
+      "summary": "Umar’s organisation of congregational Ramadan night prayer."
+    },
+    {
+      "id": "bukhari-2012",
+      "title": "Sahih al-Bukhari 2012",
+      "summary": "The Prophet’s congregational night prayer in Ramadan and concern that it might become obligatory."
+    },
+    {
+      "id": "bukhari-1025",
+      "title": "Sahih al-Bukhari 1025",
+      "summary": "Turning the cloak during the prayer for rain."
+    },
+    {
+      "id": "bukhari-1031",
+      "title": "Sahih al-Bukhari 1031",
+      "summary": "Raising the hands in supplication for rain."
+    },
+    {
+      "id": "bukhari-1043",
+      "title": "Sahih al-Bukhari 1043",
+      "summary": "The sun and moon as signs, and prayer at an eclipse."
+    },
+    {
+      "id": "bukhari-1046",
+      "title": "Sahih al-Bukhari 1046",
+      "summary": "A report of the eclipse prayer."
+    },
+    {
+      "id": "bukhari-942",
+      "title": "Sahih al-Bukhari 942",
+      "summary": "An arrangement of prayer in a situation of danger."
+    }
+  ]
+}

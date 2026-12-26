@@ -368,15 +368,37 @@
     "me-25": [
       "gratitude"
     ],
-    "hisn-1": [],
-    "hisn-2": [],
-    "hisn-3": [],
-    "hisn-4": [],
-    "hisn-5": [],
-    "hisn-6": [],
-    "hisn-7": [],
-    "hisn-8": [],
-    "hisn-9": [],
+    "hisn-1": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-2": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-3": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-4": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-5": [
+      "family"
+    ],
+    "hisn-6": [
+      "family"
+    ],
+    "hisn-7": [
+      "family"
+    ],
+    "hisn-8": [
+      "family"
+    ],
+    "hisn-9": [
+      "family"
+    ],
     "hisn-10": [
       "prayer"
     ],
@@ -674,23 +696,74 @@
       "remembrance",
       "protection"
     ],
-    "hisn-99": [],
-    "hisn-100": [],
-    "hisn-101": [],
-    "hisn-102": [],
-    "hisn-103": [],
-    "hisn-104": [],
-    "hisn-105": [],
-    "hisn-106": [],
-    "hisn-107": [],
-    "hisn-108": [],
-    "hisn-109": [],
-    "hisn-110": [],
-    "hisn-111": [],
-    "hisn-112": [],
-    "hisn-113": [],
-    "hisn-114": [],
-    "hisn-115": [],
+    "hisn-99": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-100": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-101": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-102": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-103": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-104": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-105": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-106": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-107": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-108": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-109": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-110": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-111": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-112": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-113": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-114": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-115": [
+      "remembrance",
+      "protection"
+    ],
     "hisn-116": [
       "prayer"
     ],
@@ -727,16 +800,36 @@
       "hardship",
       "trust"
     ],
-    "hisn-126": [],
-    "hisn-127": [],
-    "hisn-128": [],
-    "hisn-129": [],
-    "hisn-130": [],
-    "hisn-131": [],
-    "hisn-132": [],
-    "hisn-133": [],
-    "hisn-134": [],
-    "hisn-135": [],
+    "hisn-126": [
+      "protection"
+    ],
+    "hisn-127": [
+      "protection"
+    ],
+    "hisn-128": [
+      "protection"
+    ],
+    "hisn-129": [
+      "protection"
+    ],
+    "hisn-130": [
+      "protection"
+    ],
+    "hisn-131": [
+      "protection"
+    ],
+    "hisn-132": [
+      "protection"
+    ],
+    "hisn-133": [
+      "protection"
+    ],
+    "hisn-134": [
+      "protection"
+    ],
+    "hisn-135": [
+      "protection"
+    ],
     "hisn-136": [
       "hardship",
       "trust"
@@ -746,6 +839,7 @@
       "trust"
     ],
     "hisn-138": [
+      "protection",
       "prayer"
     ],
     "hisn-139": [
@@ -756,9 +850,15 @@
       "gratitude",
       "forgiveness"
     ],
-    "hisn-141": [],
-    "hisn-142": [],
-    "hisn-143": [],
+    "hisn-141": [
+      "protection"
+    ],
+    "hisn-142": [
+      "protection"
+    ],
+    "hisn-143": [
+      "protection"
+    ],
     "hisn-144": [
       "hardship",
       "trust"
@@ -767,7 +867,8 @@
       "family"
     ],
     "hisn-146": [
-      "family"
+      "family",
+      "protection"
     ],
     "hisn-147": [
       "health",
@@ -793,22 +894,46 @@
       "health",
       "hardship"
     ],
-    "hisn-153": [],
+    "hisn-153": [
+      "hardship"
+    ],
     "hisn-154": [
       "hardship",
       "trust"
     ],
-    "hisn-155": [],
-    "hisn-156": [],
-    "hisn-157": [],
-    "hisn-158": [],
-    "hisn-159": [],
-    "hisn-160": [],
-    "hisn-161": [],
-    "hisn-162": [],
-    "hisn-163": [],
-    "hisn-164": [],
-    "hisn-165": [],
+    "hisn-155": [
+      "hardship"
+    ],
+    "hisn-156": [
+      "hardship"
+    ],
+    "hisn-157": [
+      "hardship"
+    ],
+    "hisn-158": [
+      "hardship"
+    ],
+    "hisn-159": [
+      "hardship"
+    ],
+    "hisn-160": [
+      "hardship"
+    ],
+    "hisn-161": [
+      "hardship"
+    ],
+    "hisn-162": [
+      "hardship"
+    ],
+    "hisn-163": [
+      "hardship"
+    ],
+    "hisn-164": [
+      "hardship"
+    ],
+    "hisn-165": [
+      "hardship"
+    ],
     "hisn-166": [
       "remembrance"
     ],
@@ -913,7 +1038,9 @@
     "hisn-198": [
       "mercy"
     ],
-    "hisn-199": [],
+    "hisn-199": [
+      "protection"
+    ],
     "hisn-200": [
       "mercy"
     ],
@@ -923,11 +1050,15 @@
     "hisn-202": [
       "mercy"
     ],
-    "hisn-203": [],
+    "hisn-203": [
+      "protection"
+    ],
     "hisn-204": [
       "mercy"
     ],
-    "hisn-205": [],
+    "hisn-205": [
+      "protection"
+    ],
     "hisn-206": [
       "protection",
       "trust"
@@ -1068,12 +1199,18 @@
       "health",
       "hardship"
     ],
-    "hisn-244": [],
-    "hisn-245": [],
+    "hisn-244": [
+      "protection"
+    ],
+    "hisn-245": [
+      "protection"
+    ],
     "hisn-246": [
       "gratitude"
     ],
-    "hisn-247": [],
+    "hisn-247": [
+      "protection"
+    ],
     "hisn-248": [
       "gratitude",
       "forgiveness"

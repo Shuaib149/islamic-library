@@ -1,0 +1,12 @@
+/* Prayer guide tables use the existing library colours and reading layout. */
+.prayer-table-wrap{max-width:100%;margin:1rem 0 1.4rem}
+.prayer-table{width:100%;border-collapse:collapse;table-layout:fixed;font:14px/1.7 Arial,sans-serif;color:var(--ink,#173c35);background:var(--surface,#fff)}
+.prayer-table caption{text-align:left;padding:.6rem 0;font-weight:600;color:var(--muted,#64735e)}
+.prayer-table th,.prayer-table td{border:1px solid var(--line,#d5ddcf);padding:.65rem .75rem;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+.prayer-table thead th{background:var(--page,#faf9f5);font-weight:600}
+.prayer-table tbody th{font-weight:600}.prayer-table a{display:inline-flex;align-items:center;min-height:44px}
+html body .prayer-kicker{font:600 12px/1.7 Arial,sans-serif;letter-spacing:.04em;color:var(--accent-ink,#805c1e);margin:.5rem 0}
+@media(max-width:600px){.prayer-table{font-size:12px}.prayer-table th,.prayer-table td{padding:.5rem .4rem}.prayer-summary th:first-child{width:29%}.prayer-summary th:nth-child(2){width:38%}.prayer-summary th:nth-child(3){width:33%}}
+
+.prayer-types-page .learn-toc nav a,.prayer-types-page .learn-next-links a,.prayer-types-page .learn-verse-links a{min-height:44px;display:inline-flex;align-items:center}
+.prayer-types-page .learn-reference-item h3{font:600 14px/1.7 Arial,sans-serif}
