@@ -1,0 +1,1621 @@
+{
+  "version": 85,
+  "topics": {
+    "gratitude": "Gratitude",
+    "mercy": "Kindness & mercy",
+    "health": "Care during illness",
+    "sincerity": "Sincerity",
+    "trust": "Trust in Allah",
+    "forgiveness": "Forgiveness",
+    "prayer": "Prayer & supplication",
+    "protection": "Seeking protection",
+    "hardship": "Patience in difficulty",
+    "family": "Family",
+    "provision": "Provision & generosity",
+    "remembrance": "Remembrance"
+  },
+  "links": [
+    {
+      "id": "quran-14:7",
+      "type": "quran",
+      "title": "Gratitude",
+      "reference": "Quran 14:7",
+      "url": "./quran.html#verse-14-7",
+      "topics": [
+        "gratitude"
+      ]
+    },
+    {
+      "id": "quran-4:36",
+      "type": "quran",
+      "title": "Kindness to others",
+      "reference": "Quran 4:36",
+      "url": "./quran.html#verse-4-36",
+      "topics": [
+        "mercy",
+        "family"
+      ]
+    },
+    {
+      "id": "quran-98:5",
+      "type": "quran",
+      "title": "Sincerity in worship",
+      "reference": "Quran 98:5",
+      "url": "./quran.html#verse-98-5",
+      "topics": [
+        "sincerity",
+        "prayer"
+      ]
+    },
+    {
+      "id": "quran-65:3",
+      "type": "quran",
+      "title": "Trust and provision",
+      "reference": "Quran 65:3",
+      "url": "./quran.html#verse-65-3",
+      "topics": [
+        "trust",
+        "provision"
+      ]
+    },
+    {
+      "id": "quran-3:173",
+      "type": "quran",
+      "title": "Reliance in difficulty",
+      "reference": "Quran 3:173",
+      "url": "./quran.html#verse-3-173",
+      "topics": [
+        "trust",
+        "hardship"
+      ]
+    },
+    {
+      "id": "quran-39:53",
+      "type": "quran",
+      "title": "Hope in Allah’s mercy",
+      "reference": "Quran 39:53",
+      "url": "./quran.html#verse-39-53",
+      "topics": [
+        "forgiveness"
+      ]
+    },
+    {
+      "id": "quran-2:45",
+      "type": "quran",
+      "title": "Patience and prayer",
+      "reference": "Quran 2:45",
+      "url": "./quran.html#verse-2-45",
+      "topics": [
+        "prayer",
+        "hardship"
+      ]
+    },
+    {
+      "id": "quran-94:5",
+      "type": "quran",
+      "title": "Ease alongside hardship",
+      "reference": "Quran 94:5",
+      "url": "./quran.html#verse-94-5",
+      "topics": [
+        "hardship"
+      ]
+    },
+    {
+      "id": "quran-25:74",
+      "type": "quran",
+      "title": "A prayer for family",
+      "reference": "Quran 25:74",
+      "url": "./quran.html#verse-25-74",
+      "topics": [
+        "family",
+        "prayer"
+      ]
+    },
+    {
+      "id": "quran-14:40",
+      "type": "quran",
+      "title": "A prayer to establish worship",
+      "reference": "Quran 14:40",
+      "url": "./quran.html#verse-14-40",
+      "topics": [
+        "family",
+        "prayer"
+      ]
+    },
+    {
+      "id": "quran-2:201",
+      "type": "quran",
+      "title": "Good in this life and the next",
+      "reference": "Quran 2:201",
+      "url": "./quran.html#verse-2-201",
+      "topics": [
+        "prayer"
+      ]
+    },
+    {
+      "id": "quran-113:1",
+      "type": "quran",
+      "title": "Surah al-Falaq",
+      "reference": "Quran 113:1",
+      "url": "./quran.html#verse-113-1",
+      "topics": [
+        "protection"
+      ]
+    },
+    {
+      "id": "quran-114:1",
+      "type": "quran",
+      "title": "Surah an-Nas",
+      "reference": "Quran 114:1",
+      "url": "./quran.html#verse-114-1",
+      "topics": [
+        "protection"
+      ]
+    },
+    {
+      "id": "after-salah-04",
+      "type": "duas",
+      "title": "After Salah #4",
+      "reference": "After Salah · Entry 4",
+      "url": "./duas-after-salah.html#after-salah-04",
+      "topics": [
+        "gratitude",
+        "prayer"
+      ]
+    },
+    {
+      "id": "after-salah-08",
+      "type": "duas",
+      "title": "After Salah #8 · The Three Quls",
+      "reference": "After Salah · Entry 8",
+      "url": "./duas-after-salah.html#after-salah-08",
+      "topics": [
+        "protection"
+      ]
+    },
+    {
+      "id": "ruqyah",
+      "type": "duas",
+      "title": "Ruqyah & Illness",
+      "reference": "Ruqyah & Illness",
+      "url": "./duas-ruqyah.html",
+      "topics": [
+        "protection",
+        "health"
+      ]
+    },
+    {
+      "id": "in-salah",
+      "type": "duas",
+      "title": "In Salah",
+      "reference": "In Salah",
+      "url": "./duas-in-salah.html",
+      "topics": [
+        "prayer"
+      ]
+    },
+    {
+      "id": "before-sleep",
+      "type": "duas",
+      "title": "Before Sleep",
+      "reference": "Before Sleep",
+      "url": "./duas-before-sleep.html",
+      "topics": [
+        "protection",
+        "remembrance"
+      ]
+    },
+    {
+      "id": "istighfar",
+      "type": "duas",
+      "title": "Istighfār",
+      "reference": "Istighfār",
+      "url": "./duas-istighfar.html",
+      "topics": [
+        "forgiveness"
+      ]
+    },
+    {
+      "id": "tahajjud",
+      "type": "duas",
+      "title": "Tahajjud",
+      "reference": "Tahajjud",
+      "url": "./duas-tahajjud.html",
+      "topics": [
+        "prayer",
+        "sincerity"
+      ]
+    },
+    {
+      "id": "three-men-gratitude",
+      "type": "stories",
+      "title": "The Three Men and the Test of Gratitude",
+      "reference": "Sahih al-Bukhari — Hadith 3464 · Sahih Muslim — Hadith 2964",
+      "url": "./the-three-men-and-the-test-of-gratitude.html#story",
+      "topics": [
+        "gratitude",
+        "provision"
+      ]
+    },
+    {
+      "id": "thirsty-dog",
+      "type": "stories",
+      "title": "The Man and the Thirsty Dog",
+      "reference": "Sahih al-Bukhari — Hadith 2363 · Sahih al-Bukhari — Hadith 6009 · Sahih Muslim — Hadith 2244",
+      "url": "./the-man-and-the-thirsty-dog.html#story",
+      "topics": [
+        "mercy"
+      ]
+    },
+    {
+      "id": "sick-young-boy",
+      "type": "stories",
+      "title": "The Prophet ﷺ and the Sick Young Boy",
+      "reference": "Sahih al-Bukhari — Hadith 1356 · Sahih al-Bukhari — Hadith 5657 · Sunan Abi Dawud — Hadith 3095",
+      "url": "./the-prophet-and-the-sick-young-boy.html#story",
+      "topics": [
+        "mercy",
+        "health"
+      ]
+    },
+    {
+      "id": "three-men-cave",
+      "type": "stories",
+      "title": "The Three Men Trapped in a Cave",
+      "reference": "Sahih al-Bukhari — Hadith 2272 · Sahih al-Bukhari — Hadith 5974 · Sahih Muslim — Hadith 2743a",
+      "url": "./the-three-men-trapped-in-a-cave.html#story",
+      "topics": [
+        "sincerity",
+        "hardship"
+      ]
+    },
+    {
+      "id": "thousand-dinars-sea",
+      "type": "stories",
+      "title": "The Thousand Dinars Across the Sea",
+      "reference": "Sahih al-Bukhari — Hadith 2291",
+      "url": "./the-thousand-dinars-across-the-sea.html#story",
+      "topics": [
+        "trust"
+      ]
+    },
+    {
+      "id": "cloud-garden",
+      "type": "stories",
+      "title": "The Cloud That Watered a Garden",
+      "reference": "Sahih Muslim — Hadith 2984a",
+      "url": "./the-cloud-that-watered-a-garden.html#story",
+      "topics": [
+        "provision",
+        "gratitude"
+      ]
+    },
+    {
+      "id": "quran-duas",
+      "type": "duas",
+      "title": "Quranic duas",
+      "reference": "Supplications from the Quran",
+      "url": "./quranic-duas.html",
+      "topics": [
+        "prayer"
+      ]
+    },
+    {
+      "id": "dua-guide",
+      "type": "duas",
+      "title": "A guide to making dua",
+      "reference": "Meaning and etiquette of supplication",
+      "url": "./dua-guide.html",
+      "topics": [
+        "prayer"
+      ]
+    },
+    {
+      "id": "stories",
+      "type": "stories",
+      "title": "Stories with hadith references",
+      "reference": "Narrations, lessons and sources",
+      "url": "./stories.html",
+      "topics": [
+        "remembrance"
+      ]
+    }
+  ],
+  "entries": {
+    "after-salah-04": [
+      "gratitude",
+      "prayer"
+    ],
+    "after-salah-08": [
+      "protection"
+    ],
+    "dua-2-127": [
+      "sincerity",
+      "prayer"
+    ],
+    "dua-2-128": [
+      "family",
+      "forgiveness"
+    ],
+    "dua-2-201": [
+      "prayer"
+    ],
+    "dua-2-250": [
+      "hardship"
+    ],
+    "dua-2-285": [
+      "forgiveness"
+    ],
+    "dua-2-286": [
+      "forgiveness",
+      "hardship"
+    ],
+    "dua-3-8": [
+      "trust"
+    ],
+    "me-3": [
+      "forgiveness"
+    ],
+    "me-4": [
+      "hardship"
+    ],
+    "me-7": [
+      "trust"
+    ],
+    "me-19": [
+      "gratitude"
+    ],
+    "me-25": [
+      "gratitude"
+    ],
+    "hisn-1": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-2": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-3": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-4": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-5": [
+      "family"
+    ],
+    "hisn-6": [
+      "family"
+    ],
+    "hisn-7": [
+      "family"
+    ],
+    "hisn-8": [
+      "family"
+    ],
+    "hisn-9": [
+      "family"
+    ],
+    "hisn-10": [
+      "prayer"
+    ],
+    "hisn-11": [
+      "prayer"
+    ],
+    "hisn-12": [
+      "prayer"
+    ],
+    "hisn-13": [
+      "prayer"
+    ],
+    "hisn-14": [
+      "prayer"
+    ],
+    "hisn-15": [
+      "prayer"
+    ],
+    "hisn-16": [
+      "family"
+    ],
+    "hisn-17": [
+      "family"
+    ],
+    "hisn-18": [
+      "family"
+    ],
+    "hisn-19": [
+      "prayer"
+    ],
+    "hisn-20": [
+      "prayer"
+    ],
+    "hisn-21": [
+      "prayer"
+    ],
+    "hisn-22": [
+      "prayer"
+    ],
+    "hisn-23": [
+      "prayer"
+    ],
+    "hisn-24": [
+      "prayer"
+    ],
+    "hisn-25": [
+      "prayer"
+    ],
+    "hisn-26": [
+      "prayer"
+    ],
+    "hisn-27": [
+      "prayer"
+    ],
+    "hisn-28": [
+      "prayer"
+    ],
+    "hisn-29": [
+      "prayer"
+    ],
+    "hisn-30": [
+      "prayer"
+    ],
+    "hisn-31": [
+      "prayer"
+    ],
+    "hisn-32": [
+      "prayer"
+    ],
+    "hisn-33": [
+      "prayer"
+    ],
+    "hisn-34": [
+      "prayer"
+    ],
+    "hisn-35": [
+      "prayer"
+    ],
+    "hisn-36": [
+      "prayer"
+    ],
+    "hisn-37": [
+      "prayer"
+    ],
+    "hisn-38": [
+      "prayer"
+    ],
+    "hisn-39": [
+      "prayer"
+    ],
+    "hisn-40": [
+      "prayer"
+    ],
+    "hisn-41": [
+      "prayer"
+    ],
+    "hisn-42": [
+      "prayer"
+    ],
+    "hisn-43": [
+      "prayer"
+    ],
+    "hisn-44": [
+      "prayer"
+    ],
+    "hisn-45": [
+      "prayer"
+    ],
+    "hisn-46": [
+      "prayer"
+    ],
+    "hisn-47": [
+      "prayer"
+    ],
+    "hisn-48": [
+      "prayer"
+    ],
+    "hisn-49": [
+      "prayer"
+    ],
+    "hisn-50": [
+      "prayer"
+    ],
+    "hisn-51": [
+      "prayer"
+    ],
+    "hisn-52": [
+      "prayer"
+    ],
+    "hisn-53": [
+      "prayer"
+    ],
+    "hisn-54": [
+      "prayer"
+    ],
+    "hisn-55": [
+      "prayer"
+    ],
+    "hisn-56": [
+      "prayer"
+    ],
+    "hisn-57": [
+      "prayer"
+    ],
+    "hisn-58": [
+      "prayer"
+    ],
+    "hisn-59": [
+      "prayer"
+    ],
+    "hisn-60": [
+      "prayer"
+    ],
+    "hisn-61": [
+      "prayer"
+    ],
+    "hisn-62": [
+      "prayer"
+    ],
+    "hisn-63": [
+      "prayer"
+    ],
+    "hisn-64": [
+      "prayer"
+    ],
+    "hisn-65": [
+      "prayer"
+    ],
+    "hisn-66": [
+      "prayer"
+    ],
+    "hisn-67": [
+      "prayer"
+    ],
+    "hisn-68": [
+      "prayer"
+    ],
+    "hisn-69": [
+      "prayer"
+    ],
+    "hisn-70": [
+      "prayer"
+    ],
+    "hisn-71": [
+      "prayer"
+    ],
+    "hisn-72": [
+      "prayer"
+    ],
+    "hisn-73": [
+      "prayer"
+    ],
+    "hisn-74": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-75a": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-75": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-76": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-77": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-78": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-79": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-80": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-81": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-82": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-83": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-84": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-85": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-86": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-87": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-88": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-89": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-90": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-91": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-92": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-93": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-94": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-95": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-96": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-97": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-98": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-99": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-100": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-101": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-102": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-103": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-104": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-105": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-106": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-107": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-108": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-109": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-110": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-111": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-112": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-113": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-114": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-115": [
+      "remembrance",
+      "protection"
+    ],
+    "hisn-116": [
+      "prayer"
+    ],
+    "hisn-117": [
+      "prayer"
+    ],
+    "hisn-118": [
+      "prayer"
+    ],
+    "hisn-119": [
+      "prayer"
+    ],
+    "hisn-120": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-121": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-122": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-123": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-124": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-125": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-126": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-127": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-128": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-129": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-130": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-131": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-132": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-133": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-134": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-135": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-136": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-137": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-138": [
+      "prayer",
+      "hardship",
+      "trust"
+    ],
+    "hisn-139": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-140": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-141": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-142": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-143": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-144": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-145": [
+      "family"
+    ],
+    "hisn-146": [
+      "family"
+    ],
+    "hisn-147": [
+      "health",
+      "hardship"
+    ],
+    "hisn-148": [
+      "health",
+      "hardship"
+    ],
+    "hisn-149": [
+      "health",
+      "hardship"
+    ],
+    "hisn-150": [
+      "health",
+      "hardship"
+    ],
+    "hisn-151": [
+      "health",
+      "hardship"
+    ],
+    "hisn-152": [
+      "health",
+      "hardship"
+    ],
+    "hisn-153": [
+      "health",
+      "hardship"
+    ],
+    "hisn-154": [
+      "health",
+      "hardship"
+    ],
+    "hisn-155": [
+      "health",
+      "hardship"
+    ],
+    "hisn-156": [
+      "health",
+      "hardship"
+    ],
+    "hisn-157": [
+      "health",
+      "hardship"
+    ],
+    "hisn-158": [
+      "health",
+      "hardship"
+    ],
+    "hisn-159": [
+      "health",
+      "hardship"
+    ],
+    "hisn-160": [
+      "health",
+      "hardship"
+    ],
+    "hisn-161": [
+      "health",
+      "hardship"
+    ],
+    "hisn-162": [
+      "health",
+      "hardship"
+    ],
+    "hisn-163": [
+      "health",
+      "hardship"
+    ],
+    "hisn-164": [
+      "health",
+      "hardship"
+    ],
+    "hisn-165": [
+      "health",
+      "hardship"
+    ],
+    "hisn-166": [
+      "remembrance"
+    ],
+    "hisn-167": [
+      "remembrance"
+    ],
+    "hisn-168": [
+      "remembrance"
+    ],
+    "hisn-169": [
+      "remembrance"
+    ],
+    "hisn-170": [
+      "remembrance"
+    ],
+    "hisn-171": [
+      "remembrance"
+    ],
+    "hisn-172": [
+      "remembrance"
+    ],
+    "hisn-173": [
+      "remembrance"
+    ],
+    "hisn-174": [
+      "remembrance"
+    ],
+    "hisn-175": [
+      "remembrance"
+    ],
+    "hisn-176": [
+      "gratitude"
+    ],
+    "hisn-177": [
+      "gratitude"
+    ],
+    "hisn-178": [
+      "gratitude"
+    ],
+    "hisn-179": [
+      "gratitude"
+    ],
+    "hisn-180": [
+      "gratitude"
+    ],
+    "hisn-181": [
+      "gratitude"
+    ],
+    "hisn-182": [
+      "gratitude"
+    ],
+    "hisn-183": [
+      "gratitude"
+    ],
+    "hisn-184": [
+      "gratitude"
+    ],
+    "hisn-185": [
+      "gratitude"
+    ],
+    "hisn-186": [
+      "gratitude"
+    ],
+    "hisn-187": [
+      "gratitude"
+    ],
+    "hisn-188": [
+      "mercy"
+    ],
+    "hisn-189": [
+      "mercy"
+    ],
+    "hisn-190": [
+      "family"
+    ],
+    "hisn-191": [
+      "family"
+    ],
+    "hisn-192": [
+      "family"
+    ],
+    "hisn-193": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-194": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-195": [
+      "mercy"
+    ],
+    "hisn-196": [
+      "mercy"
+    ],
+    "hisn-197": [
+      "mercy"
+    ],
+    "hisn-198": [
+      "mercy"
+    ],
+    "hisn-199": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-200": [
+      "mercy"
+    ],
+    "hisn-201": [
+      "mercy"
+    ],
+    "hisn-202": [
+      "mercy"
+    ],
+    "hisn-203": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-204": [
+      "mercy"
+    ],
+    "hisn-205": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-206": [
+      "protection",
+      "trust"
+    ],
+    "hisn-207": [
+      "protection",
+      "trust"
+    ],
+    "hisn-208": [
+      "protection",
+      "trust"
+    ],
+    "hisn-209": [
+      "mercy"
+    ],
+    "hisn-210": [
+      "protection",
+      "trust"
+    ],
+    "hisn-211": [
+      "protection",
+      "trust"
+    ],
+    "hisn-212": [
+      "protection",
+      "trust"
+    ],
+    "hisn-213": [
+      "protection",
+      "trust"
+    ],
+    "hisn-214": [
+      "protection",
+      "trust"
+    ],
+    "hisn-215": [
+      "protection",
+      "trust"
+    ],
+    "hisn-216": [
+      "protection",
+      "trust"
+    ],
+    "hisn-217": [
+      "protection",
+      "trust"
+    ],
+    "hisn-218": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-219": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-220": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-221": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-222": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-223": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-224": [
+      "mercy"
+    ],
+    "hisn-225": [
+      "mercy"
+    ],
+    "hisn-226": [
+      "mercy"
+    ],
+    "hisn-227": [
+      "mercy"
+    ],
+    "hisn-228": [
+      "remembrance"
+    ],
+    "hisn-229": [
+      "remembrance"
+    ],
+    "hisn-230": [
+      "mercy"
+    ],
+    "hisn-231": [
+      "mercy"
+    ],
+    "hisn-232": [
+      "mercy"
+    ],
+    "hisn-233": [
+      "prayer"
+    ],
+    "hisn-234": [
+      "prayer"
+    ],
+    "hisn-235": [
+      "prayer"
+    ],
+    "hisn-236": [
+      "prayer"
+    ],
+    "hisn-237": [
+      "prayer"
+    ],
+    "hisn-238": [
+      "prayer"
+    ],
+    "hisn-239": [
+      "prayer"
+    ],
+    "hisn-240": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-241": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-242": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-243": [
+      "health",
+      "hardship"
+    ],
+    "hisn-244": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-245": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-246": [
+      "gratitude"
+    ],
+    "hisn-247": [
+      "hardship",
+      "trust"
+    ],
+    "hisn-248": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-249": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-250": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-251": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-252": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-253": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-254": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-255": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-256": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-257": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-258": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-259": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-260": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-261": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-262": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-263": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-264": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-265": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-266": [
+      "gratitude",
+      "forgiveness"
+    ],
+    "hisn-267": [
+      "family"
+    ],
+    "me-1": [
+      "protection"
+    ],
+    "me-2": [
+      "protection"
+    ],
+    "me-5": [
+      "protection",
+      "prayer"
+    ],
+    "me-6": [
+      "protection",
+      "trust"
+    ],
+    "me-8": [
+      "protection"
+    ],
+    "me-9": [
+      "protection",
+      "trust"
+    ],
+    "me-10": [
+      "gratitude"
+    ],
+    "me-11": [
+      "trust"
+    ],
+    "me-12": [
+      "forgiveness"
+    ],
+    "me-13": [
+      "trust"
+    ],
+    "me-14": [
+      "prayer"
+    ],
+    "me-15": [
+      "protection",
+      "trust"
+    ],
+    "me-16": [
+      "trust"
+    ],
+    "me-17": [
+      "trust"
+    ],
+    "me-18": [
+      "gratitude"
+    ],
+    "me-20": [
+      "protection",
+      "trust"
+    ],
+    "me-21": [
+      "protection",
+      "trust"
+    ],
+    "me-22": [
+      "trust"
+    ],
+    "me-23": [
+      "trust"
+    ],
+    "me-24": [
+      "gratitude"
+    ],
+    "me-26": [
+      "trust"
+    ],
+    "me-27": [
+      "protection"
+    ],
+    "me-28": [
+      "gratitude"
+    ],
+    "me-29": [
+      "mercy",
+      "remembrance"
+    ],
+    "me-30": [
+      "protection",
+      "prayer"
+    ],
+    "me-31": [
+      "gratitude"
+    ],
+    "me-32": [
+      "trust",
+      "prayer"
+    ],
+    "me-33": [
+      "forgiveness"
+    ],
+    "me-34": [
+      "gratitude"
+    ],
+    "dua-14-40": [
+      "family",
+      "prayer"
+    ],
+    "dua-25-74": [
+      "family",
+      "prayer"
+    ]
+  },
+  "collections": {
+    "after-salah": [
+      "prayer",
+      "remembrance"
+    ],
+    "in-salah": [
+      "prayer"
+    ],
+    "before-sleep": [
+      "protection",
+      "remembrance"
+    ],
+    "ruqyah": [
+      "protection",
+      "health"
+    ],
+    "praises": [
+      "gratitude",
+      "remembrance"
+    ],
+    "praises-of-allah": [
+      "gratitude",
+      "remembrance"
+    ],
+    "salawat": [
+      "mercy",
+      "remembrance"
+    ],
+    "sunnah": [
+      "prayer"
+    ],
+    "istighfar": [
+      "forgiveness"
+    ],
+    "tahajjud": [
+      "prayer",
+      "sincerity"
+    ]
+  },
+  "books": {
+    "quran-30-for-30": [
+      "prayer",
+      "remembrance"
+    ],
+    "changed-by-the-quran": [
+      "prayer",
+      "remembrance"
+    ],
+    "a-dua-away": [
+      "prayer",
+      "hardship"
+    ],
+    "health-and-wellbeing": [
+      "health"
+    ],
+    "al-lulu-1": [
+      "mercy",
+      "sincerity"
+    ],
+    "al-lulu-2": [
+      "gratitude",
+      "trust"
+    ],
+    "prophetic-medicine": [
+      "health"
+    ]
+  },
+  "verses": {
+    "14:7": [
+      "gratitude"
+    ],
+    "4:36": [
+      "mercy",
+      "family"
+    ],
+    "98:5": [
+      "sincerity",
+      "prayer"
+    ],
+    "65:3": [
+      "trust",
+      "provision"
+    ],
+    "3:173": [
+      "trust",
+      "hardship"
+    ],
+    "39:53": [
+      "forgiveness"
+    ],
+    "2:45": [
+      "prayer",
+      "hardship"
+    ],
+    "94:5": [
+      "hardship"
+    ],
+    "25:74": [
+      "family",
+      "prayer"
+    ],
+    "14:40": [
+      "family",
+      "prayer"
+    ],
+    "2:201": [
+      "prayer"
+    ],
+    "2:255": [
+      "remembrance"
+    ],
+    "112:1": [
+      "remembrance"
+    ],
+    "113:1": [
+      "protection"
+    ],
+    "114:1": [
+      "protection"
+    ]
+  },
+  "heart": {
+    "grateful": [
+      "gratitude"
+    ],
+    "goodnews": [
+      "gratitude"
+    ],
+    "guilty": [
+      "forgiveness"
+    ],
+    "fullofregret": [
+      "forgiveness"
+    ],
+    "indecisive": [
+      "trust"
+    ],
+    "uncertain": [
+      "trust"
+    ],
+    "anxious": [
+      "hardship"
+    ],
+    "nervous": [
+      "hardship"
+    ],
+    "scared": [
+      "protection"
+    ],
+    "nightmares": [
+      "protection"
+    ],
+    "afraidofharm": [
+      "protection"
+    ],
+    "facingdifficulty": [
+      "hardship"
+    ],
+    "burdenedbydebt": [
+      "trust",
+      "provision"
+    ],
+    "grieving": [
+      "hardship"
+    ],
+    "unwell": [
+      "mercy"
+    ],
+    "inpain": [
+      "hardship"
+    ]
+  },
+  "stories": {
+    "the-three-men-and-the-test-of-gratitude.html": [
+      "gratitude",
+      "provision"
+    ],
+    "the-man-and-the-thirsty-dog.html": [
+      "mercy"
+    ],
+    "the-prophet-and-the-sick-young-boy.html": [
+      "mercy",
+      "health"
+    ],
+    "the-three-men-trapped-in-a-cave.html": [
+      "sincerity",
+      "hardship"
+    ],
+    "the-thousand-dinars-across-the-sea.html": [
+      "trust"
+    ],
+    "the-cloud-that-watered-a-garden.html": [
+      "provision",
+      "gratitude"
+    ]
+  },
+  "fallback": [
+    "quran-duas",
+    "dua-guide",
+    "stories"
+  ]
+}

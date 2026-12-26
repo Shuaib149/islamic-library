@@ -1,4 +1,5 @@
 [
+  "accessibility.js",
   "adaptive-header.css",
   "adaptive-header.js",
   "app-icons/apple-touch-icon.png",
@@ -31,7 +32,10 @@
   "offline.html",
   "page-routes.js",
   "passage-search.js",
+  "passage-tools.js",
   "publications-data.js",
+  "reading-access.css",
+  "reading-connections.json",
   "reading-preferences.css",
   "reading-preferences.js",
   "recently-viewed.js",

@@ -1,0 +1,45 @@
+/* Reading actions and selected connections share the library palette. */
+.related-reading{margin:1.75rem 5%;padding:1.25rem;border:1px solid var(--line,#d5ddcf);border-top:3px solid var(--gold,#ad853a);border-radius:10px;background:var(--surface,#fff);color:var(--ink,#173c35);min-width:0;scroll-margin-top:calc(var(--site-header-height,110px) + 1rem)}
+html body .related-reading h2{font:28px/1.35 Georgia,serif;margin:0 0 .8rem}.reading-share{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin:.6rem 0 1rem}.reading-share-caption{min-width:0;flex:1;overflow-wrap:anywhere;font:14px/1.7 Arial,sans-serif;color:var(--muted,#64735e)}
+.related-reading-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1rem 0 0}.related-reading-list>li{min-width:0;border:1px solid var(--line,#d5ddcf);border-radius:8px;padding:.9rem}.related-reading-list a{display:block;min-height:44px;font:600 16px/1.6 Arial,sans-serif;text-underline-offset:4px;overflow-wrap:anywhere}.related-reading-list small{display:block;font:13px/1.7 Arial,sans-serif;color:var(--muted,#64735e);overflow-wrap:anywhere}
+html body :is(.passage-actions,.reading-share,.passage-copy-dialog) button{box-sizing:border-box;min-height:44px;min-width:44px;padding:.55rem .8rem;max-width:100%;border:1px solid var(--line,#d5ddcf);border-radius:7px;background:var(--surface,#fff);color:var(--ink,#173c35);font:15px/1.5 Arial,sans-serif;cursor:pointer;white-space:normal}
+.passage-actions{display:block;direction:ltr;text-align:left;margin:.8rem 0 0;min-width:0;font:14px/1.6 Arial,sans-serif;color:var(--ink,#173c35)}.passage-action-buttons{display:flex;gap:.5rem;flex-wrap:wrap}.passage-related{display:block;margin-top:.7rem;padding:.8rem;border:1px solid var(--line,#d5ddcf);border-radius:8px}.passage-related-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}.passage-related-item{display:block;min-width:0}.passage-related-item a{display:block;min-height:44px;overflow-wrap:anywhere;text-underline-offset:4px;font:600 14px/1.6 Arial,sans-serif}.passage-related-item small{display:block;overflow-wrap:anywhere;font:12px/1.7 Arial,sans-serif;color:var(--muted,#64735e)}
+html body .passage-actions [hidden]{display:none!important}.quran-arabic-flow .quran-verse>.passage-actions{display:none}.quran-arabic-flow .quran-verse.is-target>.passage-actions,.quran-translation-view .quran-verse>.passage-actions{display:block}
+.passage-copy-dialog{box-sizing:border-box;width:min(560px,calc(100% - 24px));max-height:calc(100dvh - 24px);margin:auto;overflow:auto;padding:1.25rem;border:1px solid var(--gold,#ad853a);border-radius:12px;background:var(--surface,#fff);color:var(--ink,#173c35)}.passage-copy-dialog::backdrop{background:#071d18b8}.passage-copy-dialog h2{font:26px/1.4 Georgia,serif}.passage-copy-dialog label{display:block;font:600 14px/1.6 Arial,sans-serif}.passage-copy-dialog textarea{display:block;box-sizing:border-box;width:100%;margin:.5rem 0;font:16px/1.7 Arial,sans-serif;padding:.7rem;border:1px solid var(--line,#d5ddcf);border-radius:7px;background:var(--surface,#fff);color:var(--ink,#173c35);resize:vertical}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+/* Focus, touch targets and text contrast across existing controls. */
+:root{--accent-ink:#805c1e;--focus-ring:#805c1e}html[data-theme=dark]{--accent-ink:#e5cf91;--focus-ring:#e5cf91}
+html body :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid var(--focus-ring)!important;outline-offset:3px;scroll-margin-top:calc(var(--site-header-height,110px) + 1rem);scroll-margin-bottom:calc(var(--mobile-reading-bar-height,0px) + 5rem)}
+html{scroll-padding-top:calc(var(--site-header-height,110px) + 1rem);scroll-padding-bottom:calc(var(--mobile-reading-bar-height,0px) + 5rem)}
+html body :is(button,input:not([type=checkbox]):not([type=radio]),select,summary){min-height:44px}html body button{min-width:44px}html body input:is([type=checkbox],[type=radio]){min-width:24px;min-height:24px;accent-color:var(--ink)}
+html body .skip:focus{position:fixed;inset:8px auto auto 8px;z-index:5000;background:var(--surface,#fff);color:var(--ink,#173c35);border:2px solid var(--focus-ring);padding:.7rem 1rem}
+html body :is(.feature-kicker,.adhkar-card-meta,.quran-translation small,.quran-page-foot,.quran-verse-tools button){color:var(--accent-ink)}
+html:not([data-theme=dark]) .name-allah{color:#805c1e}html:not([data-theme=dark]) :is(.site-footer,.section-banner,.home-intro,.medicine-intro) .name-allah{color:#e5cf91}
+html body ::placeholder{color:var(--muted,#64735e);opacity:1}
+body>header:focus-within #sections{display:flex!important}body>header:focus-within .brand small{display:block!important}
+html body .adhkar-progress .adhkar-segment{min-width:24px;min-height:24px;height:24px;flex:1 0 24px}html body .adhkar-progress{height:auto;min-height:24px;flex-wrap:wrap}
+html body .quran-verse-tools{flex-wrap:wrap;gap:.5rem}html body .quran-verse-tools a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:700px){.related-reading{padding:1rem;margin:1.25rem 4%}.related-reading-list,.passage-related-list{grid-template-columns:1fr}.reading-share-caption{flex-basis:100%}.related-reading h2{font-size:25px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media print{.passage-actions,.reading-share,.passage-copy-dialog{display:none!important}}
+/* Existing muted labels and reference text retain contrast in both themes. */
+html body .site-footer h2{color:#e6d39e;font:600 16px/1.5 Arial,sans-serif}
+html body .skip{background:var(--surface,#fff);color:var(--ink,#173c35)}
+html body :is(.eyebrow,.reading-place small,.landing-pillars li>span){color:var(--accent-ink)}
+html body :is(.section-banner,.home-intro,.medicine-intro) .eyebrow{color:#e5cf91}
+html body #quranRange{color:var(--muted,#64735e)}
+html[data-theme=dark] body :is(#adhkarPlanNote,.adhkar-font-control,.adhkar-source,.adhkar-source a,.adhkar-session-footer small,#adhkarDirectory small,#adhkarTarget,.fortress-reference,.fortress-reference a){color:var(--muted,#bbcbbb)}
+html:not([data-theme=dark]) body :is(.fortress-findings p,.bookmarks-content>p,.adhkar-session-footer small){color:#526455}
+#homeHadithPopup{--focus-ring:#805c1e}
+html body :is(#quranPageNumber,#quranPageLabel){color:var(--muted,#64735e)}
+html body .quran-ayah-marker{color:var(--accent-ink)}
+html:not([data-theme=dark]) body :is(.dua-collection-note p,.fortress-heading p,.fortress-review p){color:#526455}
+html[data-theme=dark] body #adhkarDirectory button{color:var(--ink,#e7ecdf)}
+html:not([data-theme=dark]) body :is(.source-note p,.section-content>p,.heart-intro,.urdu-intro,.dua-guide-teaser p,.arabic-source-note,.note){color:#526455}
+html body :is(#arabicCount,#dhikrCount,.dua-hub-action,.medicine-sidebar small){color:var(--muted,#64735e)}
+html:not([data-theme=dark]) body :is(.dua-collection-nav a[aria-current],.folder-list button[aria-current=page],.search-section-filters button[aria-pressed=true],.adhkar-plans button[aria-pressed=true]) .name-allah{color:#e5cf91}
+html[data-theme=dark] body :is(.note,.source-separation,.medicine-search-panel,.medicine-sidebar,.medicine-ocr,.medicine-card,.page-toolbar){background:var(--surface,#152c26);color:var(--ink,#e7ecdf);border-color:var(--line,#3a574b)}
+html:not([data-theme=dark]) body :is(.contact-intro p,main>p,main blockquote p,.stories-heading p,#medicinePageCaption){color:#526455}
+html:not([data-theme=dark]) body .dhikr-collection a[href*="morning-evening-review.html"]{color:#526455}
+html[data-theme=dark] body :is(#duaSummary,#duaCount){color:var(--muted,#bbcbbb)}
+html:not([data-theme=dark]) body main>section:not([class])>p{color:#526455}

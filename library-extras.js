@@ -8,6 +8,8 @@
  }
  if(!window.RecentlyViewed&&!document.querySelector('script[src*="recently-viewed.js"]')){const script=document.createElement('script');script.src='./recently-viewed.js?v=84';document.head.append(script)}
 
+ if(!window.PassageTools&&!document.querySelector('script[src*="passage-tools.js"]')){const css=document.createElement('link');css.rel='stylesheet';css.href='./reading-access.css?v=85';document.head.append(css);const script=document.createElement('script');script.src='./passage-tools.js?v=85';document.head.append(script)}
+ if(!window.LibraryAccessibility&&!document.querySelector('script[src*="accessibility.js"]')){const script=document.createElement('script');script.src='./accessibility.js?v=85';document.head.append(script)}
  const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
  const file=location.pathname.split('/').pop(),kind=window.LibraryRoute?.kind||file;
  let installPrompt=null;
