@@ -2,6 +2,7 @@
 window.STORIES_DATA=[
   {
     "id": "three-men-gratitude",
+    "publishedAt": "2026-12-21T14:26:14+01:00",
     "title": "The Three Men and the Test of Gratitude",
     "topic": "Gratitude & generosity",
     "summary": "Three men receive health and wealth, then face a test of whether they remember and share Allah’s blessings.",
@@ -70,6 +71,7 @@ window.STORIES_DATA=[
   },
   {
     "id": "thirsty-dog",
+    "publishedAt": "2026-12-21T14:26:14+01:00",
     "title": "The Man and the Thirsty Dog",
     "topic": "Kindness & mercy",
     "summary": "A traveler gives water to a thirsty dog, showing how much a compassionate act can matter.",
@@ -130,6 +132,7 @@ window.STORIES_DATA=[
   },
   {
     "id": "sick-young-boy",
+    "publishedAt": "2026-12-21T14:26:14+01:00",
     "title": "The Prophet ﷺ and the Sick Young Boy",
     "topic": "Compassion & guidance",
     "summary": "The Prophet ﷺ visits a young boy during illness and shows concern for his well-being and guidance.",
@@ -187,6 +190,7 @@ window.STORIES_DATA=[
   },
   {
     "id": "three-men-cave",
+    "publishedAt": "2026-12-21T15:13:34+01:00",
     "title": "The Three Men Trapped in a Cave",
     "topic": "Sincerity & righteous deeds",
     "summary": "Three travelers trapped by a boulder turn to Allah, recalling deeds done sincerely for His sake.",
@@ -259,6 +263,7 @@ window.STORIES_DATA=[
   },
   {
     "id": "thousand-dinars-sea",
+    "publishedAt": "2026-12-21T16:26:11+01:00",
     "title": "The Thousand Dinars Across the Sea",
     "topic": "Honesty & trust in Allah",
     "summary": "A borrower unable to find a boat strives to repay his loan, entrusting a thousand dinars to Allah across the sea.",
@@ -312,6 +317,7 @@ window.STORIES_DATA=[
   },
   {
     "id": "cloud-garden",
+    "publishedAt": "2026-12-21T21:46:33+01:00",
     "title": "The Cloud That Watered a Garden",
     "topic": "Charity & gratitude",
     "summary": "A man follows rainwater to a garden and discovers how its owner shares his harvest through charity, family provision and care for the land.",
@@ -363,6 +369,7 @@ window.STORIES_DATA=[
   },
   {
     "id": "jar-gold-honesty",
+    "publishedAt": "2026-12-27T00:38:36+01:00",
     "title": "The Jar of Gold and the Two Honest Men",
     "topic": "Honesty & integrity",
     "summary": "A jar of gold tests two men’s honesty, and a fair-minded adviser suggests a way to benefit their families and others.",

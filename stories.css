@@ -41,3 +41,9 @@ body.library-shell .stories-grid .story-card{width:100%;min-width:0;max-width:10
 
 /* New stories may use separate scenes instead of a four-panel background sheet. */
 .story-detail .story-illustration{display:block;width:100%;height:auto;max-width:100%;border-radius:9px;background:var(--surface)}
+
+/* A single compact footer: reading action/time left, publication date right. */
+.stories-grid .story-card>.story-card-footer{display:flex;align-items:center;justify-content:space-between;gap:.45rem;width:100%;font:600 13px/1.6 var(--font-ui,Arial,sans-serif);white-space:nowrap;overflow-wrap:normal}
+.story-card-footer .story-card-reading{display:inline-flex;align-items:center;gap:.35rem;min-width:0;white-space:nowrap}
+.story-card-footer .story-card-duration,.story-card-footer time{font:400 11px/1.6 var(--font-ui,Arial,sans-serif);color:var(--muted,#64735e);white-space:nowrap;overflow-wrap:normal}
+.story-card-footer time{margin-left:auto;text-align:right;flex:none}
