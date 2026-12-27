@@ -16,7 +16,17 @@
   "contact.js",
   "favicon.png",
   "favourite-tools.js",
+  "fonts/Lora-italic-latin-ext.woff2",
+  "fonts/Lora-italic-latin.woff2",
+  "fonts/Lora-normal-latin-ext.woff2",
+  "fonts/Lora-normal-latin.woff2",
   "fonts/NotoNaskhArabic.ttf",
+  "fonts/NotoSans-italic-latin-ext.woff2",
+  "fonts/NotoSans-italic-latin.woff2",
+  "fonts/NotoSans-normal-latin-ext.woff2",
+  "fonts/NotoSans-normal-latin.woff2",
+  "fonts/NotoSansDevanagari-normal-devanagari.woff2",
+  "fonts/NotoSansTamil-normal-tamil.woff2",
   "fonts/ScheherazadeNew-Bold.woff2",
   "fonts/ScheherazadeNew-Regular.woff2",
   "geometry.svg",
@@ -47,5 +57,6 @@
   "site-shell.js",
   "stories.js",
   "theme.css",
-  "theme.js"
+  "theme.js",
+  "typography.css"
 ]

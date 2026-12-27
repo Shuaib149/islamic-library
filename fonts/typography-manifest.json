@@ -1,0 +1,95 @@
+{
+  "source": "Google Fonts CSS API, unmodified WOFF2 subsets",
+  "fonts": [
+    {
+      "family": "Lora",
+      "style": "italic",
+      "subset": "latin-ext",
+      "file": "Lora-italic-latin-ext.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIhMX1D_JOuMw_LL_tLtfOm84TX.woff2",
+      "bytes": 21120,
+      "sha256": "9568adfab37a5b030e75c6651f833406bf541ff7621ea8c6059249b39edb258c"
+    },
+    {
+      "family": "Lora",
+      "style": "italic",
+      "subset": "latin",
+      "file": "Lora-italic-latin.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIhMX1D_JOuMw_LIftLtfOm8w.woff2",
+      "bytes": 40648,
+      "sha256": "3d536d49566e82a7905c8b0096758005f6616029ac08528d1f4789c1100dff6a"
+    },
+    {
+      "family": "Lora",
+      "style": "normal",
+      "subset": "latin-ext",
+      "file": "Lora-normal-latin-ext.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMwT7I_FMl_GW8g.woff2",
+      "bytes": 20176,
+      "sha256": "55606fbc76dc232c5beb8ef584d7b4f7f76e31a9f27877112e75484356462781"
+    },
+    {
+      "family": "Lora",
+      "style": "normal",
+      "subset": "latin",
+      "file": "Lora-normal-latin.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMwr7I_FMl_E.woff2",
+      "bytes": 37792,
+      "sha256": "6b102ab35aa1f2b315788bb4853434ed1e52137603bf7a3da71a682276748d45"
+    },
+    {
+      "family": "Noto Sans",
+      "style": "italic",
+      "subset": "latin-ext",
+      "file": "NotoSans-italic-latin-ext.woff2",
+      "url": "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevtt3OmHS91ixg0.woff2",
+      "bytes": 189124,
+      "sha256": "5951bfbd34996269787a8f1f2419bca2ca4380662d4fd492efc76c0cd6c3862f"
+    },
+    {
+      "family": "Noto Sans",
+      "style": "italic",
+      "subset": "latin",
+      "file": "NotoSans-italic-latin.woff2",
+      "url": "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevtuXOmHS91iw.woff2",
+      "bytes": 39604,
+      "sha256": "fc468dfc2ef6b34e9893188f0cd0999985c22b95d977ae84d60d39741de6e73f"
+    },
+    {
+      "family": "Noto Sans",
+      "style": "normal",
+      "subset": "latin-ext",
+      "file": "NotoSans-normal-latin-ext.woff2",
+      "url": "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5aDdu3mhPy1Fig.woff2",
+      "bytes": 168144,
+      "sha256": "be4f6d04a074f3887553c9b1c09e563470f3fe975456a13fc5bf7e20b5612976"
+    },
+    {
+      "family": "Noto Sans",
+      "style": "normal",
+      "subset": "latin",
+      "file": "NotoSans-normal-latin.woff2",
+      "url": "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5a7du3mhPy0.woff2",
+      "bytes": 35856,
+      "sha256": "afc7a910f4ff04ee2ff7b3a2ef8b24f8340b8ea8d8125f2779f1f0b69d1b56b9"
+    },
+    {
+      "family": "Noto Sans Devanagari",
+      "style": "normal",
+      "subset": "devanagari",
+      "file": "NotoSansDevanagari-normal-devanagari.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansdevanagari/v33/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3NaV_SNmI0b8QQCQmHN5TV_5Kl4-GIB.woff2",
+      "bytes": 120232,
+      "sha256": "129e051f25c69c8d6e2725562b3916c5aabea2806dd6baca3a349ec99cea5140"
+    },
+    {
+      "family": "Noto Sans Tamil",
+      "style": "normal",
+      "subset": "tamil",
+      "file": "NotoSansTamil-normal-tamil.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanstamil/v31/ieVp2YdFI3GCY6SyQy1KfStzYKZgzN1z4LKDbeZce-048cFpwFNLIdyzxg.woff2",
+      "bytes": 50444,
+      "sha256": "638b641579abe5d74506bbceeec8f92048baa2a62f0a1b0a19a2fcb7985b7c14"
+    }
+  ]
+}
