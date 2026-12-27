@@ -1,0 +1,45 @@
+/* Approved green/gold frame. The patterned band is slimmer than the sample. */
+.quran-frame{
+ --quran-paper:#fffaf0;
+ --quran-frame-green:#174b3e;
+ --quran-frame-gold:#af853b;
+ --quran-pattern-height:44px;
+ --quran-gold-height:30px;
+ --quran-footer-height:calc(var(--quran-pattern-height) + var(--quran-gold-height));
+ box-sizing:border-box;border:1px solid var(--quran-frame-gold);border-radius:12px;
+ background:var(--quran-paper);box-shadow:0 6px 24px #173c3509;
+ padding:2rem 2rem calc(var(--quran-footer-height) + 1.5rem);
+}
+.quran-frame::before{
+ inset:5px 5px calc(var(--quran-footer-height) + 9px);
+ border:2px solid var(--quran-frame-green);border-image:none;
+ box-shadow:inset 0 0 0 3px var(--quran-paper),inset 0 0 0 4px #dbc38f;
+ border-radius:8px;
+ pointer-events:none;
+}
+.quran-frame::after{
+ inset:auto 0 0;height:var(--quran-footer-height);box-sizing:border-box;border:0;border-radius:0 0 11px 11px;
+ background:
+  linear-gradient(#b28b40,#b28b40) left top/100% 6px no-repeat,
+  linear-gradient(105deg,#fff1bc 0%,#bd8c38 17%,#f0d99b 31%,#a87224 50%,#f9e9b1 72%,#cc9f4f 89%,#efcf87 100%) left 6px/100% calc(var(--quran-gold-height) - 6px) no-repeat,
+  url('quran-green-band.svg') center bottom/58.667px 44px repeat-x,
+  var(--quran-frame-green);
+ pointer-events:none;
+}
+.quran-frame .quran-surah-heading{width:fit-content;max-width:100%;margin:1rem auto 1.25rem;padding:.5rem 1.1rem;border:1px solid #b68a3d;border-radius:9px;background:#f8f0db;direction:ltr;text-align:center}
+/* The live reader retains footer clearance when moved into full-screen mode. */
+.reading-only-stage>#quranReading.quran-frame{padding:clamp(1.5rem,4vw,3rem) clamp(1.5rem,4vw,3rem) calc(var(--quran-footer-height) + 1.5rem)!important}
+html[data-theme=dark] body #quranReading.quran-frame{--quran-paper:#10241e;background:var(--quran-paper)!important;border-color:var(--quran-frame-gold)!important}
+html[data-theme=dark] body #quranReading.quran-frame .quran-surah-heading{background:#203d30!important;border-color:#ad853a!important;color:var(--ink)}
+@media(max-width:600px), (max-height:500px) and (pointer:coarse){
+ .quran-frame{--quran-pattern-height:30px;--quran-gold-height:19px;padding:1.5rem 1.5rem calc(var(--quran-footer-height) + 1.25rem)}
+ .quran-frame::before{inset:3px 3px calc(var(--quran-footer-height) + 6px);border-width:1.5px;box-shadow:inset 0 0 0 2px var(--quran-paper),inset 0 0 0 3px #dbc38f}
+ .quran-frame::after{background-size:100% 4px,100% calc(var(--quran-gold-height) - 4px),40px 30px,auto;background-position:left top,left 4px,center bottom,center}
+ .quran-frame .quran-surah-heading{padding:.45rem .8rem}
+}
+@media print{.quran-frame{--quran-footer-height:0px;padding:2rem 3rem!important}.quran-frame::after{display:none}.quran-frame::before{inset:10px;box-shadow:none;border:1px solid #ad853a}}
+@media print{
+ html[data-theme=dark] body #quranReading.quran-frame,html[data-theme=dark] body #quranReading.quran-frame article{--quran-paper:#fff;background:#fff!important;border-color:#ad853a!important}
+ html[data-theme=dark] body #quranReading.quran-frame :is(.quran-arabic-text,.quran-arabic-flow,.quran-translation,.quran-bismillah,.quran-surah-heading){color:#173c35!important}
+ html[data-theme=dark] body #quranReading.quran-frame .quran-surah-heading{background:#fff!important}
+}
