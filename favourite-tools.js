@@ -6,7 +6,7 @@
  function current(){const params=window.LibraryRoute?.params||new URLSearchParams(location.search);
   if(file==='publication.html'){const id=params.get('book'),match=location.hash.match(/^#page-(\d+)$/),page=match?Number(match[1]):Number(document.getElementById('publicationPage')?.value);return B.bookItem(id,page)}
   if(file==='quran.html'){const m=location.hash.match(/^#verse-(\d+)-(\d+)$/);if(m)return B.quranItem('verse',+m[1],+m[2]);return B.quranItem('page',Number(document.getElementById('quranPage')?.value)||1)}
-  const types={'morning-evening.html':'dhikr','dhikr.html':'dhikr','dua-collection.html':'duas','duas.html':'duas','fortress.html':'fortress'};if(!types[file])return null;
+  const types={'hanafi-prayer-guide.html':'duas','morning-evening.html':'dhikr','dhikr.html':'dhikr','dua-collection.html':'duas','duas.html':'duas','fortress.html':'fortress'};if(!types[file])return null;
   const u=window.LibraryRoute?LibraryRoute.legacyURL():new URL(location.href);u.searchParams.delete('highlight');const url='./'+file+u.search+u.hash;let title=document.querySelector('main h1')?.textContent.trim()||document.title;
   if(file==='morning-evening.html'){const occasion=params.get('occasion')||'morning',plan=params.get('plan')||'easy';title=(occasion[0].toUpperCase()+occasion.slice(1))+' Adkhar · '+plan;u.hash='';return existing({id:'saved:'+u.pathname+u.search,type:'dhikr',section:'dhikr',title,url:'./'+file+u.search,text:document.getElementById('adhkarArabic')?.textContent||''})}
   const target=u.hash?document.getElementById(decodeURIComponent(u.hash.slice(1))):null;if(target)title=target.querySelector('h2,h3')?.textContent||title;

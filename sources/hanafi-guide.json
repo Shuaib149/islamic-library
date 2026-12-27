@@ -1,0 +1,223 @@
+{
+  "title": "Learn Wudu (Ablution) & Salah — Hanafi School",
+  "description": "An illustrated Hanafi guide to wudu (ablution) and a two-rakah prayer, with men’s and women’s posture notes, existing Arabic recitations and source links.",
+  "wudu": [
+    {
+      "id": "wudu-hands",
+      "title": "Wash the hands",
+      "badge": "Recommended · three times",
+      "text": "Wash both hands through the wrists, including between the fingers. Begin with Bismillah.",
+      "alt": "Both hands being washed through the wrists.",
+      "sheet": "wudu-a",
+      "panel": 0
+    },
+    {
+      "id": "wudu-mouth",
+      "title": "Rinse the mouth",
+      "badge": "Recommended · three times",
+      "text": "Use the right hand to take a little water into the mouth, rinse and spit it out. Use miswak if available. Avoid deep gargling while fasting.",
+      "alt": "Water brought to the mouth in a cupped right hand.",
+      "sheet": "wudu-a",
+      "panel": 1
+    },
+    {
+      "id": "wudu-nose",
+      "title": "Rinse the nose",
+      "badge": "Recommended · three times",
+      "text": "Bring a little water gently into the nostrils with the right hand, then clean the nose with the left. Be gentle, particularly when fasting.",
+      "alt": "A small amount of water brought gently to the nostrils.",
+      "sheet": "wudu-a",
+      "panel": 2
+    },
+    {
+      "id": "wudu-face",
+      "title": "Wash the face",
+      "badge": "Obligatory area · wash once; three is sunnah",
+      "text": "Wash from the normal hairline to below the chin, and from ear to ear. Let water reach the full area; take care at the corners of the eyes.",
+      "alt": "Water reaching the forehead, cheeks and chin.",
+      "sheet": "wudu-a",
+      "panel": 3
+    },
+    {
+      "id": "wudu-arms",
+      "title": "Wash the arms",
+      "badge": "Obligatory area · wash once; three is sunnah",
+      "text": "Wash the right hand and arm through the elbow, then the left. Include the elbows and ensure water reaches beneath anything that blocks it.",
+      "alt": "Washing an arm and its elbow, with the sleeve rolled above it.",
+      "sheet": "wudu-b",
+      "panel": 0
+    },
+    {
+      "id": "wudu-head",
+      "title": "Wipe the head",
+      "badge": "Obligatory minimum · one quarter; whole head is sunnah",
+      "text": "With wet hands, wipe the head once. In Hanafi fiqh, wiping at least a quarter is obligatory; the fuller sunnah method wipes the whole head. Wiping is not washing three times.",
+      "alt": "Wet hands passing over the uncovered head.",
+      "sheet": "wudu-b",
+      "panel": 1
+    },
+    {
+      "id": "wudu-ears",
+      "title": "Wipe the ears",
+      "badge": "Recommended · once",
+      "text": "Wipe the inner and outer surfaces of the ears with wet fingers. Work gently; there is no need to force water into the ear canal.",
+      "alt": "Wet fingers wiping around the ears.",
+      "sheet": "wudu-b",
+      "panel": 2
+    },
+    {
+      "id": "wudu-feet",
+      "title": "Wash the feet",
+      "badge": "Obligatory area · wash once; three is sunnah",
+      "text": "Wash the right foot through the ankles, then the left. Include the heels, ankles and spaces between the toes.",
+      "alt": "Washing a bare foot, including the ankle and toes.",
+      "sheet": "wudu-b",
+      "panel": 3
+    }
+  ],
+  "prayer": [
+    {
+      "id": "salah-takbir",
+      "title": "Begin with the opening takbir",
+      "text": "Know which prayer you are offering, face the qiblah and say Allahu Akbar. The intention is in the heart; a fixed spoken formula is not required.",
+      "men": "Raise the hands to the ears, then lower them.",
+      "women": "Raise the hands to shoulder level, keeping the arms covered.",
+      "recitations": [],
+      "alt": "Beginning the prayer with hands raised.",
+      "sheet": "a",
+      "panel": 0
+    },
+    {
+      "id": "salah-standing",
+      "title": "Stand and recite",
+      "text": "In the first rakah, read the opening praise, seek refuge, say Bismillah, then recite al-Fatihah. Say Amin quietly and add a short surah or at least three short verses (or their equivalent).",
+      "men": "Place the right hand over the left below the navel.",
+      "women": "Rest the right hand over the left on the chest, with the body kept compact.",
+      "recitations": [
+        "in-salah-01",
+        "in-salah-10",
+        "in-salah-12"
+      ],
+      "alt": "Standing for Quran recitation.",
+      "sheet": "a",
+      "panel": 1
+    },
+    {
+      "id": "salah-ruku",
+      "title": "Bow in ruku",
+      "text": "Say Allahu Akbar and bow. Recite Subhana Rabbiyal Azim three times, calmly.",
+      "men": "Hold the knees, with the back straight and the head aligned.",
+      "women": "Bend enough for the hands to reach the knees; keep fingers together and elbows near the sides.",
+      "recitations": [
+        "in-salah-13"
+      ],
+      "alt": "Bowing with hands on the knees.",
+      "sheet": "a",
+      "panel": 2
+    },
+    {
+      "id": "salah-rise",
+      "title": "Stand upright again",
+      "text": "While rising, say Sami Allahu liman hamidah. Stand fully upright and praise Allah before moving down to prostration.",
+      "men": "Let the arms rest at the sides.",
+      "women": "Return fully upright, with the arms at the sides beneath the garment.",
+      "recitations": [
+        "hisn-38",
+        "in-salah-19"
+      ],
+      "alt": "Standing fully upright after bowing.",
+      "sheet": "a",
+      "panel": 3
+    },
+    {
+      "id": "salah-sujud",
+      "title": "Make the first prostration",
+      "text": "Say Allahu Akbar and lower into sajdah. Place the forehead and nose on the ground, with the hands and knees supported and the feet in contact. Recite Subhana Rabbiyal Ala three times.",
+      "men": "Keep the forearms off the floor and the abdomen away from the thighs; direct the toes towards the qiblah.",
+      "women": "Keep the limbs close together, abdomen near the thighs and forearms resting on the ground.",
+      "recitations": [
+        "in-salah-25"
+      ],
+      "alt": "Prostrating with forehead and nose on the ground.",
+      "sheet": "b",
+      "panel": 0
+    },
+    {
+      "id": "salah-sit-between",
+      "title": "Sit, then prostrate a second time",
+      "text": "Say Allahu Akbar and sit upright briefly. Then say Allahu Akbar and repeat the prostration. This completes one rakah. Stand for the second rakah and repeat recitation, bowing and the two prostrations; omit the first-rakah opening praise and seeking refuge.",
+      "men": "Sit on the laid-flat left foot, with the right foot upright.",
+      "women": "Sit on the left hip with both legs and feet positioned to the right.",
+      "recitations": [],
+      "alt": "Sitting calmly between the two prostrations.",
+      "sheet": "b",
+      "panel": 1
+    },
+    {
+      "id": "salah-final-sitting",
+      "title": "Sit after the second rakah",
+      "text": "After the second prostration of the second rakah, sit and recite the Tashahhud. In a two-rakah prayer, continue with salawat and a transmitted dua before finishing.",
+      "men": "Keep the hands on the thighs while sitting on the left foot.",
+      "women": "Keep the hands on the thighs, seated with both feet to the right.",
+      "recitations": [
+        "in-salah-37",
+        "in-salah-38",
+        "in-salah-39"
+      ],
+      "alt": "The final sitting for Tashahhud and salawat.",
+      "sheet": "b",
+      "panel": 2
+    },
+    {
+      "id": "salah-salam",
+      "title": "Finish with salam",
+      "text": "Turn the head to the right, then to the left, saying As-salamu alaykum wa rahmatullah each way. The two-rakah example is now complete.",
+      "men": "Keep the seated posture while turning the head.",
+      "women": "Keep the seated posture while turning the head.",
+      "recitations": [
+        "in-salah-49"
+      ],
+      "alt": "Sitting and turning the head to give salam.",
+      "sheet": "b",
+      "panel": 3
+    }
+  ],
+  "references": [
+    {
+      "id": "wudu-method",
+      "title": "Wudu: obligations and the recommended sequence",
+      "label": "SeekersPath · Hanafi wudu guide",
+      "url": "https://www.seekerspath.co.uk/wp-content/uploads/2018/12/Q-ID0609-What-is-the-method-of-Wudu-What-are-the-Fard-and-Sunnah-Acts-What-breaks-Wudu.pdf"
+    },
+    {
+      "id": "head-wiping",
+      "title": "The obligatory minimum and full-head wiping",
+      "label": "SeekersGuidance · Should I wipe every hair in wudu?",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/should-i-wipe-every-hair-in-wudu/"
+    },
+    {
+      "id": "prayer-method",
+      "title": "The prayer sequence and posture details",
+      "label": "Darul Ifta Birmingham · Method of Hanafi Salah",
+      "url": "https://daruliftabirmingham.co.uk/method-of-hanafi-salah/"
+    },
+    {
+      "id": "posture",
+      "title": "Men’s and women’s posture differences",
+      "label": "SeekersGuidance · Differences in Hanafi prayer",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/what-are-the-differences-between-the-prayer-of-a-man-and-a-woman-in-the-hanafi-school/"
+    },
+    {
+      "id": "sitting",
+      "title": "Women’s sitting and prostration",
+      "label": "SeekersGuidance · How should a woman sit and prostrate?",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/how-should-a-woman-sit-and-prostrate-in-prayer/"
+    },
+    {
+      "id": "imam",
+      "title": "Quran recitation when following an imam",
+      "label": "SeekersGuidance · Reciting al-Fatihah behind the imam",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/reciting-the-fatiha-behind-the-imam-ruling-maintaining-concentration/"
+    }
+  ]
+}

@@ -17,3 +17,6 @@ html body .recently-viewed h2{font:28px/1.35 Georgia,serif;margin:0 0 .7rem}.rec
 html body .recently-viewed button{min-height:44px;padding:.55rem .8rem;max-width:100%;border:1px solid var(--line,#d5ddcf);border-radius:7px;background:var(--surface,#fff);color:var(--ink,#173c35);font:15px/1.5 Arial,sans-serif;cursor:pointer;white-space:normal}.recently-viewed-list button{flex:none}.recently-viewed .recent-controls{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}.recently-viewed :is(a,button,input):focus-visible{outline:3px solid var(--gold,#ad853a);outline-offset:3px}
 @media(max-width:700px){.reading-preferences-grid,.recently-viewed-list{grid-template-columns:1fr}.recently-viewed-list>li{padding:.8rem}.recently-viewed h2{font-size:25px}}
 @media print{.reading-preferences,.recently-viewed{display:none!important}}
+
+html[data-rp-arabic] body .hanafi-content .hanafi-arabic{font-size:var(--reading-arabic-size)!important}
+html[data-rp-spacing] body .hanafi-content .hanafi-arabic{line-height:var(--reading-arabic-leading)!important}

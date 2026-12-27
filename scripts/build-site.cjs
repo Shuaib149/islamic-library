@@ -1,5 +1,6 @@
 /* One local, dependency-free rebuild after changing content or templates. */
 require('./build-prayer-types.cjs');
+require('./build-hanafi-guide.cjs');
 require('./build-site-pages.cjs');
 require('./build-related-content.cjs');
 require('./build-search-index.cjs');

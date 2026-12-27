@@ -24,7 +24,7 @@
    else if(/translation|meaning/i.test(summary.textContent)||e.dataset.kind==='meaning'){for(const p of e.querySelectorAll(':scope>p')){p.dataset.readingLanguage=language(p.textContent);p.classList.add('reading-translation-text')}const langs=[...new Set([...e.querySelectorAll(':scope>p')].map(p=>p.dataset.readingLanguage))];if(langs.length===1){name=langs[0];e.dataset.readingLanguage=name}}
    if(!name)continue;const previous=disclosureState.get(e)||{original:e.open,choice:'default'},choice=prefs[name];if(choice!==previous.choice){if(choice==='show')e.open=true;else if(choice==='default')e.open=previous.original}disclosureState.set(e,{...previous,choice});
   }
-  for(const e of document.querySelectorAll('.fortress-entry>p:not(.fortress-arabic):not(.fortress-meta):not(.fortress-reference),.story-article .card>p,.story-article .card>ul,.story-article .card>ol'))e.classList.add('reading-prose-text');
+  for(const e of document.querySelectorAll('.fortress-entry>p:not(.fortress-arabic):not(.fortress-meta):not(.fortress-reference),.story-article .card>p,.story-article .card>ul,.story-article .card>ol,.hanafi-content .guide-step-copy>p:not(.hanafi-arabic):not(.guide-inline-formula)'))e.classList.add('reading-prose-text');
   // Fortress source paragraphs are unlabelled. Recognise standalone romanised
   // prayers and their immediately following meaning; leave other narration alone.
   for(const e of document.querySelectorAll('.fortress-entry>p.reading-prose-text')){
@@ -40,7 +40,7 @@
  }
  function init(){
   const file=window.LibraryRoute?.kind||location.pathname.split('/').pop(),isStory=document.body.classList.contains('story-detail-page');
-  const eligible=['duas.html','dua-collection.html','fortress.html','morning-evening.html','dhikr.html','quran.html','publication.html'];
+  const eligible=['hanafi-prayer-guide.html','duas.html','dua-collection.html','fortress.html','morning-evening.html','dhikr.html','quran.html','publication.html'];
   const home=document.body.classList.contains('landing-home'),saved=file==='bookmarks.html'||file==='offline.html';
   if(home||saved||eligible.includes(file)||isStory){
    panel=node('details',undefined,'reading-preferences');panel.id='readingPreferences';panel.append(node('summary','Reading preferences'));const content=node('div',undefined,'reading-preferences-content'),intro=node('p','Make reading comfortable. These choices follow you across text reading pages on this browser.','feature-help'),grid=node('div',undefined,'reading-preferences-grid');
