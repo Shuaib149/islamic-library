@@ -1,0 +1,11 @@
+/* Register future translations here through quran/translations/manifest.json. */
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
+const root=path.resolve(__dirname,'..'),dir=path.join(root,'quran/translations'),context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'quran-data.js'),'utf8'),context);
+const verses=context.window.QURAN_DATA.verses,expected=verses.map(v=>v.surah+'|'+v.ayah),manifest=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json'),'utf8')),ids=new Set(),catalog=[];
+for(const item of manifest){if(!/^[a-z]{2}\.[a-z0-9-]+$/.test(item.id)||ids.has(item.id))throw Error('Invalid or duplicate translation ID');ids.add(item.id);const meta={...item};delete meta.sourceFile;
+ if(item.field){if(!['english','urdu'].includes(item.field)||!verses.every(v=>typeof v[item.field]==='string'&&v[item.field]))throw Error('Missing built-in translation');}
+ else{const file=path.resolve(dir,item.sourceFile);if(!file.startsWith(dir+path.sep))throw Error('Invalid source path');const bytes=fs.readFileSync(file),source=bytes.toString('utf8').replace(/^\uFEFF/,''),rows=source.split(/\r?\n/).filter(l=>l.trim()&&!l.startsWith('#')),text=[];if(rows.length!==expected.length)throw Error(item.id+' must have exactly '+expected.length+' verses');rows.forEach((row,i)=>{const m=/^(\d+)\|(\d+)\|(.*)$/.exec(row);if(!m||m[1]+'|'+m[2]!==expected[i]||!m[3].trim())throw Error('Misaligned or empty verse '+item.id+' '+(i+1));text.push(m[3])});const footerAt=source.indexOf('# --------------------------------------------------------------------');meta.sourceFooter=footerAt<0?'':source.slice(footerAt).trim();meta.sha256=crypto.createHash('sha256').update(bytes).digest('hex');meta.src='./quran/translations/'+item.id+'.json';fs.writeFileSync(path.join(dir,item.id+'.json'),JSON.stringify({id:item.id,verses:text})+'\n');}
+ meta.count=verses.length;catalog.push(meta);
+}
+fs.writeFileSync(path.join(root,'quran-translations-data.js'),'/* Generated registry; translation text is loaded only when needed. */\nwindow.QURAN_TRANSLATIONS_DATA='+JSON.stringify(catalog)+';\n');
+console.log(catalog.length+' Quran translations; '+verses.length+' aligned verses each');

@@ -24,3 +24,9 @@ Some reference pages overlap in verse content, and some verses continue across p
 The digital reader uses the existing local Scheherazade New font and original emerald/gold theme with gold arabesque border artwork. It follows the reference’s verse grouping while reflowing lines for the available screen width. It is not a facsimile or a promise of exactly 15 rendered text lines on every device. Open the linked original PDF for the exact printed line arrangement, typography and marginal marks. Source numbering is the supplied Uthmani verse numbering.
 
 All scripts, fonts, source files and decorative artwork are local. External links are optional source citations; no internet connection is needed while the NAS is reachable. No audio or new religious commentary has been generated.
+
+## Additional supplied translations
+
+Six further translations are stored unchanged in `translations/source/`: Talal Itani and Saheeh International (English), Muhammad Farooq Khan and Muhammad Ahmed (Hindi), Einar Berg (Norwegian), Knut Bernström (Swedish), and the Tamil file credited to Jan Turst Foundation. The two supplied Hindi files were byte-identical; only one is imported. Source footers and SHA-256 checksums are retained in `quran-translations-data.js`.
+
+Every imported translation is validated against all 6,236 original verse references. Only translation rows are extracted into the reader JSON files; their wording is preserved. These additions do not alter the original Arabic, Pickthall, Jalandhry, transliteration or reference page mapping. See [Tanzil’s translation collection](https://tanzil.net/trans/) for source information.

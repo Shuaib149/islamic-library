@@ -1,0 +1,82 @@
+[
+  {
+    "id": "en.pickthall",
+    "language": "en",
+    "languageName": "English",
+    "nativeName": "English",
+    "name": "Pickthall",
+    "translator": "Mohammed Marmaduke William Pickthall",
+    "field": "english",
+    "direction": "ltr"
+  },
+  {
+    "id": "en.itani",
+    "language": "en",
+    "languageName": "English",
+    "nativeName": "English",
+    "name": "Talal Itani",
+    "translator": "Talal Itani",
+    "sourceFile": "source/en.itani.txt",
+    "direction": "ltr"
+  },
+  {
+    "id": "en.sahih",
+    "language": "en",
+    "languageName": "English",
+    "nativeName": "English",
+    "name": "Saheeh International",
+    "translator": "Saheeh International",
+    "sourceFile": "source/en.sahih.txt",
+    "direction": "ltr"
+  },
+  {
+    "id": "ur.jalandhry",
+    "language": "ur",
+    "languageName": "Urdu",
+    "nativeName": "اردو",
+    "name": "Jalandhry",
+    "translator": "Fateh Muhammad Jalandhry",
+    "field": "urdu",
+    "direction": "rtl"
+  },
+  {
+    "id": "hi.farooq",
+    "language": "hi",
+    "languageName": "Hindi",
+    "nativeName": "हिन्दी",
+    "name": "Farooq Khan & Ahmed",
+    "translator": "Muhammad Farooq Khan and Muhammad Ahmed",
+    "sourceFile": "source/hi.farooq.txt",
+    "direction": "ltr"
+  },
+  {
+    "id": "no.berg",
+    "language": "no",
+    "languageName": "Norwegian",
+    "nativeName": "Norsk",
+    "name": "Einar Berg",
+    "translator": "Einar Berg",
+    "sourceFile": "source/no.berg.txt",
+    "direction": "ltr"
+  },
+  {
+    "id": "sv.bernstrom",
+    "language": "sv",
+    "languageName": "Swedish",
+    "nativeName": "Svenska",
+    "name": "Bernström",
+    "translator": "Knut Bernström",
+    "sourceFile": "source/sv.bernstrom.txt",
+    "direction": "ltr"
+  },
+  {
+    "id": "ta.tamil",
+    "language": "ta",
+    "languageName": "Tamil",
+    "nativeName": "தமிழ்",
+    "name": "ஜான் டிரஸ்ட்",
+    "translator": "Jan Turst Foundation",
+    "sourceFile": "source/ta.tamil.txt",
+    "direction": "ltr"
+  }
+]
