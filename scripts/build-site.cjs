@@ -2,6 +2,14 @@
 require('./build-prayer-types.cjs');
 require('./build-hanafi-guide.cjs');
 require('./build-quran-translations.cjs');
+require('./build-ramadan-guide.cjs');
+require('./build-purification-guide.cjs');
+require('./build-womens-worship.cjs');
+require('./build-zakah-guide.cjs');
+require('./build-manners-guide.cjs');
+require('./build-halal-living.cjs');
+require('./build-arabic-reading.cjs');
+require('./build-hajj-umrah.cjs');
 require('./build-learning.cjs');
 require('./build-reading.cjs');
 require('./build-reflections.cjs');

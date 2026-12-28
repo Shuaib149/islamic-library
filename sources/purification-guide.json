@@ -1,0 +1,257 @@
+{
+  "title": "Everyday purification",
+  "sections": [
+    {
+      "id": "begin",
+      "title": "Three different questions about purity",
+      "paragraphs": [
+        "Taharah means purification. For everyday worship, separate three questions: is there an actual impurity to wash away, do I need wudu, or do I need ghusl? These are related but different matters.",
+        "Najasa is physical impurity, such as urine or stool. Wudu is the ritual washing for minor ritual impurity; ghusl is the full ritual bath for major ritual impurity. Physical impurity touching your skin does not by itself require ghusl."
+      ],
+      "references": [
+        "quran",
+        "ghusl-required"
+      ],
+      "links": []
+    },
+    {
+      "id": "toilet",
+      "title": "After using the toilet",
+      "paragraphs": [
+        "Istinja means cleaning the private parts after relieving yourself. Allow urination to finish normally, then clean the affected external area. Use the left hand where able, and protect your privacy.",
+        "In Hanafi teaching, clean, effective toilet tissue can suffice when the impurity remains at its place of exit and the immediately surrounding area. Water is preferable; using tissue first and then water is a good practical method. If impurity spreads beyond that area, wash it away rather than relying on wiping alone.",
+        "Clean the outside; internal washing is not required. Once the area is clean, finish rather than repeatedly checking. Istinja cleans the affected area; it does not replace wudu after urination or a bowel movement."
+      ],
+      "references": [
+        "toilet-hadith",
+        "toilet",
+        "misgivings"
+      ],
+      "links": []
+    },
+    {
+      "id": "wudu",
+      "title": "When you need wudu",
+      "paragraphs": [
+        "Before prayer, you need wudu unless you already have valid wudu, or a valid alternative applies. You do not need to renew it simply because a new prayer time has entered. The special rules for a chronic excuse are explained below.",
+        "In the Hanafi school, the four obligatory acts are washing the face, washing both arms including the elbows, wiping at least a quarter of the head, and washing both feet including the ankles. The illustrated guide also teaches the fuller sunnah practice.",
+        "Use clean water and make sure it reaches the required areas. Remove a coating that blocks water from an area that must be washed. Washing an obligatory area thoroughly once fulfils that washing requirement; repeated washing is not a remedy for mere doubt."
+      ],
+      "references": [
+        "quran",
+        "retained-wudu",
+        "wudu-method"
+      ],
+      "links": [
+        {
+          "title": "Illustrated Hanafi wudu guide",
+          "url": "./hanafi-prayer-guide.html#wudu"
+        }
+      ]
+    },
+    {
+      "id": "breaks-wudu",
+      "title": "Common things that break wudu — Hanafi",
+      "paragraphs": [
+        "Urine, stool and passing wind break wudu. So do unconsciousness and sleep when the seat is not firmly planted, such as sleeping lying down. Seated sleep has details; the rule is not simply that every moment of drowsiness breaks wudu.",
+        "In Hanafi teaching, blood or pus flowing beyond the point of a wound and a mouthful of vomit also break wudu. Other recognised schools differ on bleeding and vomiting. This is a practical introduction, not a complete list of every nullifier.",
+        "Merely touching your spouse or touching the private parts does not by itself break wudu in the Hanafi school. A discharge is a separate matter. Other schools differ on touch, so follow a coherent method with a reliable teacher."
+      ],
+      "references": [
+        "nullifiers",
+        "touch"
+      ],
+      "links": []
+    },
+    {
+      "id": "ghusl-when",
+      "title": "When ghusl is required",
+      "paragraphs": [
+        "Ghusl is required after sexual intercourse involving penetration, even without ejaculation, and after ejaculation associated with sexual desire. On waking after a sexual dream, finding semen requires ghusl; the dream alone without discharge does not.",
+        "Ghusl is also required when menstruation or postnatal bleeding has legally ended, before resuming prayer. Irregular bleeding and uncertainty about when a period ends need individual guidance; do not treat every kind of discharge as menstruation or semen.",
+        "Wudu alone does not replace an obligatory ghusl. On the other hand, ordinary dirt or an impurity on a garment does not automatically mean that a full ritual bath is needed."
+      ],
+      "references": [
+        "ghusl-required",
+        "dream"
+      ],
+      "links": [
+        {
+          "title": "Women’s worship essentials",
+          "url": "./womens-worship.html"
+        }
+      ]
+    },
+    {
+      "id": "ghusl",
+      "title": "How to perform ghusl — Hanafi",
+      "paragraphs": [
+        "Begin with the intention to purify yourself for worship. The minimum valid Hanafi ghusl requires rinsing the mouth, rinsing the nose, and washing the entire external body, including the hair roots. Remove anything that blocks water from reaching an area that must be washed.",
+        "A shower can fulfil these requirements. Let water reach the whole body, including easily missed areas such as skin folds and behind the ears. Rinse the mouth and nose gently; do not exaggerate, particularly while fasting.",
+        "The fuller sunnah method begins with washing the hands and private parts, removing impurity and making wudu, followed by washing the head and body, beginning with the right side. The source distinguishes these recommended details from the minimum requirements. Other schools differ on some requirements."
+      ],
+      "references": [
+        "ghusl-method"
+      ],
+      "links": [
+        {
+          "title": "Before you begin prayer",
+          "url": "./hanafi-prayer-guide.html#prepare"
+        }
+      ]
+    },
+    {
+      "id": "impurities",
+      "title": "Impurity on clothes, skin or the prayer place",
+      "paragraphs": [
+        "When you know that a particular area has urine, stool or another impurity on it, clean that area. You do not have to wash an entire garment or room because one spot is affected.",
+        "Remove any solid substance and wash the affected area with clean water. For visible impurity, the aim is to remove the substance, not to meet an arbitrary number of washes. For known impurity that is no longer visible, wash until reasonably confident that it is removed; the linked Hanafi guidance explains washing and rinsing methods.",
+        "A stain that remains despite ordinary washing can be excused when it is difficult to remove. Do not equate every remaining mark with remaining impurity. If you have an unusual material or a specific contamination question, ask about it rather than repeatedly washing everything."
+      ],
+      "references": [
+        "washing",
+        "stains"
+      ],
+      "links": []
+    },
+    {
+      "id": "tayammum",
+      "title": "When water cannot be used",
+      "paragraphs": [
+        "Tayammum is an alternative ritual purification using a suitable clean earth-based material when the conditions for it apply. The Quran provides this concession where water is unavailable; recognised guidance also addresses cases where using water would cause harm.",
+        "It is not simply a shortcut because washing is inconvenient. Before relying on it, learn the conditions, suitable materials and method in your school from a teacher. This introductory section is not a step-by-step tayammum manual.",
+        "Injury, dressings and medical restrictions can involve different rules, including washing what can be washed or wiping where permitted. Seek guidance for your situation rather than removing a necessary dressing or assuming tayammum always replaces all washing."
+      ],
+      "references": [
+        "quran",
+        "tayammum"
+      ],
+      "links": []
+    },
+    {
+      "id": "doubts",
+      "title": "Common doubts: clean once, then move on",
+      "paragraphs": [
+        "If you are certain you made wudu and only doubtful whether it broke, keep the established state of purity. Sahih Muslim 362 teaches not to leave prayer merely because of a suspicion about passing wind.",
+        "The mention of sound or smell is about certainty, not a requirement that every actual passage of wind must be audible or have an odour. If you know wind passed, renew wudu; a stomach sensation on its own is not that certainty.",
+        "Apply the same measured approach to cleanliness. Do not turn imagined splashes, possible contact or a “what if” into a chain of washing. Finish ordinary cleaning and move on. For persistent, distressing doubts, seek steady support from a trusted teacher rather than collecting ever more washing rules."
+      ],
+      "references": [
+        "doubt",
+        "misgivings"
+      ],
+      "links": []
+    },
+    {
+      "id": "ongoing",
+      "title": "Ongoing leakage, bleeding or other difficulties",
+      "paragraphs": [
+        "Hanafi law has a recognised concession for a legally established chronic excuse, such as persistent leakage that leaves no sufficient interval for a minimal wudu and obligatory prayer during an entire prayer time.",
+        "Occasional leakage does not automatically establish this status. Its continuation and ending also have conditions. Once it applies, the timing of wudu and the effect of the excused discharge have special rules; other nullifiers remain relevant.",
+        "Ask a qualified Hanafi teacher to help establish your situation and a practical prayer routine. You should not be left repeatedly restarting purification or missing prayer while trying to resolve the question alone."
+      ],
+      "references": [
+        "chronic"
+      ],
+      "links": []
+    }
+  ],
+  "references": [
+    {
+      "id": "quran",
+      "title": "Quran 5:6",
+      "url": "https://quran.com/5/6",
+      "summary": "The Quranic foundation for wudu, major purification and tayammum."
+    },
+    {
+      "id": "toilet-hadith",
+      "title": "Sahih al-Bukhari 152",
+      "url": "https://sunnah.com/bukhari:152",
+      "summary": "Anas reports bringing water for the Prophet’s cleansing after relieving himself."
+    },
+    {
+      "id": "toilet",
+      "title": "SeekersGuidance: cleaning after the toilet",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/what-is-the-best-way-to-clean-oneself-after-using-the-toilet/",
+      "summary": "Shaykh Faraz Rabbani explains Hanafi istinja, water, tissue and when washing is necessary."
+    },
+    {
+      "id": "nullifiers",
+      "title": "SeekersGuidance: Hanafi nullifiers of wudu",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/could-you-please-list-all-the-nullifiers-of-ablution-according-to-the-hanafi-school/",
+      "summary": "Shaykh Faraz Rabbani summarises the Hanafi rulings from al-Hadiyya al-Alaiyya."
+    },
+    {
+      "id": "touch",
+      "title": "SeekersGuidance: touching the private parts",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/does-drying-or-touching-the-private-parts-necessitate-wudu/",
+      "summary": "Hanafi discussion distinguishing touch from a discharge that breaks wudu."
+    },
+    {
+      "id": "ghusl-required",
+      "title": "SeekersGuidance: impurity, wudu and ghusl",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/does-contact-with-impurities-make-a-ritual-bath-obligatory-or-affect-our-ability-to-pray/",
+      "summary": "Answered by Tabraze Azam, checked by Faraz Rabbani; distinguishes physical impurity and the causes of major ritual impurity."
+    },
+    {
+      "id": "ghusl-method",
+      "title": "SeekersGuidance: the method of ghusl",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/what-is-the-proper-method-of-performing-the-ritual-bath-ghusl/",
+      "summary": "Shaykh Yusuf Weltch, checked by Faraz Rabbani; distinguishes minimum Hanafi requirements from the fuller sunnah method."
+    },
+    {
+      "id": "washing",
+      "title": "SeekersGuidance: washing impurities from clothing",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/how-do-i-hand-wash-clothes-to-remove-impurities/",
+      "summary": "Practical Hanafi guidance on removing visible and non-visible impurity without excessive washing."
+    },
+    {
+      "id": "stains",
+      "title": "SeekersGuidance: stains remaining after washing",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/stains-remain-on-clothing-after-washing-it/",
+      "summary": "Explains the treatment of traces that are difficult to remove after cleaning."
+    },
+    {
+      "id": "tayammum",
+      "title": "SeekersGuidance: when tayammum is available",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/can-i-perform-tayamum-when-only-wudu-facilities-are-available/",
+      "summary": "Shaykh Faraz Rabbani explains genuine unavailability of water and harm or undue hardship, rather than convenience alone."
+    },
+    {
+      "id": "doubt",
+      "title": "Sahih Muslim 362",
+      "url": "https://sunnah.com/muslim:362",
+      "summary": "A person certain of purity is not instructed to abandon it because of a doubt about passing wind."
+    },
+    {
+      "id": "misgivings",
+      "title": "SeekersGuidance: misgivings about impurities",
+      "url": "https://seekersguidance.org/answers/general-counsel/how-do-i-deal-with-misgivings-related-to-impurities/",
+      "summary": "Hanafi guidance on certainty and avoiding conjecture about impurity."
+    },
+    {
+      "id": "chronic",
+      "title": "SeekersGuidance: chronic excuses and ablution",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/the-fiqh-of-chronic-excuses-and-ablution/",
+      "summary": "Shaykh Faraz Rabbani explains the conditions for establishing, maintaining and ending a chronic excuse."
+    },
+    {
+      "id": "retained-wudu",
+      "title": "Sahih Muslim 277",
+      "url": "https://sunnah.com/muslim:277",
+      "summary": "The Prophet offered multiple prayers with one ablution."
+    },
+    {
+      "id": "dream",
+      "title": "Sahih al-Bukhari 282",
+      "url": "https://sunnah.com/bukhari:282",
+      "summary": "The response to Umm Sulaym connects ghusl after a sexual dream with finding a discharge."
+    },
+    {
+      "id": "wudu-method",
+      "title": "Illustrated Hanafi guide: wudu sources",
+      "url": "./hanafi-prayer-guide.html#hanafi-sources",
+      "summary": "The companion guide identifies the Hanafi texts behind its obligatory washing areas and head-wiping detail."
+    }
+  ]
+}

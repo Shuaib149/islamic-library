@@ -1,0 +1,351 @@
+{
+  "title": "Zakah & charity",
+  "sections": [
+    {
+      "id": "begin",
+      "title": "Zakah, sadaqah and Zakat al-Fitr",
+      "paragraphs": [
+        "Zakah, also spelled zakat, is an obligatory act of worship with rules about wealth, timing and recipients. It is not simply a general donation or a fixed deduction from everyone’s salary.",
+        "Sadaqah commonly means voluntary charity: you can give without owning a nisab or waiting a year. Its uses are broader than zakah. A worthwhile cause may be suitable for sadaqah without qualifying for zakah.",
+        "Zakat al-Fitr is a separate obligation connected with the end of Ramadan. Paying it does not replace the zakah due on wealth. This guide focuses on annual zakah on money, gold, silver and trading assets, not the separate rules for crops or livestock."
+      ],
+      "references": [
+        "pillar",
+        "sadaqah",
+        "fitr"
+      ],
+      "links": [
+        {
+          "title": "Zakat al-Fitr and Eid",
+          "url": "./ramadan-fasting.html#eid"
+        },
+        {
+          "title": "Halal everyday living and earnings",
+          "url": "./halal-everyday-living.html"
+        }
+      ]
+    },
+    {
+      "id": "who-pays",
+      "title": "Who pays? Think about the owner",
+      "paragraphs": [
+        "Under the Hanafi approach used here, zakah on this kind of wealth is due from a Muslim who has reached puberty, has the capacity for religious responsibility, and meets the ownership, nisab and lunar-year conditions. Other schools differ on zakah from children’s wealth.",
+        "Calculate for each owner, not for the household as one pot. A spouse’s money or gifted jewellery is not automatically yours. For joint savings, identify your actual share rather than including the same balance in two people’s calculations.",
+        "Employment alone does not make zakah due, and being unemployed does not automatically remove it. What matters is the qualifying wealth you own and the applicable conditions."
+      ],
+      "references": [
+        "who",
+        "shared"
+      ],
+      "links": []
+    },
+    {
+      "id": "nisab",
+      "title": "Nisab: the minimum threshold",
+      "paragraphs": [
+        "Nisab is the threshold used to determine whether zakah is due. It is linked to gold or silver, so its value in your currency changes with market prices. This page does not publish a live rate.",
+        "The choice of benchmark depends on the assets and the scholarly guidance followed. For cash or mixed wealth, confirm the applicable nisab with a reliable Hanafi service or teacher on your zakah date; gold and silver benchmarks can differ considerably.",
+        "Once the conditions are met, apply the rate to the whole net zakatable amount. Do not subtract the nisab as though it were a tax-free allowance."
+      ],
+      "references": [
+        "nisab",
+        "basics"
+      ],
+      "links": []
+    },
+    {
+      "id": "year",
+      "title": "Your lunar year and zakah date",
+      "paragraphs": [
+        "For these assets, the zakah year, or hawl, is a lunar year. Establish when you first owned the qualifying minimum and record the corresponding Islamic-calendar anniversary. Zakah need not fall in Ramadan.",
+        "Hanafi guidance considers the nisab at the beginning and end of the year, with further rules if wealth is completely depleted. If your balance fluctuates or you lost all qualifying wealth, ask how that affects your anniversary.",
+        "In Hanafi calculation, qualifying money acquired during an existing zakah year is generally added to the wealth assessed on the due date. Each new salary payment does not automatically start a separate year. Other schools differ in their treatment of new wealth."
+      ],
+      "references": [
+        "year",
+        "basics"
+      ],
+      "links": []
+    },
+    {
+      "id": "assets",
+      "title": "What normally goes into the calculation?",
+      "paragraphs": [
+        "Common zakatable assets include cash, bank balances, gold, silver and business stock held for sale. Money owed to you and investments can also be relevant, but access, recoverability and the type of investment affect their treatment.",
+        "In Hanafi teaching, gold and silver jewellery are included even when worn personally, subject to the overall conditions. Other schools recognise exemptions for some personal-use jewellery. Obtain a suitable valuation rather than using the original shop price without checking.",
+        "Your own home, ordinary household belongings and a car for personal use are not normally included as zakatable trading assets. An item bought for resale is a different case. Pensions, shares, business accounts and property investments deserve specific guidance."
+      ],
+      "references": [
+        "assets",
+        "jewellery",
+        "basics"
+      ],
+      "links": []
+    },
+    {
+      "id": "deductions",
+      "title": "Which debts can be deducted?",
+      "paragraphs": [
+        "Deduct only liabilities that qualify under the guidance you follow. An outstanding bill or an immediately payable debt is not necessarily treated like the whole remaining balance of a long mortgage or student loan.",
+        "Hanafi scholars discuss how instalments and long-term debts are treated; contemporary approaches differ. Do not automatically deduct every future payment, planned purchase or ordinary living expense. First establish which deductions apply to your circumstances.",
+        "The examples below assume that any deduction shown has already been checked and confirmed as allowable. They teach arithmetic, not a ruling on your debt agreement."
+      ],
+      "references": [
+        "assets",
+        "jewellery"
+      ],
+      "links": []
+    },
+    {
+      "id": "calculation",
+      "title": "A simple calculation, step by step",
+      "paragraphs": [
+        "On your established zakah date, list the zakatable assets you own and value them appropriately in one currency. Subtract the deductions that actually qualify. Compare the resulting net amount with the applicable nisab.",
+        "If the ownership, lunar-year and other conditions are met, the ordinary rate for the assets covered here is 2.5% of that net amount: multiply by 0.025, or divide by 40. This is not a universal rate for every kind of agricultural or other zakah.",
+        "Keep a private record of the date, valuations, calculation and payments. If past years were missed or the first due date is uncertain, ask for help reconstructing them instead of assuming one current payment settles all earlier obligations."
+      ],
+      "references": [
+        "calculation",
+        "nisab"
+      ],
+      "links": []
+    },
+    {
+      "id": "examples",
+      "title": "Three worked examples",
+      "paragraphs": [
+        "These invented examples use currency units (CU). For arithmetic only, assume a nisab of 1,000 CU in every example. That is a fictional threshold, not a current nisab in any currency.",
+        "Assume an established zakah date, qualifying ownership and a completed lunar year. All deductions shown have already been confirmed as allowable. Actual cases require the appropriate current threshold and asset valuations."
+      ],
+      "references": [
+        "calculation",
+        "nisab"
+      ],
+      "links": []
+    },
+    {
+      "id": "recipients",
+      "title": "Who can receive zakah?",
+      "paragraphs": [
+        "Quran 9:60 names eight categories: people in poverty; people in need; authorised zakah workers; those whose hearts are to be reconciled; freeing people from bondage; qualifying debtors; expenditure in Allah’s cause; and travellers cut off from their resources. These are brief descriptions, not an instruction to treat every modern use of each label as eligible.",
+        "In Hanafi practice, an ordinary direct payment is generally made to an eligible Muslim in need. Eligibility is not determined by salary alone: surplus possessions beyond basic needs and relevant debts matter. Someone can have a job and still qualify, or appear short of cash while owning disqualifying surplus wealth.",
+        "An employee at any charity does not automatically qualify as a zakah worker under the Quranic category. Nor does every loan make its borrower an eligible debtor. The interpretation and current application of categories, including “Allah’s cause,” need qualified guidance."
+      ],
+      "references": [
+        "quran",
+        "assets",
+        "ownership"
+      ],
+      "links": [
+        {
+          "title": "Read Quran 9:60",
+          "url": "./quran.html#verse-9-60"
+        }
+      ]
+    },
+    {
+      "id": "relatives",
+      "title": "Relatives and other restrictions",
+      "paragraphs": [
+        "In Hanafi teaching, do not give your zakah to your parents or grandparents, or your children or grandchildren. An eligible sibling or other qualifying relative can receive it; family membership alone neither qualifies nor disqualifies them.",
+        "Do not assume that a gift between spouses, or paying household maintenance, fulfils zakah. These payments have specific restrictions. Ask about the actual recipient and arrangement before counting them as zakah.",
+        "Other restrictions, including rules concerning recognised Prophetic-family lineage, can matter. If eligibility is unclear, check discreetly with a qualified adviser. Voluntary charity has a wider scope and can support people or causes that are not valid zakah recipients."
+      ],
+      "references": [
+        "definition",
+        "assets"
+      ],
+      "links": []
+    },
+    {
+      "id": "paying",
+      "title": "Pay with intention and protect dignity",
+      "paragraphs": [
+        "Intend your payment as zakah when setting it aside or paying it. Do not assume taxes, a general donation or an unlabelled gift automatically count. The recipient does not need to be told it is zakah, so you can preserve their dignity.",
+        "Hanafi zakah ordinarily requires a valid transfer of ownership to an eligible recipient, directly or through an agent. Building a mosque, paying a general project bill or putting money into an unrestricted charity fund does not automatically meet that requirement.",
+        "If using an organisation, choose its designated zakah route and check how it assesses recipients, transfers ownership and handles administration costs. Give without humiliating people or following a gift with hurtful reminders."
+      ],
+      "references": [
+        "intention",
+        "ownership",
+        "giving"
+      ],
+      "links": []
+    },
+    {
+      "id": "charity",
+      "title": "Keep voluntary charity part of everyday life",
+      "paragraphs": [
+        "Sadaqah can be given in small amounts and outside Ramadan. Use it for broader community needs, family support, relief work or other permissible good causes, while keeping any zakah obligation distinct.",
+        "You can keep separate private records for zakah, Zakat al-Fitr and voluntary gifts. This makes it easier to know what has been fulfilled without treating every donation as interchangeable. Give according to your means and with care for the person receiving it."
+      ],
+      "references": [
+        "sadaqah",
+        "giving",
+        "fitr"
+      ],
+      "links": [
+        {
+          "title": "Everyday manners and character",
+          "url": "./everyday-manners.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "quran",
+      "title": "Quran 9:60",
+      "url": "https://quran.com/9/60",
+      "summary": "The eight named categories of zakah expenditure; applying them requires legal interpretation."
+    },
+    {
+      "id": "pillar",
+      "title": "Sahih al-Bukhari 1395",
+      "url": "https://sunnah.com/bukhari:1395",
+      "summary": "The instruction to Muadh describes obligatory charity taken from the wealthy and returned to the poor."
+    },
+    {
+      "id": "who",
+      "title": "National Zakat Foundation: how zakat works",
+      "url": "https://nzf.org.uk/about-zakat/how-zakat-works/",
+      "summary": "An introduction to who pays, the threshold and the basic calculation."
+    },
+    {
+      "id": "nisab",
+      "title": "National Zakat Foundation: what is nisab?",
+      "url": "https://nzf.org.uk/knowledge/what-is-nisab/",
+      "summary": "Explains the threshold and that it is not subtracted before applying the rate."
+    },
+    {
+      "id": "year",
+      "title": "SeekersGuidance: new wealth during the zakah year",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/how-do-you-determine-how-much-you-pay-for-zakat-when-you-constantly-receive-new-wealth-during-the-year/",
+      "summary": "Tabraze Azam, checked by Faraz Rabbani; Hanafi treatment of wealth acquired during an existing lunar year."
+    },
+    {
+      "id": "basics",
+      "title": "SeekersGuidance: Zakat Simplified",
+      "url": "https://seekersguidance.org/zakatcalculator/",
+      "summary": "Hanafi guidance on ownership, the lunar year, zakatable assets, personal possessions and recipients."
+    },
+    {
+      "id": "assets",
+      "title": "DarulFiqh: Zakat FAQs",
+      "url": "https://islamqa.org/hanafi/darulfiqh/156510/",
+      "summary": "Mufti Faraz ibn Adam’s Hanafi answers, preserved by IslamQA.org, cover assets, deductions and recipient restrictions."
+    },
+    {
+      "id": "jewellery",
+      "title": "SeekersGuidance: benefit, intention and calculation",
+      "url": "https://seekersguidance.org/articles/fiqh-zakat-benefit-intention-calculation/",
+      "summary": "Explains Hanafi zakah on gold and silver and the need for care with debt deductions."
+    },
+    {
+      "id": "calculation",
+      "title": "National Zakat Foundation: calculating zakat",
+      "url": "https://nzf.org.uk/knowledge/how-to-calculate-my-zakat/",
+      "summary": "The basic method: zakatable assets minus deductible liabilities, then 2.5% if the conditions are met."
+    },
+    {
+      "id": "ownership",
+      "title": "SeekersGuidance: ownership, the poor and wealth",
+      "url": "https://seekersguidance.org/articles/featured-articles/fiqh-zakat-ownership-poor-wealth/",
+      "summary": "Hanafi discussion of ownership transfer, eligible recipients and why public projects are not automatically valid zakah expenditure."
+    },
+    {
+      "id": "intention",
+      "title": "SeekersGuidance: the proper way of giving zakah",
+      "url": "https://seekersguidance.org/answers/zakat/what-is-the-ruling-if-one-was-uncertain-about-the-proper-way-of-giving-zakat/",
+      "summary": "Mawlana Ilyas Patel explains intention and transfer of ownership; a recipient need not be told that a payment is zakah."
+    },
+    {
+      "id": "giving",
+      "title": "Quran 2:262–264",
+      "url": "https://quran.com/2/262-264",
+      "summary": "Giving without hurtful reminders or undermining the recipient’s dignity."
+    },
+    {
+      "id": "fitr",
+      "title": "Sahih al-Bukhari 1503",
+      "url": "https://sunnah.com/bukhari:1503",
+      "summary": "Zakat al-Fitr is a distinct obligation associated with the end of Ramadan."
+    },
+    {
+      "id": "sadaqah",
+      "title": "Dar al-Ifta: zakah and sadaqah",
+      "url": "https://www.dar-alifta.org/en/fatwa/details/7741/what-is-the-difference-between-sadaqah-and-zakat",
+      "summary": "Distinguishes the particular obligatory payment from the broader meaning of charity."
+    },
+    {
+      "id": "shared",
+      "title": "SeekersGuidance: shared jewellery",
+      "url": "https://islamqa.org/hanafi/seekersguidance-hanafi/167833/paying-zakat-on-shared-jewelry/",
+      "summary": "Shaykh Abdul-Rahim Reasat explains that zakah is assessed for each actual owner and their share."
+    },
+    {
+      "id": "definition",
+      "title": "SeekersGuidance: the definition of zakah",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/what-is-the-definition-of-zakat/",
+      "summary": "Hanafi discussion of recipient restrictions, relationship to the giver and ownership transfer."
+    }
+  ],
+  "exampleNisab": 1000,
+  "examples": [
+    {
+      "title": "Cash savings",
+      "assets": [
+        [
+          "Cash and bank savings",
+          12000
+        ]
+      ],
+      "deductions": [
+        [
+          "Confirmed deductible liability",
+          2000
+        ]
+      ],
+      "net": 10000,
+      "zakah": 250
+    },
+    {
+      "title": "Cash and gold together",
+      "assets": [
+        [
+          "Cash savings",
+          8000
+        ],
+        [
+          "Zakatable value of gold",
+          2000
+        ]
+      ],
+      "deductions": [
+        [
+          "Confirmed deductible liability",
+          1000
+        ]
+      ],
+      "net": 9000,
+      "zakah": 225
+    },
+    {
+      "title": "Below the assumed threshold",
+      "assets": [
+        [
+          "Cash savings",
+          900
+        ]
+      ],
+      "deductions": [
+        [
+          "Confirmed deductible liability",
+          100
+        ]
+      ],
+      "net": 800,
+      "zakah": 0
+    }
+  ]
+}

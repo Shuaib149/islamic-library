@@ -309,6 +309,511 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ramadan",
+      "title": "Your first Ramadan",
+      "subtitle": "Learn the essentials of fasting, one reading at a time.",
+      "audience": "Seasonal essentials",
+      "school": null,
+      "reflection": "What practical preparation or question would help you approach Ramadan with confidence?",
+      "steps": [
+        {
+          "id": "begin",
+          "title": "Understand the purpose",
+          "text": "Start with the meaning of Ramadan and who fasts.",
+          "href": "./ramadan-fasting.html#begin",
+          "label": "Begin the guide",
+          "terms": [
+            "sawm",
+            "islam"
+          ]
+        },
+        {
+          "id": "prepare",
+          "title": "Prepare for a first fast",
+          "text": "Learn intention, suhur and the dawn-to-sunset boundary.",
+          "href": "./ramadan-fasting.html#prepare",
+          "label": "Prepare for fasting",
+          "terms": [
+            "sawm",
+            "hanafi"
+          ]
+        },
+        {
+          "id": "day",
+          "title": "Follow the fasting day",
+          "text": "Read about common questions and breaking the fast at sunset.",
+          "href": "./ramadan-fasting.html#daytime",
+          "label": "Read the practical guidance",
+          "terms": [
+            "sawm",
+            "dua"
+          ]
+        },
+        {
+          "id": "missed",
+          "title": "Understand exemptions and missed days",
+          "text": "Distinguish making up a fast from feeding and expiation.",
+          "href": "./ramadan-fasting.html#missed",
+          "label": "Read about missed fasts",
+          "terms": [
+            "sawm",
+            "sadaqah"
+          ]
+        },
+        {
+          "id": "finish",
+          "title": "Continue worship through Eid",
+          "text": "Connect prayer, Quran and good character with the end of Ramadan.",
+          "href": "./ramadan-fasting.html#worship",
+          "label": "Continue learning",
+          "terms": [
+            "salah",
+            "quran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purification",
+      "title": "Everyday purification",
+      "subtitle": "A calm introduction to cleanliness and readiness for prayer.",
+      "audience": "Practical essentials",
+      "school": "Hanafi school",
+      "reflection": "Which part of your everyday routine is clearer now, and what personal question would you like to ask a teacher?",
+      "steps": [
+        {
+          "id": "begin",
+          "title": "Separate cleaning from ritual purification",
+          "text": "Learn when an impurity needs washing and when wudu or ghusl is needed.",
+          "href": "./everyday-purification.html#begin",
+          "label": "Read the guidance",
+          "terms": [
+            "wudu",
+            "hanafi"
+          ]
+        },
+        {
+          "id": "toilet",
+          "title": "Build a simple cleaning routine",
+          "text": "Read the guidance on toilet hygiene and cleaning without repeated checking.",
+          "href": "./everyday-purification.html#toilet",
+          "label": "Read the guidance",
+          "terms": [
+            "wudu"
+          ]
+        },
+        {
+          "id": "wudu",
+          "title": "Know when to renew wudu",
+          "text": "Learn the common Hanafi nullifiers, alongside the illustrated method.",
+          "href": "./everyday-purification.html#breaks-wudu",
+          "label": "Read the guidance",
+          "terms": [
+            "wudu",
+            "salah"
+          ]
+        },
+        {
+          "id": "ghusl",
+          "title": "Understand the ritual bath",
+          "text": "Learn when ghusl is required, then follow the method in the next section.",
+          "href": "./everyday-purification.html#ghusl-when",
+          "label": "Read the guidance",
+          "terms": [
+            "hanafi",
+            "salah"
+          ]
+        },
+        {
+          "id": "doubt",
+          "title": "Handle doubts and ongoing difficulties",
+          "text": "Keep certainty in view and know when to seek individual guidance.",
+          "href": "./everyday-purification.html#doubts",
+          "label": "Read the guidance",
+          "terms": [
+            "wudu",
+            "salah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "womens-worship",
+      "title": "Women’s worship essentials",
+      "subtitle": "Menstruation, postnatal bleeding and a clear route back to worship.",
+      "audience": "Practical essentials",
+      "school": "Hanafi school",
+      "reflection": "Which guidance helps you feel clearer, and what personal timing question would you like to ask a teacher?",
+      "steps": [
+        {
+          "id": "begin",
+          "title": "Begin with the essentials",
+          "text": "Understand the terms hayd, nifas and istihada.",
+          "href": "./womens-worship.html#terms",
+          "label": "Read the guidance",
+          "terms": [
+            "hanafi"
+          ]
+        },
+        {
+          "id": "prayer",
+          "title": "Prayer and making up fasts",
+          "text": "Read which worship pauses and which missed days are made up.",
+          "href": "./womens-worship.html#prayer",
+          "label": "Read the guidance",
+          "terms": [
+            "salah",
+            "sawm"
+          ]
+        },
+        {
+          "id": "purity",
+          "title": "Recognise purity and resume worship",
+          "text": "Learn about signs of purity and the questions raised by returning bleeding.",
+          "href": "./womens-worship.html#purity",
+          "label": "Read the guidance",
+          "terms": [
+            "wudu",
+            "hanafi"
+          ]
+        },
+        {
+          "id": "postnatal",
+          "title": "After childbirth",
+          "text": "Understand why forty days is not a fixed waiting period for everyone.",
+          "href": "./womens-worship.html#postnatal",
+          "label": "Read the guidance",
+          "terms": [
+            "salah"
+          ]
+        },
+        {
+          "id": "connection",
+          "title": "Stay connected through worship",
+          "text": "Explore dua, dhikr and the school-specific Quran guidance.",
+          "href": "./womens-worship.html#connection",
+          "label": "Read the guidance",
+          "terms": [
+            "dua",
+            "dhikr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zakah-charity",
+      "title": "Zakah and charity",
+      "subtitle": "Understand the conditions, calculate carefully and give with care.",
+      "audience": "Practical essentials",
+      "school": "Hanafi school",
+      "reflection": "Which assets or recipient questions would you like to clarify before your zakah date?",
+      "steps": [
+        {
+          "id": "begin",
+          "title": "Zakah and voluntary charity",
+          "text": "Understand the difference between zakah, sadaqah and Zakat al-Fitr.",
+          "href": "./zakah-charity.html#begin",
+          "label": "Read the guidance",
+          "terms": [
+            "zakah",
+            "sadaqah"
+          ]
+        },
+        {
+          "id": "who",
+          "title": "Check the conditions",
+          "text": "Learn about ownership, nisab and the lunar year.",
+          "href": "./zakah-charity.html#who-pays",
+          "label": "Read the guidance",
+          "terms": [
+            "zakah"
+          ]
+        },
+        {
+          "id": "calculate",
+          "title": "Build the calculation",
+          "text": "List assets and confirmed deductions, then follow the worked examples.",
+          "href": "./zakah-charity.html#calculation",
+          "label": "Read the guidance",
+          "terms": [
+            "zakah"
+          ]
+        },
+        {
+          "id": "recipients",
+          "title": "Find eligible recipients",
+          "text": "Read the categories and the practical restrictions on payments.",
+          "href": "./zakah-charity.html#recipients",
+          "label": "Read the guidance",
+          "terms": [
+            "zakah",
+            "sadaqah"
+          ]
+        },
+        {
+          "id": "give",
+          "title": "Give with intention and dignity",
+          "text": "Understand ownership transfer and keeping voluntary gifts separate.",
+          "href": "./zakah-charity.html#paying",
+          "label": "Read the guidance",
+          "terms": [
+            "sadaqah",
+            "zakah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday-character",
+      "title": "Everyday manners and character",
+      "subtitle": "Small, practical habits for speech, relationships and self-control.",
+      "audience": "Everyday life",
+      "school": null,
+      "reflection": "Which relationship or habit needs your attention, and what small act of repair can you begin?",
+      "steps": [
+        {
+          "id": "begin",
+          "title": "Begin close to home",
+          "text": "Explore gentleness, parents and neighbours.",
+          "href": "./everyday-manners.html#parents",
+          "label": "Read the guidance",
+          "terms": [
+            "ihsan",
+            "islam"
+          ]
+        },
+        {
+          "id": "trust",
+          "title": "Practise honesty and keep trusts",
+          "text": "Read about accurate speech, commitments and other people’s belongings.",
+          "href": "./everyday-manners.html#honesty",
+          "label": "Read the guidance",
+          "terms": [
+            "ihsan"
+          ]
+        },
+        {
+          "id": "speech",
+          "title": "Understand backbiting and its limits",
+          "text": "Learn why truth alone does not justify gossip, and when help may be sought.",
+          "href": "./everyday-manners.html#backbiting",
+          "label": "Read the guidance",
+          "terms": [
+            "hadith"
+          ]
+        },
+        {
+          "id": "anger",
+          "title": "Choose a calmer response",
+          "text": "Learn the sources on restraint and practise a pause before responding.",
+          "href": "./everyday-manners.html#anger",
+          "label": "Read the guidance",
+          "terms": [
+            "sabr",
+            "dua"
+          ]
+        },
+        {
+          "id": "repair",
+          "title": "Make a repair and keep learning",
+          "text": "Read about repentance and putting right harm to others.",
+          "href": "./everyday-manners.html#repair",
+          "label": "Read the guidance",
+          "terms": [
+            "tawbah",
+            "istighfar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halal-living",
+      "title": "Halal everyday living",
+      "subtitle": "Practical questions about meals, ingredients, work and uncertainty.",
+      "audience": "Everyday life",
+      "school": null,
+      "reflection": "What facts would help clarify one food or work question you have, and whom could you ask?",
+      "steps": [
+        {
+          "id": "begin",
+          "title": "Begin with the clear principles",
+          "text": "Understand halal living and the basic food guidance.",
+          "href": "./halal-everyday-living.html#food",
+          "label": "Read the guidance",
+          "terms": [
+            "islam"
+          ]
+        },
+        {
+          "id": "labels",
+          "title": "Read ingredients and labels",
+          "text": "Separate an ingredient’s name from its origin, process and halal status.",
+          "href": "./halal-everyday-living.html#labels",
+          "label": "Read the guidance",
+          "terms": [
+            "islam",
+            "hadith"
+          ]
+        },
+        {
+          "id": "meals",
+          "title": "Ask useful questions about meals",
+          "text": "Learn how to ask restaurants or hosts about a concrete concern.",
+          "href": "./halal-everyday-living.html#meals",
+          "label": "Read the guidance",
+          "terms": [
+            "ihsan"
+          ]
+        },
+        {
+          "id": "earnings",
+          "title": "Consider earnings and your actual work",
+          "text": "Read the principles of honest trade and how to ask about a job or contract.",
+          "href": "./halal-everyday-living.html#earnings",
+          "label": "Read the guidance",
+          "terms": [
+            "ihsan",
+            "zakah"
+          ]
+        },
+        {
+          "id": "uncertain",
+          "title": "Handle uncertainty calmly",
+          "text": "Identify the concern, check the facts and seek qualified guidance where needed.",
+          "href": "./halal-everyday-living.html#uncertain",
+          "label": "Read the guidance",
+          "terms": [
+            "sabr",
+            "hadith"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arabic-reading",
+      "title": "Learn to read Arabic",
+      "subtitle": "Recognise letters, follow the marks and join the sounds.",
+      "audience": "Reading foundations",
+      "school": null,
+      "reflection": "Which letters or sounds need more practice with a teacher before you move on?",
+      "steps": [
+        {
+          "id": "letters",
+          "title": "Recognise the letters",
+          "text": "Learn a few names and distinguish letters with similar bodies.",
+          "href": "./learn-arabic-reading.html#alphabet",
+          "label": "Open the lesson",
+          "terms": [
+            "quran"
+          ]
+        },
+        {
+          "id": "vowels",
+          "title": "Add the vowel sounds",
+          "text": "Practise short vowels, then compare their long partners.",
+          "href": "./learn-arabic-reading.html#vowels",
+          "label": "Open the lesson",
+          "terms": [
+            "ayah"
+          ]
+        },
+        {
+          "id": "marks",
+          "title": "Notice the extra marks",
+          "text": "Learn sukun, shaddah and tanwin in short examples.",
+          "href": "./learn-arabic-reading.html#marks",
+          "label": "Open the lesson",
+          "terms": [
+            "quran"
+          ]
+        },
+        {
+          "id": "join",
+          "title": "Follow the joins",
+          "text": "Recognise connected shapes and the six letters that break the next join.",
+          "href": "./learn-arabic-reading.html#joining",
+          "label": "Open the lesson",
+          "terms": [
+            "quran"
+          ]
+        },
+        {
+          "id": "practice",
+          "title": "Read and check a few words",
+          "text": "Blend the examples and try the revealable questions.",
+          "href": "./learn-arabic-reading.html#words",
+          "label": "Open the lesson",
+          "terms": [
+            "quran",
+            "surah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hajj-umrah",
+      "title": "Hajj and Umrah",
+      "subtitle": "Understand the differences, prepare thoughtfully and learn the main rites.",
+      "audience": "Pilgrimage essentials",
+      "school": null,
+      "reflection": "Which pilgrimage do you intend, and what questions should you clarify with a teacher before booking or travel?",
+      "steps": [
+        {
+          "id": "differences",
+          "title": "Distinguish Hajj and Umrah",
+          "text": "Learn the difference in purpose, timing and main rites.",
+          "href": "./hajj-umrah.html#differences",
+          "label": "Read the guidance",
+          "terms": [
+            "hajj",
+            "islam"
+          ]
+        },
+        {
+          "id": "prepare",
+          "title": "Prepare and ask questions early",
+          "text": "Check religious preparation alongside current official requirements.",
+          "href": "./hajj-umrah.html#prepare",
+          "label": "Read the guidance",
+          "terms": [
+            "hajj"
+          ]
+        },
+        {
+          "id": "umrah",
+          "title": "Follow the Umrah outline",
+          "text": "Learn ihram, tawaf, sa‘i and completing the pilgrimage.",
+          "href": "./hajj-umrah.html#umrah",
+          "label": "Read the guidance",
+          "terms": [
+            "hajj",
+            "dua"
+          ]
+        },
+        {
+          "id": "hajj",
+          "title": "Understand the Hajj route",
+          "text": "First identify the Hajj form, then read the labelled Tamattu itinerary.",
+          "href": "./hajj-umrah.html#types",
+          "label": "Read the guidance",
+          "terms": [
+            "hajj"
+          ]
+        },
+        {
+          "id": "finish",
+          "title": "Complete the rites with care",
+          "text": "Review purity, departure and unresolved questions with your guide.",
+          "href": "./hajj-umrah.html#purity",
+          "label": "Read the guidance",
+          "terms": [
+            "wudu",
+            "hajj"
+          ]
+        }
+      ]
     }
   ],
   "glossary": [

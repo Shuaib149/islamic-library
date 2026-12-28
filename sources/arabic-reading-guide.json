@@ -1,0 +1,390 @@
+{
+  "title": "Learning to read Arabic",
+  "sections": [
+    {
+      "id": "begin",
+      "title": "Begin on the right",
+      "paragraphs": [
+        "Arabic words are read from right to left. Follow each Arabic example from its right-hand side; the English explanation still reads from left to right. There are no capital and lowercase versions of the alphabet.",
+        "This is a guide to recognising letters and decoding simple, marked examples. Listen to a teacher or the linked pronunciation lessons as you practise. English cues and Latin transliteration are approximations, not substitutes for hearing the sounds."
+      ],
+      "references": [
+        "joining",
+        "british"
+      ],
+      "practice": "Trace the reading direction with your finger before sounding out a word.",
+      "links": []
+    },
+    {
+      "id": "alphabet",
+      "title": "Meet the 28 basic letters",
+      "paragraphs": [
+        "The chart uses the conventional 28-letter alphabet. Read each row from right to left. The label is the letter’s name; the brief cue describes a sound, not how to pronounce the whole name.",
+        "Alif often carries a long a vowel. Hamzah is a distinct consonant, introduced below, even though its written forms are often taught alongside alif. Do not treat every alif-shaped form as the same sound.",
+        "Names such as ha and ta appear twice with different diacritics in the Latin spelling because they represent different Arabic letters. A dot or a change in the letter’s body can change the sound."
+      ],
+      "references": [
+        "alphabet",
+        "british",
+        "orthography"
+      ],
+      "practice": "Learn a small group of letters accurately before adding another group.",
+      "links": []
+    },
+    {
+      "id": "dots",
+      "title": "Dots are part of the letter",
+      "paragraphs": [
+        "Several letters share a similar body but have different dots. Ba, ta and tha have related shapes; jim, ha and kha form another useful comparison group. Learn the number and position of the dots as part of the letter.",
+        "Vowel marks are different: they tell you how to read a letter in a particular word. Removing a letter’s dots can turn it into another letter; changing a vowel mark changes the vowel."
+      ],
+      "references": [
+        "alphabet"
+      ],
+      "practice": "Compare the two groups below without using their English names first.",
+      "links": []
+    },
+    {
+      "id": "vowels",
+      "title": "Three short vowel marks",
+      "paragraphs": [
+        "The short vowels are fathah, kasrah and dammah. Fathah is a small stroke above the letter, kasrah is below, and dammah is a small curl above. They supply short a, i and u sounds.",
+        "The examples use ba so that only the vowel changes: ba, bi, bu. Keep the vowels short rather than turning them into long English-style syllables. Their exact quality can vary with the surrounding Arabic sounds.",
+        "In the mark column, the short baseline is only a display support for the vowel mark; it is not another letter."
+      ],
+      "references": [
+        "fatha",
+        "kasra",
+        "damma"
+      ],
+      "practice": "Read the three examples in a different order each time, looking at the marks.",
+      "links": []
+    },
+    {
+      "id": "long-vowels",
+      "title": "Short vowels and long vowels are different",
+      "paragraphs": [
+        "A long vowel is held longer than the corresponding short vowel. In these basic patterns, fathah followed by alif gives long a; kasrah followed by ya gives long i; dammah followed by waw gives long u.",
+        "The Latin cues ā, ī and ū mark length. Ya and waw can also be consonants, y and w, so they are not long vowels in every position. Learn the marked pattern rather than assigning one fixed sound to every occurrence."
+      ],
+      "references": [
+        "long-a",
+        "long-i",
+        "long-u"
+      ],
+      "practice": "Compare each short form with its long partner without adding an extra syllable.",
+      "links": []
+    },
+    {
+      "id": "marks",
+      "title": "Sukun, shaddah and tanwin",
+      "paragraphs": [
+        "Sukun is a small circle above a consonant: do not add a vowel after that consonant. In min, the final n closes the syllable; it is not an extra na.",
+        "Shaddah marks a doubled consonant. It is not simply an instruction to speak louder: give the consonant its doubled duration and then read its vowel. In madda, the d is doubled.",
+        "Tanwin uses doubled vowel marks, usually at a noun’s end, to give an, in or un in connected reading. The examples below show these endings for recognition. Pronunciation when stopping can differ; do not assume every written final vowel is always pronounced at a pause."
+      ],
+      "references": [
+        "marks",
+        "tanwin"
+      ],
+      "practice": "Find the difference between a letter with no following vowel and a doubled consonant.",
+      "links": []
+    },
+    {
+      "id": "joining",
+      "title": "One letter, different connected shapes",
+      "paragraphs": [
+        "A letter’s shape can change when it joins to neighbours. The common labels are isolated, initial, medial and final. These refer to the connected shape, not four different letters.",
+        "A letter inside a word may still use an isolated or initial-type shape if the preceding letter does not connect to it. Look at the actual joins rather than assuming that every letter in the middle must have two connections.",
+        "The short connecting strokes in the display show where a letter joins; they are not additional alphabet letters. These are printed shapes, and handwriting can look different."
+      ],
+      "references": [
+        "joining",
+        "connections"
+      ],
+      "practice": "Follow one row across the shape chart and look for the features that stay recognisable.",
+      "links": []
+    },
+    {
+      "id": "breaks",
+      "title": "Six letters break the next join",
+      "paragraphs": [
+        "Alif, dal, dhal, ra, zay and waw do not join to the letter that follows them in reading order. They can usually receive a connection from a suitable preceding letter.",
+        "Because Arabic runs right to left, the break appears on the left side of one of these letters. A break inside a word is not a space between two words. Other special forms, including standalone hamzah, have their own behaviour."
+      ],
+      "references": [
+        "joining",
+        "connections"
+      ],
+      "practice": "In the word for door below, notice the join into alif and the break before the final ba.",
+      "links": []
+    },
+    {
+      "id": "special",
+      "title": "A few extra shapes you will meet",
+      "paragraphs": [
+        "Hamzah represents a brief glottal stop. It can stand alone or be written on a carrier such as alif, waw or ya. Its carrier does not automatically add that carrier’s usual consonant sound.",
+        "Ta marbutah usually occurs at the end of a word. It commonly sounds like h or is not audibly released at a pause, while t appears in connected grammatical contexts. Alif maqsura looks like a dotless ya but represents long a, not y.",
+        "Lam-alif is a joined combination of lam and alif, not a twenty-ninth basic letter. You do not need to master every spelling rule before recognising a few simple words."
+      ],
+      "references": [
+        "orthography"
+      ],
+      "practice": "Identify these shapes when you meet them, then learn their detailed reading in context.",
+      "links": []
+    },
+    {
+      "id": "words",
+      "title": "Build a few short words",
+      "paragraphs": [
+        "Look first at the letter bodies and dots, then add the vowels and length. Read from right to left and blend the sounds. Do not insert a vowel just because two consonants look close together.",
+        "These common words are reading practice, not Quran quotations. The nouns door and light are shown as isolated practice forms without grammatical endings. Kataba is a verb, so its written final vowel is included in the example."
+      ],
+      "references": [
+        "connections",
+        "long-a",
+        "long-i",
+        "long-u"
+      ],
+      "practice": "Cover the Latin cue, read the Arabic slowly, then check it.",
+      "links": []
+    },
+    {
+      "id": "practice",
+      "title": "Check yourself, then keep learning",
+      "paragraphs": [
+        "Try the questions before opening each answer. A correct written answer checks recognition; it does not assess whether your pronunciation is accurate.",
+        "Next, practise with a teacher or the linked source lessons, adding a few letters and marked words at a time. Quran reading also requires learning pronunciation, recitation and stopping rules. This page is a foundation, not a complete tajwid course."
+      ],
+      "references": [
+        "british",
+        "marks",
+        "connections"
+      ],
+      "practice": "Spend a few focused minutes reviewing a small group, and ask for feedback on sounds that remain difficult.",
+      "links": []
+    }
+  ],
+  "references": [
+    {
+      "id": "alphabet",
+      "title": "Madinah Arabic: the alphabet",
+      "url": "https://madinaharabic.com/free-content/reading/lesson-1/part-1",
+      "summary": "Letter names, recognition and the distinction between letters and vowel marks."
+    },
+    {
+      "id": "british",
+      "title": "British Council: Arabic language education pack",
+      "url": "https://www.britishcouncil.org/sites/default/files/arabic_language_and_culture_education_pack.pdf#page=44",
+      "summary": "An alphabet reference with pronunciation cues; some sounds have no exact English equivalent."
+    },
+    {
+      "id": "joining",
+      "title": "OpenLearn: joining Arabic letters",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=144237&section=3",
+      "summary": "The Open University introduces positional forms and letters that do not join to the following letter."
+    },
+    {
+      "id": "connections",
+      "title": "Madinah Arabic: connecting letters",
+      "url": "https://madinaharabic.com/free-content/reading/lesson-1/part-16",
+      "summary": "A reference for connected forms and letter recognition within words."
+    },
+    {
+      "id": "fatha",
+      "title": "Madinah Arabic: fathah",
+      "url": "https://madinaharabic.com/free-content/reading/lesson-1/part-2",
+      "summary": "The short a vowel written above a letter."
+    },
+    {
+      "id": "kasra",
+      "title": "Madinah Arabic: kasrah",
+      "url": "https://madinaharabic.com/free-content/reading/lesson-1/part-3",
+      "summary": "The short i vowel written below a letter."
+    },
+    {
+      "id": "damma",
+      "title": "Madinah Arabic: dammah",
+      "url": "https://madinaharabic.com/free-content/reading/lesson-1/part-4",
+      "summary": "The short u vowel written above a letter."
+    },
+    {
+      "id": "long-a",
+      "title": "Madinah Arabic: long alif",
+      "url": "https://madinaharabic.com/free-content/reading/lesson-1/part-6",
+      "summary": "The long a vowel and how it differs from a short vowel."
+    },
+    {
+      "id": "long-i",
+      "title": "Madinah Arabic: long ya",
+      "url": "https://madinaharabic.com/free-content/reading/lesson-1/part-7",
+      "summary": "Ya as a long vowel following kasrah."
+    },
+    {
+      "id": "long-u",
+      "title": "Madinah Arabic: long waw",
+      "url": "https://madinaharabic.com/free-content/reading/lesson-1/part-8",
+      "summary": "Waw as a long vowel following dammah."
+    },
+    {
+      "id": "marks",
+      "title": "Madinah Arabic: sukun and shaddah",
+      "url": "https://madinaharabic.com/free-content/reading/lesson-1/part-14",
+      "summary": "No following vowel on a consonant and the doubling of a consonant."
+    },
+    {
+      "id": "tanwin",
+      "title": "OpenLearn: vowel marks and tanwin",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=144236&section=4",
+      "summary": "Short vowels and the doubled vowel marks used for nunation."
+    },
+    {
+      "id": "orthography",
+      "title": "Lebanese Arabic Institute: alphabet and orthography",
+      "url": "https://www.lebanesearabicinstitute.com/arabic-alphabet/",
+      "summary": "Includes Standard Arabic sound and spelling explanations, hamzah and additional written forms. Dialect-specific material is outside this guide’s scope."
+    }
+  ],
+  "letters": [
+    {
+      "letter": "ا",
+      "name": "alif",
+      "cue": "Long ā carrier"
+    },
+    {
+      "letter": "ب",
+      "name": "bāʾ",
+      "cue": "b"
+    },
+    {
+      "letter": "ت",
+      "name": "tāʾ",
+      "cue": "t"
+    },
+    {
+      "letter": "ث",
+      "name": "thāʾ",
+      "cue": "th as in thin"
+    },
+    {
+      "letter": "ج",
+      "name": "jīm",
+      "cue": "j as in jam"
+    },
+    {
+      "letter": "ح",
+      "name": "ḥāʾ",
+      "cue": "Deep breathy ḥ"
+    },
+    {
+      "letter": "خ",
+      "name": "khāʾ",
+      "cue": "kh; hear a model"
+    },
+    {
+      "letter": "د",
+      "name": "dāl",
+      "cue": "d"
+    },
+    {
+      "letter": "ذ",
+      "name": "dhāl",
+      "cue": "th as in this"
+    },
+    {
+      "letter": "ر",
+      "name": "rāʾ",
+      "cue": "Tapped or trilled r"
+    },
+    {
+      "letter": "ز",
+      "name": "zāy",
+      "cue": "z"
+    },
+    {
+      "letter": "س",
+      "name": "sīn",
+      "cue": "s"
+    },
+    {
+      "letter": "ش",
+      "name": "shīn",
+      "cue": "sh"
+    },
+    {
+      "letter": "ص",
+      "name": "ṣād",
+      "cue": "Emphatic ṣ"
+    },
+    {
+      "letter": "ض",
+      "name": "ḍād",
+      "cue": "Emphatic ḍ"
+    },
+    {
+      "letter": "ط",
+      "name": "ṭāʾ",
+      "cue": "Emphatic ṭ"
+    },
+    {
+      "letter": "ظ",
+      "name": "ẓāʾ",
+      "cue": "Emphatic ẓ"
+    },
+    {
+      "letter": "ع",
+      "name": "ʿayn",
+      "cue": "Throat sound ʿ"
+    },
+    {
+      "letter": "غ",
+      "name": "ghayn",
+      "cue": "gh; hear a model"
+    },
+    {
+      "letter": "ف",
+      "name": "fāʾ",
+      "cue": "f"
+    },
+    {
+      "letter": "ق",
+      "name": "qāf",
+      "cue": "Deep q"
+    },
+    {
+      "letter": "ك",
+      "name": "kāf",
+      "cue": "k"
+    },
+    {
+      "letter": "ل",
+      "name": "lām",
+      "cue": "l"
+    },
+    {
+      "letter": "م",
+      "name": "mīm",
+      "cue": "m"
+    },
+    {
+      "letter": "ن",
+      "name": "nūn",
+      "cue": "n"
+    },
+    {
+      "letter": "ه",
+      "name": "hāʾ",
+      "cue": "h"
+    },
+    {
+      "letter": "و",
+      "name": "wāw",
+      "cue": "w or long ū"
+    },
+    {
+      "letter": "ي",
+      "name": "yāʾ",
+      "cue": "y or long ī"
+    }
+  ]
+}
