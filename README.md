@@ -60,3 +60,10 @@ Now populated from the supplied 132-chapter, 268-entry text. See UPDATE-FORTRESS
 ## Quran reader
 
 Quran now contains all four supplied text layers and the later 15-line reference PDF. The reader follows 610 source-specific verse groups and preserves 6,236 original verse records. It adds search, optional meanings/transliteration, bookmarks and reading memory. See UPDATE-QURAN.md and quran/SOURCES.md. The responsive text layout reflows; the original PDF preserves exact printed lines.
+
+
+## Reading goals and completion
+
+`my-reading.html` keeps goals and explicit finished records for books, chapters and stories. Reading controls are also available beside a story and in book readers. Data stays in this browser by default; local completion and reading backups work offline. The page is intentionally excluded from search indexing.
+
+Run `node scripts/check-reading-state.cjs` for local goals, completion and backup checks. `node scripts/build-site.cjs` rebuilds the reading catalog, page and offline shell along with the existing content.
