@@ -24,6 +24,10 @@ function inner(html,id,text){const l=locate(html,id);return html.slice(0,l.start
 function attrs(html,id,values){const l=locate(html,id);let t=l.tag;for(const[k,v]of Object.entries(values)){t=t.replace(new RegExp('\\s'+k+'(?:="[^"]*"|=\'[^\']*\'|(?=[\\s>]))','g'),'');if(v!==false)t=t.replace(/>$/,v===true?' '+k+'>':' '+k+'="'+esc(v)+'">')}return html.slice(0,l.open)+t+html.slice(l.start)}
 function text(html,id,value){return inner(html,id,esc(value))}
 const rootInfo={
+ 'sincerity-intention.html':['Sincerity & Intention: A Beginner’s Guide | MuslimDuas','Learn about niyyah, ikhlas, everyday intentions, showing off, praise and renewing your purpose, with simple explanations and linked Quran, hadith and scholarly sources.'],
+ 'patience-gratitude-trust.html':['Patience, Gratitude & Trust in Allah: A Beginner’s Guide | MuslimDuas','Explore sabr, shukr and tawakkul through beginner-friendly explanations, everyday examples and linked Quran, hadith and scholarly sources.'],
+ 'repentance-forgiveness.html':['Repentance & Forgiveness: A Beginner’s Guide | MuslimDuas','Learn about tawbah, seeking Allah’s forgiveness, making amends, repeated mistakes and forgiving others, with beginner-friendly explanations and linked reliable sources.'],
+ 'six-articles-of-faith.html':['The Six Articles of Faith: A Beginner’s Guide | MuslimDuas','Understand belief in Allah, angels, revealed books, messengers, the Last Day and divine decree, with simple explanations and linked Quran, hadith and scholarly sources.'],
  'moderate-reflections.html':['Review Reflections | MuslimDuas','Private moderation for visitor reflections and reports.'],
  'reflection-privacy.html':['Reflections: Privacy & Participation | MuslimDuas','How MuslimDuas reviews reflections, protects private emails and handles reports and removal requests.'],
  'my-reading.html':['My Reading: Goals & Completion | MuslimDuas','Keep personal reading goals and completion records for books, chapters and stories.'],

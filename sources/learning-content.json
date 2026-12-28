@@ -45,9 +45,9 @@
         {
           "id": "faith",
           "title": "Explore the foundations of faith",
-          "text": "Read the section on faith and ihsan, keeping its hadith reference with the explanation.",
-          "href": "./islam.html#belief",
-          "label": "Explore faith and ihsan",
+          "text": "Explore each of the six beliefs with simple explanations and linked Quran and hadith sources.",
+          "href": "./six-articles-of-faith.html#begin",
+          "label": "Explore the six articles of faith",
           "terms": [
             "iman",
             "ihsan"
@@ -98,6 +98,81 @@
             "dua",
             "salawat",
             "istighfar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "articles-of-faith",
+      "title": "The six articles of faith",
+      "subtitle": "Understand the foundations of iman, one belief at a time.",
+      "audience": "Beginner friendly",
+      "school": null,
+      "reflection": "How can one of these beliefs guide your worship or your treatment of others?",
+      "steps": [
+        {
+          "id": "allah",
+          "title": "Belief in Allah",
+          "text": "Read about Allah’s oneness, uniqueness and directing worship to Him alone.",
+          "href": "./six-articles-of-faith.html#allah",
+          "label": "Read this belief",
+          "terms": [
+            "allah",
+            "tawhid"
+          ]
+        },
+        {
+          "id": "angels",
+          "title": "Belief in His angels",
+          "text": "Learn about angels through revelation, including Jibril and the recording angels.",
+          "href": "./six-articles-of-faith.html#angels",
+          "label": "Read this belief",
+          "terms": [
+            "iman"
+          ]
+        },
+        {
+          "id": "books",
+          "title": "Belief in His revealed books",
+          "text": "Understand revealed books and begin reading the Quran with its meaning.",
+          "href": "./six-articles-of-faith.html#books",
+          "label": "Read this belief",
+          "terms": [
+            "quran",
+            "ayah"
+          ]
+        },
+        {
+          "id": "messengers",
+          "title": "Belief in His messengers",
+          "text": "Learn why Muslims honour all messengers and follow the final prophet, Muhammad ﷺ.",
+          "href": "./six-articles-of-faith.html#messengers",
+          "label": "Read this belief",
+          "terms": [
+            "sunnah",
+            "hadith"
+          ]
+        },
+        {
+          "id": "last-day",
+          "title": "Belief in the Last Day",
+          "text": "Read about resurrection, accountability, justice and hope in Allah’s mercy.",
+          "href": "./six-articles-of-faith.html#last-day",
+          "label": "Read this belief",
+          "terms": [
+            "iman",
+            "tawbah"
+          ]
+        },
+        {
+          "id": "decree",
+          "title": "Belief in divine decree: qadar",
+          "text": "Explore divine decree alongside responsibility, useful effort and trust in Allah.",
+          "href": "./six-articles-of-faith.html#decree",
+          "label": "Read this belief",
+          "terms": [
+            "tawakkul",
+            "sabr"
           ]
         }
       ]
@@ -814,6 +889,234 @@
           ]
         }
       ]
+    },
+    {
+      "id": "repentance-forgiveness",
+      "title": "Repentance & forgiveness",
+      "subtitle": "Return to Allah, make amends and build a better next step.",
+      "audience": "Beginner friendly",
+      "school": null,
+      "reflection": "How can hope in Allah’s mercy support an honest change and a practical repair?",
+      "steps": [
+        {
+          "id": "hope",
+          "title": "Begin with hope",
+          "text": "Read the call to Allah’s mercy together with the invitation to return to Him.",
+          "href": "./repentance-forgiveness.html#hope",
+          "label": "Read this step",
+          "terms": [
+            "tawbah",
+            "allah"
+          ]
+        },
+        {
+          "id": "sincere-repentance",
+          "title": "Understand sincere repentance",
+          "text": "Learn about stopping the sin, regret, sincere resolve and attending to rights.",
+          "href": "./repentance-forgiveness.html#sincere-repentance",
+          "label": "Read this step",
+          "terms": [
+            "tawbah",
+            "istighfar"
+          ]
+        },
+        {
+          "id": "making-amends",
+          "title": "Make amends and address duties",
+          "text": "Learn about restoring rights, then continue to the section on unfulfilled duties.",
+          "href": "./repentance-forgiveness.html#making-amends",
+          "label": "Read this step",
+          "terms": [
+            "tawbah",
+            "zakah"
+          ]
+        },
+        {
+          "id": "after-a-slip",
+          "title": "Return after a repeated mistake",
+          "text": "Distinguish a sincere resolve from certainty that you will never struggle again.",
+          "href": "./repentance-forgiveness.html#after-a-slip",
+          "label": "Read this step",
+          "terms": [
+            "sabr",
+            "tawbah"
+          ]
+        },
+        {
+          "id": "asking-forgiveness",
+          "title": "Ask for forgiveness and build good habits",
+          "text": "Begin with a simple request, then explore good actions that support change.",
+          "href": "./repentance-forgiveness.html#asking-forgiveness",
+          "label": "Read this step",
+          "terms": [
+            "dua",
+            "istighfar"
+          ]
+        },
+        {
+          "id": "forgiving-others",
+          "title": "Balance forgiveness with justice",
+          "text": "Explore pardon, lawful rights, safe boundaries and a simple way to begin today.",
+          "href": "./repentance-forgiveness.html#forgiving-others",
+          "label": "Read this step",
+          "terms": [
+            "sabr",
+            "ihsan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patience-gratitude-trust",
+      "title": "Patience, gratitude & trust in Allah",
+      "subtitle": "Explore sabr, shukr and tawakkul through everyday choices.",
+      "audience": "Beginner friendly",
+      "school": null,
+      "reflection": "How could patience, gratitude and trust guide one situation in your life?",
+      "steps": [
+        {
+          "id": "sabr",
+          "title": "Practise patience in what is right",
+          "text": "Learn about steadfastness in worship, resisting harm and facing difficulty.",
+          "href": "./patience-gratitude-trust.html#sabr",
+          "label": "Read this step",
+          "terms": [
+            "sabr",
+            "salah"
+          ]
+        },
+        {
+          "id": "grief",
+          "title": "Leave room for grief and support",
+          "text": "Read about tears, loss and bringing sorrow to Allah.",
+          "href": "./patience-gratitude-trust.html#grief",
+          "label": "Read this step",
+          "terms": [
+            "sabr",
+            "dua"
+          ]
+        },
+        {
+          "id": "shukr",
+          "title": "Notice blessings and thank people",
+          "text": "Explore gratitude in words and actions, then continue to thanking those who help.",
+          "href": "./patience-gratitude-trust.html#shukr",
+          "label": "Read this step",
+          "terms": [
+            "shukr",
+            "sadaqah"
+          ]
+        },
+        {
+          "id": "tawakkul",
+          "title": "Take useful steps with trust",
+          "text": "Connect reliance on Allah with consultation, preparation and responsible effort.",
+          "href": "./patience-gratitude-trust.html#tawakkul",
+          "label": "Read this step",
+          "terms": [
+            "tawakkul",
+            "dua"
+          ]
+        },
+        {
+          "id": "uncertainty",
+          "title": "Respond to waiting and setbacks",
+          "text": "Read about uncertainty, then continue to learning from a setback.",
+          "href": "./patience-gratitude-trust.html#uncertainty",
+          "label": "Read this step",
+          "terms": [
+            "tawakkul",
+            "sabr"
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Offer help and build a small habit",
+          "text": "Explore practical support for others and choose a sustainable practice.",
+          "href": "./patience-gratitude-trust.html#support",
+          "label": "Read this step",
+          "terms": [
+            "ihsan",
+            "shukr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sincerity-intention",
+      "title": "Sincerity & intention",
+      "subtitle": "Give worship and everyday responsibilities a sincere purpose.",
+      "audience": "Beginner friendly",
+      "school": null,
+      "reflection": "How could you direct an ordinary responsibility towards Allah’s pleasure without depending on recognition?",
+      "steps": [
+        {
+          "id": "begin",
+          "title": "Understand intention and sincerity",
+          "text": "Meet niyyah and ikhlas, then continue to intention as a choice of the heart.",
+          "href": "./sincerity-intention.html#begin",
+          "label": "Read this step",
+          "terms": [
+            "allah",
+            "ihsan"
+          ]
+        },
+        {
+          "id": "worship",
+          "title": "Learn intention in worship",
+          "text": "Distinguish legal validity from sincerity, with labelled Hanafi prayer explanations.",
+          "href": "./sincerity-intention.html#worship",
+          "label": "Read this step",
+          "terms": [
+            "salah",
+            "hanafi"
+          ]
+        },
+        {
+          "id": "everyday",
+          "title": "Give daily responsibilities a good purpose",
+          "text": "Explore family care and useful work, then read about choosing lawful means.",
+          "href": "./sincerity-intention.html#everyday",
+          "label": "Read this step",
+          "terms": [
+            "ihsan",
+            "sunnah"
+          ]
+        },
+        {
+          "id": "showing-off",
+          "title": "Recognise showing off",
+          "text": "Understand riya, then explore good deeds done privately and publicly.",
+          "href": "./sincerity-intention.html#showing-off",
+          "label": "Read this step",
+          "terms": [
+            "sadaqah",
+            "tawbah"
+          ]
+        },
+        {
+          "id": "praise",
+          "title": "Respond to praise fairly",
+          "text": "Learn about receiving thanks without claiming to know other people’s hidden motives.",
+          "href": "./sincerity-intention.html#praise",
+          "label": "Read this step",
+          "terms": [
+            "shukr",
+            "ihsan"
+          ]
+        },
+        {
+          "id": "renewing",
+          "title": "Renew and carry on",
+          "text": "Distinguish distractions from deliberate motives and choose one sincere action.",
+          "href": "./sincerity-intention.html#renewing",
+          "label": "Read this step",
+          "terms": [
+            "dua",
+            "sabr"
+          ]
+        }
+      ]
     }
   ],
   "glossary": [
@@ -1389,14 +1692,14 @@
       "name": "Tawbah",
       "arabic": "التوبة",
       "category": "character",
-      "meaning": "Turning back to Allah in repentance and seeking His forgiveness. The prayer guide includes the prayer of repentance and its references.",
+      "meaning": "Turning back to Allah in repentance: leaving a sin, regretting it and sincerely resolving to change, while attending to any rights owed.",
       "aliases": [
         "Taubah",
         "Tawba",
         "repentance"
       ],
-      "href": "./prayer-types.html#tawbah",
-      "reference": "Repentance and its prayer",
+      "href": "./repentance-forgiveness.html#sincere-repentance",
+      "reference": "Repentance, forgiveness and making amends",
       "related": [
         "istighfar",
         "dua"
@@ -1413,8 +1716,8 @@
         "patience",
         "steadfastness"
       ],
-      "href": "./quran.html#verse-2-153",
-      "reference": "Quran 2:153",
+      "href": "./patience-gratitude-trust.html#sabr",
+      "reference": "Patience in everyday life",
       "related": [
         "salah",
         "tawakkul"
@@ -1425,14 +1728,14 @@
       "name": "Shukr",
       "arabic": "الشكر",
       "category": "character",
-      "meaning": "Gratitude to Allah. The library’s story of the three men explores acknowledging blessings and responding generously.",
+      "meaning": "Gratitude to Allah: recognising blessings, expressing thanks and using what you have well.",
       "aliases": [
         "Shukur",
         "gratitude",
         "thankfulness"
       ],
-      "href": "./the-three-men-and-the-test-of-gratitude.html#moral",
-      "reference": "Gratitude and generosity",
+      "href": "./patience-gratitude-trust.html#shukr",
+      "reference": "Gratitude in words and actions",
       "related": [
         "sadaqah",
         "dhikr"
@@ -1443,14 +1746,14 @@
       "name": "Tawakkul",
       "arabic": "التوكل",
       "category": "character",
-      "meaning": "Trusting in Allah while taking appropriate action. The story of the thousand dinars presents effort and trust together.",
+      "meaning": "Relying on Allah while taking appropriate, lawful action and entrusting the outcome to Him.",
       "aliases": [
         "Tawakul",
         "trust in Allah",
         "reliance"
       ],
-      "href": "./the-thousand-dinars-across-the-sea.html#moral",
-      "reference": "Trust and effort in the story",
+      "href": "./patience-gratitude-trust.html#tawakkul",
+      "reference": "Trust in Allah and useful effort",
       "related": [
         "sabr",
         "dua"
