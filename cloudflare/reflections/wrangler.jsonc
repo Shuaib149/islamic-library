@@ -11,7 +11,7 @@
   "vars": {
     "SITE_ORIGIN": "https://muslimduas.com",
     "COMMENTS_ENABLED": "true",
-    "TURNSTILE_SITE_KEY": "0x4AAAAAAHFsechDz-kYndp0",
+    "TURNSTILE_SITE_KEY": "0x4AAAAAAHFsechDz-kYndpO",
     "ACCESS_TEAM_DOMAIN": "dawn-term-a936.cloudflareaccess.com",
     "ACCESS_AUD": "3ce5d9b6d3f2026c33db6a115ccec513adc5bbb0640420993b9017395880b48c",
     "NOTIFICATIONS_ENABLED": "false",

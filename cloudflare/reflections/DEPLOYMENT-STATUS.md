@@ -12,4 +12,6 @@
 - All six Worker test suites pass. After publishing, complete one real Turnstile submission and confirm it stays pending until the owner approves it.
 - No website changes have been pushed by the assistant.
 
-Latest successful Worker version: `c2e7567b-309d-45ee-a142-0db7f7454846`.
+Latest successful Worker version: `01de6504-83e2-4e5c-b887-638bd2ba8908`.
+
+- The owner reported an invalid-sitekey widget error and supplied the copied public key. Corrected its final character from digit zero to uppercase O (`0x4AAAAAAHFsechDz-kYndpO`), redeployed, and confirmed the live config endpoint serves the corrected key. A successful real challenge/submission still needs confirmation.
