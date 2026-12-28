@@ -27,3 +27,29 @@ html body main .dua-collection-tools :is(input[type=search],select){display:bloc
 html body main .adhkar-setup :is(select,input[type=search]){box-sizing:border-box;height:44px;min-height:44px;padding-block:9px;line-height:24px}
 .site-search-fields :is(input,button){box-sizing:border-box;height:46px;min-height:46px;max-height:46px}
 @media(max-width:600px){html body main :is(.dua-tools,.fortress-tools){display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}html body main :is(.dua-tools,.fortress-tools) label{margin:0!important}html body main :is(.dua-tools,.fortress-tools) :is(form,input,select,button){width:100%}html body main .dua-tools button{margin:0!important}}
+
+/* Single-line fields share a real box height, including native macOS/iOS selects.
+   Checkboxes, sliders, upload buttons and multiline notes keep their own sizing. */
+html body :is(main,.folder-picker) :is(select:not([multiple]),input:not([type]),input[type=text],input[type=search],input[type=email],input[type=number],input[type=date]){
+ box-sizing:border-box;height:44px!important;min-height:44px!important;max-height:44px!important;min-width:0;max-width:100%;margin-block:0;padding-block:9px;font-size:16px!important;line-height:24px;vertical-align:middle
+}
+html body :is(main,.folder-picker) select:not([multiple]){
+ appearance:none;-webkit-appearance:none;padding-inline-start:12px;padding-inline-end:36px;
+ background-image:linear-gradient(45deg,transparent 50%,#173c35 50%),linear-gradient(135deg,#173c35 50%,transparent 50%)!important;
+ background-position:calc(100% - 19px) 50%,calc(100% - 13px) 50%!important;background-size:6px 6px!important;background-repeat:no-repeat!important
+}
+html[data-theme=dark] body :is(main,.folder-picker) select:not([multiple]){
+ background-image:linear-gradient(45deg,transparent 50%,#e8eddf 50%),linear-gradient(135deg,#e8eddf 50%,transparent 50%)!important
+}
+html body :is(main,.folder-picker) select:not([multiple]):dir(rtl){padding-inline-start:12px;padding-inline-end:36px;background-position:19px 50%,25px 50%!important}
+html body :is(main,.folder-picker) input[type=date]::-webkit-date-and-time-value{min-height:24px;text-align:start}
+html body :is(main,.folder-picker) :is(.reading-goal-form,.reading-filters,.glossary-filters,.bookmark-filter-row,.reading-preferences-grid,.contact-fields){align-items:end;min-width:0}
+html body :is(main,.folder-picker) :is(.reading-goal-form,.reading-filters,.glossary-filters)>label{min-width:0;margin:0;line-height:24px}
+html body :is(main,.folder-picker) :is(.reading-goal-form,.reading-filters,.glossary-filters,.bookmark-filter-row,.reading-preferences-grid,.contact-form) select{display:block;width:100%}
+html body :is(main,.folder-picker) :is(.reading-goal-form,.glossary-filters) > button{box-sizing:border-box;height:44px;min-height:44px;margin-block:0;padding-block:9px;font:16px/24px var(--font-ui,Arial,sans-serif)}
+html body :is(main,.folder-picker) :is(.publication-search-row,.heart-search-row,.folder-create,.folder-manage){align-items:end}
+html body :is(main,.folder-picker) :is(.publication-search-row,.heart-search-row,.folder-create,.folder-manage)>button{box-sizing:border-box;min-height:44px;padding-block:9px;font-size:16px;line-height:24px}
+/* The original scanned-book toolbar deliberately uses a matched compact row. */
+html body :is(main,.folder-picker) .reader-toolbar .page-entry input{height:36px!important;min-height:36px!important;max-height:36px!important;padding-block:6px;line-height:20px}
+@media(forced-colors:active){html body :is(main,.folder-picker) select:not([multiple]){appearance:auto;-webkit-appearance:auto;background-image:none!important;padding-inline-end:12px}}
+@media(max-width:360px){html body :is(main,.folder-picker) :is(.reading-goal-form,.reading-filters){grid-template-columns:minmax(0,1fr)}}
