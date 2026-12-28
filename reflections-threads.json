@@ -1,0 +1,102 @@
+{
+  "story:three-men-gratitude": {
+    "file": "the-three-men-and-the-test-of-gratitude.html",
+    "title": "The Three Men and the Test of Gratitude",
+    "kind": "story"
+  },
+  "story:thirsty-dog": {
+    "file": "the-man-and-the-thirsty-dog.html",
+    "title": "The Man and the Thirsty Dog",
+    "kind": "story"
+  },
+  "story:sick-young-boy": {
+    "file": "the-prophet-and-the-sick-young-boy.html",
+    "title": "The Prophet ﷺ and the Sick Young Boy",
+    "kind": "story"
+  },
+  "story:three-men-cave": {
+    "file": "the-three-men-trapped-in-a-cave.html",
+    "title": "The Three Men Trapped in a Cave",
+    "kind": "story"
+  },
+  "story:thousand-dinars-sea": {
+    "file": "the-thousand-dinars-across-the-sea.html",
+    "title": "The Thousand Dinars Across the Sea",
+    "kind": "story"
+  },
+  "story:cloud-garden": {
+    "file": "the-cloud-that-watered-a-garden.html",
+    "title": "The Cloud That Watered a Garden",
+    "kind": "story"
+  },
+  "story:jar-gold-honesty": {
+    "file": "the-jar-of-gold-and-the-two-honest-men.html",
+    "title": "The Jar of Gold and the Two Honest Men",
+    "kind": "story"
+  },
+  "dua:after-salah": {
+    "file": "duas-after-salah.html",
+    "title": "After Salah",
+    "kind": "dua"
+  },
+  "dua:in-salah": {
+    "file": "duas-in-salah.html",
+    "title": "In Salah",
+    "kind": "dua"
+  },
+  "dua:before-sleep": {
+    "file": "duas-before-sleep.html",
+    "title": "Before Sleep",
+    "kind": "dua"
+  },
+  "dua:ruqyah": {
+    "file": "duas-ruqyah.html",
+    "title": "Ruqyah & Illness",
+    "kind": "dua"
+  },
+  "dua:praises-of-allah": {
+    "file": "duas-praises-of-allah.html",
+    "title": "Praises of Allah",
+    "kind": "dua"
+  },
+  "dua:salawat": {
+    "file": "duas-salawat.html",
+    "title": "Salawāt",
+    "kind": "dua"
+  },
+  "dua:sunnah": {
+    "file": "duas-sunnah.html",
+    "title": "Sunnah Duas",
+    "kind": "dua"
+  },
+  "dua:istighfar": {
+    "file": "duas-istighfar.html",
+    "title": "Istighfār",
+    "kind": "dua"
+  },
+  "dua:tahajjud": {
+    "file": "duas-tahajjud.html",
+    "title": "Tahajjud",
+    "kind": "dua"
+  },
+  "dua:quranic": {
+    "file": "quranic-duas.html",
+    "title": "70 Quranic Duas",
+    "kind": "dua"
+  },
+  "dua:arabic": {
+    "file": "arabic-duas.html",
+    "title": "Arabic Duas",
+    "kind": "dua"
+  },
+  "dua:urdu": {
+    "file": "urdu-duas.html",
+    "title": "Urdu Duas",
+    "kind": "dua"
+  },
+  "dua:heart": {
+    "file": "duas-for-every-feeling.html",
+    "title": "Duas for Every Feeling",
+    "kind": "dua"
+  }
+}

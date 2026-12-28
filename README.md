@@ -67,3 +67,10 @@ Quran now contains all four supplied text layers and the later 15-line reference
 `my-reading.html` keeps goals and explicit finished records for books, chapters and stories. Reading controls are also available beside a story and in book readers. Data stays in this browser by default; local completion and reading backups work offline. The page is intentionally excluded from search indexing.
 
 Run `node scripts/check-reading-state.cjs` for local goals, completion and backup checks. `node scripts/build-site.cjs` rebuilds the reading catalog, page and offline shell along with the existing content.
+
+
+## Moderated community reflections
+
+Stories and dedicated dua pages now include themed reflections sections. Visitor comments and replies require approval; private emails are excluded from public responses. The protected owner dashboard supports approval, rejection, team replies, reports and permanent removal. Quran and book readers do not include comments.
+
+The comments service is prepared for Cloudflare Workers + D1 alongside GitHub Pages. It remains disabled until its database, Turnstile and Cloudflare Access configuration are deployed. See [cloudflare/reflections/SETUP.md](cloudflare/reflections/SETUP.md) for activation and privacy/retention details. No Cloudflare resources or live notifications were created during local implementation. Site rebuilds regenerate the allowed thread registry; redeploy the Worker after adding a new story or dua category.

@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "muslimduas-reflections",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "muslimduas.com/api/reflections*", "zone_name": "muslimduas.com" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "reflections", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }],
+  "vars": {
+    "SITE_ORIGIN": "https://muslimduas.com",
+    "COMMENTS_ENABLED": "false",
+    "TURNSTILE_SITE_KEY": "",
+    "ACCESS_TEAM_DOMAIN": "",
+    "ACCESS_AUD": "",
+    "NOTIFICATIONS_ENABLED": "false",
+    "NOTIFY_FROM": "",
+    "NOTIFY_TO": ""
+  },
+  "triggers": { "crons": ["17 3 * * *"] }
+  // Optional: "send_email": [{ "name": "EMAIL", "destination_address": "YOUR_VERIFIED_OWNER_EMAIL" }]
+}
