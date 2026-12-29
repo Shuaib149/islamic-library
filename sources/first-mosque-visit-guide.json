@@ -1,0 +1,451 @@
+{
+  "title": "Your First Mosque Visit",
+  "sections": [
+    {
+      "id": "begin",
+      "title": "You can begin with a simple visit",
+      "paragraphs": [
+        "A mosque, or masjid, is a place for prayer, learning and community life. You may be preparing to pray there for the first time, returning after a long absence, or visiting to learn about Islam.",
+        "It is reasonable to feel unsure about the entrance, clothing or prayer arrangements. A first visit can begin with meeting a host and asking a few questions. Sahih al-Bukhari 69 records the Prophet’s ﷺ instruction to make learning approachable and give encouragement.",
+        "This guide offers practical suggestions for an ordinary local mosque visit. Opening hours and facilities vary. The specific notes about prayer follow Hanafi guidance, with important school differences identified."
+      ],
+      "references": [
+        "encouragement",
+        "visitor-example"
+      ],
+      "practice": "Choose one manageable aim, such as meeting a volunteer, finding the prayer area or attending a prayer.",
+      "links": []
+    },
+    {
+      "id": "plan-visit",
+      "title": "Check the time and contact the mosque",
+      "paragraphs": [
+        "Use the mosque’s own current timetable and contact information. The time a prayer begins and the time the congregation starts may be different. Adhan is the call to prayer; iqamah is the call immediately before the congregation begins.",
+        "For a conversation or an observation visit, ask when a host can receive you. Friday prayer can be busy, so a quieter arranged visit may be easier for questions. If you have an obligation to attend Friday prayer, make a plan that accommodates it.",
+        "Ask about the entrance, women’s prayer arrangements where relevant, step-free access, seating and toilets. Confirm any booking requirement for tours or groups. A timetable or visitor policy from a different mosque may not match your local one."
+      ],
+      "references": [
+        "visitor-example",
+        "friday-quran",
+        "calm-arrival"
+      ],
+      "practice": "Confirm an arrival time and who to ask for when you get there.",
+      "links": [],
+      "examples": [
+        {
+          "title": "A message you can adapt",
+          "text": "Hello, I am planning my first visit to the mosque. Is there a good time to come and someone who could show me around? Please also let me know which entrance to use and what to wear."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Choose comfortable, modest clothing",
+      "paragraphs": [
+        "Choose clean, loose, opaque clothing that covers your arms and legs and allows you to bend and sit comfortably. Ordinary everyday clothes can meet these needs. Quran 7:31 connects appropriate dress with worship.",
+        "Women should bring a scarf for prayer and check the mosque’s prayer-hall visitor guidance. If you plan to offer Salah, follow the prayer-clothing requirements in the linked guide; a visitor dress policy is not a complete explanation of those requirements.",
+        "Ask in advance if you need to borrow a covering or have difficulty managing clothing or footwear. Availability of loan items and practical help depends on the mosque."
+      ],
+      "references": [
+        "dress-quran",
+        "visitor-example",
+        "prayer-preparation"
+      ],
+      "practice": "Try your clothing while bending and sitting, and pack any covering you need.",
+      "links": [
+        {
+          "title": "Preparing for Salah",
+          "url": "./hanafi-prayer-guide.html#prepare"
+        }
+      ]
+    },
+    {
+      "id": "arrival",
+      "title": "At the entrance: shoes, greetings and finding a host",
+      "paragraphs": [
+        "Look for signs or ask a volunteer before entering a carpeted prayer area. Shoes are normally left in the designated storage area; keep exits and walkways clear, and remember where you put your pair.",
+        "If removing shoes is difficult, explain what help you need. The host can discuss the building’s arrangements. Avoid assuming that a shoe-cover policy or other provision at one mosque will be available everywhere.",
+        "A quiet greeting is appropriate when someone is free to respond. Wait until a person finishes praying before asking for directions, and avoid starting a conversation during a sermon. You can simply introduce yourself as a first-time visitor."
+      ],
+      "references": [
+        "visitor-example",
+        "sermon-listening",
+        "encouragement"
+      ],
+      "practice": "Find a host or reception point before trying to work out every room yourself.",
+      "links": []
+    },
+    {
+      "id": "wudu",
+      "title": "Preparing for prayer and using the washing area",
+      "paragraphs": [
+        "If you intend to pray, prepare with the required purification. Wudu is the prescribed washing and wiping for prayer; it is different from a full ritual bath, ghusl. Quran 5:6 is a core reference for purification.",
+        "You may make wudu at home and arrive ready to pray if it remains valid. Ask where the washing facilities are if you need them. Use water carefully, take care on wet floors and leave the area clean for others.",
+        "If you have a personal question about menstruation, postnatal bleeding, a medical need or another purification matter, ask a suitable teacher privately. Mosque entry and prayer have distinct rulings; this short visitor guide cannot decide an individual case."
+      ],
+      "references": [
+        "purification-quran",
+        "purification-guide"
+      ],
+      "practice": "Ask for a demonstration of wudu if you need one, rather than feeling you must guess.",
+      "links": [
+        {
+          "title": "Learn wudu",
+          "url": "./hanafi-prayer-guide.html#wudu"
+        },
+        {
+          "title": "Everyday purification",
+          "url": "./everyday-purification.html"
+        },
+        {
+          "title": "Women’s worship essentials",
+          "url": "./womens-worship.html"
+        }
+      ]
+    },
+    {
+      "id": "entering",
+      "title": "Entering the prayer hall",
+      "paragraphs": [
+        "Enter calmly and find a place without disturbing worshippers. The entrance supplication reported in Sahih Muslim 713a asks Allah for mercy; the leaving supplication asks for His bounty. The linked Fortress entries provide the supplied Arabic, transliteration and meanings.",
+        "For a Muslim able to pray, two rak‘ahs on entering are known as tahiyyat al-masjid, the prayer of greeting the mosque. Sahih al-Bukhari 444 is one source. In Hanafi guidance, an obligatory or other prayer may fulfil this greeting; observe the restrictions on voluntary-prayer times.",
+        "If the congregation is already beginning, join the obligatory prayer rather than starting a separate greeting prayer. Arrival during the Friday sermon has school-specific guidance, explained below. If you are observing, ask your host where to sit."
+      ],
+      "references": [
+        "entrance-dua",
+        "greeting-report",
+        "greeting-hanafi"
+      ],
+      "practice": "Ask whether it is an appropriate time for the greeting prayer if you are unsure.",
+      "links": [
+        {
+          "title": "Upon entering the mosque",
+          "url": "./fortress.html#hisn-20"
+        },
+        {
+          "title": "Upon leaving the mosque",
+          "url": "./fortress.html#hisn-21"
+        },
+        {
+          "title": "Friday arrival guidance",
+          "url": "#friday-prayer"
+        }
+      ]
+    },
+    {
+      "id": "prayer-space",
+      "title": "Understanding the prayer space",
+      "paragraphs": [
+        "The qiblah is the direction faced in prayer. Worshippers form rows facing that direction, with the imam leading. Ask where to join the congregation instead of using an unfamiliar doorway or empty space as your only guide.",
+        "Women’s entrances, prayer areas and facilities differ between buildings. Sahih Muslim 442a records the instruction not to prevent women who seek permission to attend the mosque. Ask a host to explain the arrangements and help you reach the appropriate space.",
+        "A room for visitors, a prayer hall and a small shared prayer room may have different uses and access arrangements. Follow the signs and ask before entering a private office, classroom or area in use by another group."
+      ],
+      "references": [
+        "following-imam",
+        "women-mosque",
+        "visitor-example"
+      ],
+      "practice": "Locate the place where you can pray or observe, and the route back to the entrance.",
+      "links": []
+    },
+    {
+      "id": "joining-prayer",
+      "title": "Joining a congregational prayer",
+      "paragraphs": [
+        "Jama‘ah means congregation, and the imam leads its prayer. Approach calmly, join an available place in the row and allow room for others. Sahih al-Bukhari 636 teaches calm arrival even when the prayer has begun.",
+        "Begin your prayer with the opening takbir while standing, if you are able to stand, then follow the imam in the current position. Follow after the imam rather than moving ahead. What you recite behind an imam includes school-specific details; the linked practical guide follows the Hanafi school.",
+        "If you arrive late, join the imam and complete what you missed after the imam finishes. Counting a rak‘ah and completing missed units need more care than simply copying the people next to you; use the latecomer guide or ask for help afterwards."
+      ],
+      "references": [
+        "calm-arrival",
+        "following-imam",
+        "congregation-guide"
+      ],
+      "practice": "If you are learning Salah, ask someone to explain the sequence before the congregation starts.",
+      "links": [
+        {
+          "title": "Following an imam",
+          "url": "./practical-prayer-questions.html#congregation"
+        },
+        {
+          "title": "Joining late",
+          "url": "./practical-prayer-questions.html#joining-late"
+        },
+        {
+          "title": "Missed-rak‘ah examples",
+          "url": "./practical-prayer-questions.html#latecomer-examples"
+        }
+      ]
+    },
+    {
+      "id": "friday-prayer",
+      "title": "Your first Friday prayer",
+      "paragraphs": [
+        "Jumu‘ah is the Friday congregational prayer. It includes a khutbah, or sermon, followed by two obligatory rak‘ahs led by the imam. Confirm the mosque’s sermon and congregation times, and allow time for arrival and finding a place.",
+        "Friday attendance is obligatory for adult Muslim men to whom its conditions apply, with recognised exemptions. It is not obligatory for women; a valid Jumu‘ah they attend fulfils that day’s Dhuhr obligation. If Jumu‘ah is not due from you but daily Salah is, pray Dhuhr instead. Ask a teacher about your circumstances, including travel or illness.",
+        "Listen quietly during the khutbah, put your phone away and leave conversation until afterwards. Sahih al-Bukhari 934 emphasises listening; an urgent safety need is different from ordinary conversation.",
+        "Hanafi note: if the imam is delivering the khutbah when you enter, sit and listen rather than beginning the greeting prayer. Shafi‘i and Hanbali guidance differs. Follow qualified guidance in your school and avoid correcting other worshippers simply because their practice differs."
+      ],
+      "references": [
+        "friday-quran",
+        "friday-rulings",
+        "sermon-listening",
+        "friday-school-difference"
+      ],
+      "practice": "Find out the sermon start time, not only the time printed for the prayer.",
+      "links": [
+        {
+          "title": "Friday prayer overview",
+          "url": "./prayer-types.html#jumuah"
+        },
+        {
+          "title": "Prayer during travel or illness",
+          "url": "./practical-prayer-questions.html#travel-status"
+        }
+      ]
+    },
+    {
+      "id": "etiquette",
+      "title": "Small courtesies that help everyone",
+      "paragraphs": [
+        "Silence your phone before entering the prayer hall. Keep conversations low, and avoid using speakerphone or playing audio beside people praying or reading. Give worshippers privacy and follow the mosque’s photography policy; ask before photographing identifiable people.",
+        "Avoid walking directly through the space immediately in front of someone praying. Wait or use another route where possible. Sahih al-Bukhari 510 is a source for taking this seriously; details about a worshipper’s prayer space should be learned with a teacher.",
+        "Keep the space clean and avoid strong, lingering smells that disturb others. Sahih Muslim 564b discusses attendance after eating foods with an offensive smell. If you need to leave, do so quietly and keep doorways clear."
+      ],
+      "references": [
+        "passing-prayer",
+        "considerate-smells",
+        "visitor-example"
+      ],
+      "practice": "Check your phone setting, your route through the room and the space you leave for others.",
+      "links": []
+    },
+    {
+      "id": "children-accessibility",
+      "title": "Children, seating and accessible arrangements",
+      "paragraphs": [
+        "If bringing children, explain what to expect in simple terms and stay responsible for their supervision. Ask about family facilities and a place to step out if needed. Sahih al-Bukhari 707 describes the Prophet ﷺ shortening a prayer out of consideration for a child’s mother.",
+        "Tell the mosque what would help you participate: for example, step-free entry, a chair, a quieter place, hearing support or an accessible toilet. Ask what is actually available rather than assuming a particular building has every facility.",
+        "If standing, bowing or prostration is difficult, seek advice about praying according to your ability. Let the host know if you need help positioning a chair in the prayer area. Practical access arrangements and the religious method of prayer are related but separate questions."
+      ],
+      "references": [
+        "children-mercy",
+        "prayer-ability"
+      ],
+      "practice": "Contact the mosque about one specific access need before travelling.",
+      "links": [
+        {
+          "title": "Prayer during illness or injury",
+          "url": "./practical-prayer-questions.html#illness"
+        }
+      ]
+    },
+    {
+      "id": "visiting-observing",
+      "title": "Visiting without joining the prayer",
+      "paragraphs": [
+        "If you are visiting as someone learning about Islam, arrange a visit or ask a host where you may observe. Some mosques offer tours and visitor sessions; access, timing and local policies vary.",
+        "You can explain that you would like to watch and ask questions. Observing does not require copying the prayer movements or making a declaration of faith. A host should explain what is happening and respect the purpose of your visit.",
+        "A Muslim who is learning, or has a reason not to pray, can also ask for guidance about where to wait. Attendance and observation do not replace an obligatory prayer when it is due from you; ask a teacher how your circumstances affect your duties."
+      ],
+      "references": [
+        "visitor-example",
+        "encouragement",
+        "prayer-guide"
+      ],
+      "practice": "Tell your host whether you hope to pray, observe, learn about Islam or simply meet someone.",
+      "links": []
+    },
+    {
+      "id": "asking-help",
+      "title": "Words you can use to ask for help",
+      "paragraphs": [
+        "A volunteer, imam or regular worshipper may be able to help with directions. For a detailed religious question, ask who teaches beginners or whether you can arrange a conversation with a qualified teacher.",
+        "Choose a moment when the person is free to talk. You can ask for a private conversation or for someone who speaks your preferred language. The Prophet’s ﷺ instruction to encourage and make things easier is a useful reminder for the community as well as the newcomer."
+      ],
+      "references": [
+        "encouragement"
+      ],
+      "practice": "Ask one concrete question; you can return with more later.",
+      "links": [],
+      "examples": [
+        {
+          "title": "Finding your way",
+          "text": "This is my first visit. Could you show me where to leave my shoes, make wudu and find the prayer area?"
+        },
+        {
+          "title": "Learning to pray",
+          "text": "I am learning Salah. Is there someone who could explain how to join the congregation and what to do if I arrive late?"
+        },
+        {
+          "title": "Getting suitable support",
+          "text": "Could I speak to someone privately? I would also appreciate help arranging the access or language support I need."
+        }
+      ]
+    },
+    {
+      "id": "visit-plan",
+      "title": "A simple first-visit plan",
+      "paragraphs": [
+        "Use the steps below as a practical reminder. They are editorial suggestions, not a prescribed devotional sequence or a test of whether your visit was successful.",
+        "After your visit, note the name or contact details of a suitable person to ask next time. Choose one question to follow up or one beginner’s lesson to attend. You can build familiarity through small, regular steps."
+      ],
+      "references": [
+        "encouragement",
+        "calm-arrival"
+      ],
+      "practice": "Choose your next small step before you leave.",
+      "links": [
+        {
+          "title": "Return to the first-visit learning path",
+          "url": "./learning.html#first-mosque-visit"
+        },
+        {
+          "title": "Learn wudu and Salah",
+          "url": "./hanafi-prayer-guide.html#wudu"
+        }
+      ],
+      "steps": [
+        "Check the mosque’s current opening and prayer arrangements, and contact a host if needed.",
+        "Prepare suitable clothing and purification if you intend to pray.",
+        "Arrive with enough time, silence your phone and follow the shoe-area signs.",
+        "Ask where to pray or observe; follow the congregation calmly if you are joining it.",
+        "Thank your host, collect your belongings and note one question or learning opportunity for next time."
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "encouragement",
+      "title": "Sahih al-Bukhari 69 — encouragement in teaching",
+      "url": "https://sunnah.com/bukhari:69",
+      "summary": "Records the instruction to make matters easier and offer encouragement. The suggested messages and checklist in this guide are original practical examples."
+    },
+    {
+      "id": "visitor-example",
+      "title": "Cambridge Central Mosque — visitor information",
+      "url": "https://cambridgecentralmosque.org/tours/",
+      "summary": "An example of one mosque’s visitor guidance, covering dress, shoes, families, photography and access. It does not establish arrangements at every mosque; check your host’s current policy."
+    },
+    {
+      "id": "dress-quran",
+      "title": "Quran 7:31 — dress and worship",
+      "url": "https://quran.com/7/31",
+      "summary": "Connects appropriate dress with worship and moderation."
+    },
+    {
+      "id": "prayer-preparation",
+      "title": "Preparing for Salah in this library",
+      "url": "./hanafi-prayer-guide.html#prepare",
+      "summary": "The Hanafi learning guide covers clothing, purification and direction when preparing to pray."
+    },
+    {
+      "id": "purification-quran",
+      "title": "Quran 5:6 — purification for prayer",
+      "url": "https://quran.com/5/6",
+      "summary": "A core source for wudu, purification and concessions; consult the linked guides for practical detail."
+    },
+    {
+      "id": "purification-guide",
+      "title": "Everyday purification in this library",
+      "url": "./everyday-purification.html",
+      "summary": "A connected Hanafi guide to wudu, ghusl, cleanliness and common questions."
+    },
+    {
+      "id": "entrance-dua",
+      "title": "Sahih Muslim 713a — entering and leaving the mosque",
+      "url": "https://sunnah.com/muslim:713",
+      "summary": "Reports supplications for entry and departure. The library links retain the supplied Arabic and source information."
+    },
+    {
+      "id": "greeting-report",
+      "title": "Sahih al-Bukhari 444 — greeting the mosque",
+      "url": "https://sunnah.com/bukhari:444",
+      "summary": "Reports the two-rak‘ah prayer on entering. Application, timing and school differences need explanation alongside the report."
+    },
+    {
+      "id": "greeting-hanafi",
+      "title": "SeekersGuidance — the prayer of greeting the mosque",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/the-prayer-of-greeting-the-mosque-tahiyyat-al-masjid/",
+      "summary": "Shaykh Faraz Rabbani explains Hanafi guidance on the greeting prayer, other prayers fulfilling it and restrictions on timing."
+    },
+    {
+      "id": "following-imam",
+      "title": "Sahih Muslim 414a — following the imam",
+      "url": "https://sunnah.com/muslim:414a",
+      "summary": "Establishes following the imam. The practical guide explains Hanafi details rather than deriving every ruling from an isolated translation."
+    },
+    {
+      "id": "calm-arrival",
+      "title": "Sahih al-Bukhari 636 — arriving calmly",
+      "url": "https://sunnah.com/bukhari:636",
+      "summary": "Encourages calm arrival and completing the missed portion of prayer."
+    },
+    {
+      "id": "congregation-guide",
+      "title": "Practical prayer questions — following an imam",
+      "url": "./practical-prayer-questions.html#congregation",
+      "summary": "Explains the opening takbir, following the imam and late arrival according to the Hanafi school."
+    },
+    {
+      "id": "friday-quran",
+      "title": "Quran 62:9–10 — Friday prayer",
+      "url": "https://quran.com/62/9-10",
+      "summary": "The Quranic passage on responding to the Friday call and remembering Allah."
+    },
+    {
+      "id": "friday-rulings",
+      "title": "SeekersGuidance — detailed Friday prayer rulings",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/the-rulings-related-to-friday-prayer/",
+      "summary": "Hanafi guidance on the sermon, two-rak‘ah Friday prayer, obligation and exemptions. Individual circumstances require suitable advice."
+    },
+    {
+      "id": "sermon-listening",
+      "title": "Sahih al-Bukhari 934 — listening to the khutbah",
+      "url": "https://sunnah.com/bukhari:934",
+      "summary": "Emphasises attentive listening during the Friday sermon."
+    },
+    {
+      "id": "friday-school-difference",
+      "title": "SeekersGuidance — entering after the khutbah starts",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/friday-praying-sunnas-upon-entering-after-the-khutba-starts/",
+      "summary": "Shaykh Sohail Hanif explains the Hanafi and Maliki position and its difference from Shafi‘i and Hanbali guidance."
+    },
+    {
+      "id": "women-mosque",
+      "title": "Sahih Muslim 442a — women attending the mosque",
+      "url": "https://sunnah.com/muslim:442a",
+      "summary": "Reports the instruction not to prevent women who seek permission to attend."
+    },
+    {
+      "id": "passing-prayer",
+      "title": "Sahih al-Bukhari 510 — passing in front of a worshipper",
+      "url": "https://sunnah.com/bukhari:510",
+      "summary": "A source for respecting the space in front of someone praying; the guide gives a simple practical reminder, not detailed boundary rulings."
+    },
+    {
+      "id": "considerate-smells",
+      "title": "Sahih Muslim 564b — avoiding disturbing smells",
+      "url": "https://sunnah.com/muslim:564b",
+      "summary": "Discusses attendance after eating garlic and onions with lingering offensive smells."
+    },
+    {
+      "id": "children-mercy",
+      "title": "Sahih al-Bukhari 707 — consideration for a child’s mother",
+      "url": "https://sunnah.com/bukhari:707",
+      "summary": "Reports shortening a prayer on hearing a child cry out of concern for the mother."
+    },
+    {
+      "id": "prayer-ability",
+      "title": "Sahih al-Bukhari 1117 — praying according to ability",
+      "url": "https://sunnah.com/bukhari:1117",
+      "summary": "A source for concessions during illness, with fuller practical guidance linked in the guide."
+    },
+    {
+      "id": "prayer-guide",
+      "title": "The prayer guide in this library",
+      "url": "./hanafi-prayer-guide.html#salah",
+      "summary": "A beginner’s Hanafi introduction to the prayer sequence; observation and a plan to learn are distinct from fulfilling an obligatory prayer."
+    }
+  ]
+}

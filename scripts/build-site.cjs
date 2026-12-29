@@ -18,6 +18,7 @@ require('./build-sincerity-intention.cjs');
 require('./build-practical-prayer.cjs');
 require('./build-understanding-quran.cjs');
 require('./build-understanding-hadith.cjs');
+require('./build-first-mosque-visit.cjs');
 require('./build-learning.cjs');
 require('./build-reading.cjs');
 require('./build-reflections.cjs');

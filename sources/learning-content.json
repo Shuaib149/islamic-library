@@ -359,6 +359,100 @@
       ]
     },
     {
+      "id": "first-mosque-visit",
+      "title": "Your first mosque visit",
+      "subtitle": "Prepare for arrival, prayer, Friday worship and asking for help.",
+      "audience": "First visit or returning",
+      "school": "Hanafi",
+      "reflection": "What one arrangement or question would make your next visit easier?",
+      "steps": [
+        {
+          "id": "plan-visit",
+          "title": "Plan a manageable visit",
+          "text": "Check the mosque’s current arrangements and read the suggested message to a host.",
+          "href": "./first-mosque-visit.html#plan-visit",
+          "label": "Read this step",
+          "terms": [
+            "masjid",
+            "adhan",
+            "iqamah"
+          ]
+        },
+        {
+          "id": "clothing",
+          "title": "Prepare clothing and purification",
+          "text": "Continue through arrival and wudu, and use the linked guide if you are learning Salah.",
+          "href": "./first-mosque-visit.html#clothing",
+          "label": "Read this step",
+          "terms": [
+            "wudu",
+            "salah",
+            "qiblah"
+          ]
+        },
+        {
+          "id": "entering",
+          "title": "Find your way into the prayer space",
+          "text": "Learn about the entry supplication, greeting prayer and where to pray or observe.",
+          "href": "./first-mosque-visit.html#entering",
+          "label": "Read this step",
+          "terms": [
+            "masjid",
+            "tahiyyat-al-masjid",
+            "imam"
+          ]
+        },
+        {
+          "id": "joining-prayer",
+          "title": "Understand joining a congregation",
+          "text": "Meet the imam’s role and follow the links for recitation and late-arrival guidance.",
+          "href": "./first-mosque-visit.html#joining-prayer",
+          "label": "Read this step",
+          "terms": [
+            "jamaah",
+            "imam",
+            "rakah"
+          ]
+        },
+        {
+          "id": "friday-prayer",
+          "title": "Know what happens on Friday",
+          "text": "Understand Jumu‘ah and the khutbah, including the labelled school difference on arrival.",
+          "href": "./first-mosque-visit.html#friday-prayer",
+          "label": "Read this step",
+          "terms": [
+            "jumuah",
+            "khutbah",
+            "salah"
+          ]
+        },
+        {
+          "id": "children-accessibility",
+          "title": "Ask for the support you need",
+          "text": "Read about children, access, observing and ways to ask for help.",
+          "href": "./first-mosque-visit.html#children-accessibility",
+          "label": "Read this step",
+          "terms": [
+            "masjid",
+            "salah",
+            "ihsan"
+          ]
+        },
+        {
+          "id": "visit-plan",
+          "title": "Make a simple first-visit plan",
+          "text": "Use the five-step reminder and choose a follow-up question or beginner’s lesson.",
+          "href": "./first-mosque-visit.html#visit-plan",
+          "label": "Read this step",
+          "terms": [
+            "masjid",
+            "wudu",
+            "jamaah"
+          ]
+        }
+      ]
+    },
+    {
       "id": "remembrance",
       "title": "Build a daily remembrance routine",
       "subtitle": "Explore a few familiar readings for the day and night.",
@@ -2233,6 +2327,159 @@
         "hadith",
         "quran",
         "sahih"
+      ]
+    },
+    {
+      "id": "masjid",
+      "name": "Masjid",
+      "arabic": "مسجد",
+      "category": "prayer",
+      "meaning": "A mosque: a place for prayer, learning and community life. Check the local mosque’s arrangements when planning a visit.",
+      "aliases": [
+        "Mosque",
+        "Masjed"
+      ],
+      "href": "./first-mosque-visit.html#begin",
+      "reference": "Your First Mosque Visit",
+      "related": [
+        "salah",
+        "imam",
+        "jamaah"
+      ]
+    },
+    {
+      "id": "imam",
+      "name": "Imam",
+      "arabic": "إمام",
+      "category": "prayer",
+      "meaning": "In congregational prayer, the person leading the worshippers. An imam may also teach or serve the community.",
+      "aliases": [
+        "prayer leader",
+        "Imaam"
+      ],
+      "href": "./first-mosque-visit.html#joining-prayer",
+      "reference": "Your First Mosque Visit",
+      "related": [
+        "jamaah",
+        "salah",
+        "qiblah"
+      ]
+    },
+    {
+      "id": "jamaah",
+      "name": "Jama‘ah",
+      "arabic": "جماعة",
+      "category": "prayer",
+      "meaning": "A congregation. In this guide, praying together behind an imam.",
+      "aliases": [
+        "Jamaah",
+        "Jamaat",
+        "Jama’at",
+        "congregation"
+      ],
+      "href": "./first-mosque-visit.html#joining-prayer",
+      "reference": "Your First Mosque Visit",
+      "related": [
+        "imam",
+        "salah",
+        "iqamah"
+      ]
+    },
+    {
+      "id": "adhan",
+      "name": "Adhan",
+      "arabic": "أذان",
+      "category": "prayer",
+      "meaning": "The call announcing prayer. A mosque may list the beginning of a prayer’s time separately from the time its congregation begins.",
+      "aliases": [
+        "Adhaan",
+        "Azan",
+        "Azaan",
+        "call to prayer"
+      ],
+      "href": "./first-mosque-visit.html#plan-visit",
+      "reference": "Your First Mosque Visit",
+      "related": [
+        "iqamah",
+        "salah",
+        "masjid"
+      ]
+    },
+    {
+      "id": "iqamah",
+      "name": "Iqamah",
+      "arabic": "إقامة",
+      "category": "prayer",
+      "meaning": "The call immediately before the congregational prayer begins. It is distinct from the adhan.",
+      "aliases": [
+        "Iqama",
+        "Iqaamah",
+        "Iqamat"
+      ],
+      "href": "./first-mosque-visit.html#plan-visit",
+      "reference": "Your First Mosque Visit",
+      "related": [
+        "adhan",
+        "jamaah",
+        "imam"
+      ]
+    },
+    {
+      "id": "jumuah",
+      "name": "Jumu‘ah",
+      "arabic": "جمعة",
+      "category": "prayer",
+      "meaning": "The Friday congregational prayer, including a khutbah followed by two obligatory rak‘ahs. Its obligation and exemptions have specific conditions.",
+      "aliases": [
+        "Jumuah",
+        "Jummah",
+        "Juma",
+        "Friday prayer"
+      ],
+      "href": "./first-mosque-visit.html#friday-prayer",
+      "reference": "Your First Mosque Visit",
+      "related": [
+        "khutbah",
+        "salah",
+        "jamaah"
+      ]
+    },
+    {
+      "id": "khutbah",
+      "name": "Khutbah",
+      "arabic": "خطبة",
+      "category": "prayer",
+      "meaning": "A sermon. The Friday khutbah takes place before the congregational Jumu‘ah prayer; worshippers listen attentively.",
+      "aliases": [
+        "Khutba",
+        "sermon",
+        "Friday sermon"
+      ],
+      "href": "./first-mosque-visit.html#friday-prayer",
+      "reference": "Your First Mosque Visit",
+      "related": [
+        "jumuah",
+        "imam",
+        "masjid"
+      ]
+    },
+    {
+      "id": "tahiyyat-al-masjid",
+      "name": "Tahiyyat al-masjid",
+      "arabic": "تحية المسجد",
+      "category": "prayer",
+      "meaning": "The prayer of greeting the mosque. Timing and how other prayers fulfil it have school-specific details; see the linked Hanafi explanation.",
+      "aliases": [
+        "Tahiyatul Masjid",
+        "Tahiyyatul Masjid",
+        "greeting the mosque"
+      ],
+      "href": "./first-mosque-visit.html#entering",
+      "reference": "Your First Mosque Visit",
+      "related": [
+        "masjid",
+        "rakah",
+        "sunnah"
       ]
     }
   ]

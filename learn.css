@@ -6,7 +6,7 @@
 
 /* Keep every question reachable in the longer guide contents menus. */
 @media screen and (min-width:851px){
- :is(.practical-prayer-page,.understanding-quran-page,.understanding-hadith-page) .learn-toc{box-sizing:border-box;max-height:calc(100dvh - var(--site-header-height,110px) - 2rem);overflow-y:auto;overscroll-behavior:contain}
+ :is(.practical-prayer-page,.understanding-quran-page,.understanding-hadith-page,.first-mosque-visit-page) .learn-toc{box-sizing:border-box;max-height:calc(100dvh - var(--site-header-height,110px) - 2rem);overflow-y:auto;overscroll-behavior:contain}
 }
 /* Long contents labels wrap within the guide instead of widening phone screens. */
 .learn-toc{min-width:0}
