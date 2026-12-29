@@ -1,0 +1,463 @@
+{
+  "title": "Understanding Hadith and Sunnah",
+  "sections": [
+    {
+      "id": "begin",
+      "title": "What are hadith?",
+      "paragraphs": [
+        "A hadith is a transmitted report about the Prophet Muhammad ﷺ: something he said or did, an action he approved, or a description of him. Ahadith is the Arabic plural. Some collections also include reports from Companions and later scholars; check who is actually speaking.",
+        "Hadith let us learn about worship, character and the Prophet’s dealings with people. In Sahih Muslim 2594a, for example, Aisha reports his teaching about gentleness. A report, its English translation and an author’s explanation are different layers of a reading."
+      ],
+      "references": [
+        "sunnah-hadith",
+        "gentleness"
+      ],
+      "practice": "When you open a report, identify the speaker and distinguish the narration from the explanation.",
+      "links": [
+        {
+          "title": "Meet the Prophet’s ﷺ example",
+          "url": "./prophet-muhammad.html#example"
+        }
+      ]
+    },
+    {
+      "id": "sunnah",
+      "title": "Hadith and Sunnah: connected terms",
+      "paragraphs": [
+        "Sunnah commonly means the Prophet’s ﷺ way, example and teaching. Hadith reports are a major means of learning about that example, alongside the practice and teaching transmitted by the early Muslim community.",
+        "In a book of fiqh, Islamic jurisprudence, sunnah can instead describe a recommended act, with further distinctions depending on the school. A report about an obligatory prayer is still a hadith; calling the Prophet’s guidance Sunnah does not make every instruction optional.",
+        "Quran 33:21 presents the Messenger as an example to follow, and Quran 4:80 connects obedience to the Messenger with obedience to Allah. Studying his example includes honesty, mercy and responsibility as well as worship."
+      ],
+      "references": [
+        "sunnah-hadith",
+        "prophetic-example",
+        "obey-messenger",
+        "prayer-rulings"
+      ],
+      "practice": "Ask which meaning of sunnah is being used: the Prophetic example, or a particular legal classification.",
+      "links": [
+        {
+          "title": "Compare prayer classifications",
+          "url": "./prayer-types.html#prayer-kinds"
+        }
+      ]
+    },
+    {
+      "id": "quran-and-qudsi",
+      "title": "Quran, hadith and hadith qudsi",
+      "paragraphs": [
+        "The Quran is the revelation Muslims recite as Allah’s Book. Hadith reports convey the Prophet’s ﷺ teaching and example, but are not additional surahs or ayahs. A translation of a hadith is also distinct from its transmitted Arabic wording.",
+        "A hadith qudsi is a report in which the Prophet ﷺ relates a statement from Allah. It is not part of the Quran. Qudsi describes the kind of attribution; it is not an authenticity grade. Its transmission still needs assessment.",
+        "Keep labels clear when reading or sharing: Quran with a surah and ayah reference, a hadith with its collection and report reference, or your own reflection in your own words."
+      ],
+      "references": [
+        "qudsi",
+        "quran-guide"
+      ],
+      "practice": "Do not turn the heading “hadith qudsi” into a claim that a report is automatically authentic.",
+      "links": [
+        {
+          "title": "Understanding the Quran",
+          "url": "./understanding-quran.html#begin"
+        }
+      ]
+    },
+    {
+      "id": "transmission",
+      "title": "Isnad and matn: chain and text",
+      "paragraphs": [
+        "The isnad, also called the sanad, is the chain of people through whom a report was transmitted. The matn is the report’s text. A narrator mentioned in the chain is not necessarily the person whose words are being quoted in the text.",
+        "Hadith specialists compare routes of transmission, narrators’ reliability and accuracy, continuity of the chain and the wording of reports. Their work considers irregularities and less obvious defects, rather than simply counting names.",
+        "Transmission involved learning, memorisation and writing. Sunan Abi Dawud 3646 reports Abdullah ibn Amr’s recording of the Prophet’s words; it is one example of writing during his lifetime. The displayed edition grades this report sahih, attributed to al-Albani."
+      ],
+      "references": [
+        "criticism-history",
+        "early-writing"
+      ],
+      "practice": "Use isnad and matn to understand the page’s structure; leave independent authentication to trained specialists.",
+      "links": []
+    },
+    {
+      "id": "collections",
+      "title": "Finding your way around collections",
+      "paragraphs": [
+        "Sahih al-Bukhari and Sahih Muslim have a particularly authoritative place in Sunni hadith study. They are two collections, each named for its compiler. Other familiar titles include Sunan Abi Dawud, Jami al-Tirmidhi, Sunan al-Nasai and Sunan Ibn Majah.",
+        "Collection names are not interchangeable with grades. Authentic reports also occur outside the two Sahih collections, and collections have different selection methods. A reference to a book alone does not establish the reliability of every item quoted from it.",
+        "A later selection, commentary or translated anthology can help you study, but keep the underlying report’s source. This introduction uses common Sunni terminology; other Muslim scholarly traditions have their own collections and methods."
+      ],
+      "references": [
+        "bukhari-collection",
+        "muslim-collection",
+        "hadith-sciences"
+      ],
+      "practice": "Record the collection name as well as the report number.",
+      "links": [
+        {
+          "title": "Browse Al-Lu’lu’ wal-Marjan",
+          "url": "./book-al-lulu-1.html"
+        }
+      ]
+    },
+    {
+      "id": "grading",
+      "title": "The basic authenticity labels",
+      "paragraphs": [
+        "These are short introductions to technical judgements. Grades concern whether a report can reliably be attributed to its source; they do not, on their own, tell you whether an act is obligatory, recommended or specific to a situation."
+      ],
+      "references": [
+        "grading-basics",
+        "hadith-sciences"
+      ],
+      "practice": "Read the grade together with the named scholar, the particular narration and any explanatory note.",
+      "links": [],
+      "table": {
+        "caption": "Common hadith labels at a glance",
+        "headers": [
+          "Label",
+          "Plain meaning",
+          "Reading carefully"
+        ],
+        "rows": [
+          [
+            "Sahih — sound",
+            "Meets the conditions of sound transmission, including a connected chain, reliable and accurate narrators, and freedom from disqualifying irregularities or hidden defects.",
+            "Authenticity still needs to be followed by understanding the meaning and application."
+          ],
+          [
+            "Hasan — good",
+            "An accepted report whose transmission meets the relevant conditions, with precision below the highest level of sahih. Supporting routes can also affect a grade.",
+            "Hasan does not mean “almost fabricated” or merely an attractive message."
+          ],
+          [
+            "Da‘if — weak",
+            "Does not meet the conditions for sahih or hasan; the cause and degree of weakness matter.",
+            "Weak does not automatically mean invented. Keep the qualification when mentioning it."
+          ],
+          [
+            "Mawdu‘ — fabricated",
+            "Judged falsely attributed to its claimed source.",
+            "Do not present it as a genuine saying of the Prophet ﷺ."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "different-gradings",
+      "title": "Why might grades differ?",
+      "paragraphs": [
+        "Scholars may differ over a narrator, a connection in a chain, supporting routes or a defect. Sometimes two labels refer to different versions rather than exactly the same transmission.",
+        "Check whose judgement is displayed and what it covers: a particular chain, wording or report considered with other evidence. A label added by a modern editor is not necessarily the original compiler’s verdict.",
+        "A beginner need not settle the disagreement by choosing the most convenient label. Keep the attribution, note the question and ask a qualified hadith teacher to explain the evidence."
+      ],
+      "references": [
+        "hadith-sciences",
+        "criticism-history"
+      ],
+      "practice": "Write “graded hasan by…” when reporting a named assessment, rather than implying universal agreement.",
+      "links": []
+    },
+    {
+      "id": "weak-reports",
+      "title": "Weak reports and fabricated sayings",
+      "paragraphs": [
+        "A weak report may have a broken chain or insufficiently reliable transmission. That is different from establishing deliberate invention. A sound general idea also does not prove that a particular sentence was said by the Prophet ﷺ.",
+        "Scholars differ over using weak reports for encouragement in virtuous deeds. Many allow limited use with conditions; others are more restrictive. This discussion does not authorise sharing fabricated reports or inventing specific devotional rewards.",
+        "For a first learning routine, choose clearly referenced, accepted reports with explanation. If a practice relies on a disputed report, bring the exact wording and source to a teacher instead of issuing your own ruling."
+      ],
+      "references": [
+        "grading-basics",
+        "weakness-degrees",
+        "false-attribution"
+      ],
+      "practice": "If you cannot verify a circulated saying, pause before attributing it to the Prophet ﷺ.",
+      "links": []
+    },
+    {
+      "id": "checking-references",
+      "title": "How to check a hadith reference",
+      "paragraphs": [
+        "Begin with the full wording rather than a cropped image. A number alone is incomplete: numbering varies by collection, edition and website, and one report may appear in several places.",
+        "Keep the Arabic and translation together where available. English translations can differ without describing different reports. A search result or an automated answer is a starting point for finding a source, not a substitute for checking it."
+      ],
+      "references": [
+        "intentions-bukhari",
+        "intentions-muslim",
+        "gentleness"
+      ],
+      "practice": "Save a reference that another reader can actually follow.",
+      "links": [],
+      "steps": [
+        "Identify the collection and open the cited report, not only a search snippet.",
+        "Match the narrator and the wording; retain any letter suffix such as 1907a.",
+        "Record the displayed report number, collection name and direct link. Add book or chapter details if numbering differs.",
+        "Read the whole report and surrounding notes; identify any named grader and the scope of the grade.",
+        "Consult a scholarly explanation before turning the report into a new rule for yourself or others."
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: a report about intentions",
+      "paragraphs": [
+        "Use Sahih al-Bukhari 1 and Sahih Muslim 1907a as a small reference-checking exercise. Both report the teaching through Umar ibn al-Khattab and discuss intention using migration as an example. The two displayed English versions are not word-for-word identical.",
+        "The cards below are editorial learning notes, not a new translation or a fresh authenticity assessment."
+      ],
+      "references": [
+        "intentions-bukhari",
+        "intentions-muslim"
+      ],
+      "practice": "Open both sources and keep summary, application and an unresolved question separate.",
+      "links": [
+        {
+          "title": "Sincerity and intention",
+          "url": "./sincerity-intention.html"
+        }
+      ],
+      "examples": [
+        {
+          "title": "1. Identify and compare",
+          "text": "Record the collection, number and narrator for each report. Compare the full wording and notice the migration example, rather than copying only an opening sentence."
+        },
+        {
+          "title": "2. Make a modest application",
+          "text": "Before helping someone, pause to renew your purpose. This is a practical response to the teaching, not an additional sentence from the hadith."
+        },
+        {
+          "title": "3. Keep the limits clear",
+          "text": "A good intention does not by itself settle whether an action is permissible. For that question, consult the relevant guidance and ask a qualified teacher; this exercise is not a legal ruling."
+        }
+      ]
+    },
+    {
+      "id": "context",
+      "title": "Read the situation, not only a sentence",
+      "paragraphs": [
+        "Ask who was addressed, what question was being answered and whether the report describes a particular circumstance. Read relevant narrations together and use commentary to understand Arabic expressions and context.",
+        "For example, Sahih al-Bukhari 1117 records guidance to Imran ibn Husayn about prayer while unwell: the instruction takes ability into account. A sentence about praying seated should not be detached from that setting to replace the normal prayer method for everyone.",
+        "A chapter heading, translator’s brackets or a commentator’s explanation can be helpful, but distinguish them from the narration itself. When the setting is unknown, do not invent a background story to fill the gap."
+      ],
+      "references": [
+        "understanding-texts",
+        "prayer-illness"
+      ],
+      "practice": "Write down the specific circumstance before deciding whether an instruction applies to your situation.",
+      "links": [
+        {
+          "title": "Prayer during illness",
+          "url": "./practical-prayer-questions.html#illness"
+        }
+      ]
+    },
+    {
+      "id": "scholarly-interpretation",
+      "title": "Why explanation and fiqh matter",
+      "paragraphs": [
+        "Establishing a report’s reliability and deriving a ruling from it are related but different tasks. Scholars consider the Quran, other reports, language, qualifications and the methods of legal interpretation. An authentic report is not automatically a command binding every person in every circumstance.",
+        "Sahih al-Bukhari 946 describes Companions understanding an instruction about Asr at Banu Qurayzah differently. The report says the Prophet ﷺ did not rebuke either group. It is a useful reminder to learn the reasoning behind an interpretation, without assuming that every disagreement is equally well supported.",
+        "If a report seems to conflict with another text or a practice you were taught, keep both references and ask for an explanation. Avoid using an isolated translation to accuse another Muslim of rejecting the Sunnah."
+      ],
+      "references": [
+        "understanding-texts",
+        "asr-example"
+      ],
+      "practice": "Ask a teacher how the evidence is brought together, not simply which isolated quotation wins.",
+      "links": []
+    },
+    {
+      "id": "sharing",
+      "title": "Sharing hadith responsibly",
+      "paragraphs": [
+        "Sahih al-Bukhari 107 and Sahih Muslim’s Introduction, report 4a, warn against deliberately attributing false statements to the Prophet ﷺ. Accuracy matters even when a message sounds inspiring.",
+        "Share the collection, reference and relevant qualification. Make it clear when you are paraphrasing; preserve conditions and exceptions. Your personal dua, moral reflection or caption should not appear inside a quotation as though it were part of the report.",
+        "If you shared something incorrectly, correct it with the people who received it. You can say that the attribution is unverified without declaring the sentence fabricated when you do not have evidence for that stronger judgement."
+      ],
+      "references": [
+        "false-attribution",
+        "careful-narration"
+      ],
+      "practice": "Before forwarding, check the source, wording and label; leave unverified claims unshared.",
+      "links": []
+    },
+    {
+      "id": "reading-routine",
+      "title": "A small reading routine",
+      "paragraphs": [
+        "Start with one clearly referenced report and a reliable explanation. Short, careful study gives you room to understand and act, rather than collecting quotations without checking them.",
+        "The following is an editorial study suggestion. It is not a prescribed devotional sequence, an authenticity test or a requirement to finish a set number of reports."
+      ],
+      "references": [
+        "gentleness",
+        "understanding-texts"
+      ],
+      "practice": "Return to one practical lesson during the week and revisit any unanswered question with a teacher.",
+      "links": [
+        {
+          "title": "Gentleness and everyday manners",
+          "url": "./everyday-manners.html"
+        }
+      ],
+      "steps": [
+        "Choose a referenced report about a familiar topic, such as gentleness.",
+        "Read the complete report and its source details.",
+        "Read an explanation that distinguishes the narration from its commentary.",
+        "Write one sentence of summary and one realistic personal application.",
+        "Record a question for a teacher and keep the reference with your notes."
+      ]
+    },
+    {
+      "id": "using-library",
+      "title": "Keep learning in this library",
+      "paragraphs": [
+        "Use the guided learning checklist to return to this topic. Checking a step records that you reviewed a reading; it does not certify scholarship or assess your religious practice.",
+        "The library’s stories distinguish narration, retelling and lessons. Its dua collections distinguish Quranic passages, reported supplications and personal prayers. Keep the source labels attached when you save or share a reading.",
+        "For your next discussion with a teacher, bring a precise reference, the wording you read and a specific question. Learning to say that you need to check something is part of careful study."
+      ],
+      "references": [
+        "gentleness",
+        "false-attribution"
+      ],
+      "practice": "Choose a report or story already in the library and practise keeping its source and your reflection separate.",
+      "links": [
+        {
+          "title": "Return to this learning path",
+          "url": "./learning.html#understanding-hadith"
+        },
+        {
+          "title": "Read a story with references",
+          "url": "./the-man-and-the-thirsty-dog.html#story"
+        },
+        {
+          "title": "Browse Quranic and reported duas",
+          "url": "./duas.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "sunnah-hadith",
+      "title": "Al-Salam Institute — Sunnah and Hadith",
+      "url": "https://alsalam.ac.uk/sunnah-and-hadith/",
+      "summary": "Mohammad Akram Nadwi discusses the relationship between transmitted reports and the Prophetic way. Technical usage varies with the field of study."
+    },
+    {
+      "id": "prophetic-example",
+      "title": "Quran 33:21 — the Messenger’s example",
+      "url": "https://quran.com/33/21",
+      "summary": "The Quran presents the Messenger as an example for those who hope in Allah and the Last Day."
+    },
+    {
+      "id": "obey-messenger",
+      "title": "Quran 4:80 — obedience to the Messenger",
+      "url": "https://quran.com/4/80",
+      "summary": "Connects obedience to the Messenger with obedience to Allah."
+    },
+    {
+      "id": "prayer-rulings",
+      "title": "Prayer classifications in this library",
+      "url": "./prayer-types.html#prayer-kinds",
+      "summary": "The library’s Hanafi prayer guide explains fard, wajib, sunnah and nafl. This local cross-reference illustrates legal usage of sunnah."
+    },
+    {
+      "id": "qudsi",
+      "title": "SeekersGuidance — Is Allah’s Speech Included in Some Hadiths?",
+      "url": "https://seekersguidance.org/answers/general-counsel/is-allahs-speech-included-in-some-hadiths/",
+      "summary": "Ustadh Tabraze Azam introduces hadith qudsi and distinguishes it from the Quran."
+    },
+    {
+      "id": "quran-guide",
+      "title": "Understanding the Quran in this library",
+      "url": "./understanding-quran.html#begin",
+      "summary": "A connected introduction to revelation, translations, tafsir and reading in context."
+    },
+    {
+      "id": "criticism-history",
+      "title": "Yaqeen Institute — Authenticating Hadith and the History of Hadith Criticism",
+      "url": "https://yaqeeninstitute.org/read/paper/authenticating-hadith-and-the-history-of-hadith-criticism",
+      "summary": "Jonathan A. C. Brown explains transmission and Sunni hadith criticism, including corroboration, narrator assessment and hidden defects. This is a longer scholarly introduction."
+    },
+    {
+      "id": "early-writing",
+      "title": "Sunan Abi Dawud 3646 — writing knowledge",
+      "url": "https://sunnah.com/abudawud:3646",
+      "summary": "Abdullah ibn Amr reports writing what he heard from the Prophet. The linked edition displays a sahih grading attributed to al-Albani."
+    },
+    {
+      "id": "bukhari-collection",
+      "title": "Sunnah.com — About Sahih al-Bukhari",
+      "url": "https://sunnah.com/bukhari/about",
+      "summary": "Introduces al-Bukhari and his collection; reports are often arranged by topic and may occur more than once."
+    },
+    {
+      "id": "muslim-collection",
+      "title": "Sunnah.com — About Sahih Muslim",
+      "url": "https://sunnah.com/muslim/about",
+      "summary": "Introduces Muslim ibn al-Hajjaj and the collection’s place alongside Sahih al-Bukhari."
+    },
+    {
+      "id": "hadith-sciences",
+      "title": "Mufti Ebrahim Desai — Introduction to Hadeeth Sciences (PDF)",
+      "url": "https://daruliftaa.net/wp-content/uploads/2020/09/Introduction-to-Hadith-Studies.pdf#page=33",
+      "summary": "Mufti Ebrahim Desai discusses grading differences and authentic reports outside the two Sahih collections; see PDF pages 33–34."
+    },
+    {
+      "id": "grading-basics",
+      "title": "SeekersGuidance — Sahih, Hasan and Da‘if",
+      "url": "https://seekersguidance.org/answers/hadith/difference-sahih-hasan-daif-hadith/",
+      "summary": "Shaykh Jamir Meah explains the basic grades and presents a view permitting weak reports in limited contexts. The guide notes that scholars differ about this use."
+    },
+    {
+      "id": "intentions-bukhari",
+      "title": "Sahih al-Bukhari 1 — intention and migration",
+      "url": "https://sunnah.com/bukhari:1",
+      "summary": "Umar’s report is the first source in the worked reference-checking example. The page also displays alternate numbering."
+    },
+    {
+      "id": "intentions-muslim",
+      "title": "Sahih Muslim 1907a — intention and migration",
+      "url": "https://sunnah.com/muslim:1907a",
+      "summary": "The related report through Umar provides a second collection reference for comparison. Retain the letter suffix used by the linked edition."
+    },
+    {
+      "id": "understanding-texts",
+      "title": "Egypt’s Dar al-Ifta — Conditions to Understanding Sacred Scripture",
+      "url": "https://www.dar-alifta.org/en/article/details/5763/conditions-to-understanding-sacred-scripture",
+      "summary": "Explains why establishing authenticity needs to be followed by understanding the text through scholarly interpretation."
+    },
+    {
+      "id": "prayer-illness",
+      "title": "Sahih al-Bukhari 1117 — prayer and ability",
+      "url": "https://sunnah.com/bukhari:1117",
+      "summary": "A report about Imran ibn Husayn’s illness illustrates why an instruction must be read with its circumstances."
+    },
+    {
+      "id": "asr-example",
+      "title": "Sahih al-Bukhari 946 — Asr at Banu Qurayzah",
+      "url": "https://sunnah.com/bukhari:946",
+      "summary": "Reports two understandings of the instruction and that the Prophet did not rebuke either group. The guide does not turn this into approval of every interpretation."
+    },
+    {
+      "id": "false-attribution",
+      "title": "Sahih al-Bukhari 107 — caution in attribution",
+      "url": "https://sunnah.com/bukhari:107",
+      "summary": "Al-Zubayr recalls the warning against attributing false statements to the Prophet."
+    },
+    {
+      "id": "careful-narration",
+      "title": "Sahih Muslim, Introduction 4a — false attribution",
+      "url": "https://sunnah.com/muslim:4",
+      "summary": "A parallel warning in Muslim’s Introduction. The linked website displays this as report 4a; numbering differs across editions."
+    },
+    {
+      "id": "gentleness",
+      "title": "Sahih Muslim 2594a — gentleness",
+      "url": "https://sunnah.com/muslim:2594a",
+      "summary": "Aisha reports the teaching about gentleness. Suggested personal applications in this guide are editorial reflections, not additional hadith wording."
+    },
+    {
+      "id": "weakness-degrees",
+      "title": "Egypt’s Dar al-Ifta — degrees of weak hadith (Arabic)",
+      "url": "https://www.dar-alifta.org/ar/Fatwa/Details/14812/حكم-الاستدلال-بالحديث-الضعيف-في-الأحكام",
+      "summary": "Ali Gomaa distinguishes causes and degrees of weakness and discusses scholarly conditions for using reports. This source is in Arabic."
+    }
+  ]
+}

@@ -6,8 +6,17 @@
 
 /* Keep every question reachable in the longer guide contents menus. */
 @media screen and (min-width:851px){
- :is(.practical-prayer-page,.understanding-quran-page) .learn-toc{box-sizing:border-box;max-height:calc(100dvh - var(--site-header-height,110px) - 2rem);overflow-y:auto;overscroll-behavior:contain}
+ :is(.practical-prayer-page,.understanding-quran-page,.understanding-hadith-page) .learn-toc{box-sizing:border-box;max-height:calc(100dvh - var(--site-header-height,110px) - 2rem);overflow-y:auto;overscroll-behavior:contain}
 }
 /* Long contents labels wrap within the guide instead of widening phone screens. */
 .learn-toc{min-width:0}
 .learn-toc nav a{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+
+/* Keep the hadith labels comparison readable on narrow screens and in print. */
+.learn-table-wrap{min-width:0;margin:1.5rem 0}
+.learn-comparison{width:100%;border-collapse:collapse;table-layout:fixed;font: .9375rem/1.7 var(--font-ui,Arial,sans-serif)}
+.learn-comparison caption{text-align:left;font-weight:600;padding:0 0 .75rem;color:var(--ink)}
+.learn-comparison th,.learn-comparison td{padding:.85rem;text-align:left;vertical-align:top;border:1px solid var(--line);overflow-wrap:anywhere;white-space:normal}
+.learn-comparison thead th{background:var(--surface);font-weight:600}
+.learn-comparison th:first-child{width:22%}
+@media(max-width:600px){.learn-comparison{font-size:.8125rem;line-height:1.65}.learn-comparison th,.learn-comparison td{padding:.6rem .45rem}.learn-comparison th:first-child{width:24%}}

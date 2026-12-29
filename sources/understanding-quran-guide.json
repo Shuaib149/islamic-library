@@ -140,7 +140,12 @@
         "quranic-studies"
       ],
       "practice": "Look for a named author and source, rather than treating an anonymous explanation as authoritative.",
-      "links": []
+      "links": [
+        {
+          "title": "Understanding Hadith and Sunnah",
+          "url": "./understanding-hadith.html#context"
+        }
+      ]
     },
     {
       "id": "context",

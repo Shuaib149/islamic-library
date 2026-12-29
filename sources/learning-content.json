@@ -503,6 +503,101 @@
       ]
     },
     {
+      "id": "understanding-hadith",
+      "title": "Understanding Hadith and Sunnah",
+      "subtitle": "Learn how reports are transmitted, checked and understood in context.",
+      "audience": "Beginner friendly",
+      "school": null,
+      "reflection": "How will you distinguish a report’s source, its assessment and your own application?",
+      "steps": [
+        {
+          "id": "begin",
+          "title": "Meet hadith and Sunnah",
+          "text": "Distinguish a transmitted report from the Prophetic example, then learn how hadith qudsi differs from the Quran.",
+          "href": "./understanding-hadith.html#begin",
+          "label": "Read this step",
+          "terms": [
+            "hadith",
+            "sunnah",
+            "hadith-qudsi"
+          ]
+        },
+        {
+          "id": "transmission",
+          "title": "Recognise the chain and the text",
+          "text": "Meet isnad and matn, then find your way around the main collections.",
+          "href": "./understanding-hadith.html#transmission",
+          "label": "Read this step",
+          "terms": [
+            "isnad",
+            "matn",
+            "hadith"
+          ]
+        },
+        {
+          "id": "grading",
+          "title": "Understand the basic labels",
+          "text": "Compare sahih, hasan, weak and fabricated reports; continue to grading differences and weak reports.",
+          "href": "./understanding-hadith.html#grading",
+          "label": "Read this step",
+          "terms": [
+            "sahih",
+            "hasan",
+            "daif",
+            "mawdu"
+          ]
+        },
+        {
+          "id": "checking-references",
+          "title": "Check a report’s reference",
+          "text": "Follow the five checks, then compare the intention report in two collections.",
+          "href": "./understanding-hadith.html#checking-references",
+          "label": "Read this step",
+          "terms": [
+            "hadith",
+            "isnad",
+            "matn"
+          ]
+        },
+        {
+          "id": "context",
+          "title": "Read with context and explanation",
+          "text": "Learn why circumstances, other reports and scholarly interpretation matter.",
+          "href": "./understanding-hadith.html#context",
+          "label": "Read this step",
+          "terms": [
+            "sunnah",
+            "hadith",
+            "sahih"
+          ]
+        },
+        {
+          "id": "sharing",
+          "title": "Share carefully",
+          "text": "Keep references, qualifications and your own words distinct.",
+          "href": "./understanding-hadith.html#sharing",
+          "label": "Read this step",
+          "terms": [
+            "hadith",
+            "daif",
+            "mawdu"
+          ]
+        },
+        {
+          "id": "reading-routine",
+          "title": "Build a small study habit",
+          "text": "Read one report with explanation, choose a modest application and keep a question for a teacher.",
+          "href": "./understanding-hadith.html#reading-routine",
+          "label": "Read this step",
+          "terms": [
+            "hadith",
+            "sunnah",
+            "ihsan"
+          ]
+        }
+      ]
+    },
+    {
       "id": "quran-character",
       "title": "Quran reading and good character",
       "subtitle": "Read a passage, reflect on its meaning and explore a related story.",
@@ -1507,11 +1602,12 @@
         "Ahadith",
         "narration"
       ],
-      "href": "./prophet-muhammad.html#example",
-      "reference": "Learning through carefully identified reports",
+      "href": "./understanding-hadith.html#begin",
+      "reference": "Understanding hadith reports",
       "related": [
         "sunnah",
-        "quran"
+        "isnad",
+        "matn"
       ]
     },
     {
@@ -1524,8 +1620,8 @@
         "Sunna",
         "Prophetic example"
       ],
-      "href": "./prayer-types.html#prayer-kinds",
-      "reference": "Understanding prayer rulings",
+      "href": "./understanding-hadith.html#sunnah",
+      "reference": "The different uses of Sunnah",
       "related": [
         "hadith",
         "fard",
@@ -2010,6 +2106,133 @@
       "related": [
         "islam",
         "zakah"
+      ]
+    },
+    {
+      "id": "isnad",
+      "name": "Isnad",
+      "arabic": "إسناد",
+      "category": "sources",
+      "meaning": "A report’s chain of transmission: the people through whom it was passed on. It is studied alongside the matn, the text.",
+      "aliases": [
+        "Sanad",
+        "chain of transmission"
+      ],
+      "href": "./understanding-hadith.html#transmission",
+      "reference": "Understanding Hadith and Sunnah",
+      "related": [
+        "matn",
+        "hadith"
+      ]
+    },
+    {
+      "id": "matn",
+      "name": "Matn",
+      "arabic": "متن",
+      "category": "sources",
+      "meaning": "The text of a hadith report, distinguished from its chain of transmission, translation and commentary.",
+      "aliases": [
+        "text of a report",
+        "hadith text"
+      ],
+      "href": "./understanding-hadith.html#transmission",
+      "reference": "Understanding Hadith and Sunnah",
+      "related": [
+        "isnad",
+        "hadith"
+      ]
+    },
+    {
+      "id": "sahih",
+      "name": "Sahih",
+      "arabic": "صحيح",
+      "category": "sources",
+      "meaning": "Sound: a hadith grade indicating that the conditions for reliable transmission are met. Authenticity alone does not determine the legal application.",
+      "aliases": [
+        "Saheeh",
+        "sound",
+        "authentic"
+      ],
+      "href": "./understanding-hadith.html#grading",
+      "reference": "Understanding Hadith and Sunnah",
+      "related": [
+        "hasan",
+        "daif",
+        "hadith"
+      ]
+    },
+    {
+      "id": "hasan",
+      "name": "Hasan",
+      "arabic": "حسن",
+      "category": "sources",
+      "meaning": "Good: an accepted hadith grade, with technical distinctions concerning precision and supporting transmission. It does not mean merely an appealing message.",
+      "aliases": [
+        "Hassan",
+        "good hadith"
+      ],
+      "href": "./understanding-hadith.html#grading",
+      "reference": "Understanding Hadith and Sunnah",
+      "related": [
+        "sahih",
+        "daif",
+        "hadith"
+      ]
+    },
+    {
+      "id": "daif",
+      "name": "Da‘if",
+      "arabic": "ضعيف",
+      "category": "sources",
+      "meaning": "Weak: a report that does not meet the conditions for sahih or hasan. Weakness has different causes and degrees; it does not automatically mean fabrication.",
+      "aliases": [
+        "Daif",
+        "Da’if",
+        "Dhaeef",
+        "weak hadith"
+      ],
+      "href": "./understanding-hadith.html#weak-reports",
+      "reference": "Understanding Hadith and Sunnah",
+      "related": [
+        "sahih",
+        "hasan",
+        "mawdu"
+      ]
+    },
+    {
+      "id": "mawdu",
+      "name": "Mawdu‘",
+      "arabic": "موضوع",
+      "category": "sources",
+      "meaning": "Fabricated: a report judged falsely attributed to its claimed source. It must not be presented as a genuine saying of the Prophet ﷺ.",
+      "aliases": [
+        "Mawdu",
+        "Mawdoo",
+        "fabricated report"
+      ],
+      "href": "./understanding-hadith.html#weak-reports",
+      "reference": "Understanding Hadith and Sunnah",
+      "related": [
+        "daif",
+        "hadith"
+      ]
+    },
+    {
+      "id": "hadith-qudsi",
+      "name": "Hadith qudsi",
+      "arabic": "حديث قدسي",
+      "category": "sources",
+      "meaning": "A report in which the Prophet ﷺ relates a statement from Allah. It is not part of the Quran, and qudsi is not itself an authenticity grade.",
+      "aliases": [
+        "Hadeeth Qudsi",
+        "sacred hadith"
+      ],
+      "href": "./understanding-hadith.html#quran-and-qudsi",
+      "reference": "Understanding Hadith and Sunnah",
+      "related": [
+        "hadith",
+        "quran",
+        "sahih"
       ]
     }
   ]
