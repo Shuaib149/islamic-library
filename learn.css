@@ -3,3 +3,8 @@
 @media(max-width:600px){.learn-content{padding:1.5rem 6% 2.5rem}.learn-chapter p,.learn-chapter li{font-size:14px}.learn-beliefs{grid-template-columns:1fr}.learn-chapter h2{font-size:1.5rem}.learn-citations{padding:.6rem .8rem}.learn-editorial-note{padding:.85rem 1rem}.learn-next-links{flex-direction:column}.learn-next-links a{display:block}}
 @media print{.learn-toc,.learn-content>.back-link{display:none}.learn-layout{display:block}}
 .learn-salawat{font-family:var(--arabic-reading-font);font-weight:400}.learn-name{white-space:nowrap}
+
+/* Keep every question reachable in the longer practical-prayer contents menu. */
+@media screen and (min-width:851px){
+ .practical-prayer-page .learn-toc{box-sizing:border-box;max-height:calc(100dvh - var(--site-header-height,110px) - 2rem);overflow-y:auto;overscroll-behavior:contain}
+}

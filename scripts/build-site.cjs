@@ -14,6 +14,7 @@ require('./build-articles-of-faith.cjs');
 require('./build-repentance-guide.cjs');
 require('./build-patience-gratitude-trust.cjs');
 require('./build-sincerity-intention.cjs');
+require('./build-practical-prayer.cjs');
 require('./build-learning.cjs');
 require('./build-reading.cjs');
 require('./build-reflections.cjs');

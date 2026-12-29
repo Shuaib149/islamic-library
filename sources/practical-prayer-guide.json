@@ -1,0 +1,511 @@
+{
+  "title": "Practical prayer questions",
+  "sections": [
+    {
+      "id": "begin",
+      "title": "Start with the situation you are actually in",
+      "paragraphs": [
+        "This guide answers common questions that arise after learning the ordinary prayer sequence. Its practical rulings follow the Hanafi school. Other recognised schools differ, including on forgetfulness, late arrival and travel; follow a coherent method with a reliable teacher.",
+        "First identify the prayer, whether you were alone or following an imam, what definitely happened, and when you noticed it. A known omission and a passing fear that something might have gone wrong need different responses.",
+        "Prayer has appointed times. Learn the relevant correction or concession so that a difficulty does not become a reason to abandon the prayer. For an unusual case, bring these facts to a qualified Hanafi teacher."
+      ],
+      "references": [
+        "prayer-times",
+        "misgivings"
+      ],
+      "practice": "Describe the facts in one or two sentences, without adding imagined possibilities.",
+      "links": [
+        {
+          "title": "Learn the ordinary Hanafi prayer sequence",
+          "url": "./hanafi-prayer-guide.html#salah"
+        },
+        {
+          "title": "Daily prayers and rak‘ah counts",
+          "url": "./prayer-types.html#daily-prayers"
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Does every mistake invalidate the prayer?",
+      "paragraphs": [
+        "Hanafi teaching distinguishes fard (essential), wajib (necessary) and sunnah (recommended) acts. Those labels affect how an error is corrected; they do not mean that recommended practices are unimportant.",
+        "An essential act left unfulfilled is not replaced by two extra prostrations. For example, an omitted bowing or prostration needs its own correction; if the essential requirement remains missing, the prayer is invalid. The remedy depends on when it is noticed.",
+        "Forgetfully omitting a wajib act, or causing a qualifying delay, calls for sujud al-sahw. Omitting a sunnah alone does not. Deliberately leaving a wajib act has different consequences; sujud al-sahw is not a licence to omit it. Ask about a known omission rather than labelling every old prayer invalid."
+      ],
+      "references": [
+        "mistake-types",
+        "wajib-omission"
+      ],
+      "practice": "Find out which category the action belongs to before choosing a remedy.",
+      "links": [
+        {
+          "title": "Fard, wajib, sunnah and nafl",
+          "url": "./prayer-types.html#prayer-kinds"
+        }
+      ]
+    },
+    {
+      "id": "sujud-al-sahw",
+      "title": "How do I perform sujud al-sahw?",
+      "paragraphs": [
+        "Sujud al-sahw, also called sajdah sahw, is the pair of prostrations for qualifying forgetfulness in prayer. Learn when it is due before using the method below.",
+        "This is the cited Hanafi method for someone praying alone or leading. Followers use the congregation guidance below. Other schools have different procedures, so seeing a different method is not itself proof of a mistake."
+      ],
+      "references": [
+        "sahw-method",
+        "sahw-hadith"
+      ],
+      "practice": "Practise the sequence with a teacher before you need it during prayer.",
+      "links": [
+        {
+          "title": "Tashahhud and other prayer words",
+          "url": "./duas-in-salah.html"
+        }
+      ],
+      "steps": [
+        "At the final sitting, recite the Tashahhud.",
+        "Give one salam to the right.",
+        "Make two prostrations, including the sitting between them, as in ordinary prayer.",
+        "Sit again and recite the Tashahhud, salawat and the concluding dua.",
+        "Finish with the two salams."
+      ]
+    },
+    {
+      "id": "first-sitting",
+      "title": "I stood up and forgot the first sitting",
+      "paragraphs": [
+        "In a three- or four-rak‘ah fard prayer, forgetting the sitting after the second rak‘ah is different from omitting the final sitting. The following example concerns the first sitting, while praying alone or leading.",
+        "If you have already stood fully for the third rak‘ah, continue the prayer and perform sujud al-sahw at its end; do not sit back down for that first sitting. If you have only begun rising, the linked explanation distinguishes being nearer sitting from being nearer standing. Learn that threshold with a teacher.",
+        "Do not apply this example to an omitted final sitting, an extra rak‘ah, a voluntary prayer or a follower who has moved ahead of the imam. Those situations have separate details."
+      ],
+      "references": [
+        "first-sitting",
+        "sahw-hadith"
+      ],
+      "practice": "Check whether the sitting was the first or the final one; that detail changes the question.",
+      "links": []
+    },
+    {
+      "id": "counting-rakahs",
+      "title": "I am unsure how many rak‘ahs I have prayed",
+      "paragraphs": [
+        "Hanafi guidance distinguishes an unfamiliar or very rare genuine loss of count from recurring uncertainty. For a first or exceptionally rare unresolved doubt about the number, the cited guidance calls for restarting. This is not a rule to restart for every intrusive thought.",
+        "With recurring ordinary uncertainty, briefly consider which count is more likely and act decisively on that judgment. If neither count is more likely, build on the lower number, sit for Tashahhud wherever a sitting could be due, and perform sujud al-sahw.",
+        "Example: when genuinely unable to choose between three and four in a four-rak‘ah prayer, treat the current rak‘ah as the third, sit because it could be the fourth, then pray the remaining rak‘ah and conclude with sujud al-sahw. This lower-count example is for the recurring-uncertainty case just described."
+      ],
+      "references": [
+        "counting",
+        "ordinary-doubt"
+      ],
+      "practice": "Ask a teacher which category fits your pattern of doubts, rather than repeatedly restarting.",
+      "links": []
+    },
+    {
+      "id": "recurring-doubts",
+      "title": "What if I keep doubting a completed prayer?",
+      "paragraphs": [
+        "Persistent waswasa is not handled by adding precaution after precaution. A suspicion that your recitation, intention or posture might have been wrong is different from knowing that an essential act was omitted.",
+        "The linked Hanafi guidance advises people troubled by repeated misgivings to pray once and stop reopening the same doubts. Do not routinely add sujud al-sahw simply to feel reassured.",
+        "Practise pronunciation and learn the rules outside prayer. If doubts keep disrupting worship, take consistent guidance from a trusted teacher rather than searching for a fresh ruling after every prayer."
+      ],
+      "references": [
+        "misgivings",
+        "unnecessary-sahw"
+      ],
+      "practice": "Finish the prayer and move on from the same unsubstantiated worry.",
+      "links": [
+        {
+          "title": "A measured approach to purification doubts",
+          "url": "./everyday-purification.html#doubts"
+        }
+      ]
+    },
+    {
+      "id": "congregation",
+      "title": "What changes when I am following an imam?",
+      "paragraphs": [
+        "Follow the imam’s movements without going ahead. In Hanafi practice, a follower does not recite Quran behind the imam; the praying-alone recitation instructions are therefore not copied into every congregational situation.",
+        "A follower who forgets a wajib act while still following does not independently add sujud al-sahw for that personal lapse. When the imam performs sujud al-sahw, followers follow him, including a latecomer before completing missed rak‘ahs.",
+        "A qualifying mistake made while completing your own missed rak‘ahs after the imam has finished can require your own sujud al-sahw. None of these rules means that missing an essential act or losing wudu can simply be ignored."
+      ],
+      "references": [
+        "following",
+        "follower-errors",
+        "congregational-sahw"
+      ],
+      "practice": "Distinguish a mistake made behind the imam from one made while completing your prayer alone.",
+      "links": [
+        {
+          "title": "The existing Hanafi congregation notes",
+          "url": "./hanafi-prayer-guide.html#longer-prayers"
+        }
+      ]
+    },
+    {
+      "id": "joining-late",
+      "title": "I arrived late: when does a rak‘ah count?",
+      "paragraphs": [
+        "A latecomer who has missed a rak‘ah is called a masbuq. Join calmly in the position the imam has reached. When able to stand, say the opening takbir while upright before moving into bowing, prostration or sitting. Do not wait for the next rak‘ah simply because the imam is already prostrating.",
+        "You catch the rak‘ah if you reach bowing with the imam before he has risen from it. Joining after that bowing means the rak‘ah must be completed later, even though you follow the imam through its remaining movements.",
+        "If you have missed rak‘ahs, do not end your prayer with the imam’s salams. Remain with him through any sujud al-sahw, wait until his prayer has ended, then stand to complete what you missed. In his final sitting, a Hanafi latecomer recites the Tashahhud and waits; their own full final sitting comes later."
+      ],
+      "references": [
+        "catching-rakah",
+        "late-sitting",
+        "congregational-sahw"
+      ],
+      "practice": "Count the rak‘ahs you actually caught, rather than the number of sittings you shared.",
+      "links": []
+    },
+    {
+      "id": "latecomer-examples",
+      "title": "How do I complete the rak‘ahs I missed?",
+      "paragraphs": [
+        "For ordinary resident fard prayers, complete the missed early recitation while also observing sittings based on your total rak‘ahs. “Additional passage” means Quran recitation after al-Fatihah.",
+        "Conclude with your full final sitting and salam. These examples do not cover Jumuah, Witr or travel."
+      ],
+      "references": [
+        "late-recitation"
+      ],
+      "practice": "Match the prayer and the rak‘ahs you caught.",
+      "links": [],
+      "examples": [
+        {
+          "title": "One rak‘ah missed",
+          "text": "After catching the remaining rak‘ahs of Fajr, Maghrib or a four-rak‘ah prayer, add one with al-Fatihah and an additional passage, then finish."
+        },
+        {
+          "title": "Two missed in a four-rak‘ah prayer",
+          "text": "After catching the last two, pray two more, each with al-Fatihah and an additional passage. Sit at the end of those two."
+        },
+        {
+          "title": "Only the last rak‘ah of Maghrib caught",
+          "text": "Pray one with al-Fatihah and an additional passage, then sit for Tashahhud. Pray another with both recitations, then finish."
+        },
+        {
+          "title": "Only the last rak‘ah of a four-rak‘ah prayer caught",
+          "text": "Add one with both recitations and sit. Add another with both; add the last with al-Fatihah alone, then finish."
+        }
+      ]
+    },
+    {
+      "id": "missed-prayer",
+      "title": "I slept through or forgot a prayer",
+      "paragraphs": [
+        "Qada (also written qaza) means making up a missed prayer after its time. A prayer missed through sleep or forgetfulness is prayed when you wake or remember, subject to the restricted times explained below. The Prophetic instruction concerns offering the actual missed prayer; a voluntary prayer or donation does not replace it.",
+        "Make the intention for the particular missed obligatory prayer and perform its required rak‘ahs. In Hanafi teaching, missed Witr also needs making up. If neglect was deliberate, sincere repentance accompanies making up what is owed.",
+        "Example: after missing Fajr through sleep, perform its two fard rak‘ahs as a make-up at a permitted time. Learn separately about its sunnah and any other prayers owed; do not assume one voluntary prayer clears the whole obligation."
+      ],
+      "references": [
+        "missed-hadith",
+        "makeup-intention",
+        "wajib-omission"
+      ],
+      "practice": "Identify which prayer is owed and take a practical step to avoid missing the next one.",
+      "links": [
+        {
+          "title": "Repentance and unfulfilled duties",
+          "url": "./repentance-forgiveness.html#unfulfilled-duties"
+        }
+      ]
+    },
+    {
+      "id": "makeup-times",
+      "title": "When can I make up a missed prayer?",
+      "paragraphs": [
+        "Hanafi rules restrict make-up prayers during sunrise, the sun’s zenith just before Dhuhr, and the final setting period before sunset. Use a reliable local timetable or mosque guidance for those intervals; there is no single clock time valid everywhere.",
+        "If you wake during sunrise, wait until the prohibited interval has passed before making up Fajr. Do not postpone it until the following morning.",
+        "These restrictions are not identical to the wider restrictions on voluntary prayers after Fajr and Asr. Nor do they mean that the current day’s Asr should be abandoned if sunset is near. Learn the relevant timing rule rather than treating every prayer in the same way."
+      ],
+      "references": [
+        "restricted-times",
+        "makeup-intervals"
+      ],
+      "practice": "Check the local restricted intervals instead of using an unverified universal number of minutes.",
+      "links": []
+    },
+    {
+      "id": "makeup-plan",
+      "title": "How do I deal with several missed prayers?",
+      "paragraphs": [
+        "In Hanafi teaching, an outstanding series of fewer than six fard prayers normally brings a requirement to keep their order and pray what was missed before the current prayer. Forgetting the missed prayer, a current time too short for both, and reaching six outstanding fard prayers affect that requirement. Witr has ordering rules but is not counted towards that six-fard threshold.",
+        "If time will not allow both, pray the current prayer before its time expires and make up what remains. With a substantial backlog, learn a sustainable make-up routine and keep a simple record. Intend an identifiable missed prayer, such as the earliest outstanding Fajr. Reducing an earlier large backlog below six does not by itself restore the ordering requirement.",
+        "Do not include prayers that were not owed during legally recognised menstruation or postnatal bleeding. Ask for help establishing uncertain totals or a complicated history; the aim is to fulfil responsibilities steadily, not repeatedly recalculate them."
+      ],
+      "references": [
+        "makeup-order",
+        "makeup-backlog",
+        "makeup-intention"
+      ],
+      "practice": "Keep today’s prayers on time and agree a manageable plan for the prayers actually owed.",
+      "links": [
+        {
+          "title": "Prayer during menstruation and nifas",
+          "url": "./womens-worship.html#prayer"
+        }
+      ]
+    },
+    {
+      "id": "travel-status",
+      "title": "When am I a traveller for prayer?",
+      "paragraphs": [
+        "Hanafi travel status depends on a qualifying intended journey, leaving the inhabited boundary of your town or city, and the residence rules at the destination. It does not begin simply when you leave your front door or feel tired.",
+        "The cited guidance uses roughly 48 miles (77 km) as one calculation of the legal travel distance; Hanafi scholars differ on its modern measurement. Follow a reliable Hanafi authority consistently, especially near the threshold, rather than choosing a different figure for each trip.",
+        "Intending a stay of fifteen days or more in one place normally makes you a resident there; returning to your established permanent home also ends traveller status. A university stay, multiple homes or a changing itinerary can need individual assessment."
+      ],
+      "references": [
+        "travel-basics",
+        "travel-residence",
+        "travel-distance",
+        "travel-boundary"
+      ],
+      "practice": "Before leaving, check the distance, town boundary and intended stay with your teacher.",
+      "links": []
+    },
+    {
+      "id": "shortening",
+      "title": "Which prayers do I shorten?",
+      "paragraphs": [
+        "For a Hanafi traveller praying alone or with a traveller imam, the fard parts of Dhuhr, Asr and Isha are shortened from four rak‘ahs to two. This shortening, qasr, is wajib when its conditions apply. Fajr remains two and Maghrib remains three; do not halve Witr or optional prayers.",
+        "Behind a resident imam praying four, complete all four with him. Do not give salam after two and leave his congregation.",
+        "A missed prayer is made up according to the obligation when it was missed. For example, a two-rak‘ah traveller’s Dhuhr is made up as two after returning home; a four-rak‘ah resident Dhuhr does not become two merely because you make it up on a journey."
+      ],
+      "references": [
+        "travel-basics",
+        "resident-imam",
+        "travel-makeup"
+      ],
+      "practice": "Check whether your imam is resident before applying the two-rak‘ah rule.",
+      "links": []
+    },
+    {
+      "id": "combining",
+      "title": "Is shortening the same as combining prayers?",
+      "paragraphs": [
+        "No. Qasr changes the rak‘ah count; combining concerns prayer times. The ordinary Hanafi rule keeps each prayer within its own time, including on a journey. The recognised Hajj combinations at Arafat and Muzdalifah have separate conditions.",
+        "Apparent combining means offering one prayer near the end of its time and the next after its own time begins. Both remain within their respective times. Check the timetable carefully rather than deliberately letting the earlier prayer expire.",
+        "Other schools permit actual combining in defined circumstances. If serious travel difficulty calls for following such a concession, learn its full conditions with a qualified teacher before applying it. Do not mix isolated travel and purification rules without guidance."
+      ],
+      "references": [
+        "combining"
+      ],
+      "practice": "Plan prayer stops and timings before the journey.",
+      "links": [
+        {
+          "title": "Hajj and Umrah preparation",
+          "url": "./hajj-umrah.html#prepare"
+        }
+      ]
+    },
+    {
+      "id": "illness",
+      "title": "How do I pray during illness or injury?",
+      "paragraphs": [
+        "The Prophetic teaching accommodates someone who cannot stand by allowing sitting, and someone unable to sit by allowing prayer lying down. For fard prayer, use the capacity you have; inability to perform one movement does not automatically remove every other requirement.",
+        "If standing is not possible but real bowing and prostration are, pray seated with those movements. If real prostration is not possible, Hanafi guidance allows seated head gestures, with the gesture for prostration lower than the one for bowing.",
+        "If sitting is not possible, learn an appropriate lying position and head gestures. Inability even to gesture, loss of consciousness and long periods of incapacity have further rules; do not infer them from the seated example.",
+        "Get guidance about your actual movement limits and purification needs. The linked purification guide introduces dressings, inability to use water and tayammum. A necessary dressing should not be removed just to imitate the ordinary wudu illustration."
+      ],
+      "references": [
+        "illness-hadith",
+        "sick-prayer"
+      ],
+      "practice": "Explain which movements you can actually perform when asking about a chair, bed or injury.",
+      "links": [
+        {
+          "title": "Purification when water cannot be used",
+          "url": "./everyday-purification.html#tayammum"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "prayer-times",
+      "title": "Quran 4:103",
+      "url": "https://quran.com/4/103",
+      "summary": "Prayer is connected with prescribed times. Read the verse with its surrounding context."
+    },
+    {
+      "id": "mistake-types",
+      "title": "SeekersGuidance: rectifying mistakes in prayer",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/womens-awra-in-prayer-and-rectifying-mistakes-in-the-prayer/",
+      "summary": "Hanafi distinctions between essential acts, necessary acts and recommended acts when correcting omissions."
+    },
+    {
+      "id": "wajib-omission",
+      "title": "SeekersGuidance: omitted wajib acts and missed Witr",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/repeat-prayers-necessary-wajib-action-omitted/",
+      "summary": "Distinguishes deficient prayers from invalid prayers, repetition within the time from older prayers, and making up Witr."
+    },
+    {
+      "id": "sahw-method",
+      "title": "SeekersGuidance: performing the forgetfulness prostration",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/how-to-perform-the-forgetfulness-prostration/",
+      "summary": "The five-stage Hanafi procedure used here; it does not determine every circumstance in which the procedure is required."
+    },
+    {
+      "id": "sahw-hadith",
+      "title": "Sahih al-Bukhari 1224",
+      "url": "https://sunnah.com/bukhari:1224",
+      "summary": "Reports a forgotten first sitting and two corrective prostrations. This narration places the prostrations before salam; the procedure above follows the cited Hanafi juristic explanation, not a claim that every narration gives the same order."
+    },
+    {
+      "id": "first-sitting",
+      "title": "Sufyan Qufi: standing before the first sitting — Hanafi",
+      "url": "https://islamqa.org/hanafi/seekersguidance-hanafi/237905/what-counts-as-standing-in-prayer-before-the-first-sitting/",
+      "summary": "A SeekersGuidance answer reproduced on IslamQA.org, distinguishing stages of rising and the separate voluntary-prayer rule."
+    },
+    {
+      "id": "counting",
+      "title": "Darul Ifta Birmingham: doubts about the rak‘ah count",
+      "url": "https://daruliftabirmingham.co.uk/does-frequently-giving-in-to-doubts-invalidate-salah/",
+      "summary": "Explains rare doubts, recurring uncertainty, a predominant judgment, the lower count and precautionary sittings."
+    },
+    {
+      "id": "ordinary-doubt",
+      "title": "SeekersGuidance: doubts in prayer",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/doubts-in-prayer-making-up-such-prayers/",
+      "summary": "Explains the first-time and recurring-doubt distinction, and proceeding on a reasonable judgment."
+    },
+    {
+      "id": "misgivings",
+      "title": "SeekersGuidance: misgivings and sujud al-sahw",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/how-do-i-handle-misgivings-in-salah-and-prostration-of-forgetfulness/",
+      "summary": "Guidance directed to persistent waswasa; repeated suspicions are not treated as established omissions."
+    },
+    {
+      "id": "unnecessary-sahw",
+      "title": "SeekersGuidance: unnecessary forgetfulness prostrations",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/does-performing-unnecessary-prostrations-of-forgetfulness-invalidate-the-prayer/",
+      "summary": "Explains that sujud al-sahw should not be added merely because of recurring fears."
+    },
+    {
+      "id": "following",
+      "title": "SeekersGuidance: following the imam’s movements",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/what-is-the-ruling-on-following-the-imams-movements-in-prayer/",
+      "summary": "Hanafi explanation of following the imam rather than moving ahead; the companion guide supplies its recitation sources."
+    },
+    {
+      "id": "follower-errors",
+      "title": "Islamic Portal: an error while following the imam",
+      "url": "https://islamqa.org/hanafi/islamicportal/175688/",
+      "summary": "Distinguishes a lapse while following from a qualifying error made while completing missed rak‘ahs alone."
+    },
+    {
+      "id": "congregational-sahw",
+      "title": "Darul Ifta Birmingham: the method and occasions of sajdah sahw",
+      "url": "https://islamqa.org/hanafi/daruliftaa-birmingham/171524/the-method-of-sajda-sahwa-in-salaah-and-when-it-should-be-done/",
+      "summary": "Includes the follower’s participation in the imam’s forgetfulness prostrations. Its further cases should be learned in their full context."
+    },
+    {
+      "id": "catching-rakah",
+      "title": "SeekersGuidance: when a latecomer catches a rak‘ah",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/a-latecomers-prayer-when-is-one-considered-to-have-missed-a-cycle-rakat/",
+      "summary": "Opening the prayer while standing and joining the imam; catching bowing distinguishes a caught rak‘ah from a missed one."
+    },
+    {
+      "id": "late-sitting",
+      "title": "SeekersGuidance: a latecomer in the imam’s final sitting",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/what-does-the-latecomer-say-during-the-imams-final-sitting/",
+      "summary": "The Hanafi latecomer’s Tashahhud and waiting during the imam’s final sitting."
+    },
+    {
+      "id": "late-recitation",
+      "title": "SeekersGuidance: latecomer recitation",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/latecomer-recitation-in-prayer/",
+      "summary": "Explains recitation and sitting order for missed early rak‘ahs. The examples are concise editorial applications of those rules."
+    },
+    {
+      "id": "missed-hadith",
+      "title": "Sahih al-Bukhari 597",
+      "url": "https://sunnah.com/bukhari:597",
+      "summary": "The instruction to perform a forgotten prayer when remembering it."
+    },
+    {
+      "id": "makeup-intention",
+      "title": "SeekersGuidance: voluntary prayers do not replace make-ups",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/can-make-prayers-praying-voluntary-prayers/",
+      "summary": "A make-up prayer needs an intention identifying the obligation being fulfilled."
+    },
+    {
+      "id": "restricted-times",
+      "title": "SeekersGuidance: missed Fajr after sunrise",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/is-it-permissible-to-perform-the-fajr-prayer-after-sunrise/",
+      "summary": "Explains the restricted sunrise, zenith and sunset intervals in Hanafi practice."
+    },
+    {
+      "id": "makeup-intervals",
+      "title": "Yusuf Weltch: making up prayer between sunrise and midday — Hanafi",
+      "url": "https://islamqa.org/hanafi/seekersguidance-hanafi/167665/is-it-valid-to-pray-between-sunrise-and-midday/",
+      "summary": "Distinguishes the narrowly prohibited intervals for make-ups from the wider voluntary-prayer restrictions."
+    },
+    {
+      "id": "makeup-order",
+      "title": "Sufyan Qufi: make-up order, Witr and a previous backlog — Hanafi",
+      "url": "https://islamqa.org/hanafi/seekersguidance-hanafi/167810/",
+      "summary": "Explains the ordering exceptions, the six-fard threshold excluding Witr, and why reducing a previous large backlog does not automatically restore the sequence requirement."
+    },
+    {
+      "id": "makeup-backlog",
+      "title": "SeekersGuidance: making up a large number of prayers",
+      "url": "https://seekersguidance.org/answers/prayer/make-up-for-missing-prayers/",
+      "summary": "Hanafi guidance on fulfilling missed obligations through an identifiable intention and a steady make-up routine."
+    },
+    {
+      "id": "travel-basics",
+      "title": "SeekersGuidance: basic Hanafi travel rulings",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/the-basic-rulings-of-travel/",
+      "summary": "A summary of qualifying travel and shortening the four-rak‘ah fard prayers."
+    },
+    {
+      "id": "travel-residence",
+      "title": "SeekersGuidance: travel and permanent residence",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/when-is-a-person-considered-a-traveler-who-can-shorten-their-prayers/",
+      "summary": "The intended stay, permanent home and distance calculation affect traveller status."
+    },
+    {
+      "id": "travel-distance",
+      "title": "SeekersGuidance: differing measurements of travel distance",
+      "url": "https://seekersguidance.org/answers/when-should-i-start-shorten-my-prayers/",
+      "summary": "Explains differing modern distance calculations within Hanafi scholarship; the guide does not claim one universally agreed conversion."
+    },
+    {
+      "id": "travel-boundary",
+      "title": "SeekersGuidance: city boundaries for travel",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/what-is-considered-to-be-a-city-boundary-when-traveling/",
+      "summary": "Travel concessions begin after leaving the relevant inhabited area, not simply after leaving a house."
+    },
+    {
+      "id": "resident-imam",
+      "title": "SeekersGuidance: a traveller behind a resident imam",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/a-traveler-praying-behind-a-resident-imam-do-i-shorten-my-prayers/",
+      "summary": "A traveller following a resident imam completes four rak‘ahs rather than leaving after two."
+    },
+    {
+      "id": "travel-makeup",
+      "title": "SeekersGuidance: making up a prayer missed during travel",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/missed-prayers-while-traveling-does-one-make-them-up-shortened/",
+      "summary": "The obligation when a prayer was missed determines its make-up length, rather than the location of the make-up."
+    },
+    {
+      "id": "combining",
+      "title": "Darul Iftaa Chicago: combining prayers while travelling",
+      "url": "https://daruliftaa.us/fatwa/1328/",
+      "summary": "Explains the ordinary Hanafi rule, apparent combining, Hajj exceptions and the need for guidance when following another school’s concession."
+    },
+    {
+      "id": "illness-hadith",
+      "title": "Sahih al-Bukhari 1117",
+      "url": "https://sunnah.com/bukhari:1117",
+      "summary": "The Prophetic instruction to pray standing, seated or lying on one’s side according to ability."
+    },
+    {
+      "id": "sick-prayer",
+      "title": "SeekersGuidance: prayer during illness",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/how-should-a-sick-person-pray/",
+      "summary": "Hanafi guidance for real bowing and prostration, head gestures and inability to sit. Complete incapacity requires further guidance."
+    }
+  ]
+}

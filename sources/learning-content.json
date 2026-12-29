@@ -257,6 +257,108 @@
       ]
     },
     {
+      "id": "practical-prayer",
+      "title": "Practical prayer questions",
+      "subtitle": "Respond to mistakes, join late and learn about make-up prayers, travel and illness.",
+      "audience": "After learning the ordinary prayer sequence",
+      "school": "Hanafi",
+      "reflection": "Which situation would you like to practise with a teacher before it occurs in prayer?",
+      "steps": [
+        {
+          "id": "mistakes",
+          "title": "Distinguish different kinds of mistakes",
+          "text": "Learn why essential, necessary and recommended acts have different correction rules.",
+          "href": "./practical-prayer-questions.html#mistakes",
+          "label": "Read this step",
+          "terms": [
+            "fard",
+            "wajib",
+            "sunnah"
+          ]
+        },
+        {
+          "id": "sujud-al-sahw",
+          "title": "Learn sujud al-sahw",
+          "text": "Follow the Hanafi correction sequence, then read the first-sitting example.",
+          "href": "./practical-prayer-questions.html#sujud-al-sahw",
+          "label": "Read this step",
+          "terms": [
+            "sujud",
+            "tashahhud",
+            "taslim"
+          ]
+        },
+        {
+          "id": "counting-rakahs",
+          "title": "Handle uncertainty calmly",
+          "text": "Distinguish loss of count from persistent misgivings and repeated checking.",
+          "href": "./practical-prayer-questions.html#counting-rakahs",
+          "label": "Read this step",
+          "terms": [
+            "rakah",
+            "salah"
+          ]
+        },
+        {
+          "id": "joining-late",
+          "title": "Join the congregation late",
+          "text": "Learn when a rak‘ah counts, then work through four completion examples.",
+          "href": "./practical-prayer-questions.html#joining-late",
+          "label": "Read this step",
+          "terms": [
+            "ruku",
+            "rakah",
+            "tashahhud"
+          ]
+        },
+        {
+          "id": "missed-prayer",
+          "title": "Make up a missed prayer",
+          "text": "Read about intentions, restricted times and a practical make-up plan.",
+          "href": "./practical-prayer-questions.html#missed-prayer",
+          "label": "Read this step",
+          "terms": [
+            "salah",
+            "wajib",
+            "tawbah"
+          ]
+        },
+        {
+          "id": "travel-status",
+          "title": "Establish travel status",
+          "text": "Learn when travel concessions begin and when residence changes the ruling.",
+          "href": "./practical-prayer-questions.html#travel-status",
+          "label": "Read this step",
+          "terms": [
+            "hanafi",
+            "salah"
+          ]
+        },
+        {
+          "id": "shortening",
+          "title": "Distinguish shortening from combining",
+          "text": "Check rak‘ah counts, the resident imam exception and prayer times.",
+          "href": "./practical-prayer-questions.html#shortening",
+          "label": "Read this step",
+          "terms": [
+            "fard",
+            "rakah"
+          ]
+        },
+        {
+          "id": "illness",
+          "title": "Learn prayer according to ability",
+          "text": "Understand seated prayer, head gestures and when individual guidance is needed.",
+          "href": "./practical-prayer-questions.html#illness",
+          "label": "Read this step",
+          "terms": [
+            "salah",
+            "wudu"
+          ]
+        }
+      ]
+    },
+    {
       "id": "remembrance",
       "title": "Build a daily remembrance routine",
       "subtitle": "Explore a few familiar readings for the day and night.",
