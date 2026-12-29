@@ -15,3 +15,25 @@ html[data-theme=dark] .name-muhammad,:is(.site-footer,.section-banner,.home-intr
 .bookmark-group p{margin:.5rem 0;color:var(--muted,#64735e)}
 @media(max-width:700px){.bookmark-groups{grid-template-columns:1fr}html body main .quran-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}html body main .quran-actions label{grid-column:1/-1;width:100%;min-width:0;flex-wrap:wrap}html body main .quran-actions button{width:100%;min-width:0;margin:0;font-size:15px}html body main #quranPrint{grid-column:1/-1}html body .site-footer .site-last-updated{font-size:11px}}
 @media(max-width:700px){html body main .quran-actions{align-items:stretch}html body main .quran-actions button{align-self:stretch}}
+
+/* Use the same outer gutter for reading sections and their adjacent panels. */
+@media(max-width:700px){
+ body.library-shell>main{--mobile-content-gutter:5%}
+ body.library-shell>main>:is(.adhkar-content,.dhikr-collection,.story-detail,.stories-content,.quran-content,.section-content,.learn-content,.learning-content,.publication-content,.bookmarks-content,.reading-dashboard){padding-inline:var(--mobile-content-gutter)}
+ body.library-shell>main>:is(.favourite-reading-bar,.reading-preferences,.related-reading,.learning-term-links,.page-correction){margin-inline:var(--mobile-content-gutter)}
+ html body.library-shell>main>.reflections{width:auto;max-width:none;justify-self:stretch;margin-inline:var(--mobile-content-gutter)}
+}
+/* A closed plan editor should contain only its padded disclosure heading. */
+html body main .adhkar-setup .adhkar-custom-editor{padding:0}
+html body main .adhkar-setup .adhkar-custom-editor>summary{
+ box-sizing:border-box;width:100%;min-height:44px;margin:0;padding:.85rem 1rem;
+ line-height:1.6;overflow-wrap:anywhere
+}
+html body main .adhkar-setup .adhkar-custom-editor[open]{padding:0 1rem 1rem}
+html body main .adhkar-setup .adhkar-custom-editor[open]>summary{width:calc(100% + 2rem);margin-inline:-1rem}
+/* Footer links must shrink within narrow reader viewports as well. */
+@media(max-width:700px){
+ .site-footer .site-footer-inner{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .site-footer .site-footer-inner>div,.site-footer nav{min-width:0}
+ .site-footer :is(a,small,p){overflow-wrap:anywhere}
+}
