@@ -25,3 +25,10 @@ require('./build-site-pages.cjs');
 require('./build-related-content.cjs');
 require('./build-search-index.cjs');
 require('./build-app-shell.cjs');
+
+// Opt into the browser layout gate before publishing generated pages.
+if(process.argv.includes('--check-layout')){
+ const result=require('node:child_process').spawnSync(process.execPath,[require('node:path').join(__dirname,'check-panel-spacing.cjs')],{stdio:'inherit'});
+ if(result.error)throw result.error;
+ if(result.status!==0)process.exit(result.status||1);
+}

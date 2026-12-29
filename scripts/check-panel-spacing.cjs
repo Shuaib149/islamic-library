@@ -1,0 +1,107 @@
+/* Browser regression checks for panel insets, card gaps and mobile overflow.
+   Run after a rebuild: node scripts/check-panel-spacing.cjs
+   Requires Chrome/Chromium and Node 22+. Uses a temporary browser profile and local server. */
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),http=require('node:http'),{spawn}=require('node:child_process'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),pause=ms=>new Promise(r=>setTimeout(r,ms));
+const mime={'.html':'text/html','.css':'text/css','.js':'text/javascript','.json':'application/json','.webmanifest':'application/manifest+json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.woff2':'font/woff2'};
+const cases=[
+ {page:'urdu-duas.html',panels:['#urdu','#urdu .urdu-topic-group','#urdu .urdu-reading-notes'],gaps:'#urdu .urdu-topic-group'},
+ {page:'quranic-duas.html',panels:['#duaEntries .dua-entry'],gaps:'#duaEntries .dua-entry'},
+ {page:'understanding-hadith.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
+ {page:'understanding-quran.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
+ {page:'learn-arabic-reading.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
+ {page:'morning-adhkar.html',panels:['.adhkar-setup']}
+];
+// Executed inside the browser. Check visible geometry, not just declarations in a stylesheet.
+function measure(test){
+ const errors=[],shown=e=>e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden',rect=e=>e.getBoundingClientRect();
+ const identify=e=>e.id?'#'+e.id:e.className||e.tagName;
+ for(const selector of test.panels){
+  const panels=[...document.querySelectorAll(selector)].filter(shown);
+  if(!panels.length)errors.push('Missing panels: '+selector);
+  for(const panel of panels){
+   const style=getComputedStyle(panel),box=rect(panel),bl=parseFloat(style.borderLeftWidth)||0,br=parseFloat(style.borderRightWidth)||0;
+   if(parseFloat(style.paddingLeft)<15||parseFloat(style.paddingRight)<15)errors.push(identify(panel)+': needs at least 16px of horizontal inset');
+   for(const child of [...panel.children].filter(shown)){
+    const childBox=rect(child);
+    if(childBox.width&&Math.min(childBox.left-box.left-bl,box.right-br-childBox.right)<14.5)errors.push(identify(panel)+': '+identify(child)+' touches or crosses a side edge');
+   }
+  }
+ }
+ if(test.gaps){const cards=[...document.querySelectorAll(test.gaps)].filter(shown);for(let i=1;i<cards.length;i++)if(rect(cards[i]).top-rect(cards[i-1]).bottom<14.5)errors.push('Less than 16px between '+test.gaps+' cards')}
+ if(test.page==='urdu-duas.html'){
+  const panel=document.querySelector('#urdu'),first=panel.querySelector('.dua-tools'),box=rect(panel);
+  if(rect(first).top-box.top<15)errors.push('Urdu controls touch the top edge');
+  for(const header of document.querySelectorAll('.urdu-topic-heading')){
+   const title=header.querySelector('h3'),description=header.querySelector('p');
+   if(rect(title).top-rect(header).top>2||Math.abs(rect(title).left-rect(description).left)>2)errors.push('Urdu topic heading inherited masthead padding or a horizontal layout');
+  }
+  if(document.querySelectorAll('.urdu-entry').length!==85)errors.push('Missing Urdu prayers');
+ }
+ for(const panel of document.querySelectorAll('.reading-preferences')){
+  if(!shown(panel))continue;const summary=panel.querySelector(':scope > summary');if(!summary)continue;
+  if(parseFloat(getComputedStyle(summary).paddingLeft)<12||parseFloat(getComputedStyle(summary).paddingRight)<12)errors.push('Reading preferences summary has insufficient inset');
+ }
+ if(document.documentElement.scrollWidth>innerWidth+1||document.body.scrollWidth>innerWidth+1)errors.push('Horizontal overflow');
+ return {errors,width:innerWidth};
+}
+(async()=>{
+ let browser,server,ws,profile;const pending=new Map();let sequence=0,stderr='',views=0,proved=false;
+ try{
+  const candidates=[process.env.CHROME_BIN,'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','/usr/bin/google-chrome','/usr/bin/chromium','/usr/bin/chromium-browser'].filter(Boolean),chrome=candidates.find(p=>fs.existsSync(p));
+  if(!chrome)throw Error('Chrome/Chromium was not found. Set CHROME_BIN to its executable path.');
+  server=http.createServer((req,res)=>{
+   let file;try{file=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname))}catch{res.writeHead(400).end();return}
+   if(!file.startsWith(root+path.sep)){res.writeHead(403).end();return}
+   fs.stat(file,(error,stat)=>{if(error||!stat.isFile()){res.writeHead(404).end();return}res.writeHead(200,{'Content-Type':mime[path.extname(file)]||'application/octet-stream','Cache-Control':'no-store'});fs.createReadStream(file).on('error',()=>res.destroy()).pipe(res)});
+  });
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+  const base='http://127.0.0.1:'+server.address().port;
+  profile=fs.mkdtempSync(path.join(os.tmpdir(),'muslimduas-spacing-'));
+  browser=spawn(chrome,['--headless=new','--no-first-run','--no-default-browser-check','--disable-extensions','--remote-debugging-address=127.0.0.1','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:['ignore','ignore','pipe']});
+  browser.stderr.on('data',data=>{stderr=(stderr+data).slice(-4096)});
+  let launchError;browser.on('error',error=>{launchError=error});
+  const portFile=path.join(profile,'DevToolsActivePort');
+  for(let i=0;i<200&&!fs.existsSync(portFile);i++){if(launchError)throw launchError;if(browser.exitCode!==null)throw Error('Chrome exited: '+stderr);await pause(50)}
+  if(!fs.existsSync(portFile))throw Error('Chrome did not start: '+stderr);
+  const port=fs.readFileSync(portFile,'utf8').split('\n')[0],tabs=await(await fetch('http://127.0.0.1:'+port+'/json')).json();
+  ws=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);
+  await new Promise((resolve,reject)=>{ws.onopen=resolve;ws.onerror=reject});
+  ws.onmessage=event=>{const message=JSON.parse(event.data),request=pending.get(message.id);if(!request)return;pending.delete(message.id);clearTimeout(request.timer);if(message.error)request.reject(Error(JSON.stringify(message.error)));else request.resolve(message.result)};
+  const send=(method,params={})=>new Promise((resolve,reject)=>{const id=++sequence,timer=setTimeout(()=>{pending.delete(id);reject(Error('Browser request timed out: '+method))},15000);pending.set(id,{resolve,reject,timer});ws.send(JSON.stringify({id,method,params}))});
+  const evaluate=async expression=>{const result=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(result.exceptionDetails)throw Error(JSON.stringify(result.exceptionDetails));return result.result.value};
+  await send('Page.enable');await send('Network.enable');await send('Network.setCacheDisabled',{cacheDisabled:true});await send('Network.setBypassServiceWorker',{bypass:true});
+  for(const width of [320,390,768,1440]){
+   await send('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:width<600});
+   for(const test of cases){
+    const before=await evaluate('performance.timeOrigin');await send('Page.navigate',{url:base+'/'+test.page});let ready=false;
+    for(let i=0;i<200;i++){if(await evaluate(`performance.timeOrigin!==${before}&&location.pathname===${JSON.stringify('/'+test.page)}&&document.readyState==='complete'&&typeof SiteTheme!=='undefined'`)){ready=true;break}await pause(50)}
+    assert(ready,'Page did not load: '+test.page);await evaluate('document.fonts.ready');await pause(100);
+    for(const theme of ['light','dark']){
+     await evaluate(`SiteTheme.set('${theme}')`);
+     if(!proved&&test.page==='urdu-duas.html'){
+      await evaluate(`(()=>{const style=document.createElement('style');style.id='spacing-regression-probe';style.textContent='#urdu.dua-category{padding:0!important}#urdu .urdu-topic-heading{display:flex;padding:20px 5%;min-height:110px}';document.head.append(style)})()`);
+      const broken=await evaluate('('+measure.toString()+')('+JSON.stringify(test)+')');
+      await evaluate(`document.getElementById('spacing-regression-probe').remove()`);
+      assert(broken.errors.some(e=>e.includes('#urdu: needs')),'Regression guard failed to catch removed outer padding');
+      assert(broken.errors.some(e=>e.includes('masthead')),'Regression guard failed to catch inherited masthead spacing');
+      proved=true;
+      console.log('PASS regression guard catches removed panel padding and inherited masthead spacing');
+     }
+     const result=await evaluate('('+measure.toString()+')('+JSON.stringify(test)+')');
+     assert(result.width<=width+1,test.page+' '+theme+' inflated the '+width+'px viewport');
+     assert(!result.errors.length,test.page+' '+width+'px '+theme+':\n'+result.errors.slice(0,10).join('\n')+(result.errors.length>10?'\n… '+result.errors.length+' spacing failures':''));views++;
+    }
+   }
+   console.log('PASS '+width+'px: panel insets, card gaps, heading alignment and both themes');
+  }
+  console.log('PASS '+views+' responsive views.');
+ }finally{
+  for(const request of pending.values())clearTimeout(request.timer);
+  ws?.close();
+  if(browser&&browser.exitCode===null){browser.kill();await Promise.race([new Promise(resolve=>browser.once('exit',resolve)),pause(1500)]);if(browser.exitCode===null)browser.kill('SIGKILL')}
+  if(server){server.closeAllConnections();await new Promise(resolve=>server.close(resolve))}
+  if(profile)fs.rmSync(profile,{recursive:true,force:true,maxRetries:5,retryDelay:100});
+ }
+})().catch(error=>{console.error(error.message);process.exitCode=1});

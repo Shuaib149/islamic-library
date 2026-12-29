@@ -1,9 +1,11 @@
-#urdu.dua-category{padding:0;border:0;background:transparent}
+/* The outer reading panel owns its inset in both themes. Inner groups keep their own padding. */
+#urdu.dua-category{--urdu-panel-inset:clamp(1rem,2.5vw,2rem);box-sizing:border-box;min-width:0;padding:var(--urdu-panel-inset);border:1px solid var(--line,#d5ddcf);border-radius:8px;background:var(--surface,#fff)}
 #urdu #urduEntries{padding:0}
 #urduEntries{display:grid;gap:1.25rem;margin-top:1.25rem;min-width:0}
 #urduEntries:empty{display:none}
 #urdu .urdu-topic-group{min-width:0;padding:clamp(1rem,3vw,2rem);background:var(--surface,#fff);border:1px solid var(--line,#d5ddcf);border-top:3px solid var(--gold,#ad853a);border-radius:8px}
-#urdu .urdu-topic-heading{margin-bottom:.75rem}
+/* Semantic section headers must not inherit the site masthead layout. */
+#urdu .urdu-topic-heading{display:block;min-height:0;padding:0;border:0;margin:0 0 .75rem;background:transparent}
 #urdu .urdu-topic-heading h3{font-family:var(--arabic-reading-font);font-size:clamp(1.7rem,3vw,2.1rem);line-height:1.8;letter-spacing:normal;margin:0}
 #urdu .urdu-topic-heading>p{font-size:.875rem;line-height:1.6;margin:.25rem 0;color:var(--muted)}
 #urdu .urdu-entry{display:block;border:0;border-radius:0;padding:1.1rem 0;margin:0;background:transparent!important;box-shadow:none;scroll-margin-top:calc(var(--site-header-height,110px) + 1.5rem);min-width:0}
