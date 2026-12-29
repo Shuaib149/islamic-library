@@ -1,2 +1,4 @@
 body>header.header-compact{min-height:0!important;padding-block:6px!important;gap:.4rem!important}body>header.header-compact .brand{font-size:21px!important}body>header.header-compact .brand small,body>header.header-compact #sections{display:none!important}body>header.header-compact .brand-mark{font-size:26px!important}
 @media(prefers-reduced-motion:no-preference){body>header{transition:padding .16s ease}}
+/* Leave room for search, bookmarks and theme controls on narrow phones. */
+@media(max-width:360px){body>header:not(.topbar)>.brand{gap:0}body>header:not(.topbar) .brand-mark{display:none}body>header:not(.topbar)>.brand>span{min-width:0}}
