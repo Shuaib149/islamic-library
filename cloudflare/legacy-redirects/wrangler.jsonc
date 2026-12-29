@@ -1,0 +1,14 @@
+{
+  "$schema": "../reflections/node_modules/wrangler/config-schema.json",
+  "name": "muslimduas-legacy-redirects",
+  "account_id": "acc6d6018cb02dab66d9f095d6cde2c5",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "muslimduas.com/home*", "zone_name": "muslimduas.com" },
+    { "pattern": "muslimduas.com/duas/dua-from-quran*", "zone_name": "muslimduas.com" },
+    { "pattern": "muslimduas.com/duas/all-dua-in-urdu*", "zone_name": "muslimduas.com" }
+  ]
+}
