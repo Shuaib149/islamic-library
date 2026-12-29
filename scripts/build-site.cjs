@@ -1,4 +1,5 @@
 /* One local, dependency-free rebuild after changing content or templates. */
+require('./build-urdu-duas.cjs');
 require('./build-prayer-types.cjs');
 require('./build-hanafi-guide.cjs');
 require('./build-quran-translations.cjs');

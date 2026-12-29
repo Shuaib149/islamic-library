@@ -42,10 +42,10 @@
   return u.href;
  }
  function addReport(parent,target,cls='content-correction'){if(parent.querySelector(':scope > .content-correction'))return;const a=node('a','Report a correction',cls);a.href=reportLink(target);a.setAttribute('aria-label','Report a correction for '+(target?.querySelector('h2,h3')?.textContent.trim()||target?.getAttribute('aria-label')||document.querySelector('main h1')?.textContent.trim()||'this reading'));a.addEventListener('click',()=>{a.href=reportLink(target)});parent.append(a)}
- const excluded=['index.html','books.html','bookmarks.html','offline.html','contact.html','stories.html'];
+ const excluded=['index.html','books.html','bookmarks.html','offline.html','contact.html','stories.html','urdu-duas.html'];
  if(!excluded.includes(file)){
   const bar=node('div',undefined,'page-correction');bar.append(node('span','Missing translation or incorrect reference? '));addReport(bar,null);document.querySelector('main')?.append(bar);
-  const selectors='main article.dua-entry,main article.urdu-entry,main article.fortress-entry,main article.dhikr-entry';
+  const selectors='main article.dua-entry,main article.fortress-entry,main article.dhikr-entry';
   function entries(){for(const article of document.querySelectorAll(selectors))addReport(article,article)}
   entries();let pending=false;const main=document.querySelector('main');if(main)new MutationObserver(records=>{if(pending||!records.some(r=>[...r.addedNodes].some(n=>n.nodeType===1&&!n.matches('.content-correction'))))return;pending=true;requestAnimationFrame(()=>{pending=false;entries()})}).observe(main,{childList:true,subtree:true});
  }

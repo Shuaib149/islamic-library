@@ -1,11 +1,12 @@
 (()=>{'use strict';
 const D=window.HEART_DUAS_DATA,$=id=>document.getElementById(id),norm=LibrarySearch.norm;
+const categories=[...D.categories].sort((a,b)=>a.title.localeCompare(b.title,'en',{sensitivity:'base'}));
 const byId=new Map(D.entries.map(e=>[e.id,e]));
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n};
 let selected='',major='';
 if($('heartCollectionSummary'))$('heartCollectionSummary').textContent=D.categories.length+' feelings · '+D.entries.length+' prayers';
 const searchText=new Map(D.categories.map(c=>[c.id,norm([c.title,c.aliases||'',...c.entries.map(id=>{const e=byId.get(id);return [e.arabic,e.transliteration,e.translation,e.reference].join(' ')})].join(' '))]));
-function matching(){const tokens=norm($('heartQuery').value).trim().split(/\s+/).filter(Boolean);return D.categories.filter(c=>tokens.every(t=>searchText.get(c.id).includes(t)))}
+function matching(){const tokens=norm($('heartQuery').value).trim().split(/\s+/).filter(Boolean);return categories.filter(c=>tokens.every(t=>searchText.get(c.id).includes(t)))}
 function groupButtons(matches){
  const area=$('heartGroups');area.replaceChildren();
  for(const g of [{id:'',title:'Everything'},...D.groups]){
