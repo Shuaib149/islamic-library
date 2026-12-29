@@ -4,7 +4,10 @@
 @media print{.learn-toc,.learn-content>.back-link{display:none}.learn-layout{display:block}}
 .learn-salawat{font-family:var(--arabic-reading-font);font-weight:400}.learn-name{white-space:nowrap}
 
-/* Keep every question reachable in the longer practical-prayer contents menu. */
+/* Keep every question reachable in the longer guide contents menus. */
 @media screen and (min-width:851px){
- .practical-prayer-page .learn-toc{box-sizing:border-box;max-height:calc(100dvh - var(--site-header-height,110px) - 2rem);overflow-y:auto;overscroll-behavior:contain}
+ :is(.practical-prayer-page,.understanding-quran-page) .learn-toc{box-sizing:border-box;max-height:calc(100dvh - var(--site-header-height,110px) - 2rem);overflow-y:auto;overscroll-behavior:contain}
 }
+/* Long contents labels wrap within the guide instead of widening phone screens. */
+.learn-toc{min-width:0}
+.learn-toc nav a{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}

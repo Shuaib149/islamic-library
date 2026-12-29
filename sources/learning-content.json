@@ -422,6 +422,87 @@
       ]
     },
     {
+      "id": "understanding-quran",
+      "title": "Understanding the Quran",
+      "subtitle": "Learn about revelation, meaning, context and a thoughtful reading routine.",
+      "audience": "Beginner friendly",
+      "school": null,
+      "reflection": "How will you distinguish a passage’s explained meaning from your own response to it?",
+      "steps": [
+        {
+          "id": "begin",
+          "title": "Understand what the Quran is",
+          "text": "Meet its place in Muslim belief and continue to the beginning of revelation.",
+          "href": "./understanding-quran.html#begin",
+          "label": "Read this step",
+          "terms": [
+            "quran",
+            "allah",
+            "iman"
+          ]
+        },
+        {
+          "id": "surahs-ayahs",
+          "title": "Find your way through the Quran",
+          "text": "Learn verse references, then read about Makki and Madani revelation and preservation.",
+          "href": "./understanding-quran.html#surahs-ayahs",
+          "label": "Read this step",
+          "terms": [
+            "surah",
+            "ayah",
+            "quran"
+          ]
+        },
+        {
+          "id": "translations",
+          "title": "Use translations thoughtfully",
+          "text": "Distinguish a rendering of meanings from the Arabic text and compare wording responsibly.",
+          "href": "./understanding-quran.html#translations",
+          "label": "Read this step",
+          "terms": [
+            "quran",
+            "ayah"
+          ]
+        },
+        {
+          "id": "tafsir",
+          "title": "Meet tafsir and the tools of explanation",
+          "text": "Learn what scholarly explanation involves, then continue to reading in context.",
+          "href": "./understanding-quran.html#tafsir",
+          "label": "Read this step",
+          "terms": [
+            "quran",
+            "hadith",
+            "sunnah"
+          ]
+        },
+        {
+          "id": "reflection",
+          "title": "Reflect without replacing the meaning",
+          "text": "Distinguish tafsir and tadabbur, then work through the example from Surah al-Hujurat.",
+          "href": "./understanding-quran.html#reflection",
+          "label": "Read this step",
+          "terms": [
+            "ihsan",
+            "tawbah",
+            "shukr"
+          ]
+        },
+        {
+          "id": "reading-routine",
+          "title": "Build a routine you can return to",
+          "text": "Try a short learning sequence, then learn the reader’s references and page layout.",
+          "href": "./understanding-quran.html#reading-routine",
+          "label": "Read this step",
+          "terms": [
+            "quran",
+            "surah",
+            "juz"
+          ]
+        }
+      ]
+    },
+    {
       "id": "quran-character",
       "title": "Quran reading and good character",
       "subtitle": "Read a passage, reflect on its meaning and explore a related story.",
@@ -432,7 +513,7 @@
         {
           "id": "opening",
           "title": "Begin with Al-Fatihah",
-          "text": "Open the first surah. The Quran reader lets you show several translations and keep your reading place.",
+          "text": "Open the first surah. For help with translations, tafsir and context, start with the Understanding the Quran path above.",
           "href": "./quran.html#verse-1-1",
           "label": "Read Al-Fatihah",
           "terms": [

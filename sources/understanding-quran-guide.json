@@ -1,0 +1,419 @@
+{
+  "title": "Understanding the Quran",
+  "sections": [
+    {
+      "id": "begin",
+      "title": "What is the Quran?",
+      "paragraphs": [
+        "Muslims believe the Quran is Allah’s revelation to Prophet Muhammad ﷺ, conveyed through the angel Jibril (Gabriel) in Arabic. It is approached as divine guidance, not simply as a record of past events.",
+        "Its passages teach worship, belief, accountability, mercy, moral responsibility and the lives of earlier prophets. Quran 2:2 describes the Book as guidance; Quran 26:192–195 connects its revelation with the trustworthy Spirit and the Arabic language.",
+        "A thoughtful beginning brings together recitation, understanding and response. You can start learning the meanings while you are still learning to read Arabic."
+      ],
+      "references": [
+        "revelation-verses",
+        "guidance"
+      ],
+      "practice": "Begin with a willingness to learn, and write down a question you hope to understand.",
+      "links": [
+        {
+          "title": "Belief in Allah’s revealed books",
+          "url": "./six-articles-of-faith.html#books"
+        },
+        {
+          "title": "Open the Quran reader",
+          "url": "./quran.html"
+        }
+      ]
+    },
+    {
+      "id": "revelation",
+      "title": "How was the Quran revealed?",
+      "paragraphs": [
+        "The Quran was conveyed to the Prophet ﷺ over approximately twenty-three years. Revelation came in stages as he taught the early Muslim community, first in Makkah and later after the migration to Madinah.",
+        "Aisha’s report in Sahih al-Bukhari 3 describes the beginning of revelation in the cave of Hira and the opening verses of Surah al-Alaq. Al-Fatihah is first in the Quran’s usual reading order; that does not make it the first passage revealed.",
+        "Quran 17:106 describes revelation in successive portions. The order in a mushaf, a written copy of the Quran, is not a timeline of the order in which every passage was revealed. Read a passage within its surah rather than assuming the next page must describe the next historical event."
+      ],
+      "references": [
+        "first-revelation",
+        "stages",
+        "overview"
+      ],
+      "practice": "Distinguish the order of revelation from the order in which a mushaf is read.",
+      "links": [
+        {
+          "title": "Read the opening of Surah al-Alaq",
+          "url": "./quran.html#verse-96-1"
+        },
+        {
+          "title": "Introduction to the Prophet’s ﷺ life",
+          "url": "./prophet-muhammad.html"
+        }
+      ]
+    },
+    {
+      "id": "surahs-ayahs",
+      "title": "Surahs, ayahs and references",
+      "paragraphs": [
+        "A surah is a chapter, and an ayah is a verse; the Arabic word ayah also means a sign. The Quran contains 114 surahs. They vary greatly in length, so a surah is not a fixed-sized daily reading.",
+        "A reference such as 49:11 means surah 49, ayah 11. The first number is not a page number. A range such as 49:11–12 includes both verses. Use this form when saving a question or sharing a passage.",
+        "This reader follows a numbering convention with 6,236 numbered ayahs. Traditional verse-counting systems can place some verse divisions differently. Comparing totals alone is not a way to decide that an edition has added or removed Quranic wording."
+      ],
+      "references": [
+        "reader-sources",
+        "verse-counting"
+      ],
+      "practice": "Find surah 49 and ayah 11 using the reader’s Surah and Ayah controls.",
+      "links": [
+        {
+          "title": "Open Quran 49:11",
+          "url": "./quran.html#verse-49-11"
+        },
+        {
+          "title": "Quran, surah and ayah in the glossary",
+          "url": "./glossary.html#surah"
+        }
+      ]
+    },
+    {
+      "id": "makki-madani",
+      "title": "What do Makki and Madani mean?",
+      "paragraphs": [
+        "A common scholarly classification calls revelation before the Hijrah, the Prophet’s ﷺ migration to Madinah, Makki; revelation after it is called Madani. The distinction is primarily about that stage of the Prophet’s ﷺ life, not simply the place where someone was standing.",
+        "A passage revealed after the Hijrah can therefore be Madani even if it was revealed outside Madinah. The linked introduction also explains why a surah’s overall label does not necessarily describe the period of every verse within it.",
+        "These labels help with historical context. They are not shortcuts for deciding a passage’s meaning or declaring which teachings still apply. Some classifications are discussed among scholars; learn the particular passage through a reliable explanation."
+      ],
+      "references": [
+        "makki-madani"
+      ],
+      "practice": "Use the label as background information, then read the passage and its explanation.",
+      "links": []
+    },
+    {
+      "id": "preservation",
+      "title": "Recitation, writing and preservation",
+      "paragraphs": [
+        "Muslims understand the preservation of the Quran in light of Allah’s assurance in Quran 15:9. Its transmission involves learned recitation as well as written copies.",
+        "Sahih al-Bukhari 4986 reports Abu Bakr’s commission to Zayd ibn Thabit to collect the Quran, drawing on written materials and those who had memorised it. The report describes the collected sheets later being kept by Hafsah.",
+        "Sahih al-Bukhari 4987 describes Uthman’s subsequent commission to prepare and distribute copies from those sheets amid concern about differences in recitation. Collection and distribution were acts of transmission, not occasions for the companions to compose a new scripture.",
+        "The detailed study of manuscripts, spelling conventions and transmitted readings is a further subject. This short introduction does not treat every variation in a printed mark, verse division or recitation as the same kind of difference."
+      ],
+      "references": [
+        "preservation-verse",
+        "collection",
+        "copies"
+      ],
+      "practice": "Separate the revelation itself from later work to collect, copy and teach it.",
+      "links": []
+    },
+    {
+      "id": "translations",
+      "title": "Arabic text and translations of its meanings",
+      "paragraphs": [
+        "A translation helps a reader understand the Quran through another language. It is a human rendering of meanings, rather than a replacement Arabic text or a complete explanation of every possible implication.",
+        "Translators must choose how to express words, grammar and connections between passages. A difference in English wording does not by itself mean the underlying Arabic text differs. Notice the translator’s name and any explanatory brackets or notes.",
+        "Start with a reliable translation you can follow. When a phrase is difficult, compare another translation and consult tafsir or a qualified teacher. Choosing whichever wording supports a preferred opinion is different from trying to understand the passage.",
+        "MuslimDuas lets you show more than one translation alongside Arabic. The selected translator names help you keep track of whose rendering you are reading."
+      ],
+      "references": [
+        "translations",
+        "reader-sources"
+      ],
+      "practice": "Keep the translator’s name with any translated passage you quote or share.",
+      "links": [
+        {
+          "title": "Choose translations in the Quran reader",
+          "url": "./quran.html"
+        }
+      ]
+    },
+    {
+      "id": "tafsir",
+      "title": "What is tafsir?",
+      "paragraphs": [
+        "Tafsir is scholarly explanation of the Quran. It considers the Arabic language, related passages, Prophetic explanations, early transmitted understanding and the circumstances of revelation. It involves more than replacing each Arabic word with an English equivalent.",
+        "A tafsir may explain an unfamiliar expression, identify the speaker or audience, discuss a report connected to the passage, or compare established interpretations. Some works are brief introductions; others assume considerable prior study.",
+        "When using a translated or abridged tafsir, identify the original author and the edition or translator. An abridgment may leave out discussion found in the full work. Ask a knowledgeable teacher when competing explanations or legal implications go beyond your present understanding.",
+        "The external tafsir links in this guide are readings to consult. MuslimDuas does not currently have a built-in verse-by-verse tafsir library."
+      ],
+      "references": [
+        "tafsir-lesson",
+        "quranic-studies"
+      ],
+      "practice": "Look for a named author and source, rather than treating an anonymous explanation as authoritative.",
+      "links": []
+    },
+    {
+      "id": "context",
+      "title": "Read the surrounding passage",
+      "paragraphs": [
+        "Before drawing a conclusion from a single line, read the verses around it. Ask who is speaking, who is being addressed, and what the discussion is about. A quotation of someone’s words within a narrative is not automatically an instruction to the reader.",
+        "Context also includes the Prophet’s ﷺ circumstances and, where established, reports about an occasion of revelation, called asbab al-nuzul. Not every verse has a recorded specific occasion, and a story attached to it needs a reliable source.",
+        "Scholarly explanation brings these kinds of context together. Personal relevance should not overturn the passage’s established meaning. For a religious ruling or a difficult apparent conflict, ask a qualified teacher rather than deciding from a screenshot or isolated translation."
+      ],
+      "references": [
+        "context-lesson",
+        "quranic-studies"
+      ],
+      "practice": "Read a few verses before and after the verse you want to understand.",
+      "links": []
+    },
+    {
+      "id": "reflection",
+      "title": "Tafsir and tadabbur are connected, but different",
+      "paragraphs": [
+        "Tadabbur means thoughtful reflection on the Quran. Quran 38:29 connects revelation with reflecting on its verses. Reflection asks how an understood teaching should affect your worship, choices and conduct.",
+        "Begin with the passage’s meaning, helped by translation and tafsir where needed. Then consider a response that fits that meaning: gratitude, repentance, patience or a practical duty. A personal reminder is not proof of a new interpretation or a rule for everyone.",
+        "You do not need to invent a hidden message, predict an event or force an emotional response. Return to the text, acknowledge what you do not yet understand, and let learning and practice develop together."
+      ],
+      "references": [
+        "reflect-verse",
+        "tadabbur"
+      ],
+      "practice": "Keep two separate notes: what the source explains, and how you hope to respond.",
+      "links": []
+    },
+    {
+      "id": "worked-example",
+      "title": "A short worked example: Quran 49:11–12",
+      "paragraphs": [
+        "Read both verses and consult the linked explanations before reflecting. They address conduct towards others, including ridicule, hurtful naming, suspicion, spying and backbiting. The cards below distinguish a summary from a personal application and a question needing further guidance."
+      ],
+      "references": [
+        "hujurat-11",
+        "hujurat-12"
+      ],
+      "practice": "Use the same distinction when writing your own reflection.",
+      "links": [
+        {
+          "title": "Read Quran 49:11–12",
+          "url": "./quran.html#verse-49-11"
+        },
+        {
+          "title": "Manners, backbiting and reporting wrongdoing",
+          "url": "./everyday-manners.html"
+        }
+      ],
+      "examples": [
+        {
+          "title": "A summary of the teaching",
+          "text": "The passages call believers to treat others with dignity and warn against damaging speech and conduct. This is a brief summary, not a quotation or a complete tafsir."
+        },
+        {
+          "title": "A personal response",
+          "text": "I can stop forwarding a mocking message and choose words that do not humiliate someone. This is an everyday application of the teaching, not an additional ritual."
+        },
+        {
+          "title": "A question to take further",
+          "text": "How do I report harm or seek necessary advice without wrongful backbiting? Read the existing manners guide and ask about your circumstances; do not conclude that seeking protection is forbidden."
+        }
+      ]
+    },
+    {
+      "id": "learning-arabic",
+      "title": "What if I cannot read Arabic yet?",
+      "paragraphs": [
+        "Begin understanding through a reliable translation while learning Arabic gradually. Recognising letters, pronouncing them well and understanding Arabic are connected skills, but they are not identical.",
+        "Transliteration represents sounds with another alphabet. It can be a temporary aid, but it does not capture every sound or recitation detail accurately. Learn pronunciation and stopping with a competent teacher; a written guide cannot listen to you and correct your reading.",
+        "The cited report in Sahih al-Bukhari 4937 recognises the effort of a person who works through difficulty in Quran recitation. Keep practising at an appropriate pace rather than assuming difficulty means you should stop learning."
+      ],
+      "references": [
+        "struggling-reader",
+        "translations"
+      ],
+      "practice": "Choose a small amount to practise accurately, alongside reading its meaning.",
+      "links": [
+        {
+          "title": "Learn to read Arabic",
+          "url": "./learn-arabic-reading.html"
+        },
+        {
+          "title": "Begin with Al-Fatihah",
+          "url": "./quran.html#verse-1-1"
+        }
+      ]
+    },
+    {
+      "id": "reading-routine",
+      "title": "Build a thoughtful reading routine",
+      "paragraphs": [
+        "Choose a regular opportunity and a passage small enough to understand. You might begin with Al-Fatihah or a few connected ayahs, then return to them rather than continually adding unfamiliar material.",
+        "The steps below are an editorial learning suggestion, not a prescribed devotional formula or a claim that one duration or verse count is required. They can support a longer recitation routine as well as a short beginner session.",
+        "If you miss a day, resume calmly. Keep questions for a teacher and revisit what you learn. Completing a checklist records your reading; it does not certify understanding or religious practice."
+      ],
+      "references": [
+        "reflect-verse",
+        "learning-plan"
+      ],
+      "practice": "Choose one realistic opportunity to read again.",
+      "links": [
+        {
+          "title": "Read Al-Fatihah",
+          "url": "./quran.html#verse-1-1"
+        },
+        {
+          "title": "Continue with Quran reading and good character",
+          "url": "./learning.html#quran-character"
+        }
+      ],
+      "steps": [
+        "Read or practise the Arabic as you are able, and read a reliable translation of the passage.",
+        "Look at the surrounding ayahs so you understand the immediate discussion.",
+        "Consult a named tafsir for one point that needs explanation; record any unresolved question.",
+        "Write one response supported by the meaning, such as a habit to improve or a reason to thank Allah.",
+        "Save the surah and ayah reference, then return to the passage and your question."
+      ]
+    },
+    {
+      "id": "using-reader",
+      "title": "Use the reader without confusing its different tools",
+      "paragraphs": [
+        "A juz is one of thirty reading divisions; it is not another word for a surah or a complete topic. Page breaks, juz divisions and verse references serve different purposes.",
+        "MuslimDuas uses 610 reading-page groups from its supplied reference edition. Other editions use different pagination. If another reader gives a different page number, use the surah and ayah reference to find the same passage.",
+        "Show the translations you need, use transliteration as an aid when helpful, and save a bookmark to return. Your saved reading place belongs to this browser. The original PDF is available for the source edition’s printed arrangement; the on-screen text reflows for your device.",
+        "A search result helps locate a passage. Open it and read the context before sharing a conclusion. The guide’s external tafsir sources require a connection; selecting a translation in this reader does not load a tafsir."
+      ],
+      "references": [
+        "reader-sources"
+      ],
+      "practice": "Save one verse reference and find it again through the Surah and Ayah controls.",
+      "links": [
+        {
+          "title": "Open the Quran reader",
+          "url": "./quran.html"
+        },
+        {
+          "title": "Saved Bookmarks",
+          "url": "./bookmarks.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "revelation-verses",
+      "title": "Quran 26:192–195",
+      "url": "https://quran.com/ash-shuara/192-195",
+      "summary": "Connects the Quran’s revelation with the trustworthy Spirit and the Arabic language."
+    },
+    {
+      "id": "guidance",
+      "title": "Quran 2:2",
+      "url": "https://quran.com/al-baqarah/2",
+      "summary": "Introduces the Book as guidance for those mindful of Allah."
+    },
+    {
+      "id": "first-revelation",
+      "title": "Sahih al-Bukhari 3",
+      "url": "https://sunnah.com/bukhari:3",
+      "summary": "Aisha’s narration of the beginning of revelation, the cave of Hira and the opening of Surah al-Alaq."
+    },
+    {
+      "id": "stages",
+      "title": "Quran 17:106",
+      "url": "https://quran.com/al-isra/106",
+      "summary": "Describes revelation in successive portions and deliberate recitation."
+    },
+    {
+      "id": "overview",
+      "title": "Quran.com: About the Quran",
+      "url": "https://quran.com/en/about-the-quran",
+      "summary": "An introductory overview, including the period of revelation and the distinction between chronological order and reading order."
+    },
+    {
+      "id": "reader-sources",
+      "title": "MuslimDuas: Quran source and edition notes",
+      "url": "./quran/SOURCES.md",
+      "summary": "Documents the supplied text, verse numbering, 610-page reference mapping and translation credits. Reader instructions describe this site, not every Quran edition."
+    },
+    {
+      "id": "verse-counting",
+      "title": "Diyanet, High Board of Religious Affairs: verse counting",
+      "url": "https://yayin.diyanet.gov.tr/File/Download?id=5389&path=5389_1.pdf#page=66",
+      "summary": "Explains differences in division and numbering of verses. The reader’s 6,236 verse records are documented separately in its local source notes."
+    },
+    {
+      "id": "makki-madani",
+      "title": "Ma’ariful Quran, volume 1: Makki and Madani verses",
+      "url": "https://www.fatwa.org.au/uploads/8/1/5/1/8151209/maariful_quran_vol._1.pdf#page=30",
+      "summary": "See the introductory discussion headed “The Makki and Madani Verses,” printed pages 8–9. It explains the migration-based classification and mixed-period passages."
+    },
+    {
+      "id": "preservation-verse",
+      "title": "Quran 15:9",
+      "url": "https://quran.com/al-hijr/9",
+      "summary": "The Quran’s assurance concerning preservation of the Reminder."
+    },
+    {
+      "id": "collection",
+      "title": "Sahih al-Bukhari 4986",
+      "url": "https://sunnah.com/bukhari:4986",
+      "summary": "Zayd ibn Thabit’s account of the collection commissioned by Abu Bakr and the subsequent custody of the sheets."
+    },
+    {
+      "id": "copies",
+      "title": "Sahih al-Bukhari 4987",
+      "url": "https://sunnah.com/bukhari:4987",
+      "summary": "Anas ibn Malik’s report concerning Uthman’s copying commission and distribution of copies."
+    },
+    {
+      "id": "translations",
+      "title": "Dr. Sohaib Saeed: Translations — Quran.com",
+      "url": "https://quran.com/learning-plans/how-to-explore-the-quran/lessons/translations",
+      "summary": "Distinguishes understanding through translation from the revealed Arabic and discusses the reader’s use of translations."
+    },
+    {
+      "id": "tafsir-lesson",
+      "title": "Dr. Sohaib Saeed: Tafsir and Lessons — Quran.com",
+      "url": "https://quran.com/en/learning-plans/how-to-explore-the-quran/lessons/tafsir-and-lessons",
+      "summary": "Introduces scholarly explanation, differing levels of tafsir and the limitations of translated or abridged works."
+    },
+    {
+      "id": "quranic-studies",
+      "title": "Yousef Wahb: An Introduction to ‘Ulum al-Quran",
+      "url": "https://yaqeeninstitute.org/read/paper/an-introduction-to-ulum-al-quran-the-field-of-quranic-studies",
+      "summary": "Introduces the tools of Quranic studies, including language, transmission and occasions of revelation. Historical reports require assessment."
+    },
+    {
+      "id": "context-lesson",
+      "title": "Dr. Sohaib Saeed: Focus vs. Context — Quran.com",
+      "url": "https://quran.com/en/learning-plans/how-to-explore-the-quran/lessons/focus-vs-context",
+      "summary": "Distinguishes the surrounding passage from historical circumstances and explains why reflection must respect contextual meaning."
+    },
+    {
+      "id": "reflect-verse",
+      "title": "Quran 38:29",
+      "url": "https://quran.com/sad/29",
+      "summary": "Connects the blessed Book with reflection on its verses and taking heed."
+    },
+    {
+      "id": "tadabbur",
+      "title": "Yousef Wahb and Mohammad Elshinawy: Keys to Tadabbur",
+      "url": "https://yaqeeninstitute.org/read/paper/keys-to-tadabbur-how-to-reflect-deeply-on-the-quran",
+      "summary": "A discussion of thoughtful reflection grounded in understanding the Quran. The routine in this guide is an editorial suggestion, not a quoted prescribed sequence."
+    },
+    {
+      "id": "hujurat-11",
+      "title": "Ibn Kathir (abridged): Quran 49:11",
+      "url": "https://quran.com/al-hujurat/11/tafsirs/en-tafisr-ibn-kathir",
+      "summary": "Explains the warnings against ridicule, disparagement and offensive names. Consult the named abridged English edition for its wording."
+    },
+    {
+      "id": "hujurat-12",
+      "title": "Ibn Kathir (abridged): Quran 49:12",
+      "url": "https://quran.com/al-hujurat/12/tafsirs/en-tafisr-ibn-kathir",
+      "summary": "Explains suspicion, spying and backbiting, with transmitted reports. The worked example separates summary, application and a question for further guidance."
+    },
+    {
+      "id": "struggling-reader",
+      "title": "Sahih al-Bukhari 4937",
+      "url": "https://sunnah.com/bukhari:4937",
+      "summary": "Recognises proficient recitation and the effort of one who recites while facing difficulty."
+    },
+    {
+      "id": "learning-plan",
+      "title": "Dr. Sohaib Saeed: How to Explore the Quran",
+      "url": "https://quran.com/en/learning-plans/how-to-explore-the-quran",
+      "summary": "An introductory learning resource on approaching Quran reading, meaning and reflection. Our five-step routine is independently written."
+    }
+  ]
+}
