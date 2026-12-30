@@ -23,6 +23,7 @@
     <p class="hadith-reference"><span></span> · <a target="_blank" rel="noopener">Read the narration and reference ↗</a></p>
     <div class="hadith-actions"><a>Explore remembrance →</a><button type="button">Continue reading</button></div>
     <p class="hadith-footnote">A quiet moment of remembrance.<br>New message at noon and midnight GMT.</p>
+    <div class="hadith-brand" aria-label="MuslimDuas — muslimduas.com"><span class="hadith-brand-mark" aria-hidden="true">✧</span><span>MuslimDuas<small>muslimduas.com</small></span></div>
     </div><div class="hadith-gold-rule" aria-hidden="true"></div>`;
   document.body.append(dialog);
   // Prepare a full-height snapshot before the user taps Share, keeping iOS user activation.

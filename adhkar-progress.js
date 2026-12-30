@@ -12,5 +12,33 @@ window.AdhkarProgress={open(date,entries,storage=localStorage){
  const fresh=()=>{const v=parse(key);if(v?.version===2)state=v;for(const o of ['daily','morning','evening','general','custom'])state.counts[o]||={};state.views||={};return state};
  const commit=()=>{storage.setItem(key,JSON.stringify(state))};
  const slot=(e,o)=>o==='custom'?'custom':e.countScope==='daily'?'daily':['morning','evening'].includes(o)?o:e.occasion==='both'?(o==='evening'?'evening':'morning'):e.occasion;
- return {key,slot,finish(list,o,plan){fresh();if(!list.length||!list.every(e=>clamp(state.counts[slot(e,o)]?.[e.id],e)>=e.repetitions))return null;const previous=state.views[o]||{},record={at:new Date().toISOString(),entries:list.length,plan};for(const e of list)delete state.counts[slot(e,o)][e.id];state.views[o]={...previous,plan,current:list[0].id,rounds:(previous.rounds||0)+1,lastCompletion:record};commit();return record},count(e,o){return clamp(fresh().counts[slot(e,o)]?.[e.id],e)},change(e,o,delta){fresh();const group=state.counts[slot(e,o)]||={};group[e.id]=Math.max(0,Math.min(e.repetitions,clamp(group[e.id],e)+delta));commit();return group[e.id]},reset(list,o){fresh();for(const e of list)delete state.counts[slot(e,o)][e.id];commit()},view(o){return fresh().views[o]||{}},setView(o,v){fresh();state.views[o]={...state.views[o],...v};commit()}};
+ let finishedUndo=null;
+ const revision=()=>Number.isSafeInteger(state.revision)?state.revision:0;
+ return {key,slot,
+  revision(){fresh();return revision()},
+  finish(list,o,plan){
+   fresh();if(!list.length||!list.every(e=>clamp(state.counts[slot(e,o)]?.[e.id],e)>=e.repetitions))return null;
+   const previous=state.views[o],record={at:new Date().toISOString(),entries:list.length,plan},counts=list.map(e=>({id:e.id,scope:slot(e,o),value:state.counts[slot(e,o)][e.id]}));
+   for(const e of list)delete state.counts[slot(e,o)][e.id];
+   state.views[o]={...previous,plan,current:list[0].id,rounds:(previous?.rounds||0)+1,lastCompletion:record};state.revision=revision()+1;commit();
+   finishedUndo={counts,occasion:o,previous,view:JSON.stringify(state.views[o]),revision:state.revision};return record;
+  },
+  count(e,o){return clamp(fresh().counts[slot(e,o)]?.[e.id],e)},
+  change(e,o,delta){fresh();const group=state.counts[slot(e,o)]||={},before=clamp(group[e.id],e),after=Math.max(0,Math.min(e.repetitions,before+delta));if(after!==before){group[e.id]=after;state.revision=revision()+1;commit()}return after},
+  undo(change){
+   fresh();const e=entries.find(e=>e.id===change?.id);
+   if(!e||change.key!==key||change.scope!==slot(e,change.occasion)||!Number.isInteger(change.before)||!Number.isInteger(change.after)||Math.abs(change.after-change.before)!==1||change.before<0||change.before>e.repetitions)return false;
+   if(revision()!==change.revision){
+    const finished=finishedUndo;
+    if(!finished||finished.revision!==revision()||change.revision+1!==revision()||JSON.stringify(state.views[finished.occasion])!==finished.view||!finished.counts.some(c=>c.id===e.id&&c.scope===change.scope)||finished.counts.some(c=>(state.counts[c.scope][c.id]||0)!==0))return false;
+    for(const c of finished.counts)state.counts[c.scope][c.id]=c.value;
+    if(finished.previous)state.views[finished.occasion]=finished.previous;else delete state.views[finished.occasion];
+   }
+   if(clamp(state.counts[change.scope]?.[e.id],e)!==change.after)return false;
+   state.counts[change.scope][e.id]=change.before;state.revision=revision()+1;commit();finishedUndo=null;return true;
+  },
+  reset(list,o){fresh();for(const e of list)delete state.counts[slot(e,o)][e.id];state.revision=revision()+1;commit();finishedUndo=null},
+  view(o){return fresh().views[o]||{}},
+  setView(o,v){fresh();state.views[o]={...state.views[o],...v};commit()}
+ };
 }};

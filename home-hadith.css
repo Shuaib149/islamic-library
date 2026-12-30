@@ -30,3 +30,8 @@ html.home-hadith-open{overflow:hidden}
 #homeHadithPopup .hadith-share-tools .hadith-download{background:transparent;color:#173c35}
 #homeHadithPopup .hadith-share-status{flex-basis:100%;margin:.2rem 0 0;text-align:center;font:12px/1.6 var(--font-ui,Arial,sans-serif);color:#667164}
 #homeHadithPopup .hadith-share-tools button:focus-visible{outline:3px solid #ad853a;outline-offset:3px}
+
+/* The site wordmark and four-point star remain part of every shared PNG. */
+#homeHadithPopup .hadith-brand{display:flex;align-items:center;justify-content:center;gap:9px;margin:20px auto 0;padding-top:14px;border-top:1px solid #dcd1bb;color:#173c35;font:24px/1.2 var(--font-reading,Georgia,serif)}
+#homeHadithPopup .hadith-brand-mark{color:#ad853a;font:38px/1 var(--font-reading,Georgia,serif)}
+#homeHadithPopup .hadith-brand small{display:block;margin-top:5px;color:#667164;font:11px/1.5 var(--font-ui,Arial,sans-serif);letter-spacing:.04em}

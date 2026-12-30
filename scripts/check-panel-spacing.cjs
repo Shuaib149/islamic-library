@@ -60,6 +60,7 @@ async function checkReaderInteractions(page){
   for(let i=0;i<200&&share.disabled;i++)await pause(50);
   check(!share.disabled,'Daily card PNG must prepare: '+dialog.querySelector('.hadith-share-status').textContent);
   check(!document.querySelector('.hadith-export-copy'),'Export copy must be cleaned up');
+  check(dialog.querySelector('.hadith-brand')?.textContent.includes('MuslimDuas')&&dialog.querySelector('.hadith-brand-mark')?.textContent==='✧','Daily card must include the MuslimDuas wordmark and site logo');
   const originalURL=URL.createObjectURL,originalShare=Object.getOwnPropertyDescriptor(navigator,'share'),originalCanShare=Object.getOwnPropertyDescriptor(navigator,'canShare');let file,shared;const prevent=event=>{if(event.target.closest('a[download]'))event.preventDefault()};
   try{
    URL.createObjectURL=blob=>{if(blob instanceof File)file=blob;return originalURL(blob)};
@@ -106,6 +107,10 @@ async function checkReaderInteractions(page){
  }
  if(page==='morning-adhkar.html'){
   const D=window.MORNING_EVENING_DATA,d=new Date(),date=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),ledger=AdhkarProgress.open(date,D.entries),entries=D.entries.filter(e=>D.plans.easy.includes(e.number)&&['morning','both','daily'].includes(e.occasion));
+  const mobileDialog=$('adhkarMobileReader');if(mobileDialog.open)mobileDialog.querySelector('.adhkar-mobile-close').click();
+  for(const occasion of ['morning','evening','custom','general']){$('adhkarOccasion').value=occasion;$('adhkarOccasion').dispatchEvent(new Event('change'));check(!mobileDialog.open,'Occasion selection must leave plan choices visible: '+occasion);check(document.querySelector('.adhkar-mobile-open').hidden,'Reader shortcut must wait for a plan choice')}
+  $('adhkarOccasion').value='morning';$('adhkarOccasion').dispatchEvent(new Event('change'));
+  for(const choice of ['medium','hard','easy']){document.querySelector('[data-plan='+choice+']').click();if(innerWidth<=700){check(mobileDialog.open,'Choosing '+choice+' must open the mobile reader');if(choice!=='easy')mobileDialog.querySelector('.adhkar-mobile-close').click()}}
   $('adhkarReset').click();const progress=$('adhkarProgress');
   if(innerWidth<=700){
    const dialog=$('adhkarMobileReader'),pane=dialog.querySelector('.adhkar-mobile-scroll');check(dialog.open,'Selected dhikr must open a mobile reading window');
@@ -129,6 +134,47 @@ async function checkReaderInteractions(page){
   check(progress.getAttribute('aria-valuenow')==='100'&&!progress.closest('[hidden]'),'Completed session must show 100 percent');
   check(Math.abs(progress.firstElementChild.getBoundingClientRect().width-progress.getBoundingClientRect().width)<1,'100 percent reaches the right side');
   $('adhkarStartAgain').click();check(progress.getAttribute('aria-valuenow')==='0','Restart resets bar');
+  // Preferences and Undo are exercised through the real controls and persisted ledger.
+  const setOption=(id,value)=>{$(id).checked=value;$(id).dispatchEvent(new Event('change'))};
+  setOption('adhkarAutoAdvance',false);$('adhkarReset').click();
+  const firstTitle=$('adhkarTitle').textContent;$('adhkarPlus').click();
+  check($('adhkarTitle').textContent===firstTitle&&$('adhkarCount').textContent==='1','Auto-advance off must stay on the completed dhikr');
+  check(JSON.parse(localStorage.getItem('muslimduas:adhkar:reader-options:v1')).autoAdvance===false,'Auto-advance choice must persist');
+  $('adhkarUndo').click();check($('adhkarCount').textContent==='0'&&$('adhkarUndo').disabled,'Undo must reverse the last count once');
+  setOption('adhkarAutoAdvance',true);$('adhkarPlus').click();check($('adhkarTitle').textContent!==firstTitle,'Auto-advance on must move to the next dhikr');
+  $('adhkarUndo').click();check($('adhkarTitle').textContent===firstTitle&&ledger.count(entries[0],'morning')===0,'Undo after auto-advance must return to the counted dhikr');
+  $('adhkarNext').click();$('adhkarPlus').click();$('adhkarPlus').click();$('adhkarMinus').click();$('adhkarUndo').click();check(ledger.count(entries[1],'morning')===2,'Undo must also reverse a mistaken decrement');
+  $('adhkarReset').click();
+  for(const entry of entries.slice(0,-1))ledger.change(entry,'morning',entry.repetitions);
+  const lastEntry=entries.at(-1);ledger.change(lastEntry,'morning',lastEntry.repetitions-1);
+  for(let i=1;i<entries.length;i++)$('adhkarNext').click();
+  const previousRounds=ledger.view('morning').rounds||0;$('adhkarPlus').click();
+  check(!$('adhkarSummary').hidden&&!$('adhkarSummaryUndo').disabled,'Completed session must still offer Undo');
+  $('adhkarSummaryUndo').click();check($('adhkarSummary').hidden&&ledger.count(lastEntry,'morning')===lastEntry.repetitions-1,'Undo must restore counters after automatic session reset');
+  check((ledger.view('morning').rounds||0)===previousRounds,'Undo must remove the mistaken completed round');
+  check(entries.slice(0,-1).every(entry=>ledger.count(entry,'morning')===entry.repetitions),'Undo must preserve the other completed adhkar');
+  $('adhkarReset').click();
+  // Stub the device API: tests never depend on OS power settings or hold a real wake lock.
+  const wakeDescriptor=Object.getOwnPropertyDescriptor(navigator,'wakeLock'),visibilityDescriptor=Object.getOwnPropertyDescriptor(document,'visibilityState');let requests=0,deny=false;const locks=[];
+  const fakeWake={request:async type=>{check(type==='screen','Screen-awake must request the screen');requests++;if(deny)throw new Error('device denied');const sentinel=new EventTarget();sentinel.released=false;sentinel.release=async()=>{if(!sentinel.released){sentinel.released=true;sentinel.dispatchEvent(new Event('release'))}};locks.push(sentinel);return sentinel}};
+  try{
+   Object.defineProperty(navigator,'wakeLock',{configurable:true,value:fakeWake});setOption('adhkarKeepAwake',true);await pause(20);
+   check(locks.length===1&&!locks[0].released&&$('adhkarWakeStatus').textContent.includes('is on'),'Screen-awake must acquire and show active state');
+   $('adhkarNext').click();await pause(10);check(requests===1,'Changing dhikr must reuse an active lock');
+   Object.defineProperty(document,'visibilityState',{configurable:true,value:'hidden'});document.dispatchEvent(new Event('visibilitychange'));await pause(10);check(locks[0].released,'Backgrounding must release screen-awake');
+   Object.defineProperty(document,'visibilityState',{configurable:true,value:'visible'});document.dispatchEvent(new Event('visibilitychange'));await pause(20);check(locks.length===2&&!locks[1].released,'Returning must reacquire screen-awake');
+   if(innerWidth<=700){mobileDialog.querySelector('.adhkar-mobile-close').click();await pause(10);check(locks.at(-1).released,'Closing reader must release screen-awake');document.querySelector('.adhkar-mobile-open').click();await pause(20);check(!locks.at(-1).released,'Reopening reader must honour the awake preference')}
+   window.dispatchEvent(new Event('pagehide'));await pause(10);check(locks.at(-1).released,'Leaving the page must release screen-awake');
+   window.dispatchEvent(new Event('pageshow'));await pause(20);check(!locks.at(-1).released,'Restoring the page must honour the awake preference');
+   setOption('adhkarKeepAwake',false);await pause(10);check(locks.every(lock=>lock.released),'Turning screen-awake off must release its lock');
+   deny=true;setOption('adhkarKeepAwake',true);await pause(20);check($('adhkarWakeStatus').textContent.includes('could not'),'Device denial must show a readable status without breaking counts');
+   Object.defineProperty(navigator,'wakeLock',{configurable:true,value:undefined});document.dispatchEvent(new Event('visibilitychange'));check($('adhkarKeepAwake').disabled&&$('adhkarWakeStatus').textContent.includes('unavailable'),'Unsupported browsers must show the unavailable state');
+  }finally{
+   if(visibilityDescriptor)Object.defineProperty(document,'visibilityState',visibilityDescriptor);else delete document.visibilityState;
+   if(wakeDescriptor)Object.defineProperty(navigator,'wakeLock',wakeDescriptor);else delete navigator.wakeLock;
+   setOption('adhkarKeepAwake',false);setOption('adhkarAutoAdvance',true);$('adhkarReset').click();
+  }
+
  }
  return true;
 }
@@ -164,7 +210,7 @@ async function checkReaderInteractions(page){
    for(const test of cases){
     const before=await evaluate('performance.timeOrigin');await send('Page.navigate',{url:base+'/'+test.page});let ready=false;
     for(let i=0;i<200;i++){if(await evaluate(`performance.timeOrigin!==${before}&&location.pathname===${JSON.stringify('/'+test.page)}&&document.readyState==='complete'&&typeof SiteTheme!=='undefined'`)){ready=true;break}await pause(50)}
-    assert(ready,'Page did not load: '+test.page);await evaluate('document.fonts.ready');await pause(100);
+    assert(ready,'Page did not load: '+test.page);if(test.page==='morning-adhkar.html')assert(await evaluate("!document.getElementById('adhkarMobileReader').open"),'Occasion page must show plan selection before its reader');await evaluate('document.fonts.ready');await pause(100);
     for(const theme of ['light','dark']){
      await evaluate(`SiteTheme.set('${theme}')`);
      if(!proved&&test.page==='urdu-duas.html'){
