@@ -17,7 +17,7 @@ html body :is(.feature-kicker,.adhkar-card-meta,.quran-translation small,.quran-
 html:not([data-theme=dark]) .name-allah{color:#805c1e}html:not([data-theme=dark]) :is(.site-footer,.section-banner,.home-intro,.medicine-intro) .name-allah{color:#e5cf91}
 html body ::placeholder{color:var(--muted,#64735e);opacity:1}
 body>header:focus-within #sections{display:flex!important}body>header:focus-within .brand small{display:block!important}
-html body .adhkar-progress .adhkar-segment{min-width:24px;min-height:24px;height:24px;flex:1 0 24px}html body .adhkar-progress{height:auto;min-height:24px;flex-wrap:wrap}
+/* Session completion is a noninteractive bar; touch-target sizes apply to controls. */
 html body .quran-verse-tools{flex-wrap:wrap;gap:.5rem}html body .quran-verse-tools a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:700px){.related-reading{padding:1rem;margin:1.25rem 4%}.related-reading-list,.passage-related-list{grid-template-columns:1fr}.reading-share-caption{flex-basis:100%}.related-reading h2{font-size:25px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}

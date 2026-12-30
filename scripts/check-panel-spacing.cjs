@@ -6,6 +6,7 @@ const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),http
 const root=path.resolve(__dirname,'..'),pause=ms=>new Promise(r=>setTimeout(r,ms));
 const mime={'.html':'text/html','.css':'text/css','.js':'text/javascript','.json':'application/json','.webmanifest':'application/manifest+json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.woff2':'font/woff2'};
 const cases=[
+ {page:'quran.html',panels:['.quran-controls']},
  {page:'illness-death-funerals.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
  {page:'caring-for-the-heart.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
  {page:'first-mosque-visit.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
@@ -49,6 +50,53 @@ function measure(test){
  if(document.documentElement.scrollWidth>innerWidth+1||document.body.scrollWidth>innerWidth+1)errors.push('Horizontal overflow');
  return {errors,width:innerWidth};
 }
+// Real reader actions: Arabic-only saving, dismissible selection, contrast and completion.
+async function checkReaderInteractions(page){
+ const check=(condition,message)=>{if(!condition)throw Error(page+': '+message)},$=id=>document.getElementById(id),pause=ms=>new Promise(r=>setTimeout(r,ms));
+ if(page==='quran.html'){
+  const selection=()=>document.querySelector('#quranVerses .is-target');
+  const ar=()=>document.querySelector('#quranVerses .quran-arabic-text');
+  check($('quranVerses').classList.contains('quran-arabic-flow'),'Expected Arabic-only test');
+  ar().click();check(selection(),'Tapping Arabic must select an ayah');
+  const selected=selection(),button=selected.querySelector('.quran-verse-tools button');
+  check(button.getClientRects().length&&getComputedStyle(button.parentElement).display!=='none','Arabic-only Save ayah must be visible');
+  const reference=selected.dataset.verse,[surah,ayah]=reference.split(':').map(Number);
+  button.click();check(JSON.parse(localStorage.getItem('muslimduas:quran:v1')).bookmarks.some(m=>m.type==='verse'&&m.surah===surah&&m.ayah===ayah),'Save ayah must persist the exact Arabic-only ayah');
+  check(selection()===selected,'Saving must preserve selection');
+  const mobileSave=document.querySelector('[data-reading-action=save]');(mobileSave&&mobileSave.getClientRects().length?mobileSave:$('quranSave')).click();check(!JSON.parse(localStorage.getItem('muslimduas:quran:v1')).bookmarks.some(m=>m.type==='verse'&&m.surah===surah&&m.ayah===ayah),'Main/mobile Save must act on the selected ayah');
+  const rgb=color=>color.match(/[\d.]+/g).slice(0,3).map(Number),luminance=c=>rgb(c).map(n=>{n/=255;return n<=.04045?n/12.92:((n+.055)/1.055)**2.4}).reduce((a,n,i)=>a+n*[.2126,.7152,.0722][i],0),fg=luminance(getComputedStyle(selected.querySelector('.quran-arabic-text')).color),bg=luminance(getComputedStyle(selected).backgroundColor);
+  check((Math.max(fg,bg)+.05)/(Math.min(fg,bg)+.05)>=4.5,'Selected Arabic needs readable contrast');
+  document.querySelector('.quran-page-heading').click();check(!selection(),'Clicking elsewhere must dismiss selection');
+  ar().click();document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));check(!selection(),'Escape must dismiss selection');
+  ar().dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}));check(selection(),'Arabic must be keyboard selectable');
+  $('showTransliteration').click();check($('quranVerses').classList.contains('quran-translation-view'),'Transliteration must still render');ar().click();check(selection(),'Translation view must support Arabic selection');
+  $('showTransliteration').click();check($('quranVerses').classList.contains('quran-arabic-flow'),'Arabic-only mode must restore');
+  for(const ayah of [109,110,110]){ $('quranSurah').value='11';$('quranAyah').value=String(ayah);$('quranGo').click();await pause(80);check(selection()?.id==='ayah-11-'+ayah,'Jump must select the requested ayah, including repeated jumps') }
+  document.querySelector('.quran-page-heading').click();check(!selection(),'Jump highlight must dismiss');
+  for(const disclosure of document.querySelectorAll('.quran-bookmarks,.quran-source')){
+   const summary=disclosure.querySelector(':scope > summary'),box=disclosure.getBoundingClientRect(),label=summary.getBoundingClientRect(),style=getComputedStyle(summary);
+   check(parseFloat(style.paddingLeft)>=16&&parseFloat(style.paddingRight)>=16,'Disclosure heading needs padding');
+   check(Math.abs(label.top-box.top-1)<2&&Math.abs(box.bottom-label.bottom-1)<2,'Closed disclosure must have even vertical spacing');
+   disclosure.open=true;check(document.documentElement.scrollWidth<=innerWidth+1,'Open disclosure must fit viewport');disclosure.open=false;
+  }
+ }
+ if(page==='morning-adhkar.html'){
+  const D=window.MORNING_EVENING_DATA,d=new Date(),date=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),ledger=AdhkarProgress.open(date,D.entries),entries=D.entries.filter(e=>D.plans.easy.includes(e.number)&&['morning','both','daily'].includes(e.occasion));
+  $('adhkarReset').click();const progress=$('adhkarProgress');
+  check(progress.getAttribute('aria-valuenow')==='0','New session starts at zero');
+  const box=progress.getBoundingClientRect();check(box.height>0&&box.height<=6,'Completion bar must be thin');check(progress.parentElement===$('adhkarCard')&&progress.nextElementSibling.classList.contains('adhkar-card-meta'),'Bar belongs immediately above Dhikr label');
+  $('adhkarNext').click();check(progress.getAttribute('aria-valuenow')==='0','Skipping must not count as completion');
+  ledger.change(entries[0],'morning',entries[0].repetitions);$('adhkarBack').click();
+  check(Number(progress.getAttribute('aria-valuenow'))===Math.round(100/entries.length),'Bar tracks completed entries');
+  const fill=progress.firstElementChild.getBoundingClientRect(),track=progress.getBoundingClientRect();check(Math.abs(fill.left-track.left)<1&&fill.width>0&&fill.width<track.width,'Progress fills from the left');
+  for(const e of entries)ledger.change(e,'morning',e.repetitions);for(let i=0;i<entries.length;i++)$('adhkarNext').click();
+  check(progress.getAttribute('aria-valuenow')==='100'&&!progress.closest('[hidden]'),'Completed session must show 100 percent');
+  check(Math.abs(progress.firstElementChild.getBoundingClientRect().width-progress.getBoundingClientRect().width)<1,'100 percent reaches the right side');
+  $('adhkarStartAgain').click();check(progress.getAttribute('aria-valuenow')==='0','Restart resets bar');
+ }
+ return true;
+}
+
 (async()=>{
  let browser,server,ws,profile;const pending=new Map();let sequence=0,stderr='',views=0,proved=false;
  try{
@@ -95,6 +143,7 @@ function measure(test){
      const result=await evaluate('('+measure.toString()+')('+JSON.stringify(test)+')');
      assert(result.width<=width+1,test.page+' '+theme+' inflated the '+width+'px viewport');
      assert(!result.errors.length,test.page+' '+width+'px '+theme+':\n'+result.errors.slice(0,10).join('\n')+(result.errors.length>10?'\n… '+result.errors.length+' spacing failures':''));views++;
+     if(['quran.html','morning-adhkar.html'].includes(test.page))await evaluate('('+checkReaderInteractions.toString()+')('+JSON.stringify(test.page)+')');
     }
    }
    console.log('PASS '+width+'px: panel insets, card gaps, heading alignment and both themes');
