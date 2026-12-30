@@ -20,6 +20,10 @@
     {
       "id": "character",
       "name": "Character & giving"
+    },
+    {
+      "id": "care",
+      "name": "Care & bereavement"
     }
   ],
   "paths": [
@@ -1263,6 +1267,213 @@
       ]
     },
     {
+      "id": "illness-death-funerals",
+      "title": "Illness, death and funerals",
+      "subtitle": "Support the living, understand the funeral and care for those who grieve.",
+      "audience": "Care and community",
+      "school": "Hanafi",
+      "reflection": "What practical help could you offer while respecting a person’s wishes and the roles of the care team?",
+      "steps": [
+        {
+          "id": "visiting-sick",
+          "title": "Visit with consent and consideration",
+          "text": "Start with the guide’s introduction, then consider what kind of support is welcome.",
+          "href": "./illness-death-funerals.html#visiting-sick",
+          "label": "Read this step",
+          "terms": [
+            "ihsan",
+            "dua"
+          ]
+        },
+        {
+          "id": "worship",
+          "title": "Support worship during illness",
+          "text": "Use the links for prayer adaptations, purification and relevant exemptions.",
+          "href": "./illness-death-funerals.html#worship",
+          "label": "Read this step",
+          "terms": [
+            "salah",
+            "wudu",
+            "ghusl"
+          ]
+        },
+        {
+          "id": "dying",
+          "title": "Offer gentle support near the end of life",
+          "text": "Understand the place of spiritual support alongside qualified clinical care.",
+          "href": "./illness-death-funerals.html#dying",
+          "label": "Read this step",
+          "terms": [
+            "shahadah",
+            "dua",
+            "sabr"
+          ]
+        },
+        {
+          "id": "after-death",
+          "title": "Find the appropriate practical help",
+          "text": "Learn why professional confirmation and local procedures come before funeral arrangements.",
+          "href": "./illness-death-funerals.html#after-death",
+          "label": "Read this step",
+          "terms": [
+            "janazah",
+            "kafan"
+          ]
+        },
+        {
+          "id": "janazah",
+          "title": "Understand the funeral prayer",
+          "text": "Follow the four-stage Hanafi outline and continue to attending and burial.",
+          "href": "./illness-death-funerals.html#janazah",
+          "label": "Read this step",
+          "terms": [
+            "janazah",
+            "takbir",
+            "fard-kifayah"
+          ]
+        },
+        {
+          "id": "condolences",
+          "title": "Offer condolences and concrete support",
+          "text": "Use personal words, then read about easing the family’s workload.",
+          "href": "./illness-death-funerals.html#condolences",
+          "label": "Read this step",
+          "terms": [
+            "dua",
+            "sadaqah",
+            "ihsan"
+          ]
+        },
+        {
+          "id": "grief",
+          "title": "Make room for grief",
+          "text": "Distinguish emotional grief from legal mourning and waiting-period questions.",
+          "href": "./illness-death-funerals.html#grief",
+          "label": "Read this step",
+          "terms": [
+            "sabr",
+            "iddah"
+          ]
+        },
+        {
+          "id": "remembering",
+          "title": "Continue care after the funeral",
+          "text": "Read about dua and continuing good, then make a practical support plan.",
+          "href": "./illness-death-funerals.html#remembering",
+          "label": "Read this step",
+          "terms": [
+            "dua",
+            "sadaqah",
+            "sabr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caring-for-the-heart",
+      "title": "Caring for the heart",
+      "subtitle": "Connect repentance, sincerity, freedom from envy, gratitude and hope.",
+      "audience": "A connected heart guide",
+      "school": null,
+      "reflection": "How will you distinguish an unwanted feeling from the fair action you can choose next?",
+      "steps": [
+        {
+          "id": "begin",
+          "title": "Bring the heart topics together",
+          "text": "Meet the connected guide and the relationship between inward purpose and outward conduct.",
+          "href": "./caring-for-the-heart.html#begin",
+          "label": "Read this step",
+          "terms": [
+            "ikhlas",
+            "tawbah",
+            "ihsan"
+          ]
+        },
+        {
+          "id": "returning",
+          "title": "Return and renew your purpose",
+          "text": "Continue through repentance and sincerity, following the links for making amends and showing off.",
+          "href": "./caring-for-the-heart.html#returning",
+          "label": "Read this step",
+          "terms": [
+            "tawbah",
+            "ikhlas",
+            "riya"
+          ]
+        },
+        {
+          "id": "hasad",
+          "title": "Recognise harmful envy",
+          "text": "Distinguish a wish for another person’s loss from seeking good for yourself.",
+          "href": "./caring-for-the-heart.html#hasad",
+          "label": "Read this step",
+          "terms": [
+            "hasad",
+            "ghibtah"
+          ]
+        },
+        {
+          "id": "ghibtah",
+          "title": "Turn admiration into useful aspiration",
+          "text": "Read the examples of beneficial good and continue to unwanted passing feelings.",
+          "href": "./caring-for-the-heart.html#ghibtah",
+          "label": "Read this step",
+          "terms": [
+            "ghibtah",
+            "hasad",
+            "sabr"
+          ]
+        },
+        {
+          "id": "responding",
+          "title": "Choose a practical response",
+          "text": "Pause harmful behaviour and make room for a fair, useful action.",
+          "href": "./caring-for-the-heart.html#responding",
+          "label": "Read this step",
+          "terms": [
+            "hasad",
+            "dua",
+            "tawbah"
+          ]
+        },
+        {
+          "id": "justice",
+          "title": "Keep justice separate from envy",
+          "text": "Understand fair remedies, truthful speech and the limits of judging other people’s motives.",
+          "href": "./caring-for-the-heart.html#justice",
+          "label": "Read this step",
+          "terms": [
+            "ihsan",
+            "hasad"
+          ]
+        },
+        {
+          "id": "gratitude-hope",
+          "title": "Return to gratitude and hope",
+          "text": "Use the links on shukr and tawakkul, then work through the ordinary examples.",
+          "href": "./caring-for-the-heart.html#gratitude-hope",
+          "label": "Read this step",
+          "terms": [
+            "shukr",
+            "tawakkul",
+            "sabr"
+          ]
+        },
+        {
+          "id": "daily-review",
+          "title": "Review briefly and carry on",
+          "text": "Use the optional review, then keep the connected repentance, sincerity and gratitude guides nearby.",
+          "href": "./caring-for-the-heart.html#daily-review",
+          "label": "Read this step",
+          "terms": [
+            "ikhlas",
+            "tawbah",
+            "shukr"
+          ]
+        }
+      ]
+    },
+    {
       "id": "repentance-forgiveness",
       "title": "Repentance & forgiveness",
       "subtitle": "Return to Allah, make amends and build a better next step.",
@@ -2480,6 +2691,188 @@
         "masjid",
         "rakah",
         "sunnah"
+      ]
+    },
+    {
+      "id": "janazah",
+      "name": "Janazah",
+      "arabic": "صلاة الجنازة",
+      "meaning": "The funeral prayer offered to Allah for the deceased. It is a communal duty and has a form distinct from the daily prayers.",
+      "aliases": [
+        "Janaazah",
+        "Janaza",
+        "funeral prayer"
+      ],
+      "category": "care",
+      "href": "./illness-death-funerals.html#janazah",
+      "reference": "Illness, Death and Funerals",
+      "related": [
+        "fard-kifayah",
+        "takbir",
+        "dua"
+      ]
+    },
+    {
+      "id": "fard-kifayah",
+      "name": "Fard kifayah",
+      "arabic": "فرض كفاية",
+      "meaning": "A communal obligation: when sufficiently fulfilled by some members of the community, others are relieved of that communal duty.",
+      "aliases": [
+        "Fard al-kifayah",
+        "communal obligation"
+      ],
+      "category": "care",
+      "href": "./illness-death-funerals.html#janazah",
+      "reference": "Illness, Death and Funerals",
+      "related": [
+        "fard",
+        "janazah"
+      ]
+    },
+    {
+      "id": "kafan",
+      "name": "Kafan",
+      "arabic": "كفن",
+      "meaning": "The shroud used in preparing a deceased Muslim for burial. Experienced people coordinate preparation with the family and relevant authorities.",
+      "aliases": [
+        "Kafn",
+        "shroud",
+        "shrouding"
+      ],
+      "category": "care",
+      "href": "./illness-death-funerals.html#funeral-arrangements",
+      "reference": "Illness, Death and Funerals",
+      "related": [
+        "janazah",
+        "ghusl"
+      ]
+    },
+    {
+      "id": "iddah",
+      "name": "Iddah",
+      "arabic": "عدة",
+      "meaning": "A waiting period with specific religious rulings, including after a husband’s death. It is distinct from an emotional timetable for grief; circumstances such as pregnancy matter.",
+      "aliases": [
+        "Iddat",
+        "Idda",
+        "waiting period"
+      ],
+      "category": "care",
+      "href": "./illness-death-funerals.html#mourning-responsibilities",
+      "reference": "Illness, Death and Funerals",
+      "related": [
+        "janazah",
+        "sabr"
+      ]
+    },
+    {
+      "id": "ghusl",
+      "name": "Ghusl",
+      "arabic": "غسل",
+      "meaning": "A full ritual washing, distinct from wudu. Its requirements depend on the situation; washing the deceased is carried out with suitable knowledge and care.",
+      "aliases": [
+        "Ghusul",
+        "ritual bath",
+        "ritual washing"
+      ],
+      "category": "prayer",
+      "href": "./illness-death-funerals.html#funeral-arrangements",
+      "reference": "Illness, Death and Funerals",
+      "related": [
+        "wudu",
+        "kafan",
+        "janazah"
+      ]
+    },
+    {
+      "id": "takbir",
+      "name": "Takbir",
+      "arabic": "تكبير",
+      "meaning": "Saying Allahu akbar. The Janazah prayer normally has four takbirs; learning their sequence is part of preparing to join it.",
+      "aliases": [
+        "Takbeer",
+        "Allahu akbar"
+      ],
+      "category": "prayer",
+      "href": "./illness-death-funerals.html#janazah",
+      "reference": "Illness, Death and Funerals",
+      "related": [
+        "janazah",
+        "salah"
+      ]
+    },
+    {
+      "id": "hasad",
+      "name": "Hasad",
+      "arabic": "حسد",
+      "meaning": "Harmful envy: resenting another person’s blessing and wanting it removed. It differs from an unwanted passing feeling or aspiration that wishes them no loss.",
+      "aliases": [
+        "Hassad",
+        "envy",
+        "harmful envy"
+      ],
+      "category": "character",
+      "href": "./caring-for-the-heart.html#hasad",
+      "reference": "Caring for the Heart",
+      "related": [
+        "ghibtah",
+        "tawbah",
+        "shukr"
+      ]
+    },
+    {
+      "id": "ghibtah",
+      "name": "Ghibtah",
+      "arabic": "غبطة",
+      "meaning": "Aspiring to similar beneficial good without wishing another person’s blessing removed. The guide distinguishes this from harmful hasad.",
+      "aliases": [
+        "Ghibta",
+        "Ghubta",
+        "healthy aspiration"
+      ],
+      "category": "character",
+      "href": "./caring-for-the-heart.html#ghibtah",
+      "reference": "Caring for the Heart",
+      "related": [
+        "hasad",
+        "shukr",
+        "ihsan"
+      ]
+    },
+    {
+      "id": "ikhlas",
+      "name": "Ikhlas",
+      "arabic": "إخلاص",
+      "meaning": "Sincerity: directing your purpose to Allah. It connects renewing intention with honest action, not certainty about someone else’s hidden motives.",
+      "aliases": [
+        "Ikhlaas",
+        "sincerity"
+      ],
+      "category": "character",
+      "href": "./caring-for-the-heart.html#sincerity",
+      "reference": "Caring for the Heart",
+      "related": [
+        "riya",
+        "tawbah",
+        "ihsan"
+      ]
+    },
+    {
+      "id": "riya",
+      "name": "Riya",
+      "arabic": "رياء",
+      "meaning": "Deliberately seeking people’s admiration through worship or good deeds. Public visibility alone does not establish that someone is showing off.",
+      "aliases": [
+        "Riyaa",
+        "showing off",
+        "ostentation"
+      ],
+      "category": "character",
+      "href": "./caring-for-the-heart.html#sincerity",
+      "reference": "Caring for the Heart",
+      "related": [
+        "ikhlas",
+        "tawbah"
       ]
     }
   ]

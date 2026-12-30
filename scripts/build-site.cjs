@@ -19,6 +19,8 @@ require('./build-practical-prayer.cjs');
 require('./build-understanding-quran.cjs');
 require('./build-understanding-hadith.cjs');
 require('./build-first-mosque-visit.cjs');
+require('./build-illness-death-funerals.cjs');
+require('./build-caring-for-the-heart.cjs');
 require('./build-learning.cjs');
 require('./build-reading.cjs');
 require('./build-reflections.cjs');

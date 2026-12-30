@@ -15,7 +15,12 @@
         "trust-explained"
       ],
       "practice": "Which quality would help with something you are facing today?",
-      "links": []
+      "links": [
+        {
+          "title": "A connected guide to caring for the heart",
+          "url": "./caring-for-the-heart.html#begin"
+        }
+      ]
     },
     {
       "id": "sabr",
@@ -64,6 +69,10 @@
         {
           "title": "Making dua",
           "url": "./dua-guide.html"
+        },
+        {
+          "title": "Illness, death, funerals and supporting the bereaved",
+          "url": "./illness-death-funerals.html#grief"
         }
       ]
     },

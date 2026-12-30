@@ -6,6 +6,8 @@ const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),http
 const root=path.resolve(__dirname,'..'),pause=ms=>new Promise(r=>setTimeout(r,ms));
 const mime={'.html':'text/html','.css':'text/css','.js':'text/javascript','.json':'application/json','.webmanifest':'application/manifest+json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.woff2':'font/woff2'};
 const cases=[
+ {page:'illness-death-funerals.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
+ {page:'caring-for-the-heart.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
  {page:'first-mosque-visit.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
  {page:'urdu-duas.html',panels:['#urdu','#urdu .urdu-topic-group','#urdu .urdu-reading-notes'],gaps:'#urdu .urdu-topic-group'},
  {page:'quranic-duas.html',panels:['#duaEntries .dua-entry'],gaps:'#duaEntries .dua-entry'},

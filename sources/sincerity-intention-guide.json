@@ -15,7 +15,12 @@
         "misgivings"
       ],
       "practice": "What is one good action you would like to do more purposefully today?",
-      "links": []
+      "links": [
+        {
+          "title": "Caring for the heart and responding to comparison",
+          "url": "./caring-for-the-heart.html#comparison"
+        }
+      ]
     },
     {
       "id": "heart",

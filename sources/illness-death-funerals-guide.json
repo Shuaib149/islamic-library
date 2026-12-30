@@ -1,0 +1,488 @@
+{
+  "slug": "illness-death-funerals",
+  "title": "Illness, Death and Funerals",
+  "subtitle": "Care for the living, dignity for the deceased, support for those who grieve.",
+  "description": "Visiting the sick, worship during illness, Janazah, burial, condolences and grief.",
+  "intro": "A beginner’s guide with linked sources. The funeral-prayer outline follows Hanafi guidance. Clinical decisions belong with qualified healthcare professionals, and registration, release and burial requirements must be checked locally.",
+  "sourceNote": "These original editorial explanations introduce the linked Quran, hadith and scholarly sources. The Janazah outline follows the Hanafi school; other recognised approaches differ in some details. Practical examples are suggestions, not additional hadith wording. This is not a clinical protocol, a manual for washing a body or advice on an individual estate. GOV.UK and NHS links are clearly identified UK resources; follow the authorities and services where you live. Hadith numbering varies by edition.",
+  "links": [
+    {
+      "title": "Prayer during illness",
+      "url": "./practical-prayer-questions.html#illness"
+    },
+    {
+      "title": "Patience and grief",
+      "url": "./patience-gratitude-trust.html#grief"
+    }
+  ],
+  "sections": [
+    {
+      "id": "begin",
+      "title": "Begin with compassion and dignity",
+      "paragraphs": [
+        "Illness, dying and bereavement call for practical care as well as prayer. The person who is ill and the family who is grieving have needs, preferences and rights. A helpful response begins by listening.",
+        "Sahih al-Bukhari 1240 includes visiting the sick and accompanying funerals among Muslims’ responsibilities to one another. The Quran also describes Ayyub (Job), peace be upon him, calling on Allah in distress. Suffering should not become an occasion for blaming someone’s faith.",
+        "You do not need to organise everything yourself. A healthcare team, trusted relative, local imam and experienced Muslim funeral service can each help with different parts of the situation."
+      ],
+      "references": [
+        "mutual-care",
+        "ayyub"
+      ],
+      "practice": "Ask what would help now, rather than assuming the same response suits every family.",
+      "links": []
+    },
+    {
+      "id": "visiting-sick",
+      "title": "Visiting someone who is ill",
+      "paragraphs": [
+        "Ask whether a visit is welcome and when it would be suitable. Keep it as short or quiet as the person needs, follow the care setting’s visiting rules, and accept a request to postpone. A message or practical errand may be more helpful than an uninvited visit.",
+        "Listen without demanding medical details. Offer encouragement and dua, and keep private information private. Ask permission before sharing news, photographs or requests for help.",
+        "A sick person’s need for rest takes priority over a visitor’s wish to be seen helping. The linked scholarly explanation makes this distinction between a responsibility to care and a supposed right to insist on access."
+      ],
+      "references": [
+        "visiting-etiquette",
+        "mutual-care"
+      ],
+      "practice": "Offer a specific, optional form of help: a meal, transport, an errand or a short call.",
+      "links": [
+        {
+          "title": "Dua when visiting the sick",
+          "url": "./fortress.html#hisn-147"
+        }
+      ]
+    },
+    {
+      "id": "worship",
+      "title": "Prayer and worship during illness",
+      "paragraphs": [
+        "Worship takes ability into account. Sahih al-Bukhari 1117 gives guidance on praying standing, seated or on one’s side according to ability. The detailed method depends on the person’s condition; a visitor should not pressure someone into a painful or unsafe posture.",
+        "Ask a qualified teacher about prayer, purification or fasting concessions, and explain the relevant clinical advice. The linked Hanafi guides cover prayer adaptations and purification difficulties.",
+        "Quiet dhikr, listening, personal dua and help from others can support a person who has little energy. Do not equate difficulty performing an outward act with lack of sincerity."
+      ],
+      "references": [
+        "prayer-ability",
+        "illness-prayer-guide"
+      ],
+      "practice": "Help the person obtain suitable advice and practical assistance, with their consent.",
+      "links": [
+        {
+          "title": "Hanafi prayer adaptations",
+          "url": "./practical-prayer-questions.html#illness"
+        },
+        {
+          "title": "Purification when water cannot be used",
+          "url": "./everyday-purification.html"
+        },
+        {
+          "title": "Fasting exemptions",
+          "url": "./ramadan-fasting.html"
+        }
+      ]
+    },
+    {
+      "id": "dua-care",
+      "title": "Dua, treatment and realistic hope",
+      "paragraphs": [
+        "Ask Allah for healing, mercy and ease while supporting appropriate healthcare. The Quranic account of Ayyub offers a language of dependence on Allah without requiring a person to hide distress.",
+        "Use reliably identified supplications or your own sincere words. The Fortress entries retain the supplied Arabic, meanings and references. Do not invent a guaranteed cure, a required number of repetitions or a deadline for recovery.",
+        "Avoid telling someone that continuing illness proves a failure of faith or dua. Questions about medicines, symptoms or changes in treatment belong with the healthcare professionals responsible for that person’s care."
+      ],
+      "references": [
+        "ayyub",
+        "visiting-etiquette"
+      ],
+      "practice": "Make a compassionate dua without promising a clinical outcome.",
+      "links": [
+        {
+          "title": "Supplications for the sick",
+          "url": "./fortress.html#hisn-147"
+        },
+        {
+          "title": "A guide to making dua",
+          "url": "./dua-guide.html"
+        }
+      ]
+    },
+    {
+      "id": "dying",
+      "title": "Being present near the end of life",
+      "paragraphs": [
+        "Ask what the person would find comforting and coordinate with the care team. A trusted imam or Muslim chaplain can offer spiritual support alongside clinical care. Respect rest, privacy and the wishes the person is able to express.",
+        "Sahih Muslim 916a reports prompting a dying Muslim with the declaration of Allah’s oneness. This is a matter for gentle support, not pressure, repeated testing or treating an inability to speak as a judgement about someone’s faith.",
+        "Care decisions, symptom relief and decisions about treatment require the person’s clinicians and the appropriate decision-makers. Seek a qualified scholar where a religious question also arises; this page does not determine an individual end-of-life decision."
+      ],
+      "references": [
+        "dying-reminder",
+        "medical-boundaries"
+      ],
+      "practice": "Ask the person or family whether they would like an imam or chaplain contacted.",
+      "links": []
+    },
+    {
+      "id": "after-death",
+      "title": "When a death occurs: seek the right help",
+      "paragraphs": [
+        "If death is suspected, contact the responsible healthcare team or appropriate emergency service and follow their instructions. Do not use a website to decide that someone has died. Appropriate professionals must handle confirmation and the required procedures.",
+        "Contact an experienced local Muslim funeral service and a trusted family representative. Ask what documents and permissions are required before the person can be moved, prepared or buried.",
+        "Procedures differ by country and by circumstances, including a death at home, in hospital or under investigation. The linked GOV.UK guidance is an example for its jurisdiction, not a worldwide checklist. A necessary legal or medical delay is not the family’s fault."
+      ],
+      "references": [
+        "death-administration",
+        "medical-boundaries"
+      ],
+      "practice": "Identify one family contact and one funeral-service contact so important instructions are not lost.",
+      "links": []
+    },
+    {
+      "id": "funeral-arrangements",
+      "title": "Washing, shrouding, prayer and burial",
+      "paragraphs": [
+        "Muslim funeral arrangements ordinarily include washing the deceased, shrouding in a kafan, the Janazah prayer and burial. Experienced people should coordinate these duties with the family and relevant authorities.",
+        "Sahih al-Bukhari 1253 records instructions for washing and shrouding the Prophet’s ﷺ daughter. This introduction does not teach the practical washing procedure. Privacy, careful handling and the appropriate trained helpers matter.",
+        "Prompt funeral arrangements are encouraged, as reflected in Sahih al-Bukhari 1315. Proceed as soon as reasonably possible while completing the required medical, legal and practical steps. Ask the funeral team about special circumstances instead of improvising."
+      ],
+      "references": [
+        "washing-shrouding",
+        "prompt-funeral",
+        "funeral-overview",
+        "death-administration"
+      ],
+      "practice": "Ask who is arranging each stage and what the family needs to decide.",
+      "links": []
+    },
+    {
+      "id": "janazah",
+      "title": "What the Janazah prayer involves",
+      "paragraphs": [
+        "Salat al-Janazah is a prayer to Allah for the deceased. It is a communal obligation, or fard kifayah: when it is properly fulfilled by some members of the community, others are relieved of that communal duty.",
+        "The usual prayer is offered standing according to ability, with four takbirs and no ruku or sujud. Prepare with the usual prayer requirements, including purification. Ask the imam for a brief explanation before the prayer if you are unfamiliar with it.",
+        "The outline below follows the Hanafi method. Recitation, hand-raising and the ending have recognised school differences; follow suitable teaching rather than assuming a different practice is a mistake."
+      ],
+      "references": [
+        "funeral-overview",
+        "janazah-hanafi"
+      ],
+      "practice": "Learn the four stages before the funeral, and keep the supplied funeral duas available.",
+      "links": [
+        {
+          "title": "Dua for the deceased",
+          "url": "./fortress.html#hisn-156"
+        },
+        {
+          "title": "Dua when the deceased is a child",
+          "url": "./fortress.html#hisn-160"
+        }
+      ],
+      "steps": [
+        "Make the intention to pray to Allah for the deceased. Say the first takbir and recite the opening praise. In the standard Hanafi method, raise the hands for this first takbir and then fold them.",
+        "After the second takbir, send blessings upon the Prophet ﷺ.",
+        "After the third takbir, make dua for the deceased. The linked supplications provide material to learn with a teacher.",
+        "After the fourth takbir, conclude with salam. The Hanafi method normally ends with salam to the right and left."
+      ]
+    },
+    {
+      "id": "attending",
+      "title": "Attending your first Muslim funeral",
+      "paragraphs": [
+        "Confirm the location and time of the prayer, whether burial follows elsewhere, and any access arrangements. Dress modestly, silence your phone and follow the organisers’ directions.",
+        "If you are Muslim and joining the prayer, ask where to stand and tell someone if you need help. If you are attending to support a family but not joining the prayer, ask where to observe respectfully.",
+        "Arrangements for women’s attendance, cemetery access, a late arrival or an absent funeral prayer require relevant local and scholarly guidance. This beginner’s outline does not give one blanket ruling for those different situations. Avoid photographing mourners or the deceased without appropriate consent."
+      ],
+      "references": [
+        "mutual-care",
+        "funeral-overview"
+      ],
+      "practice": "Ask the organiser one clear question before the prayer begins.",
+      "links": [],
+      "examples": [
+        {
+          "title": "A question you can use",
+          "text": "I have not attended a Janazah before. Could someone explain the prayer, show me where to stand or observe, and tell me whether we are going on to the cemetery?"
+        }
+      ]
+    },
+    {
+      "id": "burial",
+      "title": "At the cemetery",
+      "paragraphs": [
+        "Follow the cemetery staff and funeral team, keep paths clear and allow the people carrying out the burial enough space. Do not handle the coffin or enter the grave area unless you have been asked and properly directed.",
+        "Respect the graves and the family’s privacy. Make dua for the deceased and leave detailed questions about burial practice to the imam or funeral team. The linked Fortress entry provides a supplied supplication after burial.",
+        "Promptness should go together with dignity and care. Different local facilities and lawful procedures can affect what the family is able to arrange."
+      ],
+      "references": [
+        "prompt-funeral",
+        "funeral-overview"
+      ],
+      "practice": "Follow the organiser’s instructions and ask before taking on a physical task.",
+      "links": [
+        {
+          "title": "After burying the deceased",
+          "url": "./fortress.html#hisn-164"
+        }
+      ]
+    },
+    {
+      "id": "condolences",
+      "title": "Offering condolences with care",
+      "paragraphs": [
+        "A short, sincere expression of sympathy is enough. Listen if the person wants to speak, and allow quiet if they do not. You can pray for Allah’s mercy for the deceased Muslim and patience and support for those grieving.",
+        "Avoid explaining away the loss, demanding a positive response or comparing it with your own experience. Offer hope and dua without claiming certainty about a particular person’s place in the Hereafter. Sahih al-Bukhari 1243 cautions against making confident claims about a deceased person’s standing.",
+        "The examples below are personal words, not prescribed hadith formulas. The Fortress collection also includes a sourced condolence supplication."
+      ],
+      "references": [
+        "condolence-guidance",
+        "humility-about-unseen"
+      ],
+      "practice": "Send one kind message that does not require the recipient to reply.",
+      "links": [
+        {
+          "title": "A supplied condolence supplication",
+          "url": "./fortress.html#hisn-162"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Simple sympathy",
+          "text": "I am sorry for your loss. May Allah grant you patience and support. There is no need to reply."
+        },
+        {
+          "title": "A concrete offer",
+          "text": "Would it help if I brought dinner tomorrow or collected something you need? I can leave it at the door if you would prefer some quiet."
+        }
+      ]
+    },
+    {
+      "id": "practical-support",
+      "title": "Help the family without making them host",
+      "paragraphs": [
+        "Sunan Abi Dawud 3132 reports the instruction to prepare food for Ja‘far’s family after their loss. A practical response is to make the family’s responsibilities lighter rather than expect them to entertain visitors.",
+        "Ask what food, transport, childcare or household help would be useful. Coordinate with others, check preferences and accept a refusal. Avoid large unplanned gatherings that add work or expense.",
+        "Keep checking in after the busiest days have passed. A bereaved person may need company, administrative help or ordinary kindness long after other people have returned to their routines."
+      ],
+      "references": [
+        "food-for-family",
+        "condolence-guidance"
+      ],
+      "practice": "Offer a task you can actually complete, and agree when it would help.",
+      "links": []
+    },
+    {
+      "id": "grief",
+      "title": "Grief, tears and patience can coexist",
+      "paragraphs": [
+        "Sahih al-Bukhari 1303 describes the Prophet ﷺ weeping at the death of his son Ibrahim. Tears and sorrow are compatible with faith and patience; the person grieving does not need to perform calmness for other people.",
+        "Grief can affect people differently and change from day to day. Avoid imposing a timetable for feeling better. Give children honest, age-appropriate explanations and room to ask questions, with support from suitable adults or professionals when needed.",
+        "If grief is making daily life difficult or someone wants more support, encourage contact with a healthcare professional, a bereavement counsellor or an appropriate support service. Religious companionship and professional support can work together."
+      ],
+      "references": [
+        "prophetic-grief",
+        "grief-support"
+      ],
+      "practice": "Ask whether the person would prefer company, practical help or a little space.",
+      "links": [
+        {
+          "title": "Patience leaves room for grief",
+          "url": "./patience-gratitude-trust.html#grief"
+        }
+      ]
+    },
+    {
+      "id": "mourning-responsibilities",
+      "title": "Mourning and the responsibilities afterwards",
+      "paragraphs": [
+        "Emotional grief is different from the legal rules of mourning and a widow’s iddah. Those rules have specific conditions, including circumstances such as pregnancy, and should be learned from a qualified teacher who understands the situation.",
+        "Documents, belongings, debts, a will and an estate may need attention. Use appropriate legal and scholarly advice; do not distribute property or make promises about someone else’s rights on the basis of a short online guide.",
+        "Relatives can help organise information and appointments without taking over decisions they are not authorised to make. Keep records and respect the bereaved family’s privacy."
+      ],
+      "references": [
+        "death-administration",
+        "condolence-guidance",
+        "widow-waiting",
+        "pregnancy-waiting"
+      ],
+      "practice": "Help collect questions for the right professional or teacher instead of guessing at a ruling.",
+      "links": []
+    },
+    {
+      "id": "remembering",
+      "title": "Dua and continuing good",
+      "paragraphs": [
+        "Quran 2:155–157 gives words of returning to Allah in the face of loss. Sahih Muslim 918a records Umm Salamah’s supplication at a time of calamity. These are resources for turning to Allah, not a demand to stop feeling grief.",
+        "Sahih Muslim 1631 mentions ongoing charity, beneficial knowledge and a righteous child’s prayer among the good that can continue after death. You can make dua and support beneficial work within your means.",
+        "Keep any family arrangement distinct from a prescribed religious requirement. Do not invent required gatherings, recitation counts or guaranteed outcomes for particular dates. Seek qualified guidance about any disputed practice."
+      ],
+      "references": [
+        "loss-quran",
+        "calamity-dua",
+        "continuing-good"
+      ],
+      "practice": "Choose one sustainable way to remember the deceased with dua or beneficial action.",
+      "links": [
+        {
+          "title": "Dua for a calamity",
+          "url": "./fortress.html#hisn-154"
+        },
+        {
+          "title": "Charity and protecting dignity",
+          "url": "./zakah-charity.html"
+        }
+      ]
+    },
+    {
+      "id": "first-steps",
+      "title": "A calm support plan",
+      "paragraphs": [
+        "The following is an editorial reminder for organising help. It does not replace professional confirmation of death, local legal procedures or an individual religious ruling.",
+        "Share responsibility where possible. One person can communicate with the family, another can coordinate practical help, and an experienced funeral team can explain the arrangements."
+      ],
+      "references": [
+        "mutual-care",
+        "death-administration",
+        "food-for-family"
+      ],
+      "practice": "Choose the next appropriate action and the person best placed to help.",
+      "links": [],
+      "steps": [
+        "For illness or dying, ask what support is wanted and contact the relevant care team for clinical questions.",
+        "When a death is suspected, obtain the appropriate professional help and follow the required procedures.",
+        "Contact a trusted local Muslim funeral service and clarify who is coordinating with the family.",
+        "Ask about the prayer, burial and access arrangements, and offer concrete practical help.",
+        "Continue compassionate contact after the funeral, respecting the family’s wishes."
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "mutual-care",
+      "title": "Sahih al-Bukhari 1240 — care for the sick and funeral attendance",
+      "url": "https://sunnah.com/bukhari:1240",
+      "summary": "Includes visiting the sick and accompanying funerals among responsibilities to fellow Muslims."
+    },
+    {
+      "id": "ayyub",
+      "title": "Quran 21:83–84 — Ayyub’s prayer in distress",
+      "url": "https://quran.com/21/83-84",
+      "summary": "Describes Ayyub turning to Allah in suffering; the guide does not turn this into a promised treatment outcome."
+    },
+    {
+      "id": "visiting-etiquette",
+      "title": "SeekersGuidance — Do We Have a Right to Visit the Sick?",
+      "url": "https://seekersguidance.org/answers/general-counsel/right-visit-sick/",
+      "summary": "Ustadh Tabraze Azam distinguishes caring for a person from insisting on a visit when it is unwelcome."
+    },
+    {
+      "id": "prayer-ability",
+      "title": "Sahih al-Bukhari 1117 — prayer according to ability",
+      "url": "https://sunnah.com/bukhari:1117",
+      "summary": "A foundational report on adapting prayer during illness."
+    },
+    {
+      "id": "illness-prayer-guide",
+      "title": "Practical prayer questions — illness and injury",
+      "url": "./practical-prayer-questions.html#illness",
+      "summary": "The local Hanafi guide provides fuller prayer adaptations and links for further learning."
+    },
+    {
+      "id": "dying-reminder",
+      "title": "Sahih Muslim 916a — the declaration at the end of life",
+      "url": "https://sunnah.com/muslim:916",
+      "summary": "Reports prompting the dying with the declaration of Allah’s oneness; support should be gentle."
+    },
+    {
+      "id": "medical-boundaries",
+      "title": "Katharine House Hospice — What to do when someone dies (UK PDF)",
+      "url": "https://khh.org.uk/wp-content/uploads/2025/05/What-to-do-when-someone-dies-EPiC-digital-download.pdf",
+      "summary": "Explains professional verification and practical arrangements in its UK care context. Follow the relevant care team and local procedures."
+    },
+    {
+      "id": "death-administration",
+      "title": "GOV.UK — What to do when someone dies",
+      "url": "https://www.gov.uk/when-someone-dies",
+      "summary": "UK guidance on registration, notifications and administration. Rules and services elsewhere differ; this guide does not reproduce deadlines or advise on an estate."
+    },
+    {
+      "id": "washing-shrouding",
+      "title": "Sahih al-Bukhari 1253 — washing and shrouding",
+      "url": "https://sunnah.com/bukhari:1253",
+      "summary": "A report about preparing the Prophet’s daughter for burial; practical washing requires suitable training."
+    },
+    {
+      "id": "prompt-funeral",
+      "title": "Sahih al-Bukhari 1315 — proceeding promptly",
+      "url": "https://sunnah.com/bukhari:1315",
+      "summary": "Encourages prompt funeral arrangements; necessary legal and clinical requirements still need to be met."
+    },
+    {
+      "id": "funeral-overview",
+      "title": "Yusuf Badat / Mathabah — The Muslim Funeral Prayer",
+      "url": "https://islamqa.org/hanafi/mathabah/177916/",
+      "summary": "Explains the communal obligation, preparation and method, including differences between schools. Linked through the IslamQA.org archive."
+    },
+    {
+      "id": "janazah-hanafi",
+      "title": "Darul Ifta Birmingham — Janazah takbirs and hand-raising",
+      "url": "https://islamqa.org/hanafi/daruliftaa-birmingham/245150/raising-the-hands-for-the-takbeer-of-the-janazah-salah/",
+      "summary": "Maulana Syed Johir Miah explains the Hanafi four-takbir sequence. Linked through the IslamQA.org archive."
+    },
+    {
+      "id": "condolence-guidance",
+      "title": "SeekersGuidance — Offering and Receiving Condolences",
+      "url": "https://seekersguidance.org/answers/hanafi-fiqh/what-is-the-sunna-for-offering-and-receiving-condolences/",
+      "summary": "Shaykh Anas al-Musa discusses condolences, dua and practical support for the family."
+    },
+    {
+      "id": "humility-about-unseen",
+      "title": "Sahih al-Bukhari 1243 — hope without claiming certainty",
+      "url": "https://sunnah.com/bukhari:1243",
+      "summary": "The report about Umm al-Ala and Uthman ibn Maz‘un cautions against claiming certain knowledge of a person’s standing with Allah."
+    },
+    {
+      "id": "food-for-family",
+      "title": "Sunan Abi Dawud 3132 — food for Ja‘far’s family",
+      "url": "https://sunnah.com/abudawud:3132",
+      "summary": "Supports preparing food for the bereaved. The linked edition displays a hasan grading attributed to al-Albani."
+    },
+    {
+      "id": "prophetic-grief",
+      "title": "Sahih al-Bukhari 1303 — tears at Ibrahim’s death",
+      "url": "https://sunnah.com/bukhari:1303",
+      "summary": "Records the Prophet’s tears and grief alongside care in speech."
+    },
+    {
+      "id": "grief-support",
+      "title": "NHS — Grief after bereavement or loss",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/",
+      "summary": "UK health information on varied grief responses and seeking support. The guide offers no diagnosis or fixed recovery deadline."
+    },
+    {
+      "id": "loss-quran",
+      "title": "Quran 2:155–157 — patience and returning to Allah",
+      "url": "https://quran.com/2/155-157",
+      "summary": "A Quranic passage about loss, patience and returning to Allah."
+    },
+    {
+      "id": "calamity-dua",
+      "title": "Sahih Muslim 918a — supplication after loss",
+      "url": "https://sunnah.com/muslim:918a",
+      "summary": "Umm Salamah’s report about turning to Allah at a time of calamity."
+    },
+    {
+      "id": "continuing-good",
+      "title": "Sahih Muslim 1631 — continuing benefit after death",
+      "url": "https://sunnah.com/muslim:1631",
+      "summary": "Mentions ongoing charity, beneficial knowledge and a righteous child’s supplication."
+    },
+    {
+      "id": "widow-waiting",
+      "title": "Quran 2:234 — a widow’s waiting period",
+      "url": "https://quran.com/2/234",
+      "summary": "A source for the distinct rules of widowhood; the guide directs individual questions to a qualified teacher."
+    },
+    {
+      "id": "pregnancy-waiting",
+      "title": "Quran 65:4 — pregnancy and waiting periods",
+      "url": "https://quran.com/65/4",
+      "summary": "Identifies pregnancy as a relevant circumstance when learning waiting-period rulings."
+    }
+  ]
+}
