@@ -23,3 +23,10 @@ html.home-hadith-open{overflow:hidden}
 /* Preserve contrast against the ivory card in either site theme. */
 #homeHadithPopup .hadith-actions a{color:#faf7ef!important}
 #homeHadithPopup .hadith-reference a{color:#17624d!important}
+
+#homeHadithPopup .hadith-share-tools{display:flex;justify-content:center;flex-wrap:wrap;gap:.6rem;padding:.8rem .5rem .3rem}
+#homeHadithPopup .hadith-share-tools button{min-height:44px;padding:.65rem 1rem;border:1px solid #cfc4af;border-radius:7px;background:#123d34;color:#faf7ef;font:600 14px/1.5 var(--font-ui,Arial,sans-serif);cursor:pointer}
+#homeHadithPopup .hadith-share-tools button:disabled{opacity:.55;cursor:wait}
+#homeHadithPopup .hadith-share-tools .hadith-download{background:transparent;color:#173c35}
+#homeHadithPopup .hadith-share-status{flex-basis:100%;margin:.2rem 0 0;text-align:center;font:12px/1.6 var(--font-ui,Arial,sans-serif);color:#667164}
+#homeHadithPopup .hadith-share-tools button:focus-visible{outline:3px solid #ad853a;outline-offset:3px}

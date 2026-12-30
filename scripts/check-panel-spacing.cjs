@@ -6,6 +6,7 @@ const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),http
 const root=path.resolve(__dirname,'..'),pause=ms=>new Promise(r=>setTimeout(r,ms));
 const mime={'.html':'text/html','.css':'text/css','.js':'text/javascript','.json':'application/json','.webmanifest':'application/manifest+json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.woff2':'font/woff2'};
 const cases=[
+ {page:'index.html',panels:[]},
  {page:'quran.html',panels:['.quran-controls']},
  {page:'illness-death-funerals.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
  {page:'caring-for-the-heart.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
@@ -53,6 +54,29 @@ function measure(test){
 // Real reader actions: Arabic-only saving, dismissible selection, contrast and completion.
 async function checkReaderInteractions(page){
  const check=(condition,message)=>{if(!condition)throw Error(page+': '+message)},$=id=>document.getElementById(id),pause=ms=>new Promise(r=>setTimeout(r,ms));
+ if(page==='index.html'){
+  $('homeHadithOpen').click();
+  const dialog=$('homeHadithPopup'),share=dialog.querySelector('.hadith-share'),download=dialog.querySelector('.hadith-download');
+  for(let i=0;i<200&&share.disabled;i++)await pause(50);
+  check(!share.disabled,'Daily card PNG must prepare: '+dialog.querySelector('.hadith-share-status').textContent);
+  check(!document.querySelector('.hadith-export-copy'),'Export copy must be cleaned up');
+  const originalURL=URL.createObjectURL,originalShare=Object.getOwnPropertyDescriptor(navigator,'share'),originalCanShare=Object.getOwnPropertyDescriptor(navigator,'canShare');let file,shared;const prevent=event=>{if(event.target.closest('a[download]'))event.preventDefault()};
+  try{
+   URL.createObjectURL=blob=>{if(blob instanceof File)file=blob;return originalURL(blob)};
+   // Prevent navigation in this check; still exercise the actual download handler.
+   document.addEventListener('click',prevent,true);download.click();
+   check(file?.type==='image/png','Save image must export a PNG file');
+   const bytes=new Uint8Array(await file.slice(0,8).arrayBuffer());check([...bytes].join(',')==='137,80,78,71,13,10,26,10','Export must contain an encoded PNG');
+   const bitmap=await createImageBitmap(file);check(bitmap.width>=1000&&bitmap.height>200,'Export must be a high-resolution complete card');bitmap.close();
+   Object.defineProperty(navigator,'canShare',{configurable:true,value:data=>!!data.files?.length});Object.defineProperty(navigator,'share',{configurable:true,value:data=>{shared=data;return Promise.resolve()}});share.click();
+   check(shared?.files[0]===file,'Native sharing must receive the rendered image, not just a reading link');
+   Object.defineProperty(navigator,'canShare',{configurable:true,value:()=>false});file=null;share.click();check(file?.type==='image/png','Unsupported native sharing must fall back to PNG download');
+  }finally{
+   document.removeEventListener('click',prevent,true);URL.createObjectURL=originalURL;for(const [name,descriptor]of [['share',originalShare],['canShare',originalCanShare]]){if(descriptor)Object.defineProperty(navigator,name,descriptor);else delete navigator[name]}
+   dialog.querySelector('.hadith-close-icon').click();
+  }
+ }
+
  if(page==='quran.html'){
   const selection=()=>document.querySelector('#quranVerses .is-target');
   const ar=()=>document.querySelector('#quranVerses .quran-arabic-text');
@@ -83,6 +107,18 @@ async function checkReaderInteractions(page){
  if(page==='morning-adhkar.html'){
   const D=window.MORNING_EVENING_DATA,d=new Date(),date=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),ledger=AdhkarProgress.open(date,D.entries),entries=D.entries.filter(e=>D.plans.easy.includes(e.number)&&['morning','both','daily'].includes(e.occasion));
   $('adhkarReset').click();const progress=$('adhkarProgress');
+  if(innerWidth<=700){
+   const dialog=$('adhkarMobileReader'),pane=dialog.querySelector('.adhkar-mobile-scroll');check(dialog.open,'Selected dhikr must open a mobile reading window');
+   const frame=dialog.getBoundingClientRect();check(frame.top===0&&Math.abs(frame.height-innerHeight)<=1&&Math.abs(frame.width-innerWidth)<=1,'Mobile window must fit the viewport');
+   check(pane.clientHeight>70&&pane.scrollHeight>pane.clientHeight,'Long Arabic must scroll inside the window');
+   const footer=$('adhkarNext').getBoundingClientRect();pane.scrollTop=500;check(Math.abs($('adhkarNext').getBoundingClientRect().top-footer.top)<1,'Scrolling Arabic must not move navigation');
+   const size=dialog.querySelector('.adhkar-mobile-size');size.open=true;$('adhkarFontSize').value='64';$('adhkarFontSize').dispatchEvent(new Event('input'));
+   check($('adhkarCountHint').getBoundingClientRect().bottom<=innerHeight+1,'Count instructions must remain inside the viewport at large font sizes');
+   $('adhkarFontReset').click();size.open=false;
+   dialog.querySelector('.adhkar-mobile-close').click();check(!dialog.open&&$('adhkarReading').contains($('adhkarCard')),'Close must return the live card to its page');
+   document.querySelector('.adhkar-mobile-open').click();check(dialog.open&&dialog.contains($('adhkarCard')),'Reader must reopen without cloning counters');
+  }
+
   check(progress.getAttribute('aria-valuenow')==='0','New session starts at zero');
   const box=progress.getBoundingClientRect();check(box.height>0&&box.height<=6,'Completion bar must be thin');check(progress.parentElement===$('adhkarCard')&&progress.nextElementSibling.classList.contains('adhkar-card-meta'),'Bar belongs immediately above Dhikr label');
   $('adhkarNext').click();check(progress.getAttribute('aria-valuenow')==='0','Skipping must not count as completion');
@@ -123,8 +159,8 @@ async function checkReaderInteractions(page){
   const send=(method,params={})=>new Promise((resolve,reject)=>{const id=++sequence,timer=setTimeout(()=>{pending.delete(id);reject(Error('Browser request timed out: '+method))},15000);pending.set(id,{resolve,reject,timer});ws.send(JSON.stringify({id,method,params}))});
   const evaluate=async expression=>{const result=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(result.exceptionDetails)throw Error(JSON.stringify(result.exceptionDetails));return result.result.value};
   await send('Page.enable');await send('Network.enable');await send('Network.setCacheDisabled',{cacheDisabled:true});await send('Network.setBypassServiceWorker',{bypass:true});
-  for(const width of [320,390,768,1440]){
-   await send('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:width<600});
+  for(const width of [320,390,700,768,1440]){
+   await send('Emulation.setDeviceMetricsOverride',{width,height:width===320?568:width===390?844:width===700?390:1000,deviceScaleFactor:1,mobile:width<600});
    for(const test of cases){
     const before=await evaluate('performance.timeOrigin');await send('Page.navigate',{url:base+'/'+test.page});let ready=false;
     for(let i=0;i<200;i++){if(await evaluate(`performance.timeOrigin!==${before}&&location.pathname===${JSON.stringify('/'+test.page)}&&document.readyState==='complete'&&typeof SiteTheme!=='undefined'`)){ready=true;break}await pause(50)}
@@ -143,7 +179,7 @@ async function checkReaderInteractions(page){
      const result=await evaluate('('+measure.toString()+')('+JSON.stringify(test)+')');
      assert(result.width<=width+1,test.page+' '+theme+' inflated the '+width+'px viewport');
      assert(!result.errors.length,test.page+' '+width+'px '+theme+':\n'+result.errors.slice(0,10).join('\n')+(result.errors.length>10?'\n… '+result.errors.length+' spacing failures':''));views++;
-     if(['quran.html','morning-adhkar.html'].includes(test.page))await evaluate('('+checkReaderInteractions.toString()+')('+JSON.stringify(test.page)+')');
+     if(['index.html','quran.html','morning-adhkar.html'].includes(test.page))await evaluate('('+checkReaderInteractions.toString()+')('+JSON.stringify(test.page)+')');
     }
    }
    console.log('PASS '+width+'px: panel insets, card gaps, heading alignment and both themes');
