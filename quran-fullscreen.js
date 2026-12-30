@@ -41,7 +41,7 @@
  function settings(kind){
   settingsTrigger=document.activeElement;dialog.classList.remove('controls-collapsed');panel.hidden=false;title.setAttribute('aria-expanded','true');options.setAttribute('aria-expanded','true');
   const searchPanel=panel.querySelector('.quran-search');searchPanel.open=kind==='search';
-  requestAnimationFrame(()=>{const input=$(kind==='search'?'quranQuery':kind==='jump'?'quranPage':'quranSize');input.focus();input.scrollIntoView({block:'center'})});
+  requestAnimationFrame(()=>{const input=$(kind==='search'?'quranQuery':kind==='jump'?'quranPage':$('showTajweed')?'showTajweed':'quranSize');input.focus();input.scrollIntoView({block:'center'})});
  }
  function hideSettings(focus=true){panel.hidden=true;title.setAttribute('aria-expanded','false');options.setAttribute('aria-expanded','false');if(focus&&settingsTrigger?.isConnected)settingsTrigger.focus({preventScroll:true})}
  dialog.addEventListener('keydown',e=>{if(e.key==='Tab')keyboardNavigation=true;if(e.key==='Escape'&&!panel.hidden){e.preventDefault();e.stopPropagation();hideSettings()}});

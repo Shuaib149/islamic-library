@@ -1,0 +1,22 @@
+/* Colour only: inline spans keep the Arabic font, joining and copied characters. */
+.quran-tajweed-active,.quran-tajweed-guide{--tj-nasal:#216c36;--tj-echo:#006e8c;--tj-natural:#825318;--tj-long:#a92d33;--tj-stop:#77418d;--tj-merged:#62675f}
+html[data-theme=dark] .quran-tajweed-active,html[data-theme=dark] .quran-tajweed-guide{--tj-nasal:#92df9b;--tj-echo:#80d9f4;--tj-natural:#f5cf82;--tj-long:#ffb3ae;--tj-stop:#e1baff;--tj-merged:#c2c9bc}
+.tajweed-token{font:inherit;letter-spacing:inherit;word-spacing:inherit;line-height:inherit;text-decoration:none}
+.tajweed-ghunnah,.tajweed-idghaam_ghunnah,.tajweed-idghaam_shafawi,.tajweed-ikhfa,.tajweed-ikhfa_shafawi,.tajweed-iqlab{color:var(--tj-nasal)}
+.tajweed-qalqalah{color:var(--tj-echo)}
+.tajweed-madd_2{color:var(--tj-natural)}
+.tajweed-madd_6,.tajweed-madd_munfasil,.tajweed-madd_muttasil{color:var(--tj-long)}
+.tajweed-madd_246{color:var(--tj-stop)}
+.tajweed-hamzat_wasl,.tajweed-lam_shamsiyyah,.tajweed-silent,.tajweed-idghaam_no_ghunnah,.tajweed-idghaam_mutajanisayn,.tajweed-idghaam_mutaqaribayn{color:var(--tj-merged)}
+.quran-tajweed-settings{margin-top:.75rem;padding-top:.75rem;border-top:1px solid var(--line,#d5ddcf)}
+.quran-tajweed-settings>label{display:flex;align-items:center;gap:.5rem;min-height:44px;font:15px/1.6 var(--font-ui,Arial,sans-serif)}
+.quran-tajweed-settings input{accent-color:var(--ink,#173c35)}
+html body .quran-content .quran-tajweed-guide{margin:.4rem 0 0;padding:0;border:0;background:transparent!important;font:14px/1.7 var(--font-ui,Arial,sans-serif)}
+html body .quran-content .quran-tajweed-guide>summary{min-height:44px;padding:.5rem 0;font:600 14px/1.7 var(--font-ui,Arial,sans-serif);color:var(--ink,#173c35)}
+.quran-tajweed-guide ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:.5rem 1rem;margin:.5rem 0;padding:0;list-style:none}
+.quran-tajweed-guide li{display:flex;align-items:center;gap:.5rem}
+.tajweed-swatch{flex:none;width:.65rem;height:.65rem;border-radius:50%;background:var(--swatch);border:1px solid currentColor}
+.tj-nasal{--swatch:var(--tj-nasal)}.tj-echo{--swatch:var(--tj-echo)}.tj-natural{--swatch:var(--tj-natural)}.tj-long{--swatch:var(--tj-long)}.tj-stop{--swatch:var(--tj-stop)}.tj-merged{--swatch:var(--tj-merged)}
+.quran-tajweed-guide p,#quranTajweedStatus{font:13px/1.7 var(--font-ui,Arial,sans-serif);margin:.5rem 0;color:var(--muted,#64735e)}
+#quranTajweedStatus:empty{display:none}
+@media print{html body .quran-tajweed-active{--tj-nasal:#216c36;--tj-echo:#006e8c;--tj-natural:#825318;--tj-long:#a92d33;--tj-stop:#77418d;--tj-merged:#62675f}.quran-tajweed-settings{display:none}}

@@ -88,6 +88,18 @@ async function checkReaderInteractions(page){
  if(page==='quran.html'){
   const selection=()=>document.querySelector('#quranVerses .is-target');
   const ar=()=>document.querySelector('#quranVerses .quran-arabic-text');
+  check(await QuranTajweed.ready(),'Local Tajweed data must validate and load');
+  if(!$('showTajweed').checked)$('showTajweed').click();
+  const sourcePages=JSON.stringify(QURAN_DATA.pages),marksBefore=JSON.stringify(JSON.parse(localStorage.getItem('muslimduas:quran:v1')).bookmarks);
+  let coloured=0;
+  for(const verse of QURAN_DATA.verses){const el=document.createElement('span');el.textContent=verse.arabic;QuranTajweed.decorate(el,verse);check(el.textContent===verse.arabic,'Tajweed must preserve every character: '+verse.surah+':'+verse.ayah);coloured+=el.querySelectorAll('.tajweed-token').length}
+  check(coloured===60665,'Every published annotation span must render across all 6,236 ayahs');
+  const originalText=ar().textContent;$('showTajweed').click();check(!document.querySelector('#quranVerses .tajweed-token'),'Turning colours off must remove annotation markup');check(ar().textContent===originalText,'Plain mode must preserve Arabic');
+  check(JSON.parse(localStorage.getItem('muslimduas:quran:v1')).settings.showTajweed===false,'Tajweed choice must persist');
+  $('showTajweed').click();await pause(20);check(document.querySelector('#quranVerses .tajweed-token'),'Turning colours back on must repaint the current page');
+  check(JSON.stringify(QURAN_DATA.pages)===sourcePages&&QURAN_DATA.pages.length===610,'Tajweed must keep all 610 page boundaries');
+  check(JSON.stringify(JSON.parse(localStorage.getItem('muslimduas:quran:v1')).bookmarks)===marksBefore,'Tajweed settings must preserve existing bookmarks');
+  check(!document.querySelector('#quranVerses .quran-tajweed-active .name-allah'),'Decorative name highlighting must not override Tajweed');
   check($('quranVerses').classList.contains('quran-arabic-flow'),'Expected Arabic-only test');
   ar().click();check(selection(),'Tapping Arabic must select an ayah');
   const selected=selection(),button=selected.querySelector('.quran-verse-tools button');
@@ -98,10 +110,12 @@ async function checkReaderInteractions(page){
   const mobileSave=document.querySelector('[data-reading-action=save]');(mobileSave&&mobileSave.getClientRects().length?mobileSave:$('quranSave')).click();check(!JSON.parse(localStorage.getItem('muslimduas:quran:v1')).bookmarks.some(m=>m.type==='verse'&&m.surah===surah&&m.ayah===ayah),'Main/mobile Save must act on the selected ayah');
   const rgb=color=>color.match(/[\d.]+/g).slice(0,3).map(Number),luminance=c=>rgb(c).map(n=>{n/=255;return n<=.04045?n/12.92:((n+.055)/1.055)**2.4}).reduce((a,n,i)=>a+n*[.2126,.7152,.0722][i],0),fg=luminance(getComputedStyle(selected.querySelector('.quran-arabic-text')).color),bg=luminance(getComputedStyle(selected).backgroundColor);
   check((Math.max(fg,bg)+.05)/(Math.min(fg,bg)+.05)>=4.5,'Selected Arabic needs readable contrast');
+  for(const token of selected.querySelectorAll('.tajweed-token')){const colour=luminance(getComputedStyle(token).color);check((Math.max(colour,bg)+.05)/(Math.min(colour,bg)+.05)>=3,'Selected Tajweed needs large-text contrast')}
   document.querySelector('.quran-page-heading').click();check(!selection(),'Clicking elsewhere must dismiss selection');
   ar().click();document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));check(!selection(),'Escape must dismiss selection');
   ar().dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}));check(selection(),'Arabic must be keyboard selectable');
   $('showTransliteration').click();check($('quranVerses').classList.contains('quran-translation-view'),'Transliteration must still render');ar().click();check(selection(),'Translation view must support Arabic selection');
+  check(document.querySelector('#quranVerses .tajweed-token'),'Tajweed must also render with transliteration');
   $('showTransliteration').click();check($('quranVerses').classList.contains('quran-arabic-flow'),'Arabic-only mode must restore');
   for(const ayah of [109,110,110]){ $('quranSurah').value='11';$('quranAyah').value=String(ayah);$('quranGo').click();await pause(80);check(selection()?.id==='ayah-11-'+ayah,'Jump must select the requested ayah, including repeated jumps') }
   document.querySelector('.quran-page-heading').click();check(!selection(),'Jump highlight must dismiss');
@@ -115,13 +129,14 @@ async function checkReaderInteractions(page){
   $('quranFocus').click();await pause(60);check(dialog.open,'Full screen must open a fixed reader');
   const pane=dialog.querySelector('.quran-fullscreen-scroll'),toolbar=dialog.querySelector('.quran-fullscreen-toolbar');
   check($('quranReading').parentElement===pane,'Full screen must reuse the live Quran page');
+  check(pane.querySelector('.tajweed-token'),'Tajweed must remain active inside the full-screen reader');
   check(Math.abs(dialog.getBoundingClientRect().height-innerHeight)<2,'Reader must fit the viewport height');
   check(pane.clientHeight>80&&pane.getBoundingClientRect().bottom<=toolbar.getBoundingClientRect().top+1,'Reading area must remain above the controls');
   ar().click();check(selection(),'Arabic-only ayah selection must work in full screen');
   const [selectedSurah,selectedAyah]=selection().dataset.verse.split(':').map(Number),hasMark=()=>JSON.parse(localStorage.getItem('muslimduas:quran:v1')).bookmarks.some(m=>m.type==='verse'&&m.surah===selectedSurah&&m.ayah===selectedAyah),wasSaved=hasMark();
   toolbar.querySelector('[data-reading-action=save]').click();await pause(30);
   check(hasMark()!==wasSaved,'Full-screen save must toggle the exact selected ayah');
-  pane.focus();pane.scrollTop=100;await pause(40);pane.scrollTop=200;await pause(40);
+  pane.focus();pane.scrollTop=0;await pause(60);pane.scrollTop=100;await pause(60);pane.scrollTop=200;await pause(60);
   if(pane.scrollHeight-pane.clientHeight>200){check(dialog.classList.contains('controls-collapsed'),'Scrolling down must minimize both bars');pane.scrollTop=150;await pause(40);pane.scrollTop=100;await pause(40);check(!dialog.classList.contains('controls-collapsed'),'Scrolling up must restore controls')}
   dialog.querySelector('.quran-reader-options').click();await pause(30);check(!dialog.querySelector('.quran-fullscreen-settings').hidden,'Settings must be available inside the reader');
   $('showTransliteration').click();check($('quranVerses').classList.contains('quran-translation-view'),'Reader settings must affect the live page');$('showTransliteration').click();
@@ -257,6 +272,18 @@ async function checkReaderInteractions(page){
     }
    }
    console.log('PASS '+width+'px: panel insets, card gaps, heading alignment and both themes');
+  }
+  if(!process.env.READER_CHECK_PAGES||process.env.READER_CHECK_PAGES.split(',').includes('quran.html'))for(const mode of ['unavailable','invalid']){
+   const injection=await send('Page.addScriptToEvaluateOnNewDocument',{source:`window.__realTajweedFetch=window.fetch.bind(window);window.fetch=async(...args)=>{if(String(args[0]).includes('/quran/tajweed/spans.json')){if(${JSON.stringify(mode)}==='unavailable')throw Error('offline test');const response=await window.__realTajweedFetch(...args),data=await response.json();data.verses[0].spans[0][1]=100000;return new Response(JSON.stringify(data),{status:200})}return window.__realTajweedFetch(...args)}`});
+   await send('Page.navigate',{url:base+'/quran.html'});let failed=false;
+   for(let i=0;i<200;i++){if(await evaluate("document.getElementById('quranTajweedStatus')?.textContent.includes('could not load')")){failed=true;break}await pause(30)}
+   assert(failed,'Fallback must report '+mode+' annotation data');
+   assert(await evaluate("!document.getElementById('showTajweed').checked&&[...document.querySelectorAll('#quranVerses .quran-verse')].every(e=>{const v=QURAN_DATA.verses.find(v=>v.surah+':'+v.ayah===e.dataset.verse),text=e.querySelector('.quran-arabic-text').textContent;return text.length&&v.arabic.endsWith(text)})&&!document.querySelector('#quranVerses .tajweed-token')"),'Failed data must keep original Arabic readable');
+   await evaluate("window.fetch=window.__realTajweedFetch;document.getElementById('showTajweed').click()");
+   assert(await evaluate("QuranTajweed.ready()"),'Retry must load verified local colours');
+   assert(await evaluate("!!document.querySelector('#quranVerses .tajweed-token')"),'Retry must repaint colours');
+   await send('Page.removeScriptToEvaluateOnNewDocument',{identifier:injection.identifier});
+   console.log('PASS Tajweed '+mode+' data fallback and retry');
   }
   console.log('PASS '+views+' responsive views.');
  }finally{

@@ -3,6 +3,7 @@ require('./build-urdu-duas.cjs');
 require('./build-prayer-types.cjs');
 require('./build-hanafi-guide.cjs');
 require('./build-quran-translations.cjs');
+require('./build-quran-tajweed.cjs');
 require('./build-ramadan-guide.cjs');
 require('./build-purification-guide.cjs');
 require('./build-womens-worship.cjs');

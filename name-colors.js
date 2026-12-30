@@ -1,6 +1,6 @@
 /* Highlight complete names without changing source text, fonts or diacritics. */
 (()=>{'use strict';
-const skip='script,style,noscript,textarea,input,select,option,code,pre,svg,math,[contenteditable]:not([contenteditable="false"]),.name-allah,.name-muhammad';
+const skip='script,style,noscript,textarea,input,select,option,code,pre,svg,math,[contenteditable]:not([contenteditable="false"]),.name-allah,.name-muhammad,.quran-tajweed-active';
 const pattern=/(?<![\p{L}\p{M}])(?:All[aā]h|(?:Prophet\s+)?Mu[hḥ]ammad)(?![\p{L}\p{M}])|[\p{Script=Arabic}\p{M}]+/giu;
 function kind(text){const plain=text.normalize('NFKD').replace(/\p{M}|ـ/gu,'').replace(/[ٱأإآ]/g,'ا');if(/^Allah$/i.test(plain)||/^[وفبك]?(?:الله|لله)م?$/.test(plain))return 'name-allah';if(/^(?:Prophet\s+)?Muhammad$/i.test(plain)||/^[وفبك]?محمد$/.test(plain))return 'name-muhammad';return null}
 function decorate(node){const text=node.nodeValue;pattern.lastIndex=0;let fragment=null,last=0;for(const match of text.matchAll(pattern)){const cls=kind(match[0]);if(!cls)continue;fragment??=document.createDocumentFragment();fragment.append(document.createTextNode(text.slice(last,match.index)));const span=document.createElement('span');span.className=cls;span.textContent=match[0];fragment.append(span);last=match.index+match[0].length}if(fragment){fragment.append(document.createTextNode(text.slice(last)));node.replaceWith(fragment)}}
