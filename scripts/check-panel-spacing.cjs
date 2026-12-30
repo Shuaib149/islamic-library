@@ -8,6 +8,7 @@ const mime={'.html':'text/html','.css':'text/css','.js':'text/javascript','.json
 const cases=[
  {page:'index.html',panels:[]},
  {page:'quran.html',panels:['.quran-controls']},
+ {page:'fortress.html',panels:[]},
  {page:'illness-death-funerals.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
  {page:'caring-for-the-heart.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
  {page:'first-mosque-visit.html',panels:['.learn-reference-item'],gaps:'#references .learn-reference-item'},
@@ -47,6 +48,12 @@ function measure(test){
  for(const panel of document.querySelectorAll('.reading-preferences')){
   if(!shown(panel))continue;const summary=panel.querySelector(':scope > summary');if(!summary)continue;
   if(parseFloat(getComputedStyle(summary).paddingLeft)<12||parseFloat(getComputedStyle(summary).paddingRight)<12)errors.push('Reading preferences summary has insufficient inset');
+ }
+ for(const panel of document.querySelectorAll('#homeBackup,.library-backup')){
+  if(!shown(panel)||panel.open)continue;
+  const summary=panel.querySelector(':scope > summary'),box=rect(panel),label=rect(summary),style=getComputedStyle(summary);
+  if(parseFloat(style.paddingLeft)<16||parseFloat(style.paddingRight)<16)errors.push('Bookmark backup label needs consistent side padding');
+  if(Math.abs(label.top-box.top-1)>2||Math.abs(box.bottom-label.bottom-1)>2)errors.push('Closed bookmark backup has uneven empty space');
  }
  if(document.documentElement.scrollWidth>innerWidth+1||document.body.scrollWidth>innerWidth+1)errors.push('Horizontal overflow');
  return {errors,width:innerWidth};
@@ -104,6 +111,26 @@ async function checkReaderInteractions(page){
    check(Math.abs(label.top-box.top-1)<2&&Math.abs(box.bottom-label.bottom-1)<2,'Closed disclosure must have even vertical spacing');
    disclosure.open=true;check(document.documentElement.scrollWidth<=innerWidth+1,'Open disclosure must fit viewport');disclosure.open=false;
   }
+  const originalParent=$('quranReading').parentElement,originalPage=Number($('quranPage').value),dialog=$('quranFullscreen');
+  $('quranFocus').click();await pause(60);check(dialog.open,'Full screen must open a fixed reader');
+  const pane=dialog.querySelector('.quran-fullscreen-scroll'),toolbar=dialog.querySelector('.quran-fullscreen-toolbar');
+  check($('quranReading').parentElement===pane,'Full screen must reuse the live Quran page');
+  check(Math.abs(dialog.getBoundingClientRect().height-innerHeight)<2,'Reader must fit the viewport height');
+  check(pane.clientHeight>80&&pane.getBoundingClientRect().bottom<=toolbar.getBoundingClientRect().top+1,'Reading area must remain above the controls');
+  ar().click();check(selection(),'Arabic-only ayah selection must work in full screen');
+  const [selectedSurah,selectedAyah]=selection().dataset.verse.split(':').map(Number),hasMark=()=>JSON.parse(localStorage.getItem('muslimduas:quran:v1')).bookmarks.some(m=>m.type==='verse'&&m.surah===selectedSurah&&m.ayah===selectedAyah),wasSaved=hasMark();
+  toolbar.querySelector('[data-reading-action=save]').click();await pause(30);
+  check(hasMark()!==wasSaved,'Full-screen save must toggle the exact selected ayah');
+  pane.focus();pane.scrollTop=100;await pause(40);pane.scrollTop=200;await pause(40);
+  if(pane.scrollHeight-pane.clientHeight>200){check(dialog.classList.contains('controls-collapsed'),'Scrolling down must minimize both bars');pane.scrollTop=150;await pause(40);pane.scrollTop=100;await pause(40);check(!dialog.classList.contains('controls-collapsed'),'Scrolling up must restore controls')}
+  dialog.querySelector('.quran-reader-options').click();await pause(30);check(!dialog.querySelector('.quran-fullscreen-settings').hidden,'Settings must be available inside the reader');
+  $('showTransliteration').click();check($('quranVerses').classList.contains('quran-translation-view'),'Reader settings must affect the live page');$('showTransliteration').click();
+  dialog.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));check(dialog.open&&dialog.querySelector('.quran-fullscreen-settings').hidden,'Escape must close settings before leaving the reader');
+  toolbar.querySelector('button:last-child').click();await pause(100);check(Number($('quranPage').value)===originalPage+1,'Full-screen next must preserve the page map');
+  check(pane.scrollTop<2,'A new page must begin at the top');
+  check(dialog.scrollWidth<=innerWidth+1,'Full-screen reader must not overflow horizontally');
+  dialog.querySelector('.quran-reader-close').click();await pause(40);check(!dialog.open&&$('quranReading').parentElement===originalParent,'Closing must restore the live reading page');
+  check(document.querySelectorAll('#quranReading').length===1,'Reader must never duplicate Quran content');
  }
  if(page==='morning-adhkar.html'){
   const D=window.MORNING_EVENING_DATA,d=new Date(),date=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),ledger=AdhkarProgress.open(date,D.entries),entries=D.entries.filter(e=>D.plans.easy.includes(e.number)&&['morning','both','daily'].includes(e.occasion));
@@ -205,9 +232,10 @@ async function checkReaderInteractions(page){
   const send=(method,params={})=>new Promise((resolve,reject)=>{const id=++sequence,timer=setTimeout(()=>{pending.delete(id);reject(Error('Browser request timed out: '+method))},15000);pending.set(id,{resolve,reject,timer});ws.send(JSON.stringify({id,method,params}))});
   const evaluate=async expression=>{const result=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(result.exceptionDetails)throw Error(JSON.stringify(result.exceptionDetails));return result.result.value};
   await send('Page.enable');await send('Network.enable');await send('Network.setCacheDisabled',{cacheDisabled:true});await send('Network.setBypassServiceWorker',{bypass:true});
-  for(const width of [320,390,700,768,1440]){
+  for(const width of process.env.READER_CHECK_WIDTHS?process.env.READER_CHECK_WIDTHS.split(',').map(Number):[320,390,700,768,1440]){
    await send('Emulation.setDeviceMetricsOverride',{width,height:width===320?568:width===390?844:width===700?390:1000,deviceScaleFactor:1,mobile:width<600});
    for(const test of cases){
+    if(process.env.READER_CHECK_PAGES&&!process.env.READER_CHECK_PAGES.split(',').includes(test.page))continue;
     const before=await evaluate('performance.timeOrigin');await send('Page.navigate',{url:base+'/'+test.page});let ready=false;
     for(let i=0;i<200;i++){if(await evaluate(`performance.timeOrigin!==${before}&&location.pathname===${JSON.stringify('/'+test.page)}&&document.readyState==='complete'&&typeof SiteTheme!=='undefined'`)){ready=true;break}await pause(50)}
     assert(ready,'Page did not load: '+test.page);if(test.page==='morning-adhkar.html')assert(await evaluate("!document.getElementById('adhkarMobileReader').open"),'Occasion page must show plan selection before its reader');await evaluate('document.fonts.ready');await pause(100);

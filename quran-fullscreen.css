@@ -1,0 +1,36 @@
+/* The reader owns the viewport; only its text area scrolls. */
+html body dialog.quran-fullscreen{position:fixed;inset:0;box-sizing:border-box;width:100%;max-width:none;height:var(--reading-visible-height,100dvh);max-height:100dvh;margin:0;padding:0;border:0;border-radius:0;background:var(--page,#faf9f5);color:var(--ink,#173c35);overflow:hidden}
+html body dialog.quran-fullscreen[open]{display:flex;flex-direction:column}
+.quran-fullscreen::backdrop{background:#10241e}
+html body.quran-fullscreen-open{overflow:hidden!important;height:100dvh!important;max-height:100dvh!important;padding:0!important}
+html body .quran-fullscreen-top{flex:none;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:.6rem;padding:calc(.5rem + env(safe-area-inset-top)) max(1rem,env(safe-area-inset-right)) .5rem max(1rem,env(safe-area-inset-left));background:#174b3e;color:#fff8df;border-radius:0 0 16px 16px}
+html body .quran-fullscreen :is(.quran-fullscreen-top,.quran-fullscreen-toolbar)>button{min-width:0;min-height:44px;box-sizing:border-box;margin:0;border:0;border-radius:10px;padding:.4rem;background:transparent;color:inherit;font:14px/1.35 var(--font-ui,Arial,sans-serif);cursor:pointer}
+.quran-fullscreen-top .quran-reader-label{display:none}
+html body .quran-fullscreen-top .quran-reader-location{display:grid;gap:.15rem;text-align:center;padding:.3rem .6rem;background:#ffffff10}
+.quran-reader-location strong{font:600 16px/1.4 var(--font-ui,Arial,sans-serif);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.quran-reader-location small{font:12px/1.5 var(--font-ui,Arial,sans-serif)}
+.quran-reader-icon{display:block;font:27px/1.2 var(--font-ui,Arial,sans-serif)}
+.quran-fullscreen-scroll{flex:1 1 0;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-gutter:stable;scroll-padding-block:1rem;-webkit-overflow-scrolling:touch;overflow-anchor:none}
+html body .quran-fullscreen-scroll #quranReading.quran-frame{box-sizing:border-box;width:min(100%,1000px);min-height:100%;margin:0 auto;padding:1rem clamp(1rem,4vw,2.5rem) 2rem;border:0;border-radius:0;box-shadow:none;background:var(--page,#faf9f5)!important}
+.quran-fullscreen-scroll #quranReading::before,.quran-fullscreen-scroll #quranReading::after{display:none}
+.quran-fullscreen .quran-page-heading{padding:.35rem 0 .75rem;margin-bottom:.75rem;font-size:12px}
+html body .quran-fullscreen #quranVerses .quran-arabic-text{scroll-margin-block:1rem}
+html body .quran-fullscreen-scroll .quran-surah-heading{font-size:18px;margin:.75rem auto}
+html body .quran-fullscreen-toolbar{flex:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.35rem;align-items:center;padding:.5rem max(.5rem,env(safe-area-inset-right)) calc(.5rem + env(safe-area-inset-bottom)) max(.5rem,env(safe-area-inset-left));background:var(--surface,#fff);color:var(--ink,#173c35);border-top:1px solid var(--line,#d5ddcf);border-radius:16px 16px 0 0}
+html body .quran-fullscreen-toolbar>button{display:grid;justify-items:center;gap:.3rem;background:color-mix(in srgb,var(--ink,#173c35) 6%,transparent);padding:.5rem .2rem}
+.quran-fullscreen-toolbar button:disabled{opacity:.35;cursor:default}
+.quran-fullscreen .quran-reader-label{font-size:12px}
+html body .quran-fullscreen.controls-collapsed .quran-fullscreen-top{padding-block:calc(.15rem + env(safe-area-inset-top)) .15rem;border-radius:0}
+.controls-collapsed .quran-reader-location small{display:none}
+html body .quran-fullscreen.controls-collapsed .quran-fullscreen-toolbar{padding-top:.15rem;padding-bottom:calc(.15rem + env(safe-area-inset-bottom));border-radius:0}
+.controls-collapsed .quran-fullscreen-toolbar .quran-reader-label{display:none}
+.quran-fullscreen-settings{position:absolute;inset:calc(70px + env(safe-area-inset-top)) 0 calc(80px + env(safe-area-inset-bottom));z-index:2;box-sizing:border-box;width:min(100%,1000px);max-width:1000px;margin:auto;padding:1rem;overflow:auto;background:var(--page,#faf9f5);overscroll-behavior:contain}
+.quran-fullscreen-settings[hidden]{display:none!important}
+html body .quran-settings-done{display:block;margin-left:auto}
+.quran-reader-status{flex:none;margin:0;padding:0 1rem;font:13px/1.5 var(--font-ui,Arial,sans-serif);text-align:center;background:var(--surface,#fff)}
+.quran-reader-status:empty{display:none}
+html body .quran-fullscreen :focus-visible{outline:2px solid var(--gold,#ad853a)!important;outline-offset:-2px}
+html[data-theme=dark] body .quran-fullscreen{background:#1b1d1c}
+html[data-theme=dark] body .quran-fullscreen-scroll #quranReading.quran-frame{background:#1b1d1c!important}
+@media(max-height:500px){html body .quran-fullscreen .quran-fullscreen-top{padding-block:.15rem}.quran-fullscreen .quran-reader-location small{display:none}.quran-fullscreen-toolbar .quran-reader-label{display:none}html body .quran-fullscreen-toolbar{padding-block:.15rem}.quran-fullscreen-settings{inset:48px 0 48px}}
+@media print{.quran-reader-launcher,.quran-fullscreen-top,.quran-fullscreen-toolbar,.quran-fullscreen-settings{display:none!important}html body dialog.quran-fullscreen[open]{position:static;height:auto;max-height:none;overflow:visible}.quran-fullscreen-scroll{overflow:visible}}
