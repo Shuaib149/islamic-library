@@ -12,20 +12,21 @@
 - All six Worker test suites pass. After publishing, complete one real Turnstile submission and confirm it stays pending until the owner approves it.
 - No website changes have been pushed by the assistant.
 
-Latest successful Worker version: `01de6504-83e2-4e5c-b887-638bd2ba8908`.
+Previous Worker version: `01de6504-83e2-4e5c-b887-638bd2ba8908`.
 
 - The owner reported an invalid-sitekey widget error and supplied the copied public key. Corrected its final character from digit zero to uppercase O (`0x4AAAAAAHFsechDz-kYndpO`), redeployed, and confirmed the live config endpoint serves the corrected key. A successful real challenge/submission still needs confirmation.
 
 
-## Site-wide comments and private inbox — local update
+## Site-wide comments and private inbox — deployed 31 December 2026
 
-The local build now includes 81 public discussion threads, private feedback/corrections across the website, direct Contact Us submissions, and an authenticated private moderator inbox. Private records have no publishing operation and expire after 90 days.
+The owner authorised the production database update and comments service deployment. The website publishing step remains with the owner.
 
-This update has **not** been applied to production. Before publishing these website changes:
-
-1. Apply pending D1 migration `0002_private_submissions.sql` to the existing database.
-2. Deploy the updated Worker, including generated `threads.mjs` and `pages.mjs`.
-3. Confirm `/api/reflections/config` reports `privateSubmissions:true`, then publish the rebuilt website through the normal owner workflow.
-4. Complete a real browser security challenge and confirm a private message appears only in the authenticated inbox. Local checks mock external services and do not replace this live check.
-
-All nine local Worker test groups pass, covering the existing public comment flow and the new private inbox. No real visitor submissions or notification emails were sent during testing. The existing live Worker version listed above remains unchanged by this update.
+- Applied `0002_private_submissions.sql` successfully to the existing production D1 database. Metadata-only checks confirmed both `private_submissions` and `private_submission_log`, plus the recorded migration. Existing public comments were not modified.
+- Deployed the updated `muslimduas-reflections` Worker with 81 public discussion threads and the allowed page registry, private feedback/corrections, and Contact Us submission support.
+- Current deployed Worker version: `29a95e35-3cbf-4ec0-90c5-6ef4adc4d60d`.
+- The existing route `muslimduas.com/api/reflections*` and daily cleanup schedule `17 3 * * *` remain registered. Private messages expire after 90 days; private action logs after one year.
+- Live `/api/reflections/config` returns HTTP 200, `enabled:true`, `privateSubmissions:true` and `Cache-Control: no-store`.
+- Live comments for the newly registered first-revelation chapter return HTTP 200 with an empty public list.
+- Unauthenticated `/api/reflections/admin/session` and `/api/reflections/admin/inbox` both redirect to the configured Cloudflare Access sign-in. GET `/api/reflections/private` returns HTTP 404; private submissions have no public read endpoint or publishing operation.
+- All nine local Worker test groups passed before deployment. No real visitor submissions or notification emails were sent during deployment verification.
+- No website files were pushed or published by the assistant. After the owner publishes the rebuilt website, complete one real security challenge and confirm a private message appears only in the authenticated inbox. This live visitor check remains outstanding.

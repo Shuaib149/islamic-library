@@ -1,6 +1,6 @@
 # Community Reflections — deployment
 
-This adds a Cloudflare Worker and D1 alongside the existing **GitHub Pages** website. It does not move the website, add visitor accounts or restore the removed sync feature. The code has been built and tested locally. Live setup is now in progress; see [DEPLOYMENT-STATUS.md](DEPLOYMENT-STATUS.md) for completed and remaining steps. No notification email has been sent.
+This adds a Cloudflare Worker and D1 alongside the existing **GitHub Pages** website. It does not move the website, add visitor accounts or restore the removed sync feature. The service and both database migrations are deployed. The owner still needs to publish the rebuilt website and complete a real visitor submission check; see [DEPLOYMENT-STATUS.md](DEPLOYMENT-STATUS.md) for deployment evidence and remaining steps. No notification email has been sent.
 
 ## What is included
 
