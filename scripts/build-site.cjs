@@ -23,6 +23,7 @@ require('./build-first-mosque-visit.cjs');
 require('./build-illness-death-funerals.cjs');
 require('./build-caring-for-the-heart.cjs');
 require('./build-learning.cjs');
+require('./build-seerah.cjs');
 require('./build-reading.cjs');
 require('./build-reflections.cjs');
 require('./build-site-pages.cjs');

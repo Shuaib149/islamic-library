@@ -1,0 +1,512 @@
+{
+  "title": "The life of Prophet Muhammad ﷺ",
+  "parts": [
+    {
+      "number": 1,
+      "title": "The world and the child",
+      "period": "c. 570/571–early youth",
+      "purpose": "Meet the places, relationships and responsibilities at the beginning of his life.",
+      "available": true
+    },
+    {
+      "number": 2,
+      "title": "Work, marriage and a trusted life",
+      "period": "Early adulthood–c. 610 CE",
+      "purpose": "Work, marriage and the household before revelation.",
+      "available": false
+    },
+    {
+      "number": 3,
+      "title": "Revelation and the first community",
+      "period": "c. 610–613 CE",
+      "purpose": "The beginning of revelation and the people who first believed.",
+      "available": false
+    },
+    {
+      "number": 4,
+      "title": "Believing under pressure",
+      "period": "c. 613–619 CE",
+      "purpose": "Faith, persecution, refuge and the community’s endurance.",
+      "available": false
+    },
+    {
+      "number": 5,
+      "title": "Loss, hope and a place of refuge",
+      "period": "c. 619–622 CE",
+      "purpose": "Personal loss and the opening towards Madinah.",
+      "available": false
+    },
+    {
+      "number": 6,
+      "title": "Beginning again in Madinah",
+      "period": "622 CE & early Madinah",
+      "purpose": "Migration, welcome and the foundations of a community.",
+      "available": false
+    },
+    {
+      "number": 7,
+      "title": "A community with households and frontiers",
+      "period": "c. 1–5 AH · thematic passages",
+      "purpose": "Family life and worship alongside the community’s public trials.",
+      "available": false
+    },
+    {
+      "number": 8,
+      "title": "Siege, difficult judgements and a treaty",
+      "period": "c. 5–6 AH",
+      "purpose": "The siege, its aftermath and the difficult peace at Hudaybiyyah.",
+      "available": false
+    },
+    {
+      "number": 9,
+      "title": "Return, expansion and responsibility",
+      "period": "c. 7–8 AH",
+      "purpose": "A changing horizon and the responsibilities that came with it.",
+      "available": false
+    },
+    {
+      "number": 10,
+      "title": "Final teaching and an enduring trust",
+      "period": "c. 9–11 AH / 630–632 CE",
+      "purpose": "Final teachings, farewell and the trust left with the community.",
+      "available": false
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "slug": "arabia-and-its-neighbours",
+      "title": "Arabia and its neighbours",
+      "lead": "Before we follow one life, we need a little of the world around it.",
+      "period": "Arabia in the sixth century CE",
+      "place": "The Arabian Peninsula and its neighbours",
+      "art": "./seerah-art/arabia-painterly.png",
+      "artAlt": "A warm painterly Arabian landscape with an acacia tree, distant rocky hills and modest travelling provisions.",
+      "feature": "neighbours",
+      "sections": [
+        {
+          "title": "A peninsula, many ways of life",
+          "paragraphs": [
+            "Muhammad ﷺ was born into a world of towns, families, trading connections and tribal relationships. Arabia was not one kingdom with a single ruler or one way of living. Understanding that variety helps us follow the story without imagining every person against the same desert background. [A1]",
+            "The Arabian Peninsula lies between the Red Sea to the west and the waters of the Gulf to the east, with the Arabian Sea along its southern edge. Its interior includes large arid regions, but the peninsula also contained cultivated land, oases and established settlements. Geography shaped how people found water, supported households and travelled. [A1]",
+            "Some communities lived mainly in towns. Others relied on herding and moved with their animals. These ways of life were connected: settled people and pastoral families could exchange goods, labour and services. A biography that moves between a town and a foster family in the surrounding region is therefore describing relationships within a wider society, not two completely separate worlds. [A1]"
+          ]
+        },
+        {
+          "title": "Who could you rely on?",
+          "paragraphs": [
+            "A tribe was a community organised around an understood relationship of descent and belonging. Within a larger tribe were smaller family groups, often called clans. A person’s name and family connections could help others understand where that person belonged and who might stand behind them. [A2]",
+            "This mattered beyond family occasions. Protection, obligations and the settlement of disputes were often tied to kinship and alliances. A person with strong supporters could have resources unavailable to someone without them. The story of Islam’s beginnings will repeatedly return to people whose social positions differed: established merchants, travellers, enslaved people, children and families with fewer protections. [A2]",
+            "Belonging could provide practical help. It could also draw people into loyalties and conflicts. The point is not to treat tribal relationships as wholly good or wholly bad, but to understand why questions of protection and responsibility carry so much weight in the chapters ahead. That is a way of reading the setting, rather than a claim about every household."
+          ]
+        },
+        {
+          "title": "A connected world",
+          "paragraphs": [
+            "Beyond Arabia were powerful neighbours. The Byzantine Empire was the eastern Roman Empire; the Sasanian Empire ruled from Persia and neighbouring territories. Across the Red Sea was the kingdom of Aksum, associated in Seerah accounts with Abyssinia. Arabia’s northern and southern regions were affected in different ways by neighbouring powers and their allies. [A2]",
+            "These names will become easier to remember as people and journeys bring them into the story. For now, keep a simple idea in mind: Arabia was part of a larger world. Its people were not cut off from trade, political change or the religious communities around them."
+          ]
+        },
+        {
+          "title": "More than one religious community",
+          "paragraphs": [
+            "Religious life also varied. Idol worship had a prominent place in Makkah and other parts of Arabia. Jewish and Christian communities were present in the peninsula and its surrounding regions. The Seerah also remembers individuals who sought worship of Allah alone in association with the tradition of Abraham. These were not all one community with identical beliefs or practices. [A3]",
+            "The coming message would speak into this world. It would address worship and accountability, while also challenging how people treated those with less power. We will meet those teachings in their place in the later story; we do not need to imagine that every later development had already happened at the beginning.",
+            "Our next chapter narrows the view. From the peninsula and its neighbours, we turn to Makkah: the sanctuary, the households around it, and the place Muhammad ﷺ would first call home."
+          ]
+        }
+      ],
+      "reflections": [
+        "Learn a person’s setting before judging their choices. Family obligations and access to protection were part of the world these people inhabited.",
+        "Keep differences in view. A society can contain several religions, livelihoods and degrees of security."
+      ],
+      "question": "Which unfamiliar name or term would help me follow the next chapter more confidently?",
+      "deeper": [
+        {
+          "title": "Do I need to memorise every tribe?",
+          "text": "No. Start with relationships. Quraysh will be introduced as the tribe associated with Makkah, and Banu Hashim as the clan into which Muhammad ﷺ was born. Other names can be learned when they become part of the narrative."
+        },
+        {
+          "title": "A guide, not a modern political map",
+          "text": "The neighbouring-world diagram is an orientation aid. It does not show exact borders, trade routes or distances. Neither modern national borders nor one uniform system of government should be projected backwards onto this setting."
+        }
+      ],
+      "people": [
+        [
+          "Tribe",
+          "A wider community of belonging, associated with shared descent."
+        ],
+        [
+          "Clan",
+          "A smaller family grouping within a tribe."
+        ],
+        [
+          "Byzantine Empire",
+          "The eastern Roman Empire."
+        ],
+        [
+          "Sasanian Empire",
+          "The Persian imperial power of the period."
+        ],
+        [
+          "Abyssinia",
+          "The Seerah’s familiar name for the land associated with the Christian kingdom across the Red Sea."
+        ]
+      ],
+      "references": [
+        {
+          "id": "A1",
+          "title": "The Sealed Nectar · pp. 8–13",
+          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. Geographical setting and an introduction to Arabian tribes."
+        },
+        {
+          "id": "A2",
+          "title": "The Sealed Nectar · pp. 14–21, 28–31",
+          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. Political relationships, social organisation and livelihoods; used for broad orientation, not a reconstruction of every community."
+        },
+        {
+          "id": "A3",
+          "title": "The Sealed Nectar · pp. 22–27",
+          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. The biography’s account of the varied religious setting."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "slug": "makkah-a-sanctuary-and-a-home",
+      "title": "Makkah: a sanctuary and a home",
+      "lead": "A sacred place was also a town of families, work and belonging.",
+      "period": "Before his birth and the setting of his earliest years",
+      "place": "Makkah",
+      "art": "./story-art/the-prophet-and-the-sick-young-boy.webp",
+      "artAlt": "A painterly village and rocky valley from the Stories artwork, used as an illustration of the visual style rather than a view of historical Makkah.",
+      "artSprite": true,
+      "feature": "makkah",
+      "sections": [
+        {
+          "title": "A place people came to",
+          "paragraphs": [
+            "To understand Makkah, begin with the Kaaba. It was the sanctuary around which the town’s religious significance was organised. People came in connection with pilgrimage, and responsibilities associated with the sanctuary mattered to the families of Makkah. In the Seerah, its history and the history of those families are closely connected. [M1]",
+            "The Quran connects Abraham and Ishmael with raising the foundations of the House. That is a statement within Islamic scripture about the sanctuary’s sacred history. It should not be confused with a modern architectural survey or a claim that every visible detail of today’s building has remained unchanged. [M2]",
+            "By the period into which Muhammad ﷺ was born, the sanctuary existed within a religious setting that included idols and practices later challenged by Islam. Remembering the Kaaba’s importance does not mean assuming that the worship surrounding it was already the same as the worship taught in the later Muslim community. [M1]"
+          ]
+        },
+        {
+          "title": "Quraysh, a tribe; Banu Hashim, a clan",
+          "paragraphs": [
+            "Quraysh is a name we will meet often. It refers to the tribe associated with Makkah. Banu Hashim was a clan within Quraysh. Muhammad ﷺ belonged to that clan. These names explain social relationships; they are not competing names for the same individual or for two separate towns. [M1]",
+            "His grandfather Abdul-Muttalib appears in the biographical account as an important member of this family and in connection with responsibilities at the sanctuary. Later, he also appears in a much more intimate role: as the grandfather who became responsible for a bereaved child. Public standing and family care belong to the same life story. [M1]",
+            "A person could therefore belong to several circles at once: a household, an extended family, a clan and a wider tribe. Knowing those circles will help explain both the protection Muhammad ﷺ received and the difficult relationships he would face after the beginning of his mission."
+          ]
+        },
+        {
+          "title": "Work, travel and provision",
+          "paragraphs": [
+            "Makkah was not only a place of ritual. People needed livelihoods and supplies. The biographical setting includes trading journeys and commercial relationships, while the Quran’s short Surah Quraysh recalls journeys, provision and security in directing attention to the Lord of the House. [M3]",
+            "For a reader coming to the story for the first time, this gives the town more than one dimension. The sanctuary, the needs of families, travel and the work of merchants belonged to the same setting. The later chapter about Khadijah and trade will grow out of these ordinary arrangements, rather than begin in an unrelated world."
+          ]
+        },
+        {
+          "title": "The Year of the Elephant",
+          "paragraphs": [
+            "The traditional biographical account places Muhammad’s ﷺ birth in the Year of the Elephant, usually related to an expedition against Makkah associated with Abraha. The supplied biography gives that wider historical account and places the birth around 570 or 571 CE. Exact calendar conversions and some historical details are discussed differently in Seerah writing. [M4]",
+            "Surah al-Fil recalls the defeat of the people of the elephant. Its five verses do not name Abraha, give a modern calendar date, or state the Prophet’s birth date. Keeping that distinction clear allows us to read the Quranic passage alongside the historical account without making each source say more than it does. [M4, M5]",
+            "The event’s significance in the biography is part of the setting of his birth. It does not require us to invent a scene of his family watching the army, or to describe details for which we have not identified a source."
+          ]
+        },
+        {
+          "title": "From a town to a household",
+          "paragraphs": [
+            "The next chapter begins with Abdullah and Aminah, the parents of Muhammad ﷺ. We have moved from a large peninsula to a particular town, and from the town to a family. A reader does not need to remember every office or ancestor to follow what comes next.",
+            "Remember these three connections: Makkah was the town; Quraysh was the tribe; Banu Hashim was the clan. Within those circles, a child was born who would need other people’s care."
+          ]
+        }
+      ],
+      "reflections": [
+        "Read each source for what it actually establishes. A Quranic passage and a later historical account can be related without being interchangeable.",
+        "A public place is also a place of daily life. Remember households and livelihoods alongside well-known events."
+      ],
+      "question": "Can I explain the relationship between Makkah, Quraysh and Banu Hashim in one sentence?",
+      "deeper": [
+        {
+          "title": "Reading al-Fil and Quraysh together",
+          "text": "Read Quran 105 and 106 in full. This chapter offers original summaries of their themes, not a translation and not a claim that their complete historical background can be reconstructed from their wording alone."
+        },
+        {
+          "title": "Why the cautious dates?",
+          "text": "A traditional year-name and an exact date in the modern calendar are different kinds of information. Approximate dates are enough to locate the early life here; the narrative does not depend on choosing a particular day of birth."
+        }
+      ],
+      "people": [
+        [
+          "Makkah",
+          "The town where he was born."
+        ],
+        [
+          "Kaaba",
+          "The sanctuary at the centre of Makkah’s religious significance."
+        ],
+        [
+          "Quraysh",
+          "The wider tribe."
+        ],
+        [
+          "Banu Hashim",
+          "His clan within Quraysh."
+        ],
+        [
+          "Abdul-Muttalib",
+          "His paternal grandfather."
+        ]
+      ],
+      "references": [
+        {
+          "id": "M1",
+          "title": "The Sealed Nectar · pp. 17–21, 32–39",
+          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. Makkah, Quraysh, family relationships and the grandfather’s role."
+        },
+        {
+          "id": "M2",
+          "title": "Quran 2:127",
+          "url": "./quran.html#verse-2-127",
+          "note": "Abraham and Ishmael raising the foundations. The explanatory paragraph is original prose."
+        },
+        {
+          "id": "M3",
+          "title": "Quran 106:1–4",
+          "url": "./quran.html#verse-106-1",
+          "note": "Journeys, provision, security and worship; an original summary of the surah’s themes."
+        },
+        {
+          "id": "M4",
+          "title": "The Sealed Nectar · pp. 35–37",
+          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. The expedition associated with the Year of the Elephant and the biography’s dating of the birth."
+        },
+        {
+          "id": "M5",
+          "title": "Quran 105:1–5",
+          "url": "./quran.html#verse-105-1",
+          "note": "The Quranic account; the text does not supply all the details of the later biographical narrative."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "slug": "a-child-cared-for",
+      "title": "A child cared for",
+      "lead": "Before the public mission, there were smaller circles of family and care.",
+      "period": "Birth and childhood · c. 570/571 CE onwards",
+      "place": "Makkah and the surrounding region",
+      "art": "./seerah-art/childhood-painterly.png",
+      "artAlt": "A sunlit painterly courtyard with a shaded doorway, palm tree, water pot and an open gate towards a valley.",
+      "feature": "care",
+      "sections": [
+        {
+          "title": "The people who cared for him",
+          "paragraphs": [
+            "Before Muhammad ﷺ was known as a messenger, he was a child whose family had already experienced a death. His father, Abdullah, died before his birth. His mother was Aminah bint Wahb. The birth is usually placed around 570 or 571 CE; an exact modern calendar date should not be made the foundation of the story. The broad sequence matters more here: a boy began life without his father, and other people took responsibility for his care. [E1]",
+            "His earliest years also included care outside his immediate household. The traditional account names Halimah, a foster nurse from Banu Sa‘d, among those who nursed and cared for him. Foster nursing meant that another woman fed an infant with her own milk and took part in the child’s upbringing. For a newcomer, this helps explain why accounts of his life speak of a foster mother alongside his birth mother. Those relationships belong to the story of his care. [E2]",
+            "His earliest relationships therefore reached beyond a single home. Aminah and Halimah held different places in his life, but both belong among the people through whom his childhood is remembered. Before the public mission, before the community in Madinah, there were these smaller circles of family and care. Keeping them in view gives the beginning of his biography its human scale.",
+            "When he was about six, his mother died. His paternal grandfather, Abdul-Muttalib, became his guardian. Approximately two years later, his grandfather also died, and his uncle Abu Talib took responsibility for him. These are the relationships to remember: his mother, his grandfather, and then his uncle. The names become easier to follow when we first understand what each person did in his life. [E1]"
+          ]
+        },
+        {
+          "title": "Loss, shelter and responsibility",
+          "paragraphs": [
+            "The account moves quickly across those deaths. Reading it carefully means resisting that speed. A change of guardian is a change in the arrangements of a child’s daily life: who provides a home, who is responsible, and who can be relied upon. We cannot reconstruct his private childhood memories. We can recognise the weight of the events without supplying memories for him.",
+            "Care, in this part of the biography, appears through people accepting responsibility. Alongside a child’s losses are adults whose relationship to him carried practical obligations. That gives the opening of the Seerah a human scale before its public events begin.",
+            "As he grew, work became part of his life. In a later report, the Prophet ﷺ recalled tending sheep for people in Makkah in return for payment. The report does not give a precise age, so it should not be attached to a confidently reconstructed childhood day. It does establish a modest form of paid work within his earlier life. [E3]",
+            "For readers who know him mainly through sermons or major public events, this is worth noticing. Work such as tending animals involves attending to something entrusted to a person’s care. That observation can help us reflect on responsibility. It does not give us permission to invent a private lesson he supposedly learned on a particular hillside, or to explain prophethood as the product of a childhood occupation.",
+            "The Quran later recalls his orphanhood and the shelter given to him. In the closing verses of Surah al-Duha, remembrance of Allah’s care is followed by duties towards the orphan and the person who asks for help. The reader is directed towards conduct: how another vulnerable person is treated. [E4]"
+          ]
+        },
+        {
+          "title": "Remembering care; offering care",
+          "paragraphs": [
+            "His adult life also contains a remembered encounter with his mother’s grave. A report in Sahih Muslim records that he visited and wept, and that those with him were moved to tears. The public role of a messenger did not make this personal history disappear from the account of his life. [E5]",
+            "He would later give exceptional encouragement to the person who cares for an orphan, describing closeness to him in Paradise with the gesture of two fingers held near one another. The report places such care among actions with enduring religious significance. [E6]",
+            "We leave this chapter with a family sequence, a record of loss, and a record of care. The following chapters will introduce the work and relationships of his youth. They begin with a child who had needed others, not with a public figure detached from ordinary human dependence."
+          ]
+        }
+      ],
+      "reflections": [
+        "Care is practical. A bereaved child needs dependable arrangements and patient adults as well as words of comfort.",
+        "Grief does not need an invented script. We can respect another person’s loss without deciding how they must feel or how quickly they should recover.",
+        "Responsibility may be quiet. Supporting a child or looking after something entrusted to us may attract little attention while still mattering greatly."
+      ],
+      "question": "Who around me needs more reliable care, and what specific responsibility could I take on without making promises I cannot keep?",
+      "deeper": [
+        {
+          "title": "How certain are the dates?",
+          "text": "The broad childhood sequence and approximate ages are given in the supplied biography, pp. 37–39. These historical details are not all established by one hadith. The separately cited hadith support the particular statements attached to them, rather than every date in the chronology."
+        },
+        {
+          "title": "Reading al-Duha alongside the biography",
+          "text": "Read Quran 93:6–11 as a passage. It remembers care received and directs attention to care owed. This is a connection within the chapter, not a claim that the surah was revealed during his childhood. It belongs to the later period of revelation."
+        },
+        {
+          "title": "What does orphan mean in this account?",
+          "text": "The chapter first describes a child whose father had died. His mother’s later death is a further event. Keeping those events separate makes the changing family relationships easier to follow."
+        }
+      ],
+      "people": [
+        [
+          "Abdullah",
+          "His father."
+        ],
+        [
+          "Aminah bint Wahb",
+          "His mother."
+        ],
+        [
+          "Halimah",
+          "His foster nurse and caregiver."
+        ],
+        [
+          "Abdul-Muttalib",
+          "His paternal grandfather and guardian."
+        ],
+        [
+          "Abu Talib",
+          "His paternal uncle and subsequent guardian."
+        ]
+      ],
+      "references": [
+        {
+          "id": "E1",
+          "title": "The Sealed Nectar · pp. 37–39",
+          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. Birth period, parental deaths, grandfather’s care and uncle’s guardianship. A modern secondary biography, not a single hadith establishing every date."
+        },
+        {
+          "id": "E2",
+          "title": "The Sealed Nectar · pp. 37–39",
+          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. The broad account of Halimah and foster nursing; this chapter does not reconstruct private childhood memories."
+        },
+        {
+          "id": "E3",
+          "title": "Sahih al-Bukhari 2262",
+          "url": "https://sunnah.com/bukhari:2262",
+          "note": "Paid shepherding. The report does not give a precise age."
+        },
+        {
+          "id": "E4",
+          "title": "Quran 93:6–11",
+          "url": "./quran.html#verse-93-6",
+          "note": "An original explanation of the passage’s themes, not a quotation of an English translation."
+        },
+        {
+          "id": "E5",
+          "title": "Sahih Muslim 976b",
+          "url": "https://sunnah.com/muslim:976b",
+          "note": "The later visit to his mother’s grave and the recorded tears. The full narration also concerns permission, forgiveness and visiting graves; this chapter does not give rulings on those wider questions."
+        },
+        {
+          "id": "E6",
+          "title": "Sahih al-Bukhari 6005",
+          "url": "https://sunnah.com/bukhari:6005",
+          "note": "Care for an orphan and the gesture of two fingers held near one another. The teaching is paraphrased."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "slug": "learning-responsibility",
+      "title": "Learning responsibility",
+      "lead": "Early work brings the story towards the responsibilities of adult life.",
+      "period": "Youth, with a clearly marked look ahead",
+      "place": "Makkah and its surrounding region",
+      "art": "./story-art/the-three-men-trapped-in-a-cave.webp",
+      "artAlt": "An illustrative pastoral landscape from the Stories artwork, with animals grazing near a stream.",
+      "artSprite": true,
+      "spritePosition": "100% 100%",
+      "feature": "responsibility",
+      "sections": [
+        {
+          "title": "A modest form of work",
+          "paragraphs": [
+            "When the Prophet ﷺ later spoke about his earlier life, he recalled tending sheep for people in Makkah in return for payment. The report appears in Sahih al-Bukhari. It places paid work within his remembered experience before the public mission. It does not give a precise age or describe one particular day. [R1]",
+            "This is a small detail compared with the events that will follow, but it belongs in the biography. Before we meet him as a messenger addressing a community, we also meet someone who had worked for other people. The account does not begin with a public figure detached from the need to earn and take responsibility.",
+            "The supplied biography also mentions shepherding among his early occupations and places his later work in trade within the developing story. These are different kinds of source: the hadith directly supports the recalled shepherding, while the biography connects it with a broader narrative of his youth. [R1, R2]"
+          ]
+        },
+        {
+          "title": "What the report lets us say",
+          "paragraphs": [
+            "Shepherding involves animals entrusted to someone’s attention. Looking after what belongs to another person makes responsibility concrete: someone else is relying on the work being done. That observation can help a modern reader reflect on care and trust. It is an editorial reflection, not an additional statement in the hadith.",
+            "We should stop short of turning that reflection into an invented childhood scene. We do not know from this report which hillside he stood on, what he was thinking, or what conversation he had at the end of a working day. Nor should we explain prophethood as if it were simply the result of experience in one occupation.",
+            "The same care applies to dates. A general account of youth and one authentic report about earlier work do not automatically supply an exact year. This chapter keeps the sequence broad rather than placing an uncertain date beside a vivid reconstruction."
+          ]
+        },
+        {
+          "title": "Protection was not shared equally",
+          "paragraphs": [
+            "The first chapter introduced a society in which family and alliances could affect a person’s protection. Work and trade took place within those relationships. A traveller or someone without influential supporters might not have the same ability to obtain help as an established member of a powerful household. That background matters when the biography later speaks about injustice and assistance. [R3]",
+            "Looking ahead beyond his earliest childhood, the Seerah records a pact known as Hilf al-Fudul, associated with helping people who had been wronged in Makkah. The supplied biography connects the pact with the experience of a merchant who struggled to secure payment. It presents Muhammad ﷺ among those associated with the agreement. This is a later episode from the biographical account, not something dated by the shepherding hadith. [R4]",
+            "The episode belongs in the optional reading here because it raises a question that will return throughout the journey: who will act when a person has been treated unjustly? We do not need to reproduce a speech or assign a confident age in order to recognise that theme."
+          ]
+        },
+        {
+          "title": "Towards a trusted adult life",
+          "paragraphs": [
+            "The next part will follow work in trade, marriage to Khadijah, family life and the responsibilities that came with growing trust. Those chapters are planned rather than included in this first part. For now, the early story has established a setting, a family and the beginning of responsibility.",
+            "There is a connection across these four chapters. We have seen how people depended on communities and households, how a child received care, and how work could involve being responsible for what another person entrusted to him. These connections prepare us to read the later life with attention to more than its largest public events.",
+            "At the end of this part, return to the names you now know. Makkah is a home as well as a famous city. Aminah, Halimah, Abdul-Muttalib and Abu Talib are relationships as well as names. And early work belongs beside loss and care in the story of a person whose public mission has not yet begun."
+          ]
+        }
+      ],
+      "reflections": [
+        "Treat ordinary work with respect. Responsibility is not measured only by public recognition.",
+        "Distinguish a useful reflection from a historical claim. A lesson we draw today is not automatically something a source says happened.",
+        "Ask who has difficulty obtaining help. Fairness requires attention to people whose position gives them fewer options."
+      ],
+      "question": "What has been entrusted to me, and what would more dependable care of it look like this week?",
+      "deeper": [
+        {
+          "title": "Hilf al-Fudul: what kind of source is this?",
+          "text": "The pact is a historical episode in the supplied Seerah, pp. 40–41, with references to earlier biographical literature. This chapter uses that account for the broad episode and does not present its every detail or attributed speech as independently authenticated by the shepherding hadith."
+        },
+        {
+          "title": "A look ahead is not a new childhood date",
+          "text": "The pact is introduced as a later episode associated with youth. Its placement here is thematic: it connects responsibility with the protection of others. It should not be placed at the same age as shepherding, for which the cited report gives no age."
+        }
+      ],
+      "people": [
+        [
+          "Shepherding",
+          "Looking after a flock; the cited hadith recalls this as paid work."
+        ],
+        [
+          "Trust",
+          "Here, being dependable with something another person relies on you to care for."
+        ],
+        [
+          "Hilf al-Fudul",
+          "A pact associated in Seerah literature with assisting people wronged in Makkah."
+        ]
+      ],
+      "references": [
+        {
+          "id": "R1",
+          "title": "Sahih al-Bukhari 2262",
+          "url": "https://sunnah.com/bukhari:2262",
+          "note": "The direct report of paid shepherding; no exact age is given."
+        },
+        {
+          "id": "R2",
+          "title": "The Sealed Nectar · p. 41",
+          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. The biography’s account of early work and the later move into trade."
+        },
+        {
+          "id": "R3",
+          "title": "The Sealed Nectar · pp. 28–31",
+          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. Social organisation and economic life; used for the broader setting."
+        },
+        {
+          "id": "R4",
+          "title": "The Sealed Nectar · pp. 40–41",
+          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. The pact described as the confederacy or Hilf al-Fudul; a biographical account with earlier source references."
+        }
+      ]
+    }
+  ]
+}

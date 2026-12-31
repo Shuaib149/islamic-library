@@ -1,7 +1,7 @@
 /* One index and matching policy for the homepage and the header search. */
 (() => {
   'use strict';
-  const labels={books:'Books',duas:'Duas',fortress:'Fortress',dhikr:'Adkhar',quran:'Quran',stories:'Stories'};
+  const labels={books:'Books',duas:'Duas',fortress:'Fortress',dhikr:'Adkhar',quran:'Quran',seerah:'Seerah',stories:'Stories'};
   const norm=value=>String(value||'').normalize('NFKD').replace(/[\p{M}\u0640\u200b-\u200f\ufeff]/gu,'').replace(/[ٱأإآ]/g,'ا').toLowerCase().replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim();
   const terms=query=>[...String(query).matchAll(/"([^"]+)"|(\S+)/g)].map(m=>norm(m[1]||m[2])).filter(Boolean);
   let pending;

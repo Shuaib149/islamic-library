@@ -47,3 +47,7 @@ body.library-shell .stories-grid .story-card{width:100%;min-width:0;max-width:10
 .story-card-footer .story-card-reading{display:inline-flex;align-items:center;gap:.35rem;min-width:0;white-space:nowrap}
 .story-card-footer .story-card-duration,.story-card-footer time{font:400 11px/1.6 var(--font-ui,Arial,sans-serif);color:var(--muted,#64735e);white-space:nowrap;overflow-wrap:normal}
 .story-card-footer time{margin-left:auto;text-align:right;flex:none}
+/* Seerah begins beside the Stories collection, with its own connected reading journey. */
+html body .seerah-discovery{display:grid;grid-template-columns:minmax(180px,300px) minmax(0,1fr);gap:1.5rem;padding:1.25rem;margin:1.5rem 0 2rem;border:1px solid var(--line,#d5ddcf);border-radius:12px;background:var(--surface,#fff);color:var(--ink,#173c35);text-decoration:none}
+.seerah-discovery>img{display:block;width:100%;height:100%;min-height:180px;object-fit:cover;border-radius:8px}.seerah-discovery small{font:12px/1.8 var(--font-ui,Arial,sans-serif);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}.seerah-discovery h2{font:400 28px/1.4 var(--font-reading,Georgia,serif);margin:.4rem 0}.seerah-discovery p{font:15px/1.8 var(--font-ui,Arial,sans-serif);color:var(--muted)}.seerah-discovery span{font:600 14px/1.8 var(--font-ui,Arial,sans-serif)}
+@media(max-width:700px){html body .seerah-discovery{grid-template-columns:1fr;gap:1rem;padding:1rem}.seerah-discovery>img{height:180px;min-height:0}.seerah-discovery h2{font-size:25px}}
