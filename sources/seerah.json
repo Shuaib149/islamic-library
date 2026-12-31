@@ -13,7 +13,10 @@
       "title": "Work, marriage and a trusted life",
       "period": "Early adulthood–c. 610 CE",
       "purpose": "Work, marriage and the household before revelation.",
-      "available": false
+      "available": true,
+      "art": "seerah-art/trading-journey-part2.png",
+      "artAlt": "Pack camels and goods on a road through Arabian hills",
+      "artCaption": "A journey that led to a household"
     },
     {
       "number": 3,
@@ -396,7 +399,8 @@
           ]
         }
       ],
-      "peopleIntro": "Meet an ancestor, a figure from the history of worship, and a man who challenged the practices around him. They belong to different generations."
+      "peopleIntro": "Meet an ancestor, a figure from the history of worship, and a man who challenged the practices around him. They belong to different generations.",
+      "part": 1
     },
     {
       "number": 2,
@@ -759,7 +763,8 @@
           ]
         }
       ],
-      "peopleIntro": "Meet the family behind Banu Hashim and the commander whose expedition reached Makkah. Their roles in the story are different, and their source notes explain the evidence."
+      "peopleIntro": "Meet the family behind Banu Hashim and the commander whose expedition reached Makkah. Their roles in the story are different, and their source notes explain the evidence.",
+      "part": 1
     },
     {
       "number": 3,
@@ -1205,7 +1210,8 @@
           ],
           "storyAnchor": "story-9"
         }
-      ]
+      ],
+      "part": 1
     },
     {
       "number": 4,
@@ -1517,7 +1523,1189 @@
           ]
         }
       ],
-      "peopleIntro": "Meet the guardian, the uncle who responded, the host of the gathering and the buyer whose refusal brought the trader’s complaint into public view."
+      "peopleIntro": "Meet the guardian, the uncle who responded, the host of the gathering and the buyer whose refusal brought the trader’s complaint into public view.",
+      "part": 1
+    },
+    {
+      "number": 5,
+      "part": 2,
+      "slug": "trade-and-marriage-to-khadijah",
+      "title": "Trade and marriage to Khadijah",
+      "lead": "A trading journey placed Khadijah’s goods in Muhammad’s ﷺ care. The trust involved in that work led towards a marriage and a home that would stand at the heart of his life.",
+      "period": "Early adulthood · marriage traditionally dated c. 595 CE",
+      "place": "Makkah and the journeys beyond it",
+      "art": "seerah-art/trading-journey-part2.png",
+      "artAlt": "Pack camels and trade goods among Arabian hills; conceptual illustration",
+      "sections": [
+        {
+          "anchor": "story-1",
+          "title": "A reputation carried beyond the market",
+          "paragraphs": [
+            "Muhammad ﷺ had grown from the child sheltered by his relatives into a man who worked for others. He had tended sheep and entered the world of trading journeys. In Makkah, people knew him for his honesty and dependable conduct. [T1]",
+            "That reputation mattered to someone whose goods would travel out of sight. A merchant employing another person for a journey relied on how that person dealt with buyers and sellers far from home. Khadijah bint Khuwaylid was looking for someone to conduct such business. [T1]",
+            "She was a woman of means and standing in Makkah. She employed men to trade with her property, sharing the proceeds under arrangements made with them. Her livelihood joined the resources she held at home to the work of those who travelled on her behalf. [T1]",
+            "When news of Muhammad’s ﷺ conduct reached her, she sent for him. The responsibility she offered was a practical one: take her goods on a journey towards Syria and trade for her. [T1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/merchant-market-story.png",
+            "side": "right",
+            "alt": "Cloth, jars and scales in an empty market courtyard",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-2",
+          "title": "Khadijah’s offer",
+          "paragraphs": [
+            "Khadijah offered him favourable payment for the work. Maysarah, a member of her household, would accompany him. Muhammad ﷺ accepted and joined the journey. [T1]",
+            "The goods remained hers. The work of taking them to another market was now entrusted to him. Maysarah’s presence linked the travelling party with the household awaiting its return. [T1]",
+            "This was a commercial journey before it became part of the story of their marriage. Khadijah had heard about a man’s honesty; she now employed him in work where that honesty would matter. [T1]"
+          ],
+          "reportLabel": "The trading journey · historical Seerah account",
+          "reportRef": "T1",
+          "illustration": {
+            "src": "seerah-art/trading-journey-part2.png",
+            "side": "left",
+            "alt": "Pack camels with trading goods resting on a road through rocky hills",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-3",
+          "title": "The journey back to Makkah",
+          "paragraphs": [
+            "The trading party returned with a profit. Khadijah saw the result of the business, and Maysarah spoke to her about the conduct of the man who had taken charge of it. [T1]",
+            "His account reinforced what she had already heard: Muhammad ﷺ was honest and careful in his dealings. The journey had brought more than goods back to the household. It had given her an opportunity to judge the person she had employed. [T1]",
+            "The work was complete, but their relationship did not end with the return of the caravan. Khadijah wished to marry him. She confided in Nafisah, daughter of Munyah, who approached him about the possibility. [T2]",
+            "Khadijah had chosen him to handle her business. She now sought a shared life with him. [T1, T2]"
+          ]
+        },
+        {
+          "anchor": "story-4",
+          "title": "Nafisah carries a proposal",
+          "paragraphs": [
+            "Nafisah stood between the two households as an intermediary. She spoke to Muhammad ﷺ, and he agreed to the proposed marriage. His uncles then approached Khadijah’s family to arrange it. [T2]",
+            "Abu Talib belonged to those family connections. He had cared for his nephew from childhood, and the marriage took place among the relatives and people of Makkah who knew the two families. [T2]",
+            "The young man was about twenty-five in the usual chronology. Khadijah was an established adult with property and experience. Her exact age at the marriage is given differently in historical reports; the marriage itself is not dependent on choosing one of those ages. [T2]",
+            "They married. The account that began with a merchant’s goods now entered a home. Khadijah became his first wife, and he married no other woman during her lifetime. [T2, T3]"
+          ],
+          "reportLabel": "The proposal and marriage · historical Seerah account",
+          "reportRef": "T2",
+          "illustration": {
+            "src": "seerah-art/pact-gathering-story.jpg",
+            "side": "right",
+            "alt": "Mats and cushions arranged in an empty shaded courtyard",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-5",
+          "title": "A marriage before the public mission",
+          "paragraphs": [
+            "The marriage began years before revelation. Khadijah was therefore not someone who met him only after other people had begun to follow him. She shared the household and the years of ordinary life that preceded the public mission. [T2, T4]",
+            "Children would be born to them, and others would find a place within their family circle. The next chapter follows those relationships more closely. Here, the important beginning is the partnership itself: the woman who had entrusted him with her trade became the person to whom he would return at a moment of great fear. [T2, T4]",
+            "When that later moment came, Khadijah would speak about what she knew of his conduct—his care for relatives, hospitality and help for those in difficulty. Those qualities belonged to the life she had already seen him live. [T4]",
+            "The story of revelation will begin in Part 3. Her place in it rests on a relationship already established over many years. [T4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "side": "left",
+            "alt": "A quiet household courtyard with mats, bowls and an empty cradle",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-6",
+          "title": "The place Khadijah kept in his life",
+          "paragraphs": [
+            "Khadijah remained his only wife until her death. Their marriage belongs to the years before revelation and to the difficult years that followed it. [T3]",
+            "Long afterwards, he continued to speak of her and sent food to her friends. Aisha, who did not meet Khadijah, remembered how often he mentioned her and recalled his attachment to the mother of his children. [T5]",
+            "That later remembrance gives the marriage a depth a wedding date cannot provide on its own. Khadijah’s place endured in his words and in kindness to people who had known her. [T5]",
+            "For now, return to their beginning: a journey completed, a marriage agreed, and a household taking shape in Makkah. [T1, T2]"
+          ],
+          "timeLabel": "A later remembrance of the marriage",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "T3",
+              "title": "Sahih Muslim 2436",
+              "meaning": "Aisha reported that the Prophet ﷺ did not marry another woman during Khadijah’s lifetime.",
+              "context": "Meaning in brief, in our own words."
+            },
+            {
+              "kind": "hadith",
+              "ref": "T5",
+              "title": "Sahih al-Bukhari 3818",
+              "meaning": "Aisha recalled his frequent remembrance of Khadijah and his practice of sending food to her women friends.",
+              "context": "A later recollection, not an eyewitness account of their wedding."
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "id": "T1",
+          "title": "The Sealed Nectar · pp. 41, 43",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. Trade for Khadijah, her business arrangements, Maysarah and the return with profit; public reputation. This is the historical biographical layer. Stories about angels or miraculous shade on this journey are not used."
+        },
+        {
+          "id": "T2",
+          "title": "The Sealed Nectar · p. 41",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. Nafisah’s involvement, the family arrangements and marriage. Common spellings of her father’s name vary. Exact speeches, dowry totals and disputed ages are not reconstructed. The usual age of twenty-five for Muhammad ﷺ is approximate chronology."
+        },
+        {
+          "id": "T3",
+          "title": "Sahih Muslim 2436",
+          "note": "Aisha’s report that he married no other woman while Khadijah lived.",
+          "url": "https://sunnah.com/muslim:2436"
+        },
+        {
+          "id": "T4",
+          "title": "The Sealed Nectar · pp. 43–44",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The character Khadijah later described and the household before revelation. The return after the first revelation belongs to Part 3, not to the wedding chronology."
+        },
+        {
+          "id": "T5",
+          "title": "Sahih al-Bukhari 3818",
+          "note": "Later remembrance and kindness to Khadijah’s friends. Aisha did not meet her; she recounts what she saw after Khadijah’s death.",
+          "url": "https://sunnah.com/bukhari:3818"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "khadijah",
+          "name": "Khadijah bint Khuwaylid",
+          "role": "Merchant, wife and the heart of a household",
+          "relationship": "Makkah · Muhammad’s ﷺ first wife",
+          "storyAnchor": "story-1",
+          "refs": [
+            "T1",
+            "T2",
+            "T3"
+          ],
+          "paragraphs": [
+            "Khadijah employed others to conduct trade with her property. She chose Muhammad ﷺ after hearing of his honesty, then received the profits and the account of his conduct on the journey.",
+            "She sought marriage through an intermediary and became his wife before revelation. She remained his only wife throughout her lifetime."
+          ],
+          "aliases": [
+            "Khadijah bint Khuwaylid",
+            "Khadijah"
+          ]
+        },
+        {
+          "id": "maysarah",
+          "name": "Maysarah",
+          "role": "A companion on the trading journey",
+          "relationship": "A member of Khadijah’s household",
+          "storyAnchor": "story-2",
+          "refs": [
+            "T1"
+          ],
+          "paragraphs": [
+            "Maysarah accompanied Muhammad ﷺ on the commercial journey made for Khadijah. On returning, he told her about the conduct of the man she had employed.",
+            "His role is retained at the level supported by the historical account. Additional miracle stories associated with the journey are not needed to explain the business or the marriage."
+          ],
+          "aliases": [
+            "Maysarah"
+          ]
+        },
+        {
+          "id": "nafisah",
+          "name": "Nafisah",
+          "role": "The intermediary in the marriage account",
+          "relationship": "Daughter of Munyah · a connection between households",
+          "storyAnchor": "story-4",
+          "refs": [
+            "T2"
+          ],
+          "paragraphs": [
+            "Khadijah confided her wish to marry Muhammad ﷺ to Nafisah. Nafisah then approached him about the possibility.",
+            "Her role helps explain how the proposal passed between the two people before the relatives arranged the marriage. The chapter paraphrases that sequence rather than inventing dialogue."
+          ],
+          "aliases": [
+            "Nafisah"
+          ]
+        },
+        {
+          "id": "abu-talib",
+          "name": "Abu Talib",
+          "role": "The uncle beside his nephew’s adult life",
+          "relationship": "Banu Hashim · childhood guardian",
+          "storyAnchor": "story-4",
+          "refs": [
+            "T2"
+          ],
+          "paragraphs": [
+            "Abu Talib was the uncle who had brought Muhammad ﷺ into his home after Abdul-Muttalib’s death. Those family ties continued as the young man entered adulthood.",
+            "The marriage account places the arrangements among his uncles and Khadijah’s family. It connects the household that raised him with the household he was beginning."
+          ],
+          "aliases": [
+            "Abu Talib"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Khadijah bint Khuwaylid",
+          "Merchant, wife and the heart of a household"
+        ],
+        [
+          "Maysarah",
+          "A companion on the trading journey"
+        ],
+        [
+          "Nafisah",
+          "The intermediary in the marriage account"
+        ],
+        [
+          "Abu Talib",
+          "The uncle beside his nephew’s adult life"
+        ]
+      ],
+      "glance": {
+        "summary": "A journey in Khadijah’s service led towards marriage. Her experience, his reputation and the people linking their households belong to the beginning of a lasting partnership.",
+        "when": "Early adulthood · c. 595 CE in the usual chronology",
+        "where": "Makkah and trade towards Syria",
+        "people": "Khadijah, Maysarah, Nafisah and Abu Talib",
+        "remember": "The marriage began before revelation",
+        "source": "Historical Seerah; Sahih Muslim 2436; Sahih al-Bukhari 3818"
+      },
+      "connection": {
+        "title": "From entrusted goods to a shared home",
+        "note": "Business and marriage: T1–T3. The four steps show the sequence, not a reconstruction of private conversations.",
+        "steps": [
+          [
+            "An offer",
+            "Khadijah employed him to trade with her goods."
+          ],
+          [
+            "A journey",
+            "Maysarah accompanied the party beyond Makkah."
+          ],
+          [
+            "A proposal",
+            "Nafisah carried the possibility of marriage between them."
+          ],
+          [
+            "A household",
+            "Their marriage began years before revelation."
+          ]
+        ]
+      },
+      "reflections": [
+        "Dependability becomes visible in ordinary work, including what happens when nobody at home can watch.",
+        "A person’s role may be practical and decisive without making them the main character: notice Maysarah and Nafisah."
+      ],
+      "question": "Where do other people rely on your honesty when they cannot check every step?",
+      "deeper": [
+        {
+          "title": "Why not give one exact age for Khadijah?",
+          "text": "Historical reports differ. The chapter does not need to resolve the question to explain her business, the marriage or the years they shared."
+        },
+        {
+          "title": "The journey and its extra stories",
+          "text": "The historical sequence is kept separate from additional reports about supernatural signs. No visual depicts the Prophet ﷺ, his household or an angel."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "part": 2,
+      "slug": "a-household-of-care",
+      "title": "A household of care",
+      "lead": "The home of Muhammad ﷺ and Khadijah held children, loss and bonds beyond birth. Meet the daughters, Zayd and Ali before they appear in the story of the first believers.",
+      "period": "The household before revelation · later connections marked",
+      "place": "Makkah and its surroundings",
+      "art": "seerah-art/household-courtyard-part2.png",
+      "artAlt": "An empty shaded courtyard with woven mats, bowls and a cradle; conceptual illustration",
+      "sections": [
+        {
+          "anchor": "story-1",
+          "title": "The home after the wedding",
+          "paragraphs": [
+            "The marriage brought Muhammad ﷺ and Khadijah into a shared household in Makkah. It was here that their family grew during the years before revelation. The woman who had conducted trade through others was now also his wife and the mother of their children. [H1]",
+            "Their family included sons and daughters. The names given in the biography are al-Qasim, Zaynab, Ruqayyah, Umm Kulthum, Fatimah and Abdullah. Ibrahim, a son born much later, had a different mother and belongs to a later part of the story. [H1]",
+            "The household cannot be understood only through the events for which its members later became famous. Before the migrations and public struggles, these were parents and children living within the families of Makkah. [H1]",
+            "Its circle also extended beyond their own children. Zayd ibn Harithah and Ali ibn Abi Talib would be among the people close to this home when revelation began. [H2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "side": "right",
+            "alt": "A modest empty courtyard with a cradle, mats and simple vessels",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-2",
+          "title": "The children and the losses",
+          "paragraphs": [
+            "Al-Qasim’s name gave Muhammad ﷺ the familiar name Abu al-Qasim, the father of al-Qasim. The child died young. Abdullah, another son, also died in childhood. The family knew the loss of children as well as their births. [H1, H3]",
+            "The four daughters grew to encounter the message of Islam. Zaynab, Ruqayyah, Umm Kulthum and Fatimah were distinct people whose lives would continue through the later story; their names should not be lost behind the names of the men around them. [H1]",
+            "Not all the children’s births belong to one moment, and the chronology of Abdullah’s birth is not settled by listing the family together. This is a view of the family across time, not a claim that every child was already present before revelation. [H1]",
+            "Khadijah was the mother of these children. Remembering her as the first believer later in the story should not erase the years she had already spent as his wife and their mother. [H1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/childhood-care-story.jpg",
+            "side": "left",
+            "alt": "An empty infant’s cradle in a quiet room",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-3",
+          "title": "Zayd: belonging beyond birth",
+          "paragraphs": [
+            "Zayd ibn Harithah had been enslaved and was freed. He became a close member of Muhammad’s ﷺ household. His place among those who first believed shows that the people around the home were not limited to its children by birth. [H2]",
+            "People once called him Zayd ibn Muhammad. The name expressed a form of adoption recognised before the Quran’s later instruction about preserving a person’s paternal identity. [H4]",
+            "The instruction was to call people by their fathers’ names. He was Zayd ibn Harithah. The correction concerned parentage; the story does not turn the correction of a name into the disappearance of a relationship. [H4, H5]",
+            "Zayd would have his own adult life and responsibilities in the Muslim community. At this point in the journey, meet him as a freed man close to the household, already present before the public story of Islam began. [H2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/pact-gathering-story.jpg",
+            "side": "right",
+            "alt": "Mats prepared in an empty courtyard",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H4",
+              "title": "Sahih Muslim 2425a",
+              "meaning": "Ibn Umar recalled that Zayd had been called Zayd ibn Muhammad until the Quran directed that people be called by their fathers’ names.",
+              "context": "Meaning in brief, in our own words."
+            },
+            {
+              "kind": "quran",
+              "ref": "H5",
+              "surah": 33,
+              "from": 5,
+              "to": 5,
+              "title": "Surah al-Ahzab · 33:5",
+              "context": "A later revealed instruction about names and parentage. It is not a date for Zayd’s entry into the household."
+            }
+          ]
+        },
+        {
+          "anchor": "story-4",
+          "title": "Ali, the guardian’s son",
+          "paragraphs": [
+            "Ali ibn Abi Talib was Muhammad’s ﷺ cousin, the son of the uncle who had taken him in as a child. Ali, in turn, lived with Muhammad ﷺ from his own childhood. The two households were connected by care as well as by descent. [H2]",
+            "For readers who have followed Part 1, the name Abu Talib is already familiar. He was Abdullah’s brother and Muhammad’s ﷺ guardian. Ali belonged to the next generation of that same family. [H2, H6]",
+            "When the call to Islam began, Ali was therefore close to the household in which it was first received. His response belongs to Part 3. Here, his presence explains why a young cousin, rather than only the leading adults of Makkah, appears so early in that story. [H2]",
+            "Care had moved in both directions across generations: Abu Talib had sheltered an orphaned nephew, and the nephew’s home now included Abu Talib’s son. [H2, H6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/pilgrim-water-story.png",
+            "side": "left",
+            "alt": "Water skins and bowls prepared beside a simple well",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-5",
+          "title": "Knowing the daughters by name",
+          "paragraphs": [
+            "Zaynab, Ruqayyah, Umm Kulthum and Fatimah were the daughters of Muhammad ﷺ and Khadijah. All lived to encounter Islam. Their family relationships would later connect the household to other believers and to the difficulties of leaving Makkah. [H1]",
+            "Fatimah would live beyond her father’s death, while her sisters died during his lifetime. Those events lie well ahead of this chapter. At the beginning, she belongs beside her sisters as one of the children of this marriage. [H1]",
+            "The family’s story will return to each daughter where the events involve her. A visitor need not memorise a genealogy now; it is enough to recognise that these are four daughters, not alternative names for one person. [H1]"
+          ]
+        },
+        {
+          "anchor": "story-6",
+          "title": "The kindness remembered later",
+          "paragraphs": [
+            "Many years later, Aisha described the Prophet ﷺ working for his family at home and going out when the call to prayer came. That is a recollection of the later household she knew, not a scene we can simply place inside the earlier home with Khadijah. [H7]",
+            "It offers a teaching beside the family story: serving others was not confined to public moments. Work within a home also belonged to his conduct. [H7]",
+            "Khadijah’s place was likewise remembered after her death. The later hadith gives her glad tidings from Allah, conveyed through Jibril, of a home in Paradise free of noise and weariness. This belongs after revelation, long after the household first formed. [H8]",
+            "The people met here will stand at the beginning of the next phase. Khadijah, Ali and Zayd were already close when the message came. Their belief did not begin with meeting a stranger; it began among people who knew the man. [H2]"
+          ],
+          "timeLabel": "Later recollections · not scenes dated before revelation",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H7",
+              "title": "Sahih al-Bukhari 5363",
+              "meaning": "Aisha described him serving his family at home, then going out when the call to prayer came.",
+              "context": "A later household recollection. It does not specify the chores or describe a day in Khadijah’s home."
+            },
+            {
+              "kind": "hadith",
+              "ref": "H8",
+              "title": "Sahih al-Bukhari 3820",
+              "meaning": "Jibril conveyed greetings to Khadijah from her Lord and from himself, with glad tidings of a home in Paradise without noise or fatigue.",
+              "context": "A later event after revelation, included here to introduce her enduring place."
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "id": "H1",
+          "title": "The Sealed Nectar · p. 41",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. Children of the marriage and their later lives. The list is a family overview, not a claim that all births preceded revelation. Reports differ about Abdullah’s chronology and the use of al-Tayyib/al-Tahir as names or epithets; these are not counted as additional children here."
+        },
+        {
+          "id": "H2",
+          "title": "The Sealed Nectar · p. 49",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. Zayd as a freed man, Ali living in the household from childhood, and their place among the earliest believers. Their conversion is reserved for Part 3. No detailed captivity story or famine narrative is reconstructed."
+        },
+        {
+          "id": "H3",
+          "title": "Sahih al-Bukhari 3114",
+          "note": "The Prophet’s familiar name Abu al-Qasim. The biography supplies the child and family context.",
+          "url": "https://sunnah.com/bukhari:3114"
+        },
+        {
+          "id": "H4",
+          "title": "Sahih Muslim 2425a",
+          "note": "Ibn Umar’s report concerning the name used for Zayd and its correction. It does not narrate how he was enslaved or entered the household.",
+          "url": "https://sunnah.com/muslim:2425a"
+        },
+        {
+          "id": "H5",
+          "title": "Quran 33:5",
+          "note": "The later instruction to preserve paternal names. The chapter introduces the relationship without projecting the verse’s revelation back into childhood.",
+          "url": "./quran.html#verse-33-5"
+        },
+        {
+          "id": "H6",
+          "title": "The Sealed Nectar · p. 39",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. Abu Talib’s relationship to Abdullah and his guardianship after Abdul-Muttalib."
+        },
+        {
+          "id": "H7",
+          "title": "Sahih al-Bukhari 5363",
+          "note": "Aisha’s later recollection of service within the home. No particular task or day in Khadijah’s household is inferred.",
+          "url": "https://sunnah.com/bukhari:5363"
+        },
+        {
+          "id": "H8",
+          "title": "Sahih al-Bukhari 3820",
+          "note": "Khadijah’s greeting and glad tidings after revelation. A deliberate look ahead, not a pre-revelation event.",
+          "url": "https://sunnah.com/bukhari:3820"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "khadijah",
+          "name": "Khadijah",
+          "role": "Wife and mother",
+          "relationship": "The mother of the children introduced here",
+          "storyAnchor": "story-1",
+          "refs": [
+            "H1"
+          ],
+          "paragraphs": [
+            "Khadijah shared the years of family life before revelation. The children named in this chapter belong to her marriage to Muhammad ﷺ.",
+            "Her later place as the first believer grows from a relationship that already included marriage, children and the life of a home."
+          ],
+          "aliases": [
+            "Khadijah"
+          ]
+        },
+        {
+          "id": "zayd",
+          "name": "Zayd ibn Harithah",
+          "role": "A freed man close to the household",
+          "relationship": "A member of the family circle before revelation",
+          "storyAnchor": "story-3",
+          "refs": [
+            "H2",
+            "H4",
+            "H5"
+          ],
+          "paragraphs": [
+            "Zayd had been enslaved and was freed. The biography names him among the earliest believers and among those already close to Muhammad ﷺ.",
+            "He was once called Zayd ibn Muhammad. The later Quranic instruction preserved his paternal name, Harithah. His relationship and his parentage are distinguished."
+          ],
+          "aliases": [
+            "Zayd ibn Harithah",
+            "Zayd"
+          ]
+        },
+        {
+          "id": "ali",
+          "name": "Ali ibn Abi Talib",
+          "role": "Cousin and a child of the household",
+          "relationship": "Son of Abu Talib",
+          "storyAnchor": "story-4",
+          "refs": [
+            "H2",
+            "H6"
+          ],
+          "paragraphs": [
+            "Ali was the son of Abu Talib, the uncle who had cared for Muhammad ﷺ. He lived with Muhammad ﷺ from childhood.",
+            "His presence connects the family of the former guardian with the home that would receive revelation. His response to the message will be followed in Part 3."
+          ],
+          "aliases": [
+            "Ali ibn Abi Talib",
+            "Ali"
+          ]
+        },
+        {
+          "id": "zaynab",
+          "name": "Zaynab",
+          "role": "One of the four daughters",
+          "relationship": "Daughter of Muhammad ﷺ and Khadijah",
+          "storyAnchor": "story-5",
+          "refs": [
+            "H1"
+          ],
+          "paragraphs": [
+            "Zaynab belongs beside Ruqayyah, Umm Kulthum and Fatimah in the family of this marriage. She lived to encounter Islam.",
+            "Her adult relationships and the events involving her belong to later chapters. Here she is introduced by name so she can be recognised when the story returns to her."
+          ],
+          "aliases": [
+            "Zaynab"
+          ]
+        },
+        {
+          "id": "fatimah",
+          "name": "Fatimah",
+          "role": "A daughter whose story continues",
+          "relationship": "Daughter of Muhammad ﷺ and Khadijah",
+          "storyAnchor": "story-5",
+          "refs": [
+            "H1"
+          ],
+          "paragraphs": [
+            "Fatimah was one of the four daughters of the marriage. Her early place is within the household, beside her sisters.",
+            "She would later be closely involved in the family’s story and would survive her father for a short time. Those later events are not placed in the years before revelation."
+          ],
+          "aliases": [
+            "Fatimah"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Khadijah",
+          "Wife and mother"
+        ],
+        [
+          "Zayd ibn Harithah",
+          "A freed man close to the household"
+        ],
+        [
+          "Ali ibn Abi Talib",
+          "Cousin and a child of the household"
+        ],
+        [
+          "Zaynab",
+          "One of the four daughters"
+        ],
+        [
+          "Fatimah",
+          "A daughter whose story continues"
+        ]
+      ],
+      "glance": {
+        "summary": "The home held children and loss, a freed man named Zayd, and a young cousin named Ali. Knowing their relationships makes the beginning of Islam easier to follow.",
+        "when": "Years before revelation; family overview and later recollections",
+        "where": "The household in Makkah",
+        "people": "Khadijah; the children; Zayd ibn Harithah; Ali ibn Abi Talib",
+        "remember": "Care and belonging did not erase parentage",
+        "source": "Historical Seerah; Quran 33:5; Sahih Muslim and al-Bukhari"
+      },
+      "connection": {
+        "title": "Four different relationships",
+        "note": "A relationship guide across the household’s history, not a single date. H1–H6.",
+        "steps": [
+          [
+            "Marriage",
+            "Khadijah was his wife."
+          ],
+          [
+            "Children",
+            "Sons and four daughters were born to the marriage."
+          ],
+          [
+            "Zayd",
+            "A freed man close to the home; his father was Harithah."
+          ],
+          [
+            "Ali",
+            "The son of Abu Talib and a cousin living in the household."
+          ]
+        ]
+      },
+      "reflections": [
+        "Learn the people around an event, not only the person most often named in it.",
+        "Care can connect households across generations without making all relationships the same."
+      ],
+      "question": "Who becomes easier to understand when you know the people who cared for them?",
+      "deeper": [
+        {
+          "title": "A family overview is not one childhood date",
+          "text": "The chapter names children across the marriage. It does not date all births before revelation, and it marks later recollections separately."
+        },
+        {
+          "title": "Why not fill in every early detail about Zayd?",
+          "text": "The selected sources clearly establish his relationship, freedom and paternal name. Detailed accounts of capture and negotiations require their own careful treatment."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "part": 2,
+      "slug": "rebuilding-the-kaaba",
+      "title": "Rebuilding the Kaaba",
+      "lead": "The families of Quraysh worked together to rebuild the House. Then the honour of placing one stone threatened to divide them—and they turned to a man they trusted.",
+      "period": "Traditionally c. 605 CE · about five years before revelation",
+      "place": "Makkah and its surroundings",
+      "art": "seerah-art/kaaba-rebuilding-part2.png",
+      "artAlt": "Stonework, beams and cloth at a conceptual sanctuary under repair; conceptual illustration",
+      "sections": [
+        {
+          "anchor": "story-1",
+          "title": "The House needed rebuilding",
+          "paragraphs": [
+            "The Kaaba stood at the centre of Makkah’s religious life. By Muhammad’s ﷺ adulthood, its structure had suffered damage, and a flood added to the danger. Quraysh decided to rebuild the House. [K1]",
+            "They were not beginning a new sanctuary in an empty place. They were working on the House that their families served, the place pilgrims honoured and the town’s leading families claimed a part in protecting. [K1]",
+            "The work therefore involved more than stone. Questions of money, responsibility and honour accompanied the decisions about the building. A shared undertaking would reveal how quickly the desire for honour could become a dispute. [K1]",
+            "Muhammad ﷺ was about thirty-five in the usual biographical chronology. He took part in the work among his people. [K1, K2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/kaaba-rebuilding-part2.png",
+            "side": "right",
+            "alt": "Stonework, timber and cloth beside a sanctuary under repair",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-2",
+          "title": "Beginning the work",
+          "paragraphs": [
+            "Quraysh resolved to use money they considered lawful for the rebuilding. They excluded gains from practices such as usury and taking another person’s property unjustly. [K1]",
+            "At first, they hesitated to pull down the damaged walls. Al-Walid ibn al-Mughirah began the demolition; when no harm followed, others joined. The old structure was taken down so the rebuilding could proceed. [K1]",
+            "The work was divided among the clans. They gathered stones and took responsibility for different portions of the building. Baqum, a craftsman named in the historical account, worked on the construction. [K1]",
+            "The families were able to cooperate while each had a recognised part. Later, when only one person seemed able to receive a particular honour, that cooperation would be tested. [K1]"
+          ],
+          "reportLabel": "The rebuilding and arbitration · historical Seerah account",
+          "reportRef": "K1",
+          "illustration": {
+            "src": "seerah-art/pilgrim-water-story.png",
+            "side": "left",
+            "alt": "Water skins and bowls prepared beside a stone well",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-3",
+          "title": "Carrying stones with al-Abbas",
+          "paragraphs": [
+            "Muhammad ﷺ carried stones with his uncle al-Abbas. This was the physical work of rebuilding, performed among relatives and other people of the town. [K2]",
+            "Al-Abbas suggested using his waist cloth to protect his neck from the stones. When he removed it, he fell unconscious. On recovering, he asked for the cloth and fastened it around himself again. [K2]",
+            "The report gives a particular glimpse of his participation. It places him at the work with his uncle, rather than only at the later moment when the leading men sought a decision. [K2]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "K2",
+              "title": "Sahih al-Bukhari 3829",
+              "meaning": "Jabir reported that Muhammad ﷺ and al-Abbas carried stones during the rebuilding. The narration also describes the waist-cloth incident.",
+              "context": "Meaning in brief. This directly reported episode is distinct from the fuller biographical account of the arbitration."
+            }
+          ]
+        },
+        {
+          "anchor": "story-4",
+          "title": "Who would place the Black Stone?",
+          "paragraphs": [
+            "The building rose until it was time to put the Black Stone in its place. The clans disagreed over who should have that honour. Work that had brought them together now produced a quarrel. [K1]",
+            "The dispute continued for several days. Each party wanted a distinction that the others would not readily surrender. The disagreement became dangerous, with the possibility of violence among the families working at the sanctuary. [K1]",
+            "Abu Umayyah ibn al-Mughirah, an elder, proposed a way out. They would ask the first person to enter the sanctuary to decide between them. The others accepted this procedure. [K1]",
+            "The proposal changed the question. Instead of continuing to argue over which clan should prevail, they agreed to entrust the choice to someone whose arrival had not yet been determined. [K1]"
+          ]
+        },
+        {
+          "anchor": "story-5",
+          "title": "The man they accepted",
+          "paragraphs": [
+            "Muhammad ﷺ was the first to enter. The waiting men recognised him as al-Amin, the trustworthy one, and accepted him to settle the dispute. [K1]",
+            "Their response rested on the life they already knew. He had lived among them, worked among them and taken part in their affairs. He was not arriving as the leader of a public mission; revelation had not yet begun. [K1, K3]",
+            "He asked for a cloth. He placed the Black Stone on it and asked representatives of the clans to take hold of the cloth together. The object of their rivalry could now be raised through a shared action. [K1]",
+            "They lifted it to the required height. Muhammad ﷺ then put the Stone into position himself. The clans had participated, and the rebuilding could continue. [K1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/kaaba-rebuilding-part2.png",
+            "side": "left",
+            "alt": "A cloth and dark stone beside stacks of building stone",
+            "caption": "Conceptual objects associated with the rebuilding story. No people are depicted, and the stone, cloth and architecture are not verified reconstructions."
+          }
+        },
+        {
+          "anchor": "story-6",
+          "title": "The part left outside",
+          "paragraphs": [
+            "The rebuilt House did not include the whole area of the earlier foundations. The funds available for the work were insufficient, so an area to the north remained outside the building. It is associated with al-Hijr, also commonly called the Hatim. [K1, K4]",
+            "The door was raised above ground level. Years later, Aisha asked about the excluded area and the height of the doorway. The Prophet ﷺ explained that Quraysh had run short of money and had raised the door to control who could enter. [K4]",
+            "The familiar shape of a building can hide decisions made during its history. Here, a later conversation preserved an explanation of what had been left out and why access had been raised. [K4]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "K4",
+              "title": "Sahih al-Bukhari 1584",
+              "meaning": "The Prophet ﷺ explained to Aisha that Quraysh’s funds had been insufficient to include the whole area and that the raised doorway allowed them to control entry.",
+              "context": "A conversation after revelation about the earlier rebuilding. It does not independently narrate the Black Stone arbitration."
+            }
+          ]
+        },
+        {
+          "anchor": "story-7",
+          "title": "A change he chose not to make",
+          "paragraphs": [
+            "Aisha also heard him explain why he did not rebuild the House again upon the earlier foundations. His people had only recently left their former religious life, and he was concerned about how they would receive the change. [K5]",
+            "This later decision belongs to another time, after Islam. It is included beside the reconstruction to show that knowing how a building had changed did not automatically mean changing it again immediately. [K5]",
+            "The two episodes are different: one resolves a dispute before revelation; the other considers a community’s circumstances afterwards. Both ask the reader to notice the people affected by a decision, not only the decision itself. [K1, K5]"
+          ],
+          "timeLabel": "A later decision · after revelation",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "K5",
+              "title": "Sahih al-Bukhari 1586",
+              "meaning": "He told Aisha that concern for a people recently out of their former religious life kept him from rebuilding the House on the earlier foundations.",
+              "context": "Meaning in brief. A later teaching, not a continuation of the pre-revelation construction scene."
+            }
+          ]
+        },
+        {
+          "anchor": "story-8",
+          "title": "The city’s trust, before the message",
+          "paragraphs": [
+            "The dispute ended without the threatened fighting. A cloth had allowed representatives of rival clans to take part in the same act, and a man they trusted had placed the Stone. [K1]",
+            "Muhammad ﷺ returned to a life that still included his family, his people and the sanctuary. The public mission lay ahead. The reputation carried into that mission had been known in Makkah before its beginning. [K3]",
+            "The next chapter leaves the building work and turns towards the quieter years before revelation: his conduct among people, and the periods of worship he spent at Hira. [K3, K6]"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "id": "K1",
+          "title": "The Sealed Nectar · pp. 41–42",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. Flood damage, funds, al-Walid, clan work, Baqum, Abu Umayyah and the cloth arbitration. Historical Seerah material with earlier sources cited by the author. The full arbitration is not labelled Sahih on the authority of the separate stone-carrying report. Exact measurements, speeches, number of days and appearance of tools are not reconstructed."
+        },
+        {
+          "id": "K2",
+          "title": "Sahih al-Bukhari 3829",
+          "note": "Jabir’s account of carrying stones with al-Abbas and the waist-cloth incident. No picture depicts either person.",
+          "url": "https://sunnah.com/bukhari:3829"
+        },
+        {
+          "id": "K3",
+          "title": "The Sealed Nectar · pp. 42–43",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The pre-revelation reputation for honesty and the name al-Amin. Approximate date and age follow the biographical chronology."
+        },
+        {
+          "id": "K4",
+          "title": "Sahih al-Bukhari 1584",
+          "note": "Later explanation of the excluded area and raised door. It independently supports those architectural points, not all the details of the earlier arbitration.",
+          "url": "https://sunnah.com/bukhari:1584"
+        },
+        {
+          "id": "K5",
+          "title": "Sahih al-Bukhari 1586",
+          "note": "The later explanation to Aisha about not rebuilding upon the earlier foundations because of the people’s recent religious transition.",
+          "url": "https://sunnah.com/bukhari:1586"
+        },
+        {
+          "id": "K6",
+          "title": "The Sealed Nectar · p. 44",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The transition towards periods of retreat at Hira. The first revelation belongs to Part 3."
+        }
+      ],
+      "profiles": [
+        {
+          "id": "al-abbas",
+          "name": "Al-Abbas",
+          "role": "The uncle carrying stones",
+          "relationship": "Son of Abdul-Muttalib · a paternal uncle",
+          "storyAnchor": "story-3",
+          "refs": [
+            "K2"
+          ],
+          "paragraphs": [
+            "Al-Abbas worked with Muhammad ﷺ carrying stones during the rebuilding. The hadith gives a specific incident involving the two of them.",
+            "He is not the uncle Abu Talib, who had been the guardian. Distinguishing the uncles makes the family’s different roles easier to follow."
+          ],
+          "aliases": [
+            "al-Abbas",
+            "Al-Abbas"
+          ]
+        },
+        {
+          "id": "al-walid",
+          "name": "Al-Walid ibn al-Mughirah",
+          "role": "The man who began the demolition",
+          "relationship": "A leading man of Makkah",
+          "storyAnchor": "story-2",
+          "refs": [
+            "K1"
+          ],
+          "paragraphs": [
+            "Al-Walid began taking down the damaged structure when others hesitated. They joined when no harm followed.",
+            "His role in this chapter is the beginning of the rebuilding work. The later story of his response to the message belongs to later parts."
+          ],
+          "aliases": [
+            "Al-Walid ibn al-Mughirah",
+            "Al-Walid"
+          ]
+        },
+        {
+          "id": "abu-umayyah",
+          "name": "Abu Umayyah ibn al-Mughirah",
+          "role": "The elder who proposed a way forward",
+          "relationship": "An elder in the historical arbitration account",
+          "storyAnchor": "story-4",
+          "refs": [
+            "K1"
+          ],
+          "paragraphs": [
+            "Abu Umayyah proposed asking the first person to enter the sanctuary to decide the dispute. The parties agreed to his suggestion.",
+            "That agreement made room for an accepted decision. He proposed the procedure; Muhammad ﷺ supplied the cloth and the solution."
+          ],
+          "aliases": [
+            "Abu Umayyah ibn al-Mughirah",
+            "Abu Umayyah"
+          ]
+        },
+        {
+          "id": "baqum",
+          "name": "Baqum",
+          "role": "A craftsman in the reconstruction",
+          "relationship": "Named in the historical building account",
+          "storyAnchor": "story-2",
+          "refs": [
+            "K1"
+          ],
+          "paragraphs": [
+            "The biography names Baqum as a craftsman working on the rebuilding. His work belongs to the practical side of the undertaking.",
+            "The chapter retains the name without inventing conversations, a life story or an exact visual reconstruction of his work."
+          ],
+          "aliases": [
+            "Baqum"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Al-Abbas",
+          "The uncle carrying stones"
+        ],
+        [
+          "Al-Walid ibn al-Mughirah",
+          "The man who began the demolition"
+        ],
+        [
+          "Abu Umayyah ibn al-Mughirah",
+          "The elder who proposed a way forward"
+        ],
+        [
+          "Baqum",
+          "A craftsman in the reconstruction"
+        ]
+      ],
+      "glance": {
+        "summary": "A shared building project became a dispute over honour. The cloth arbitration, the work of the clans and the later explanation of the building’s shape reveal different parts of the story.",
+        "when": "c. 605 CE in the traditional chronology",
+        "where": "The sanctuary in Makkah",
+        "people": "Quraysh; al-Abbas; al-Walid; Abu Umayyah; Baqum",
+        "remember": "The arbitration and the architectural hadith are distinct sources",
+        "source": "Historical Seerah; Sahih al-Bukhari 3829, 1584 and 1586"
+      },
+      "connection": {
+        "title": "One undertaking, different roles",
+        "note": "The role guide follows K1–K2; it does not depict a verified plan of the building.",
+        "steps": [
+          [
+            "The clans",
+            "Families divided the work of rebuilding."
+          ],
+          [
+            "The elder",
+            "Abu Umayyah proposed an agreed method of arbitration."
+          ],
+          [
+            "The cloth",
+            "Representatives could lift the Stone together."
+          ],
+          [
+            "The placement",
+            "Muhammad ﷺ put it in position."
+          ]
+        ]
+      },
+      "reflections": [
+        "A solution may protect people’s dignity without giving every party exactly the victory they first demanded.",
+        "Before judging a decision, notice the responsibilities, resources and people involved."
+      ],
+      "question": "Could a shared task resolve a rivalry that words alone have not settled?",
+      "deeper": [
+        {
+          "title": "What does the hadith establish?",
+          "text": "The cited narrations independently support stone-carrying and later explanations of the building. The fuller cloth arbitration comes from the historical biography and is identified as such."
+        },
+        {
+          "title": "Why are the illustrations labelled conceptual?",
+          "text": "The pictures help locate the scene in the imagination without claiming verified clothing, dimensions, tools or an exact image of the Black Stone."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "part": 2,
+      "slug": "the-quiet-before-revelation",
+      "title": "The quiet before revelation",
+      "lead": "Before the public call, Makkah already knew a man who kept ties and helped others. Above the town, periods of worship at Hira became part of his life. The next part begins with what happened there.",
+      "period": "The years approaching c. 610 CE",
+      "place": "Makkah and its surroundings",
+      "art": "seerah-art/hira-retreat-part2.png",
+      "artAlt": "An empty cave looking towards Arabian hills, with water and provisions; conceptual illustration",
+      "sections": [
+        {
+          "anchor": "story-1",
+          "title": "A life already known in Makkah",
+          "paragraphs": [
+            "By the years before revelation, Muhammad ﷺ had lived among the people of Makkah through childhood, work and marriage. They had seen him in family life and in dealings beyond his own household. His reputation did not begin with the public call. [V1]",
+            "He was known for truthfulness and for keeping faith with people who relied on him. The rebuilding of the Kaaba had brought that trust into a public dispute, but it was not its beginning. [V1]",
+            "Khadijah knew that conduct within their shared life. When revelation later brought him home in fear, she would point to the care he had shown relatives and those in difficulty, his hospitality and his help in times of trouble. Those words looked back upon what he already did. [V1]",
+            "The message was still to come. The man who would carry it was already known to the people around him. [V1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/merchant-market-story.png",
+            "side": "right",
+            "alt": "Everyday goods and scales in an empty market courtyard",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-2",
+          "title": "Among his people, apart from their idols",
+          "paragraphs": [
+            "Makkah’s religious life still included the idols and inherited practices introduced in Part 1. Muhammad ﷺ did not share that devotion. His conduct before the mission included rejection of the idols and of the sacrifices dedicated to them. [V1]",
+            "Living differently did not mean having no connection with the town. He had worked, married and taken part in useful undertakings among his people. He had helped with the rebuilding of their sanctuary and resolved a dispute between its leading families. [V1]",
+            "These were years in which a household, public trust and a distinct religious life existed together. The beginning of revelation should not be imagined as the first moment in which anyone noticed his honesty or the first moment in which he turned away from idols. [V1]",
+            "Nor should the later forms of Muslim worship simply be placed unchanged into these earlier years. The public message and its revealed instructions were yet to begin. [V3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/kaaba-sanctuary-story.jpg",
+            "side": "left",
+            "alt": "A simple sanctuary among low buildings and rocky hills",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-3",
+          "title": "A cave above the town",
+          "paragraphs": [
+            "In the hills near Makkah was the cave of Hira. Muhammad ﷺ spent periods there in worship, away from the daily activity of the town. The household remained the place from which he went and to which he returned. [V2]",
+            "He took provisions for his stay and returned to Khadijah for more before going back to Hira. [V3]",
+            "The cave was not a new city or another household. It was a place of seclusion in the country above the town where his family lived. [V2]",
+            "The quiet of this setting becomes important because of what came next. This part leaves him at Hira; the encounter itself opens Part 3."
+          ],
+          "illustration": {
+            "src": "seerah-art/hira-retreat-part2.png",
+            "side": "right",
+            "alt": "An empty cave looking onto rocky hills, with a water skin and food bundle",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-4",
+          "title": "Dreams and the beginning of a change",
+          "paragraphs": [
+            "Aisha’s account begins with true dreams, followed by a love of seclusion and worship at Hira. [V3]",
+            "These are the signs at the threshold. This part follows the years before the public mission; Part 3 opens with the encounter itself.",
+            "The Quran would later remind the people addressed by the Prophet ﷺ that he had lived among them for a lifetime before it. The life already known in Makkah and the revelation now approaching are different parts of one connected story. [V4]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "V3",
+              "title": "Sahih al-Bukhari 3",
+              "meaning": "Aisha’s narration opens with dreams and worship at Hira, with returns to Khadijah for provisions.",
+              "context": "The opening of the narration only. The first encounter and Khadijah’s response continue in Part 3."
+            },
+            {
+              "kind": "quran",
+              "ref": "V4",
+              "surah": 10,
+              "from": 16,
+              "to": 16,
+              "title": "Surah Yunus · 10:16",
+              "context": "A later revealed passage referring to the lifetime already spent among the people before the Quran was recited to them."
+            }
+          ]
+        },
+        {
+          "anchor": "story-5",
+          "title": "The people at the threshold",
+          "paragraphs": [
+            "Khadijah was at home in Makkah, his wife of many years. Ali and Zayd were already close to the household. When the message came, the first responses would begin within these existing relationships. [V5]",
+            "Waraqah ibn Nawfal, Khadijah’s cousin, had become a Christian and knew earlier scripture. He enters the story in Part 3. [V3]",
+            "Aisha narrated the opening account. She was its later transmitter, not a participant in the pre-revelation retreats. [V3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "side": "left",
+            "alt": "A quiet empty courtyard at the end of the day",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-6",
+          "title": "Where this part leaves the journey",
+          "paragraphs": [
+            "Part 1 followed the child: his town, his mother, the nursing family and the relatives who cared for him. Part 2 has followed the work, marriage and relationships of adult life, and the trust shown in a dispute at the House. [V1, V5]",
+            "Now the story has reached Hira. The family has not disappeared, nor has the city below. The next event will bring the man in the cave back to the wife who knows him, and carry the household into the beginning of a public message. [V3]",
+            "The next part opens with the first revelation. Here, the reader has met the people and the life that came before it. [V3]"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "id": "V1",
+          "title": "The Sealed Nectar · pp. 42–43",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. Public reputation, conduct, rejection of idols and Khadijah’s later description of established character. Speculative inner monologues, exact retreat schedules and embellishments are not added."
+        },
+        {
+          "id": "V2",
+          "title": "The Sealed Nectar · p. 44",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The setting and periods of retreat at Hira. Exact cave dimensions, distances, unrecorded prayers and speculative psychological explanations are not reconstructed."
+        },
+        {
+          "id": "V3",
+          "title": "Sahih al-Bukhari 3",
+          "note": "Opening account: dreams, Hira and provisions; Waraqah’s relationship and Christian scriptural background. Aisha is the narrator. The encounter itself belongs to Part 3.",
+          "url": "https://sunnah.com/bukhari:3"
+        },
+        {
+          "id": "V4",
+          "title": "Quran 10:16",
+          "note": "A later passage invoking the lifetime already lived among the people. It is not a verse being recited during a pre-revelation retreat.",
+          "url": "./quran.html#verse-10-16"
+        },
+        {
+          "id": "V5",
+          "title": "The Sealed Nectar · pp. 41, 49",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The marriage and family circle, including Ali and Zayd before their response to the call. Earlier chapters in Parts 1–2 follow the people introduced here."
+        }
+      ],
+      "profiles": [
+        {
+          "id": "khadijah",
+          "name": "Khadijah",
+          "role": "The wife to whom he returned",
+          "relationship": "The home in Makkah",
+          "storyAnchor": "story-1",
+          "refs": [
+            "V1"
+          ],
+          "paragraphs": [
+            "Khadijah shared the life whose conduct she would later recall when he came home in fear. She knew the years of care and honesty that preceded revelation.",
+            "The next part follows her response to the first revelation. She is introduced here in the relationship already established over many years."
+          ],
+          "aliases": [
+            "Khadijah"
+          ]
+        },
+        {
+          "id": "waraqah",
+          "name": "Waraqah ibn Nawfal",
+          "role": "A cousin who will enter the next scene",
+          "relationship": "Khadijah’s cousin · familiar with earlier scripture",
+          "storyAnchor": "story-5",
+          "refs": [
+            "V3"
+          ],
+          "paragraphs": [
+            "Waraqah was Khadijah’s Christian cousin, familiar with earlier scripture.",
+            "His meeting after the first revelation belongs to Part 3."
+          ],
+          "aliases": [
+            "Waraqah ibn Nawfal",
+            "Waraqah"
+          ]
+        },
+        {
+          "id": "aisha",
+          "name": "Aisha",
+          "role": "The narrator of the opening account",
+          "relationship": "A later transmitter, not a participant in the retreat",
+          "storyAnchor": "story-4",
+          "refs": [
+            "V3"
+          ],
+          "paragraphs": [
+            "Aisha narrated the account of revelation’s beginning.",
+            "She is the later transmitter, not a participant in these retreats."
+          ],
+          "aliases": [
+            "Aisha"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Khadijah",
+          "The wife to whom he returned"
+        ],
+        [
+          "Waraqah ibn Nawfal",
+          "A cousin who will enter the next scene"
+        ],
+        [
+          "Aisha",
+          "The narrator of the opening account"
+        ]
+      ],
+      "glance": {
+        "summary": "An established life of honesty and family care led into periods of worship at Hira. This chapter reaches the threshold of revelation and introduces the people who will matter when it begins.",
+        "when": "The years approaching c. 610 CE",
+        "where": "Makkah and Hira",
+        "people": "Khadijah; the household; Waraqah and Aisha in distinct roles",
+        "remember": "The first revelation begins in Part 3",
+        "source": "Sahih al-Bukhari 3; Quran 10:16; historical Seerah"
+      },
+      "connection": {
+        "title": "The cave and the home",
+        "note": "The opening account: V3. Waraqah’s meeting follows in Part 3.",
+        "steps": [
+          [
+            "Worship",
+            "Periods of seclusion at Hira."
+          ],
+          [
+            "Provisions",
+            "Food taken for the stay."
+          ],
+          [
+            "Return",
+            "Back to Khadijah for further provisions."
+          ],
+          [
+            "The threshold",
+            "The first revelation will change what follows."
+          ]
+        ]
+      },
+      "reflections": [
+        "Knowing the years before a great event can make the people within it easier to understand.",
+        "Distinguish a person who took part in an event from the narrator through whom its account reaches us."
+      ],
+      "question": "What do the ordinary relationships before an event help you understand about the response to it?",
+      "deeper": [
+        {
+          "title": "Why stop before the encounter?",
+          "text": "Part 2 follows the life before the public mission. Part 3 begins with the first revelation and the responses of Khadijah, Waraqah and the first believers."
+        },
+        {
+          "title": "What has not been imagined?",
+          "text": "The chapter does not invent the words of prayers, thoughts in solitude, a rigid retreat calendar or a visual depiction of the Prophet ﷺ or an angel."
+        }
+      ]
     }
   ]
 }
