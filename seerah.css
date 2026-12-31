@@ -51,7 +51,7 @@ html body .seerah-main .seerah-stop[aria-pressed=true]{background:#214d3a;color:
 .seerah-approach{display:grid;grid-template-columns:1.2fr 1fr;gap:35px;margin:48px 0}.seerah-approach>div>p:not(.seerah-eyebrow),.seerah-approach>aside>p:not(.seerah-eyebrow){font:15px/1.9 var(--font-ui,Arial,sans-serif);color:var(--muted)}
 html body .seerah-approach aside{padding:28px 30px;background:#efe9d7;border:0;border-radius:8px;margin:0;max-width:none}
 .seerah-breadcrumb{display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;gap:12px;margin:25px 0;font:13px/1.8 var(--font-ui,Arial,sans-serif)}.seerah-breadcrumb a{display:inline-flex;align-items:center;min-height:44px}
-.seerah-chapter-heading{margin-top:20px}.seerah-chapter-intro{display:flex;justify-content:space-between;gap:45px;align-items:flex-end;margin-bottom:30px}.seerah-chapter-intro>p{font:20px/1.8 var(--font-reading,Georgia,serif);max-width:620px;margin:0;color:var(--muted)}.seerah-chapter-intro>div{border-left:1px solid var(--line);padding-left:22px;min-width:210px;font:13px/1.9 var(--font-ui,Arial,sans-serif);color:var(--muted)}.seerah-chapter-intro span{display:block}
+.seerah-chapter-heading{margin-top:20px}.seerah-chapter-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,28%);gap:36px;align-items:start;margin-bottom:30px}.seerah-chapter-intro>p{font:20px/1.8 var(--font-reading,Georgia,serif);max-width:none;min-width:0;margin:0;color:var(--muted)}.seerah-chapter-intro>div{border-left:1px solid var(--line);padding-left:22px;min-width:0;font:13px/1.9 var(--font-ui,Arial,sans-serif);color:var(--muted)}.seerah-chapter-intro>div>span{display:block}
 .seerah-chapter-art{display:block;width:100%;height:auto;aspect-ratio:16/7;object-fit:cover;object-position:center 55%;border-radius:9px}.seerah-art-sprite{background-size:200% 200%;background-repeat:no-repeat}
 .seerah-reading-tools{display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;gap:20px;padding:12px 0;border-block:1px solid var(--line);font:13px/1.7 var(--font-ui,Arial,sans-serif)}.seerah-reading-tools>a{display:inline-flex;align-items:center;min-height:44px}.seerah-reading-tools>label{margin-left:auto}
 html body.seerah-page .seerah-main article.seerah-reader{display:block;grid-column:auto;width:100%;min-width:0;max-width:740px;margin:55px auto 0;padding:0;border:0;background:transparent!important;box-shadow:none}
@@ -198,3 +198,49 @@ html body .seerah-person .seerah-person-relation{font:12px/1.8 var(--font-ui,Ari
 .seerah-person-links{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font:11px/1.8 var(--font-ui,Arial,sans-serif)}.seerah-person-links span{flex:none}.seerah-person-links span>a{color:var(--gold)}
 @media(max-width:700px){.seerah-person-grid{grid-template-columns:1fr;gap:17px}.seerah-person{padding:24px 20px}.seerah-person-jumps{gap:7px}.seerah-person-jumps a{font-size:11px;padding:8px 11px}.seerah-person-directory{margin-top:35px}.seerah-reader .seerah-person p{font-size:16px}.seerah-report-label>a{display:inline-block;margin-left:0;margin-right:8px}}
 @media print{.seerah-person{break-inside:avoid}.seerah-person-jumps,.seerah-person-links{display:none}}
+
+/* Match the chapter body and progress panel to At a glance. */
+html body.seerah-page .seerah-main article.seerah-reader{max-width:1080px}
+html body.seerah-page .seerah-reader-tracker{width:100%;max-width:1080px}
+.seerah-chapter-page .seerah-reading-tools{max-width:1080px;margin-inline:auto}
+body.seerah-page{--story-card:#f3eddf}
+html[data-theme=dark] body.seerah-page{--story-card:#1a302c}
+html body.seerah-page .seerah-reader .seerah-story-section{padding:30px 34px;margin:0 0 28px;border:1px solid var(--line);border-radius:14px;background:var(--story-card)!important;color:var(--ink)}
+html body .seerah-reader .seerah-story-section>h2{margin-top:0}
+.seerah-story-section>p:last-child{margin-bottom:0}
+.seerah-reader>.seerah-feature{margin:28px 0;width:100%}
+/* Each person starts as a clickable header, with their story beneath it. */
+html body.seerah-page .seerah-reader details.seerah-person{display:block;align-self:start;margin:0;padding:0;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:13px;background:var(--surface)!important;overflow:hidden}
+.seerah-person>summary{display:block;position:relative;cursor:pointer;list-style:none;padding:24px 48px 24px 23px;color:var(--ink);min-height:145px}
+.seerah-person>summary::-webkit-details-marker{display:none}
+.seerah-person>summary::after{content:'+';position:absolute;right:20px;top:24px;font:24px/1 var(--font-ui,Arial,sans-serif);color:var(--gold)}
+.seerah-person[open]>summary::after{content:'−'}
+.seerah-person>summary:focus-visible{outline:2px solid var(--gold);outline-offset:-5px;border-radius:10px}
+.seerah-person>summary:hover{background:var(--story-card)}
+.seerah-person>summary>span{display:block}
+html body .seerah-person .seerah-person-name{font:400 24px/1.4 var(--font-reading,Georgia,serif);margin:8px 0 12px;color:var(--ink)}
+html body .seerah-person>summary .seerah-person-relation{border:0;padding:0;margin:0}
+.seerah-person-body{padding:0 23px 24px}
+.seerah-person[open]>summary{padding-bottom:20px}
+.seerah-person[open]>.seerah-person-body{border-top:1px dashed var(--line);padding-top:20px}
+@media(max-width:700px){html body.seerah-page .seerah-reader .seerah-story-section{padding:25px 20px;margin-bottom:22px;border-radius:12px}.seerah-person>summary{padding:24px 44px 24px 20px;min-height:130px}.seerah-person-body{padding-inline:20px}.seerah-person>summary::after{right:17px}}
+@media print{.seerah-person-body{display:block!important}.seerah-person>summary::after{display:none}}
+
+/* Keep the lead fluid; only chapter facts form separate rows. */
+@media(max-width:850px){.seerah-chapter-intro{display:block}.seerah-chapter-intro>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 20px;margin-top:22px;padding:16px 0 0;border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:420px){.seerah-chapter-intro>div{grid-template-columns:1fr;gap:4px}}
+
+/* Let every profile header fill its card, including the hover target. */
+html body.seerah-page .seerah-reader .seerah-person>summary{width:100%;max-width:none;margin:0;box-sizing:border-box}
+html body.seerah-page .seerah-reader details.seerah-person:has(>summary:hover),html body.seerah-page .seerah-reader details.seerah-person:has(>summary:focus-visible){background:var(--story-card)!important}
+
+/* Previous, back and next share the same pointer and keyboard feedback. */
+html body.seerah-page .seerah-chapter-navigation>a{transition:background-color .15s,border-color .15s}
+html body.seerah-page .seerah-chapter-navigation>a:is(:hover,:focus-visible){background:var(--story-card)!important;border-color:var(--gold)!important;color:var(--ink)!important}
+html body.seerah-page .seerah-chapter-navigation>a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* Chapter number, title and duration share their first text baseline. */
+.seerah-stage-chapters a{grid-template-columns:2ch minmax(0,1fr) 44px;align-items:first baseline}
+.seerah-stage-chapters a>:is(.seerah-chapter-number,strong,small){align-self:baseline;padding-top:0;margin:0}
+.seerah-stage-chapters a>.seerah-chapter-number{font-variant-numeric:tabular-nums}
+.seerah-stage-chapters a>small{justify-self:stretch;text-align:left;font-variant-numeric:tabular-nums}
