@@ -15,3 +15,17 @@
 Latest successful Worker version: `01de6504-83e2-4e5c-b887-638bd2ba8908`.
 
 - The owner reported an invalid-sitekey widget error and supplied the copied public key. Corrected its final character from digit zero to uppercase O (`0x4AAAAAAHFsechDz-kYndpO`), redeployed, and confirmed the live config endpoint serves the corrected key. A successful real challenge/submission still needs confirmation.
+
+
+## Site-wide comments and private inbox — local update
+
+The local build now includes 81 public discussion threads, private feedback/corrections across the website, direct Contact Us submissions, and an authenticated private moderator inbox. Private records have no publishing operation and expire after 90 days.
+
+This update has **not** been applied to production. Before publishing these website changes:
+
+1. Apply pending D1 migration `0002_private_submissions.sql` to the existing database.
+2. Deploy the updated Worker, including generated `threads.mjs` and `pages.mjs`.
+3. Confirm `/api/reflections/config` reports `privateSubmissions:true`, then publish the rebuilt website through the normal owner workflow.
+4. Complete a real browser security challenge and confirm a private message appears only in the authenticated inbox. Local checks mock external services and do not replace this live check.
+
+All nine local Worker test groups pass, covering the existing public comment flow and the new private inbox. No real visitor submissions or notification emails were sent during testing. The existing live Worker version listed above remains unchanged by this update.

@@ -4,11 +4,11 @@ This adds a Cloudflare Worker and D1 alongside the existing **GitHub Pages** web
 
 ## What is included
 
-- Moderated guest reflections on 7 stories and 13 dedicated dua pages. Future builds register new story/dua pages in `threads.mjs`; redeploy the Worker when this registry changes.
+- Moderated public comments across ordinary website pages, retaining existing story/dua thread IDs. Site builds regenerate `threads.mjs` and the allowed page registry `pages.mjs`; redeploy the Worker when either registry changes. Contact, moderation, privacy, personal-reading and offline pages do not host public discussions.
 - Private email fields, reviewed visitor replies, clearly marked team replies, reports, pagination and abuse limits.
 - A static owner dashboard at `/moderate-reflections.html`. Its API requires a verified Cloudflare Access JWT **and** an authorised moderator email. A forged identity header alone never grants access.
 - A privacy/participation page, scheduled retention cleanup and optional owner notifications.
-- No comments on Quran, hadith/book readers or guided learning. Daily Dhikr was optional in the original plan and is not enabled.
+- Separate private feedback/correction forms across the website and direct browser submission on Contact Us. Private messages are stored separately and can never be approved or published. The authenticated dashboard includes a private inbox with review status, moderator notes and permanent deletion.
 - Public/administrative API responses are `no-store`; comments and moderation data are not included in the offline app shell. Local reading tools still work offline.
 
 ## 1. Prepare the account and private database
@@ -27,7 +27,7 @@ Copy the returned D1 database ID into `wrangler.jsonc`. Review the project's cur
 npm run migrate:remote
 ```
 
-The local schema is `migrations/0001_reflections.sql`. It creates comments, reports, rate limits and moderation audit records. All application queries bind values separately from SQL text.
+Apply both migrations in order. `migrations/0001_reflections.sql` creates comments, reports, rate limits and moderation audit records. `migrations/0002_private_submissions.sql` adds the separate private inbox and its audit log. For an existing installation, apply the pending second migration **before deploying the updated Worker**, then publish the rebuilt website after the service is ready. All application queries bind values separately from SQL text.
 
 ## 2. Protect the moderation API
 
@@ -58,7 +58,7 @@ npx wrangler secret put IP_SALT
 
 For `IP_SALT`, supply a randomly generated secret of at least 32 characters. This keys a daily hash used for abuse limits; raw IP addresses are not written to the application database. Do not use a real visitor's network address in test fixtures.
 
-The server checks Turnstile's result, hostname and action (`reflection` or `report`). It does not trust a successful browser widget alone. The visitor form also includes a honeypot, length limits and explicit participation consent. Default rate limits are 5 reflection attempts per 10 minutes per daily network hash, 15 per day per daily email hash, and 10 reports per hour per daily network hash. Shared networks can hit these limits; adjust them deliberately in `worker.mjs` if needed.
+The server checks Turnstile's result, hostname and action (`reflection`, `report` or `private_submission`). It does not trust a successful browser widget alone. The visitor form also includes a honeypot, length limits and explicit participation consent. Default rate limits are 5 reflection attempts per 10 minutes per daily network hash, 15 per day per daily email hash, and 10 reports per hour per daily network hash. Private forms have separate limits of 5 attempts per 10 minutes per daily network hash and 15 per day per daily email hash. Shared networks can hit these limits; adjust them deliberately in `worker.mjs` if needed.
 
 ## 4. Optional owner notifications
 
@@ -92,13 +92,13 @@ Before enabling the public form, test a real guest submission from the website, 
 
 ## Retention and operations
 
-The scheduled job runs daily at 03:17 UTC. It clears rate-limit records, removes reports older than 90 days and audit entries older than one year, erases private emails after 90 days, and removes stale pending/rejected message text after 90 days. Approved comments remain public until removed. Provider backups and security logs follow the hosting account's settings; review those separately. A permanent delete blanks the chosen message, display name and email and makes it impossible to approve again. Replies to an unpublished parent do not appear publicly.
+The scheduled job runs daily at 03:17 UTC. It clears rate-limit records, removes reports older than 90 days and audit entries older than one year, erases private emails after 90 days, and removes stale pending/rejected message text after 90 days. Private feedback, corrections and contact messages are removed after 90 days, including resolved messages; their action logs are removed after one year. Approved comments remain public until removed. Provider backups and security logs follow the hosting account's settings; review those separately. A permanent delete blanks the chosen message, display name and email and makes it impossible to approve again. Replies to an unpublished parent do not appear publicly.
 
-No HTML/Markdown is rendered from visitor text. Moderators should still check relevance, personal details, promotional content and religious claims before approval. Visitors' comments are not religious rulings. New topics/stories require a site rebuild and Worker redeploy to update the allowed thread registry.
+No HTML/Markdown is rendered from visitor text. Moderators should still check relevance, personal details, promotional content and religious claims before approval. Visitors' comments are not religious rulings. New pages/topics require a site rebuild and Worker redeploy to update the allowed thread registry.
 
 ## Tests
 
-`npm run check` exercises the schema, approved-only reads, private email exclusion, parameterised writes, pagination, reviewed replies, reports, abuse limits, consent, Turnstile hostname/action failures, idempotent retry, valid/forged/wrong-audience Access tokens, moderator allowlisting, permanent deletion and scheduled retention. It uses an isolated in-memory SQLite database and mocked external services; no real messages are sent.
+`npm run check` exercises the schema, approved-only reads, private email exclusion, parameterised writes, pagination, reviewed replies, reports, abuse limits, consent, Turnstile hostname/action failures, idempotent retry, valid/forged/wrong-audience Access tokens, moderator allowlisting, permanent deletion and scheduled retention. It also checks private/public separation, rejection of private publishing actions, private inbox authorisation, safe page context, Unicode message limits, notes, deletion, pagination and retention. It uses an isolated in-memory SQLite database and mocked external services; no real messages are sent.
 
 `npm run build` makes a local Worker bundle without publishing it. The site itself still rebuilds without npm using `node scripts/build-site.cjs`.
 

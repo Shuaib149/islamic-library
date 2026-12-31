@@ -9,7 +9,7 @@
 .reflections label,.reflections-admin label{display:grid;gap:8px;min-width:0;font:600 14px/24px var(--font-ui,Arial,sans-serif)}
 .reflections-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}.reflections-fields .reflections-wide{grid-column:1/-1}
 .reflections .reflections-consent{display:flex;align-items:flex-start;gap:10px;font-weight:400}.reflections input[type=checkbox]{width:22px;height:22px;min-height:22px;flex-shrink:0;accent-color:var(--ink,#173c35);margin:2px 0 0;padding:0}
-.reflections .reflections-trap{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.reflections .reflections-trap,.contact-form .reflections-trap{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
 .reflections details>summary{cursor:pointer;min-height:44px;line-height:24px;padding:10px 0;font-weight:600}.reflections-actions,.reflections-counts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
 .reflection-card,.moderation-card{box-sizing:border-box;min-width:0;padding:18px;margin:14px 0;border:1px solid var(--line,#d5ddcf);border-radius:9px;background:var(--surface,#fff)}
 .reflection-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.reflection-meta time{margin-inline-start:auto;font:12px/1.6 var(--font-ui,Arial,sans-serif);color:var(--muted,#63735f)}.reflection-team{padding:3px 8px;border:1px solid var(--gold,#ad853a);border-radius:20px;font-size:12px}
@@ -22,3 +22,12 @@ html[data-theme=dark] :is(.reflections,.reflection-card,.moderation-card,.reflec
 @media print{.reflections,.reflections-admin{display:none!important}}
 /* The shared page grid stretches sections unless their content width is explicit. */
 body.library-shell>main>.reflections{width:calc(100% - 32px);max-width:1180px;justify-self:center}
+/* Private submissions and public discussions have deliberately separate labels. */
+html body details.private-submissions{display:block;padding:24px 28px;background:var(--surface,#fff);border:1px solid var(--line,#d5ddcf);border-top:3px solid var(--gold,#ad853a)}
+.private-submissions>summary{cursor:pointer;display:list-item;list-style-position:inside;max-width:none;width:100%;margin:0;color:var(--ink,#173c35)}
+.private-submissions>summary>span{display:block;font:12px/1.8 var(--font-ui,Arial,sans-serif);color:var(--muted,#63735f);margin-top:5px}
+.private-submissions form{margin-top:20px}.private-submissions input[readonly]{width:100%;min-width:0;font-size:12px}
+.reflections-form select{width:100%;max-width:100%;padding:10px;border:1px solid var(--line,#d5ddcf);border-radius:7px;background:var(--surface,#fff);color:var(--ink,#173c35)}
+#privateInbox{border-top:2px solid var(--gold,#ad853a);margin-top:40px;padding-top:24px}#privateInbox .moderation-card textarea{display:block;width:100%;box-sizing:border-box;padding:12px;margin:10px 0 16px;border:1px solid var(--line,#d5ddcf);border-radius:8px;font:15px/1.8 var(--font-ui,Arial,sans-serif)}
+.contact-form>.reflections-consent{display:flex;align-items:flex-start;gap:10px;font-size:14px;margin:20px 0 8px}.contact-form>.reflections-consent input{width:20px;min-width:20px;min-height:20px;margin-top:3px}.contact-form>[data-security-mount]{margin:20px 0}
+@media(max-width:600px){html body details.private-submissions{padding:22px 18px}.private-submissions>summary>strong{font-size:18px}}

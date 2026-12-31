@@ -79,9 +79,9 @@ Run `node scripts/check-reading-state.cjs` for local goals, completion and backu
 
 ## Moderated community reflections
 
-Stories and dedicated dua pages now include themed reflections sections. Visitor comments and replies require approval; private emails are excluded from public responses. The protected owner dashboard supports approval, rejection, team replies, reports and permanent removal. Quran and book readers do not include comments.
+Ordinary website pages include moderated community comments. Visitor comments and replies require approval; email addresses are excluded from public responses. Private feedback and corrections use a separate moderator-only inbox, also used by Contact Us for direct browser submissions. Private messages cannot be published. The protected dashboard supports review status, private notes and permanent removal alongside the existing public moderation tools.
 
-The comments service is prepared for Cloudflare Workers + D1 alongside GitHub Pages. It remains disabled until its database, Turnstile and Cloudflare Access configuration are deployed. See [cloudflare/reflections/SETUP.md](cloudflare/reflections/SETUP.md) for activation and privacy/retention details. No Cloudflare resources or live notifications were created during local implementation. Site rebuilds regenerate the allowed thread registry; redeploy the Worker after adding a new story or dua category.
+The service uses Cloudflare Workers + D1 alongside GitHub Pages. The new private inbox is implemented locally: apply migration `0002_private_submissions.sql` and deploy the updated Worker before publishing the rebuilt website. See [cloudflare/reflections/SETUP.md](cloudflare/reflections/SETUP.md) and [deployment status](cloudflare/reflections/DEPLOYMENT-STATUS.md) for activation and privacy/retention details. Site rebuilds regenerate allowed thread/page registries; redeploy the Worker when those change. No live submissions or notifications were sent during local testing.
 
 Urdu prayers and their meaning-based categories are maintained in `sources/urdu-duas.json`. Run `node scripts/build-site.cjs` to regenerate the collection, dedicated pages and search index. Keep existing prayer IDs stable; label newly composed personal supplications separately from material based on Quran or hadith.
 
