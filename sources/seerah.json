@@ -23,7 +23,10 @@
       "title": "Revelation and the first community",
       "period": "c. 610–613 CE",
       "purpose": "The beginning of revelation and the people who first believed.",
-      "available": false
+      "available": true,
+      "art": "seerah-art/first-revelation-setting-part3.png",
+      "artAlt": "An empty cave above a distant town in ordinary dawn light",
+      "artCaption": "The beginning of revelation at Hira"
     },
     {
       "number": 4,
@@ -2704,6 +2707,1255 @@
         {
           "title": "What has not been imagined?",
           "text": "The chapter does not invent the words of prayers, thoughts in solitude, a rigid retreat calendar or a visual depiction of the Prophet ﷺ or an angel."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "part": 3,
+      "slug": "the-first-revelation",
+      "title": "The first revelation",
+      "lead": "An encounter at Hira brought Muhammad ﷺ home trembling. Khadijah listened, reassured him and took him to Waraqah. The life already known in Makkah had reached a new beginning.",
+      "period": "The beginning of revelation · traditionally c. 610 CE",
+      "place": "Makkah and Hira",
+      "art": "seerah-art/first-revelation-setting-part3.png",
+      "artAlt": "An empty cave above a distant town in natural dawn light; conceptual illustration",
+      "sections": [
+        {
+          "anchor": "story-1",
+          "title": "The retreat that did not end like the others",
+          "paragraphs": [
+            "Muhammad ﷺ had been spending periods of worship at Hira, taking provisions and returning to Khadijah between his stays. The cave belonged to a pattern already introduced in Part 2: time apart above the town, then a return to the household below. [F2]",
+            "This stay changed what came after it. An angel came to him and commanded him to recite. He answered that he was not a reader. The angel held him firmly, released him and repeated the command. This happened three times before the opening words of revelation were given. [F1]",
+            "The words began with the Lord who creates. The encounter did not begin with a plan Muhammad ﷺ had prepared to announce to the town. Revelation came to him at Hira. [F1, F3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/first-revelation-setting-part3.png",
+            "side": "right",
+            "alt": "An empty cave overlooking hills and a distant town at dawn",
+            "caption": "The setting of Hira, imagined without a person, angel or supernatural light. The dawn is ordinary landscape lighting, not a claim about the time of the encounter."
+          }
+        },
+        {
+          "anchor": "story-2",
+          "title": "Read in the name of your Lord",
+          "paragraphs": [
+            "The opening of Surah al-Alaq directs the reader to Allah as Creator. It speaks of the creation of the human being, the generosity of the Lord and the teaching of what human beings did not know. [F3]",
+            "The passage brings learning and dependence together. The human being receives knowledge; the source of that gift is the Lord who created. The pen appears within these first verses as an instrument of teaching. [F3]",
+            "The Lord who creates is also the Lord who teaches. The opening words place the human being before that generosity, receiving knowledge that was not already theirs. [F3]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "F3",
+              "surah": 96,
+              "from": 1,
+              "to": 5,
+              "title": "Surah al-Alaq · 96:1–5",
+              "context": "The opening passage associated with the first revelation. Arabic and Pickthall translation are reproduced unchanged from our Quran library."
+            }
+          ]
+        },
+        {
+          "anchor": "story-3",
+          "title": "Back to Khadijah",
+          "paragraphs": [
+            "He returned to Khadijah trembling and asked to be covered. Once his fear had eased, he told her what had happened and expressed concern for himself. [F4]",
+            "She reassured him by recalling his life among people: his care for relatives, hospitality, help for those in need and support in hardship. She did not dismiss him or leave him alone with the experience. [F4]",
+            "The qualities she named connect this moment with the earlier chapters. The man who had taken responsibility for work, a family and the rights of others had not become a stranger to her. She knew the conduct to which she was appealing. [F5]",
+            "Her response was followed by action. Khadijah went with him to her cousin Waraqah ibn Nawfal, a man familiar with earlier scripture. [F6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/wrapped-covering-part3.png",
+            "side": "left",
+            "alt": "A folded woven covering beside a clay lamp and water bowl",
+            "caption": "Objects recalling shelter and reassurance. No person is shown beneath the covering; the room is not a reconstruction of Khadijah’s home."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "F4",
+              "title": "Sahih al-Bukhari 3",
+              "meaning": "Khadijah reassured him by recalling his established kindness and support for people in difficulty.",
+              "context": "A concise summary of her response; the full narration is linked below."
+            }
+          ]
+        },
+        {
+          "anchor": "story-4",
+          "title": "Waraqah listens",
+          "paragraphs": [
+            "Waraqah ibn Nawfal was Khadijah’s cousin. He had become a Christian, knew earlier scripture and was by then elderly and blind. He listened while Muhammad ﷺ described the encounter. [F6]",
+            "Waraqah recognised a connection with the revelation given to Musa, Moses. He wished he could live to support Muhammad ﷺ when his people drove him out. The prospect of expulsion prompted a question: would his own people really do that? [F6]",
+            "He recognised a connection with earlier revelation and warned that the message would meet hostility. [F6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/pact-gathering-story.jpg",
+            "side": "right",
+            "alt": "Mats arranged in an empty shaded courtyard",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-5",
+          "title": "The familiar people in a changed moment",
+          "paragraphs": [
+            "Khadijah had been his wife long before this return from Hira. Her reassurance came from the relationship and the conduct already described in Part 2. She was not meeting him for the first time or responding to a public reputation alone. [F5]",
+            "Waraqah’s role was different. He listened to the experience and identified it in relation to earlier revelation. He was not presented as the source of the Quranic words or as a teacher who had prepared the encounter at Hira. [F6]",
+            "Aisha is the narrator through whom the opening account is transmitted. She belongs to the later transmission of the story, not to the group gathered in Khadijah’s home at its beginning. [F1]",
+            "Keeping these roles distinct helps the visitor follow the event: the recipient of revelation, the wife who reassured him, the cousin who listened and the narrator who preserved the account. [F1, F4, F6]"
+          ]
+        },
+        {
+          "anchor": "story-6",
+          "title": "The beginning, not the whole mission",
+          "paragraphs": [
+            "Waraqah died a short time later. Revelation then paused for a period. The precise length of that interval is not fixed here; what follows is the renewed call to rise and warn. [F6, F7]",
+            "The first encounter had brought revealed words, a return home and the response of people close to him. It had not yet told the whole story of how the message would reach Makkah. [F1, F4, F6]",
+            "The next chapter follows that movement: from the covering in which he sought comfort to the responsibility of addressing others. [F7]"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "id": "F1",
+          "title": "Sahih Muslim 160a",
+          "note": "The opening account transmitted by Aisha: retreats, the angel’s command and the three embraces. Original narrative summary, not a reproduction of the modern English translation.",
+          "url": "https://sunnah.com/muslim:160a"
+        },
+        {
+          "id": "F2",
+          "title": "The Sealed Nectar · p. 44",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. Hira and the periods of retreat. Exact night, cave dimensions, private prayers and visual details are not reconstructed."
+        },
+        {
+          "id": "F3",
+          "title": "Quran 96:1–5",
+          "note": "The opening revelation. Commentary is original prose and kept separate from the unchanged Quran text.",
+          "url": "./quran.html#verse-96-1"
+        },
+        {
+          "id": "F4",
+          "title": "Sahih al-Bukhari 3",
+          "note": "The return to Khadijah and her reassurance. Her actual response is summarised, without invented dialogue or a claim that Aisha witnessed the event.",
+          "url": "https://sunnah.com/bukhari:3"
+        },
+        {
+          "id": "F5",
+          "title": "The Sealed Nectar · pp. 41, 43",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The marriage and the established qualities Khadijah recalled. Provides the earlier life behind her response."
+        },
+        {
+          "id": "F6",
+          "title": "Sahih al-Bukhari 4953",
+          "note": "Waraqah’s background, recognition, warning and subsequent death. This is recognition of revelation, not an account of him composing or teaching the Quran.",
+          "url": "https://sunnah.com/bukhari:4953"
+        },
+        {
+          "id": "F7",
+          "title": "The Sealed Nectar · pp. 44–46",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The interval and renewed revelation. No disputed interval length or disconnected addition about events during the pause is narrated."
+        }
+      ],
+      "profiles": [
+        {
+          "id": "khadijah",
+          "name": "Khadijah",
+          "role": "The wife who reassured him",
+          "relationship": "A shared life before the first revelation",
+          "storyAnchor": "story-3",
+          "refs": [
+            "F4",
+            "F5"
+          ],
+          "paragraphs": [
+            "Khadijah listened when he returned frightened and recalled the kindness she knew in his conduct.",
+            "She followed reassurance with action, taking him to Waraqah."
+          ],
+          "aliases": [
+            "Khadijah"
+          ]
+        },
+        {
+          "id": "waraqah",
+          "name": "Waraqah ibn Nawfal",
+          "role": "The cousin who recognised the connection",
+          "relationship": "Khadijah’s cousin · familiar with earlier scripture",
+          "storyAnchor": "story-4",
+          "refs": [
+            "F6"
+          ],
+          "paragraphs": [
+            "Waraqah listened and connected the encounter with the revelation given to Moses.",
+            "He warned of hostility and wished he could support him."
+          ],
+          "aliases": [
+            "Waraqah ibn Nawfal",
+            "Waraqah"
+          ]
+        },
+        {
+          "id": "aisha",
+          "name": "Aisha",
+          "role": "The narrator of the opening account",
+          "relationship": "A later transmitter of these events",
+          "storyAnchor": "story-5",
+          "refs": [
+            "F1"
+          ],
+          "paragraphs": [
+            "Aisha transmitted the account of revelation’s beginning.",
+            "She is not placed inside the earlier scenes at Hira or in Khadijah’s home."
+          ],
+          "aliases": [
+            "Aisha"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Khadijah",
+          "The wife who reassured him"
+        ],
+        [
+          "Waraqah ibn Nawfal",
+          "The cousin who recognised the connection"
+        ],
+        [
+          "Aisha",
+          "The narrator of the opening account"
+        ]
+      ],
+      "glance": {
+        "summary": "The first revelation came at Hira. Muhammad ﷺ returned to Khadijah, whose reassurance led to Waraqah’s recognition and warning.",
+        "when": "Traditionally c. 610 CE; exact dating is qualified",
+        "where": "Hira and the household in Makkah",
+        "people": "Muhammad ﷺ, Khadijah, Waraqah; Aisha as narrator",
+        "remember": "Revelation, reassurance and recognition are different parts of the event",
+        "source": "Quran 96:1–5; Sahih Muslim 160a; Sahih al-Bukhari"
+      },
+      "connection": {
+        "title": "Follow the people and their roles",
+        "note": "A relationship guide to F1, F4 and F6; no scene or private speech is added.",
+        "steps": [
+          [
+            "At Hira",
+            "The angel’s command and the opening revelation."
+          ],
+          [
+            "At home",
+            "Khadijah listens and reassures him."
+          ],
+          [
+            "With Waraqah",
+            "Her cousin recognises the connection with earlier revelation."
+          ],
+          [
+            "The narrator",
+            "Aisha later transmits the account."
+          ]
+        ]
+      },
+      "reflections": [
+        "Notice how reassurance can begin with listening and with what one knows of a person’s life.",
+        "Read the source passage itself alongside the narrative built around it."
+      ],
+      "question": "What makes Khadijah’s reassurance more meaningful when you know the years that came before it?",
+      "deeper": [
+        {
+          "title": "Why are there no portraits or angel images?",
+          "text": "The illustrations establish settings and objects without portraying the Prophet ﷺ, his family, companions or an angel. They are conceptual, not reconstructed eyewitness scenes."
+        },
+        {
+          "title": "What does the account not date precisely?",
+          "text": "The chapter does not choose an exact night or a fixed length for the pause. It follows the shared sequence without turning debated chronology into certainty."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "part": 3,
+      "slug": "arise-and-warn",
+      "title": "Arise and warn",
+      "lead": "The words received at Hira were followed by a responsibility to carry the message. Revelation called Muhammad ﷺ from the covering in which he sought comfort to warning, worship and patient obedience.",
+      "period": "The earliest period of the mission · exact intervals uncertain",
+      "place": "Makkah",
+      "art": "seerah-art/wrapped-covering-part3.png",
+      "artAlt": "A folded covering, clay lamp and water bowl in a quiet room; conceptual illustration",
+      "sections": [
+        {
+          "anchor": "story-1",
+          "title": "An interval after the beginning",
+          "paragraphs": [
+            "Revelation did not become a public movement in a single scene. After the encounter at Hira there was an interval, followed by renewed revelation and a call to take up the work of warning. [W1]",
+            "The family and the town were still around Muhammad ﷺ. The change concerned what he had now been given to convey. A message received in seclusion would have to be carried into relationships, households and eventually the public life of Makkah. [W1]",
+            "The responsibility was not left to him to invent. The revealed commands that followed named the direction of his work and the conduct it required. [W1, W3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/wrapped-covering-part3.png",
+            "side": "right",
+            "alt": "A folded covering, lamp and bowl in an empty room",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-2",
+          "title": "The angel seen again",
+          "paragraphs": [
+            "While walking, Muhammad ﷺ heard a voice and looked up. He saw the angel who had come to him at Hira, between the sky and the earth. Frightened, he returned and asked to be wrapped. [W2]",
+            "The revelation that followed addressed the one wrapped in a covering and commanded him to rise and warn. Jabir ibn Abdullah transmitted this account of the resumption after the pause. [W2]",
+            "The account identifies this with a renewed encounter, not with a replacement for the first verses at Hira. The opening of al-Alaq and this call in al-Muddaththir have different places in the sequence. [W1, W2]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "W2",
+              "title": "Sahih al-Bukhari 4",
+              "meaning": "Jabir’s account recalls the angel seen again, the return for a covering and the command in al-Muddaththir to arise and warn.",
+              "context": "An account of renewed revelation after the pause; it does not supply an exact duration."
+            }
+          ]
+        },
+        {
+          "anchor": "story-3",
+          "title": "A command to rise",
+          "paragraphs": [
+            "Surah al-Muddaththir begins by addressing the one wrapped in a covering. The next command is to arise and warn. Attention moves from the shelter of the covering to a responsibility towards other people. [W3]",
+            "The following verses command the magnifying of the Lord, purification, the abandonment of defilement, and patience for the Lord’s sake. They also warn against giving in order to gain more. [W3]",
+            "The warning is therefore joined with duties for the messenger himself. The conduct of the person conveying the message belongs beside the words he conveys: worship, purity and perseverance are not separate from the task. [W3]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "W3",
+              "surah": 74,
+              "from": 1,
+              "to": 7,
+              "title": "Surah al-Muddaththir · 74:1–7",
+              "context": "The opening commands of the surah, associated with the renewed call to warning. No exact day is assigned here."
+            }
+          ]
+        },
+        {
+          "anchor": "story-4",
+          "title": "Beginning with the people close by",
+          "paragraphs": [
+            "The first responses began close to home. Khadijah believed. Ali ibn Abi Talib and Zayd ibn Harithah were already within the family circle, and Abu Bakr belonged to the people closely connected with Muhammad ﷺ. [W4]",
+            "These were different relationships. Khadijah was his wife. Ali was a young cousin living in the household. Zayd was a freed man close to the home. Abu Bakr was a friend whose own relationships would bring others into the growing circle. [W4]",
+            "The call was carried from person to person. Those who accepted it became people who learned, worshipped and lived by it, rather than simply an audience that heard an announcement and dispersed. [W4]",
+            "The next chapter follows them by name. Their different places in the town will matter as the community becomes more visible. [W4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "side": "left",
+            "alt": "An empty household courtyard with mats and simple vessels",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-5",
+          "title": "Learning to worship",
+          "paragraphs": [
+            "The early believers met Muhammad ﷺ in private and learned from the revelation that came to him. The short Makkan passages spoke about Allah, accountability, the life to come and the need to purify one’s conduct. [W5]",
+            "Prayer already belonged to this early life of belief. The biography describes believers withdrawing to places where they could pray away from hostile attention. The later establishment of the five daily prayers belongs to another point in the journey. [W5]",
+            "Surah al-Ala joins purification, remembrance of the Lord’s name and prayer, then turns the reader from preference for worldly life towards the more lasting life to come. These are themes through which the visitor can understand the formation of the early community. [W6]",
+            "Reading such a passage here does not assign every verse to one early gathering. It shows the teaching that shaped the believers, while the story keeps its uncertain dates distinct. [W5, W6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/early-learning-courtyard-part3.png",
+            "side": "right",
+            "alt": "Mats and a water vessel arranged for a small gathering in an empty courtyard",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "W6",
+              "surah": 87,
+              "from": 14,
+              "to": 17,
+              "title": "Surah al-Ala · 87:14–17",
+              "context": "A Makkan passage illustrating purification, remembrance, prayer and the life to come. It is not dated to a particular meeting."
+            }
+          ]
+        },
+        {
+          "anchor": "story-6",
+          "title": "Carrying a message into ordinary life",
+          "paragraphs": [
+            "Accepting the message did not remove the believers from Makkah. They still belonged to households and clans, earned their living and dealt with people who had not accepted what they believed. [W4, W5]",
+            "The first circle grew within that familiar setting. The same relationships that could bring someone to hear the message could also expose them to the questions and pressure of relatives. A family connection did not make every response identical. [W4, W5]",
+            "For the time being, teaching and invitation were often personal and private. The biography commonly describes this first phase as lasting about three years, before the widening of the public call. That is a broad historical period, not a day-by-day register of who believed when. [W5]",
+            "The call to arise and warn had begun a task. The next chapter follows the people whose acceptance turned an individual invitation into a community. [W4, W5]"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "id": "W1",
+          "title": "The Sealed Nectar · pp. 44–48",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The pause and the renewed responsibility of conveying revelation. Exact lengths and unconnected additions about the interval are not narrated."
+        },
+        {
+          "id": "W2",
+          "title": "Sahih al-Bukhari 4",
+          "note": "Jabir’s report of revelation resuming and the opening of al-Muddaththir. The duration of the pause is not given.",
+          "url": "https://sunnah.com/bukhari:4"
+        },
+        {
+          "id": "W3",
+          "title": "Quran 74:1–7",
+          "note": "The opening commands: warning, magnifying the Lord, purification and patience. Narrative explanation is original prose.",
+          "url": "./quran.html#verse-74-1"
+        },
+        {
+          "id": "W4",
+          "title": "The Sealed Nectar · pp. 49–50",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The first believers, relationships within the household, Abu Bakr and personal invitation. A strict ranking or same-day chronology is not imposed."
+        },
+        {
+          "id": "W5",
+          "title": "The Sealed Nectar · pp. 49–51",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. Private teaching, early prayer and the broad three-year phase. Precise prayer schedules and later ritual arrangements are not projected backwards."
+        },
+        {
+          "id": "W6",
+          "title": "Quran 87:14–17",
+          "note": "A Makkan passage illustrating the community’s teaching. It is not used to date an individual conversion or meeting.",
+          "url": "./quran.html#verse-87-14"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "jabir",
+          "name": "Jabir ibn Abdullah",
+          "role": "The narrator of renewed revelation",
+          "relationship": "A companion transmitting the account",
+          "storyAnchor": "story-2",
+          "refs": [
+            "W2"
+          ],
+          "paragraphs": [
+            "Jabir transmitted the account of the angel seen again and the command to arise and warn.",
+            "He is the narrator here, not someone placed beside the Prophet ﷺ in the encounter."
+          ],
+          "aliases": [
+            "Jabir ibn Abdullah",
+            "Jabir"
+          ]
+        },
+        {
+          "id": "khadijah",
+          "name": "Khadijah",
+          "role": "The first response within the home",
+          "relationship": "Wife and an early believer",
+          "storyAnchor": "story-4",
+          "refs": [
+            "W4"
+          ],
+          "paragraphs": [
+            "Khadijah accepted the message within the household whose earlier life she had shared.",
+            "Her belief and support belong at the beginning of the growing circle."
+          ],
+          "aliases": [
+            "Khadijah"
+          ]
+        },
+        {
+          "id": "abu-bakr",
+          "name": "Abu Bakr",
+          "role": "A friend whose invitation reached others",
+          "relationship": "An early believer in Makkah",
+          "storyAnchor": "story-4",
+          "refs": [
+            "W4"
+          ],
+          "paragraphs": [
+            "Abu Bakr accepted Islam and invited people he trusted to hear the message.",
+            "The following chapter introduces that work through the names of people who joined the first community."
+          ],
+          "aliases": [
+            "Abu Bakr"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Jabir ibn Abdullah",
+          "The narrator of renewed revelation"
+        ],
+        [
+          "Khadijah",
+          "The first response within the home"
+        ],
+        [
+          "Abu Bakr",
+          "A friend whose invitation reached others"
+        ]
+      ],
+      "glance": {
+        "summary": "Renewed revelation called Muhammad ﷺ to rise and warn. The message began to reach people close to him, while worship and learning formed the life of the first believers.",
+        "when": "The earliest mission; the pause is not assigned a fixed length",
+        "where": "Makkah",
+        "people": "Muhammad ﷺ; Khadijah; the first believers; Jabir as narrator",
+        "remember": "The command includes conduct, worship and perseverance",
+        "source": "Quran 74:1–7 and 87:14–17; Sahih al-Bukhari 4; historical Seerah"
+      },
+      "connection": {
+        "title": "What the command joins together",
+        "note": "The guide summarises W3. It is an explanation, not additional revealed wording.",
+        "steps": [
+          [
+            "Warn",
+            "A responsibility towards those who will hear."
+          ],
+          [
+            "Magnify",
+            "Direct worship to the Lord."
+          ],
+          [
+            "Purify",
+            "Keep conduct and worship joined."
+          ],
+          [
+            "Persevere",
+            "Be patient for the Lord’s sake."
+          ]
+        ]
+      },
+      "reflections": [
+        "Read responsibilities together with the conduct required to fulfil them.",
+        "A community can grow through patient teaching and ordinary relationships before it becomes publicly visible."
+      ],
+      "question": "What changes when a responsibility is treated as a way of living, rather than only something to say?",
+      "deeper": [
+        {
+          "title": "Did al-Muddaththir come before al-Alaq?",
+          "text": "The account used here concerns revelation resuming after the first encounter. It is not a claim that al-Muddaththir replaces al-Alaq as the first passage."
+        },
+        {
+          "title": "What is known about early prayer?",
+          "text": "Prayer precedes the later five-prayer obligation. This chapter avoids fixing disputed early schedules or using a later prayer scene as an illustration of an exact early ritual."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "part": 3,
+      "slug": "the-first-believers",
+      "title": "The first believers",
+      "lead": "The message reached a wife, a young cousin, a freed man and a friend—and then travelled through other relationships in Makkah. Learn the names and connections behind the first community.",
+      "period": "The early Makkan years · individual conversion dates vary",
+      "place": "Makkah",
+      "art": "seerah-art/early-learning-courtyard-part3.png",
+      "artAlt": "Mats and water vessels arranged in an empty shaded courtyard; conceptual illustration",
+      "sections": [
+        {
+          "anchor": "story-1",
+          "title": "Faith begins among people who know him",
+          "paragraphs": [
+            "Khadijah accepted the message from within the home. Ali ibn Abi Talib, the young cousin living in the household, and Zayd ibn Harithah, the freed man close to the family, were also among the first believers. [B1]",
+            "They did not share one identical relationship to Muhammad ﷺ. A wife, a cousin and a member of the wider household had known different parts of his life before the call. Their responses brought belief into the circle where his daily conduct was already familiar. [B1]",
+            "The titles attached to them later in Islamic history should not hide that beginning. Ali was not yet the adult leader who appears in later chapters. Zayd was not being introduced by a future military responsibility. They first appear here as people close to the home who accepted Islam. [B1]",
+            "Another response came from a friend outside that immediate household: Abu Bakr. His acceptance would carry the invitation into further relationships. [B1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "side": "right",
+            "alt": "A modest empty household courtyard",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-2",
+          "title": "Abu Bakr brings others to hear",
+          "paragraphs": [
+            "Abu Bakr was known among his people for his company, knowledge of family connections and business. People came to him, and he had relationships through which he could introduce others to what he had accepted. [B1, B2]",
+            "He invited people he trusted to Islam. Uthman ibn Affan, al-Zubayr ibn al-Awwam, Abd al-Rahman ibn Awf, Sa‘d ibn Abi Waqqas and Talhah ibn Ubaydullah are named in the biography among those who accepted through his efforts. [B2]",
+            "An individual decision had become an invitation to someone else. The growing circle did not depend only on people happening to hear Muhammad ﷺ in a public place. It also grew through the willingness of believers to speak to people who knew them. [B2]",
+            "These men will have distinct roles in later parts. Here, the connection to retain is the beginning: Abu Bakr introduced people from his own relationships to the message. [B2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/merchant-market-story.png",
+            "side": "left",
+            "alt": "Goods and scales in an empty market courtyard",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-3",
+          "title": "People from different places in the town",
+          "paragraphs": [
+            "The early believers were not all members of one clan or people with the same power. The biography names Bilal ibn Rabah, Khabbab ibn al-Aratt, Abdullah ibn Mas‘ud, Abu Ubaydah and Abu Salamah among those who joined the first circle. [B2]",
+            "It also names women, including Fatimah bint al-Khattab, the wife of Sa‘id ibn Zayd. She is not Fatimah, the daughter of Muhammad ﷺ. Distinguishing the two names will become important when the story turns to Umar’s family. [B2]",
+            "Ammar ibn Yasir recalled seeing a very small group with the Prophet ﷺ, including enslaved people, women and Abu Bakr. His recollection gives a glimpse of a community whose members did not all enter belief with equal protection in the town. [B3]",
+            "The report is a recollection of a small gathering, not a complete list of every believer in an exact conversion order. The different early reports need not be forced into one photograph of a single day. [B3]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "B3",
+              "title": "Sahih al-Bukhari 3660",
+              "meaning": "Ammar recalled an early small group that included enslaved people, women and Abu Bakr.",
+              "context": "A recollection of a particular early scene, not a complete census or a strict ranking of all conversions."
+            }
+          ]
+        },
+        {
+          "anchor": "story-4",
+          "title": "Names that should not blur together",
+          "paragraphs": [
+            "Al-Zubayr ibn al-Awwam belonged to this early circle. He is a different man from al-Zubayr ibn Abdul-Muttalib, the older uncle introduced in the account of the pact in Part 1. [B2, B4]",
+            "Ali ibn Abi Talib was the son of the guardian who had cared for Muhammad ﷺ. Zayd’s father was Harithah; the later correction of the name used for him was introduced in Part 2. A shared faith did not make their family relationships interchangeable. [B1, B5]",
+            "Uthman ibn Affan and Sa‘d ibn Abi Waqqas were among the people connected with Abu Bakr’s invitation. Learning their names now allows the visitor to recognise them when later events bring their individual actions into view. [B2]",
+            "The first community becomes easier to follow when it is understood as people, not only as a total. Each name belongs to a person with relationships through which the story will continue. [B1, B2]"
+          ]
+        },
+        {
+          "anchor": "story-5",
+          "title": "Meeting to learn",
+          "paragraphs": [
+            "The believers met Muhammad ﷺ privately and learned the revelation. The message concerned what they worshipped, how they lived and the accountability they would face beyond this life. Learning it was more than acquiring a new name for themselves. [B6]",
+            "Prayer became part of the shared life. The biography describes them seeking places away from hostile attention where they could worship. Their gatherings and the way they approached the town would change as the call became more visible. [B6]",
+            "Al-Arqam ibn Abi al-Arqam, a man of Banu Makhzum, was among the early believers. His house would later serve as a place for meeting and instruction when pressure increased. That later use of the house belongs with the circumstances followed in Part 4. [B2, B7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/early-learning-courtyard-part3.png",
+            "side": "right",
+            "alt": "Mats and water vessels in an empty shaded courtyard",
+            "caption": "A conceptual place for listening and learning, not a reconstruction of Dar al-Arqam."
+          }
+        },
+        {
+          "anchor": "story-6",
+          "title": "The message within the community",
+          "paragraphs": [
+            "The invitation did not give one clan ownership of the faith. A person’s belief was not measured simply by the protection or family standing they already possessed in Makkah. [B1, B2]",
+            "The Quran would address believers and remind them that human difference in peoples and tribes is for recognition, while honour before Allah rests on righteousness. That later revealed teaching is placed beside the early circle without assigning its revelation to these first years. [B8]",
+            "The contrast helps the visitor see the people already named: a prosperous friend such as Abu Bakr, a young relative such as Ali, a freed man such as Zayd, and people whose circumstances made them vulnerable. They could share belief without having the same history or the same safety in the town. [B1, B2, B3]",
+            "The difficulties that grew from those unequal circumstances will be followed in Part 4. The present chapter first gives the people a place in the story, before the account of what they endured. [B2, B7]"
+          ],
+          "timeLabel": "A later Quranic teaching beside the early community",
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "B8",
+              "surah": 49,
+              "from": 13,
+              "to": 13,
+              "title": "Surah al-Hujurat · 49:13",
+              "context": "A later revealed teaching on human peoples, tribes and righteousness. It is not dated to the first private gatherings."
+            }
+          ]
+        },
+        {
+          "anchor": "story-7",
+          "title": "From a circle to a wider call",
+          "paragraphs": [
+            "For a broad early period, teaching and invitation were often conducted within a limited circle. The biography describes roughly three years before the widening of the public call. Word nevertheless travelled through the town. [B6]",
+            "The people who heard could speak, ask, accept or refuse. As the number of believers grew, their faith was no longer simply a matter within one house. The message increasingly reached the awareness of people who did not share it. [B6]",
+            "The next chapter moves to the warning directed towards close relatives and the gathering at Safa. There the reputation of the man the town already knew would meet the demands of the message he now carried. [B6, B9]"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "id": "B1",
+          "title": "The Sealed Nectar · p. 49",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The household’s first believers and Abu Bakr. The chapter does not impose a disputed exact conversion ranking, age for Ali or same-day chronology."
+        },
+        {
+          "id": "B2",
+          "title": "The Sealed Nectar · pp. 49–50",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. Abu Bakr’s personal invitation, the named early believers, family distinctions and al-Arqam’s clan. Individual roles introduced here are not replaced with the offices people held decades later."
+        },
+        {
+          "id": "B3",
+          "title": "Sahih al-Bukhari 3660",
+          "note": "Ammar’s recollection of an early small group. It is treated as a scene he recalled, not an exhaustive register of every conversion.",
+          "url": "https://sunnah.com/bukhari:3660"
+        },
+        {
+          "id": "B4",
+          "title": "The Sealed Nectar · pp. 40–41, 50",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The two men named al-Zubayr: the paternal uncle in the pact account and ibn al-Awwam among the early believers."
+        },
+        {
+          "id": "B5",
+          "title": "Quran 33:5; Sahih Muslim 2425a",
+          "note": "The correction of Zayd’s name, already introduced in Part 2. The Quran passage is linked here; the earlier chapter also links the hadith.",
+          "url": "./quran.html#verse-33-5"
+        },
+        {
+          "id": "B6",
+          "title": "The Sealed Nectar · pp. 49–51",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. Private teaching, early prayer, the spreading news of the call and the broad three-year phase. Precise prayer schedules, meeting lists and exact conversion dates are not reconstructed."
+        },
+        {
+          "id": "B7",
+          "title": "The Sealed Nectar · pp. 62–63",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. Al-Arqam’s house as a centre during increasing pressure. This later connection is explicitly marked rather than placed within the first days of revelation."
+        },
+        {
+          "id": "B8",
+          "title": "Quran 49:13",
+          "note": "A later revealed teaching placed for reflection beside the early community, not a claim about when the verse was revealed.",
+          "url": "./quran.html#verse-49-13"
+        },
+        {
+          "id": "B9",
+          "title": "The Sealed Nectar · pp. 52–53",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The transition towards the public warning and Safa."
+        }
+      ],
+      "profiles": [
+        {
+          "id": "abu-bakr",
+          "name": "Abu Bakr",
+          "role": "A believer who invited others",
+          "relationship": "Friend and a connection to further households",
+          "storyAnchor": "story-2",
+          "refs": [
+            "B1",
+            "B2"
+          ],
+          "paragraphs": [
+            "Abu Bakr accepted Islam and used his relationships to invite people he trusted. The biography names several early believers who accepted through his efforts.",
+            "His role here is the friend carrying the invitation, before the later responsibilities that will appear in the journey."
+          ],
+          "aliases": [
+            "Abu Bakr"
+          ]
+        },
+        {
+          "id": "ali",
+          "name": "Ali ibn Abi Talib",
+          "role": "A young cousin within the home",
+          "relationship": "Son of Abu Talib",
+          "storyAnchor": "story-1",
+          "refs": [
+            "B1"
+          ],
+          "paragraphs": [
+            "Ali lived in the household and was among the first believers. His father was the uncle who had once cared for Muhammad ﷺ.",
+            "Knowing that relationship connects the earlier guardianship with the household in which Islam first took root."
+          ],
+          "aliases": [
+            "Ali ibn Abi Talib",
+            "Ali"
+          ]
+        },
+        {
+          "id": "zayd",
+          "name": "Zayd ibn Harithah",
+          "role": "A freed man in the family circle",
+          "relationship": "His father was Harithah",
+          "storyAnchor": "story-1",
+          "refs": [
+            "B1",
+            "B5"
+          ],
+          "paragraphs": [
+            "Zayd was close to the household and among the earliest believers. His earlier relationship was introduced in Part 2.",
+            "His identity is not interchangeable with that of a child by birth. The later instruction preserved his paternal name."
+          ],
+          "aliases": [
+            "Zayd ibn Harithah",
+            "Zayd"
+          ]
+        },
+        {
+          "id": "uthman",
+          "name": "Uthman ibn Affan",
+          "role": "One of those reached through Abu Bakr",
+          "relationship": "An early believer in Makkah",
+          "storyAnchor": "story-2",
+          "refs": [
+            "B2"
+          ],
+          "paragraphs": [
+            "Uthman is named among those who accepted through Abu Bakr’s invitation.",
+            "This chapter introduces the beginning of his belief; his family ties and later responsibilities will be followed where those events arise."
+          ],
+          "aliases": [
+            "Uthman ibn Affan"
+          ]
+        },
+        {
+          "id": "sad",
+          "name": "Sa‘d ibn Abi Waqqas",
+          "role": "A member of the early circle",
+          "relationship": "Named among those invited through Abu Bakr",
+          "storyAnchor": "story-2",
+          "refs": [
+            "B2"
+          ],
+          "paragraphs": [
+            "Sa‘d belongs to the group named in the biography’s account of Abu Bakr’s efforts.",
+            "He is introduced before the later episodes in which his own actions become central."
+          ],
+          "aliases": [
+            "Sa‘d ibn Abi Waqqas",
+            "Sa‘d"
+          ]
+        },
+        {
+          "id": "khabbab",
+          "name": "Khabbab ibn al-Aratt",
+          "role": "An early believer to remember",
+          "relationship": "Makkah’s first community",
+          "storyAnchor": "story-3",
+          "refs": [
+            "B2"
+          ],
+          "paragraphs": [
+            "Khabbab appears among the named early believers, beyond the immediate family of Muhammad ﷺ.",
+            "His suffering and steadfastness belong to the account of pressure in Part 4. Here he first receives a place in the community’s story."
+          ],
+          "aliases": [
+            "Khabbab ibn al-Aratt"
+          ]
+        },
+        {
+          "id": "al-arqam",
+          "name": "Al-Arqam ibn Abi al-Arqam",
+          "role": "A believer whose home would matter",
+          "relationship": "Banu Makhzum",
+          "storyAnchor": "story-5",
+          "refs": [
+            "B2",
+            "B7"
+          ],
+          "paragraphs": [
+            "Al-Arqam was an early believer from Banu Makhzum. His house would later be used for meeting and instruction.",
+            "The chapter marks that later connection without dating every early gathering to his house."
+          ],
+          "aliases": [
+            "Al-Arqam ibn Abi al-Arqam",
+            "Al-Arqam"
+          ]
+        },
+        {
+          "id": "ammar",
+          "name": "Ammar ibn Yasir",
+          "role": "The companion recalling a small beginning",
+          "relationship": "A witness to an early circle",
+          "storyAnchor": "story-3",
+          "refs": [
+            "B3"
+          ],
+          "paragraphs": [
+            "Ammar recalled an early gathering that included enslaved people, women and Abu Bakr.",
+            "His recollection gives a human glimpse of a small beginning, not an exhaustive conversion table."
+          ],
+          "aliases": [
+            "Ammar ibn Yasir"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Abu Bakr",
+          "A believer who invited others"
+        ],
+        [
+          "Ali ibn Abi Talib",
+          "A young cousin within the home"
+        ],
+        [
+          "Zayd ibn Harithah",
+          "A freed man in the family circle"
+        ],
+        [
+          "Uthman ibn Affan",
+          "One of those reached through Abu Bakr"
+        ],
+        [
+          "Sa‘d ibn Abi Waqqas",
+          "A member of the early circle"
+        ],
+        [
+          "Khabbab ibn al-Aratt",
+          "An early believer to remember"
+        ],
+        [
+          "Al-Arqam ibn Abi al-Arqam",
+          "A believer whose home would matter"
+        ],
+        [
+          "Ammar ibn Yasir",
+          "The companion recalling a small beginning"
+        ]
+      ],
+      "glance": {
+        "summary": "A household’s response grew into a wider circle through personal invitation. Learn the relationships and distinct names behind the first believers.",
+        "when": "The early Makkan years; conversion order is qualified",
+        "where": "Households and private gatherings in Makkah",
+        "people": "Khadijah, Ali, Zayd, Abu Bakr and the widening circle",
+        "remember": "Shared belief did not mean equal protection in the town",
+        "source": "Historical Seerah; Sahih al-Bukhari 3660; later Quranic teaching marked"
+      },
+      "connection": {
+        "title": "Four routes into the story",
+        "note": "A relationship guide to B1–B3, not an exhaustive conversion order.",
+        "steps": [
+          [
+            "The household",
+            "Khadijah, Ali and Zayd already knew daily life close to him."
+          ],
+          [
+            "Friendship",
+            "Abu Bakr accepted and invited others."
+          ],
+          [
+            "Further circles",
+            "People from different households heard the message."
+          ],
+          [
+            "Shared learning",
+            "Believers met to learn and worship."
+          ]
+        ]
+      },
+      "reflections": [
+        "Learn enough about each person to distinguish them from another person with a similar name.",
+        "A shared conviction can join people whose wealth, status and safety are very different."
+      ],
+      "question": "Whose experience becomes visible when a community is described through its members rather than only its leaders?",
+      "deeper": [
+        {
+          "title": "Who was first?",
+          "text": "Reports speak about people seen at particular times and sometimes distinguish adults, children, women or formerly enslaved people. The chapter avoids turning these accounts into a single contested ranking."
+        },
+        {
+          "title": "When did Dar al-Arqam become central?",
+          "text": "The supplied biography places the house’s use during increasing pressure. Its future importance is introduced here, while its circumstances belong to the following part."
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "part": 3,
+      "slug": "the-warning-at-safa",
+      "title": "The warning at Safa",
+      "lead": "The message was called into the hearing of relatives and the wider town. At Safa, the people acknowledged Muhammad’s ﷺ truthfulness—but that did not mean they would all accept his warning.",
+      "period": "The widening public call · traditionally around c. 613 CE",
+      "place": "Makkah",
+      "art": "seerah-art/safa-setting-part3.png",
+      "artAlt": "A rocky rise overlooking modest stone houses and surrounding hills; conceptual illustration",
+      "sections": [
+        {
+          "anchor": "story-1",
+          "title": "The warning reaches the nearest relatives",
+          "paragraphs": [
+            "The early circle had grown through personal invitation and private teaching. A further command directed Muhammad ﷺ to warn his nearest relatives. The message was to address the people whose names and family ties had surrounded him from childhood. [S1, S2]",
+            "The command did not leave those relatives outside the responsibility of hearing. Belonging to Quraysh or Banu Hashim could not stand in place of a response to Allah. [S2, S5]",
+            "The verses also direct gentleness towards the believers who follow him. Warning and care appear together; the task is not described only as confrontation with those who reject. [S2]",
+            "The passage below places the command before the account of the gathering. The visitor can read the words that frame the public responsibility. [S2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/safa-setting-part3.png",
+            "side": "right",
+            "alt": "A rocky rise overlooking modest stone houses and surrounding hills",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "S2",
+              "surah": 26,
+              "from": 214,
+              "to": 215,
+              "title": "Surah al-Shuara · 26:214–215",
+              "context": "The warning to near relatives and the direction of gentleness towards believers. The narrative does not reconstruct an exact day from the verses alone."
+            }
+          ]
+        },
+        {
+          "anchor": "story-2",
+          "title": "One family, different responses",
+          "paragraphs": [
+            "The historical account describes meetings with relatives from Banu Hashim and Banu al-Muttalib. Abu Talib remained willing to protect his nephew, while Abu Lahab opposed what he was bringing. [S3]",
+            "Both men were uncles, but their responses were not the same. Abu Talib’s protection did not mean he had accepted the faith, and Abu Lahab’s kinship did not prevent hostility. [S3]",
+            "The distinction matters because family protection had helped sustain Muhammad ﷺ from childhood. The public mission would test the same network of loyalties in a new way. [S3]"
+          ],
+          "reportLabel": "The family meetings · historical Seerah account",
+          "reportRef": "S3",
+          "illustration": {
+            "src": "seerah-art/pact-gathering-story.jpg",
+            "side": "left",
+            "alt": "Mats arranged in an empty shaded courtyard",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          }
+        },
+        {
+          "anchor": "story-3",
+          "title": "A call from Safa",
+          "paragraphs": [
+            "Muhammad ﷺ climbed Safa and called to the clans of Quraysh. People gathered; those unable to come sent someone to discover why he had called. Abu Lahab was among those present. [S1, S4]",
+            "He put a question to them about the trust they placed in his word. If he warned of horsemen preparing to attack from the valley, would they believe him? They answered that they had known him to speak truthfully. [S1, S4]",
+            "He then warned them of severe punishment. The purpose of the gathering was not news of an approaching army; the familiar language of a warning directed their attention to something more serious than a raid. [S1, S4]",
+            "The town’s knowledge of his honesty was now beside a demand to hear the message. A good reputation could bring a listener to acknowledge the speaker’s truthfulness, yet the listener still had to respond to what he said. [S1]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "S4",
+              "title": "Sahih al-Bukhari 4770",
+              "meaning": "Ibn Abbas related the gathering at Safa, the question about trust in his warning, and Abu Lahab’s hostile response.",
+              "context": "A concise summary. The fuller scene is also recounted in the supplied biography."
+            }
+          ]
+        },
+        {
+          "anchor": "story-4",
+          "title": "Abu Lahab answers",
+          "paragraphs": [
+            "Abu Lahab answered with a hostile rejection of the gathering and its purpose. The uncle’s response showed that the public warning would not receive a single, welcoming answer from the family. [S1, S4]",
+            "Surah al-Masad speaks about Abu Lahab, declaring that his wealth and what he gained would not benefit him. It also speaks of his wife. Their family standing and possessions do not appear as a defence against the judgement described in the surah. [S6]",
+            "The later actions of Abu Lahab and his household will reappear as pressure increases. Here, his answer marks the resistance already audible at the widening of the call. [S1]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "S6",
+              "surah": 111,
+              "from": 1,
+              "to": 5,
+              "title": "Surah al-Masad · 111:1–5",
+              "context": "The Quranic passage concerning Abu Lahab and his wife. The chapter does not add unverified actions or a physical depiction of them."
+            }
+          ]
+        },
+        {
+          "anchor": "story-5",
+          "title": "A daughter and an aunt hear the same responsibility",
+          "paragraphs": [
+            "Another authenticated narration preserves the warning to Quraysh, to family groups and to named relatives. It includes Safiyyah, the Prophet’s ﷺ aunt, and Fatimah, his daughter. [S5]",
+            "He could give from his property, but closeness to him did not remove their responsibility before Allah. The warning therefore reached those most closely connected to his own life, not only people at a distance. [S5]",
+            "Kindness remained possible; immunity was not his to grant. The warning distinguished the support one relative could provide from a guarantee before Allah. [S5]",
+            "The daughter named here is Fatimah bint Muhammad, introduced with her sisters in Part 2. She is not Fatimah bint al-Khattab, whose name appeared among the early believers in the previous chapter. [S8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "side": "right",
+            "alt": "A quiet empty household courtyard",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "S5",
+              "title": "Sahih al-Bukhari 2753",
+              "meaning": "The warning included Safiyyah and Fatimah. He could share his wealth, but could not give them immunity from Allah’s judgement.",
+              "context": "A related narration of the warning to relatives. It is not treated as a verbatim continuation of every sentence in the Safa report."
+            }
+          ]
+        },
+        {
+          "anchor": "story-6",
+          "title": "The call becomes open",
+          "paragraphs": [
+            "The message continued into the public life of Makkah. Surah al-Hijr commands the proclamation of what had been ordered and turning away from the idolaters. The biography connects this command with the widening open call. [S7]",
+            "The change was not that no one in the town had heard anything before. News had already travelled during the earlier period. The change concerned a more open and direct address, with the objections of the town’s leading families becoming harder to avoid. [S1, S7]",
+            "Those who believed still belonged to their households and clans. As opposition grew, that could mean protection for one person and danger for another. The unequal circumstances introduced in the previous chapter would now become central to what the believers endured. [S7]",
+            "The journey moves next to Part 4: believing under pressure. The account will follow opposition, protection, suffering and refuge through the people whose names have now entered the story. [S7]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "S7",
+              "surah": 15,
+              "from": 94,
+              "to": 94,
+              "title": "Surah al-Hijr · 15:94",
+              "context": "The command of open proclamation. It is linked to the broad phase in the historical narrative, without claiming a day-by-day revelation chronology."
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "id": "S1",
+          "title": "The Sealed Nectar · pp. 51–54",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The transition from the early circle to warning at Safa and a more open call. The period is approximate, not a complete chronological register."
+        },
+        {
+          "id": "S2",
+          "title": "Quran 26:214–215",
+          "note": "Near relatives are warned; gentleness is directed towards following believers.",
+          "url": "./quran.html#verse-26-214"
+        },
+        {
+          "id": "S3",
+          "title": "The Sealed Nectar · pp. 52–53",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. Historical family-meeting accounts, the difference between Abu Talib and Abu Lahab, and protection without conversion. Exact speeches, attendance totals and the order of every meeting are not reconstructed."
+        },
+        {
+          "id": "S4",
+          "title": "Sahih al-Bukhari 4770",
+          "note": "Ibn Abbas’s narration of Safa and Abu Lahab’s response. The speaker’s warning is not an announcement of an actual approaching army.",
+          "url": "https://sunnah.com/bukhari:4770"
+        },
+        {
+          "id": "S5",
+          "title": "Sahih al-Bukhari 2753",
+          "note": "The warning to relatives, including Safiyyah and Fatimah: material help is distinct from immunity before Allah. Related reports are not spliced together.",
+          "url": "https://sunnah.com/bukhari:2753"
+        },
+        {
+          "id": "S6",
+          "title": "Quran 111:1–5",
+          "note": "The Quranic passage concerning Abu Lahab and his wife. The explanation is original prose and kept separate from the unchanged text.",
+          "url": "./quran.html#verse-111-1"
+        },
+        {
+          "id": "S7",
+          "title": "Quran 15:94; The Sealed Nectar · p. 54",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The connection with wider proclamation. No exact ordering of every Makkan surah is inferred.",
+          "url": "./quran.html#verse-15-94"
+        },
+        {
+          "id": "S8",
+          "title": "The Sealed Nectar · pp. 41, 50",
+          "note": "The supplied digital edition of The Sealed Nectar by Safiur Rahman al-Mubarakpuri, English translation credited to Issam Diab, Dar-us-Salam. The two people named Fatimah: the Prophet’s ﷺ daughter and the daughter of al-Khattab."
+        }
+      ],
+      "profiles": [
+        {
+          "id": "abu-lahab",
+          "name": "Abu Lahab",
+          "role": "An uncle who opposed the warning",
+          "relationship": "A different response from Abu Talib",
+          "storyAnchor": "story-2",
+          "refs": [
+            "S1",
+            "S3",
+            "S4"
+          ],
+          "paragraphs": [
+            "Abu Lahab was an uncle of Muhammad ﷺ and an opponent of the message. His rejection appears at Safa.",
+            "Kinship did not produce the same response in every uncle. Surah al-Masad names him in the Quranic account."
+          ],
+          "aliases": [
+            "Abu Lahab"
+          ]
+        },
+        {
+          "id": "abu-talib",
+          "name": "Abu Talib",
+          "role": "The uncle who continued protection",
+          "relationship": "Guardian in childhood; protector in the public mission",
+          "storyAnchor": "story-2",
+          "refs": [
+            "S3"
+          ],
+          "paragraphs": [
+            "Abu Talib remained willing to protect his nephew as the call became public.",
+            "The historical account distinguishes that protection from accepting the faith. It should not be confused with Abu Lahab’s hostility."
+          ],
+          "aliases": [
+            "Abu Talib"
+          ]
+        },
+        {
+          "id": "fatimah",
+          "name": "Fatimah bint Muhammad",
+          "role": "The daughter addressed by the warning",
+          "relationship": "Daughter of Muhammad ﷺ and Khadijah",
+          "storyAnchor": "story-5",
+          "refs": [
+            "S5",
+            "S8"
+          ],
+          "paragraphs": [
+            "Fatimah, his daughter, was among the close relatives warned.",
+            "She is not Fatimah bint al-Khattab."
+          ],
+          "aliases": [
+            "Fatimah bint Muhammad",
+            "Fatimah"
+          ]
+        },
+        {
+          "id": "safiyyah",
+          "name": "Safiyyah",
+          "role": "The aunt named in the warning",
+          "relationship": "A paternal aunt of Muhammad ﷺ",
+          "storyAnchor": "story-5",
+          "refs": [
+            "S5"
+          ],
+          "paragraphs": [
+            "Safiyyah was the paternal aunt named in the warning.",
+            "The address reached women as well as men."
+          ],
+          "aliases": [
+            "Safiyyah"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Abu Lahab",
+          "An uncle who opposed the warning"
+        ],
+        [
+          "Abu Talib",
+          "The uncle who continued protection"
+        ],
+        [
+          "Fatimah bint Muhammad",
+          "The daughter addressed by the warning"
+        ],
+        [
+          "Safiyyah",
+          "The aunt named in the warning"
+        ]
+      ],
+      "glance": {
+        "summary": "The warning moved into the hearing of close relatives and Quraysh. At Safa, acknowledged truthfulness met the different choices people made about the message.",
+        "when": "The widening public call · around c. 613 CE in the broad chronology",
+        "where": "Safa and the families of Makkah",
+        "people": "Quraysh, Abu Lahab, Abu Talib, Safiyyah and Fatimah",
+        "remember": "Kinship offered no automatic exemption from accountability",
+        "source": "Quran 26:214–215, 111 and 15:94; Sahih al-Bukhari 4770 and 2753"
+      },
+      "connection": {
+        "title": "Different responses within one family",
+        "note": "The role guide follows S3–S5; the related warning reports are not fused into a single transcript.",
+        "steps": [
+          [
+            "The command",
+            "Warn the nearest relatives."
+          ],
+          [
+            "The town",
+            "Clans gather to hear the call at Safa."
+          ],
+          [
+            "Opposition",
+            "Abu Lahab rejects the warning."
+          ],
+          [
+            "Responsibility",
+            "Close relatives also hear the demand to respond."
+          ]
+        ]
+      },
+      "reflections": [
+        "A person can acknowledge a speaker’s honesty and still resist the consequences of what they hear.",
+        "Family care and personal responsibility are distinct; one need not erase the other."
+      ],
+      "question": "What is the difference between trusting a person’s character and being willing to act on an uncomfortable warning?",
+      "deeper": [
+        {
+          "title": "Are these all one speech?",
+          "text": "The Safa narration and the related warning to named relatives preserve connected themes. The chapter distinguishes the reports instead of assembling an invented verbatim transcript."
+        },
+        {
+          "title": "Where does the story go next?",
+          "text": "Part 4 follows increasing opposition and the different ways people experienced protection, pressure and refuge. It has not been built in this part."
         }
       ]
     }
