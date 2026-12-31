@@ -88,3 +88,21 @@ html[data-theme=dark] body .seerah-approach aside{background:#203d30!important}
 @media print{.seerah-reading-tools,.seerah-chapter-navigation,.seerah-part-controls{display:none!important}.seerah-reader{max-width:none!important}.seerah-main details>*{display:block!important}.seerah-feature{break-inside:avoid}.seerah-chapter-art{max-height:250px}}
 /* The library shell's catalogue grid must not divide the biography into columns. */
 html body.seerah-page #mainContent.seerah-main{display:block;grid-template-columns:none}
+/* Geographic orientation: watercolour-like washes over public-domain coastlines. */
+.seerah-orientation{scroll-margin-top:calc(var(--site-header-height,100px) + 1rem)}
+.seerah-geo-frame{overflow:hidden;border:1px solid #c1b087;border-radius:12px;background:#d3dccc;box-shadow:0 6px 20px #6f56251a;margin-top:24px}
+.seerah-geo-map{display:block;width:100%;height:auto;max-height:none;overflow:hidden}
+.seerah-geo-wash{opacity:.16;transition:opacity .3s ease}.seerah-geo-wash.is-selected{opacity:.85}
+.seerah-geo-label{cursor:pointer;outline:none}.seerah-geo-label rect{fill:#fff6df;fill-opacity:.7;stroke:transparent;stroke-width:2;transition:fill-opacity .25s ease,stroke .25s ease}
+.seerah-geo-label text{font:600 25px var(--font-ui,Arial,sans-serif);fill:#355346;letter-spacing:1px;pointer-events:none}
+.seerah-geo-label .seerah-geo-secondary{font-size:23px;font-weight:400;letter-spacing:0}
+.seerah-geo-label.is-selected rect{fill:#214d3a;fill-opacity:.96;stroke:#e2c47d}.seerah-geo-label.is-selected text{fill:#fff6df}
+.seerah-geo-label:hover rect{stroke:#8c6b36}.seerah-geo-label:focus-visible rect{stroke:#183f34;stroke-width:5;paint-order:stroke}
+.seerah-geo-makkah text{font:600 26px var(--font-ui,Arial,sans-serif);fill:#673f29}
+.seerah-geo-water text{font:italic 24px var(--font-reading,Georgia,serif);fill:#315954;paint-order:stroke;stroke:#dbe5d6;stroke-width:3px;letter-spacing:1px}
+.seerah-geo-compass text{font:600 23px var(--font-ui,Arial,sans-serif);fill:#31564c}
+html body .seerah-orientation .seerah-geo-hint{font:13px/1.7 var(--font-ui,Arial,sans-serif);color:var(--muted);margin:14px 0 0}
+.seerah-orientation .seerah-feature-description{min-height:75px}
+.seerah-orientation .seerah-feature-footer{align-items:flex-end}.seerah-orientation figcaption a{display:inline-block;margin:6px 12px 0 0}
+@media(max-width:700px){.seerah-orientation{padding:22px 14px}.seerah-geo-frame{margin-inline:-5px}.seerah-geo-label text{font-size:29px;letter-spacing:0}.seerah-geo-label .seerah-geo-secondary{font-size:26px}.seerah-geo-makkah text{font-size:29px}.seerah-geo-water text{font-size:26px}.seerah-orientation .seerah-feature-steps{margin-top:16px}.seerah-orientation .seerah-feature-description{min-height:110px}}
+@media(prefers-reduced-motion:reduce){.seerah-geo-wash,.seerah-geo-label rect{transition:none}}
