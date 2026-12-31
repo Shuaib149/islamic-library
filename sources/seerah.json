@@ -77,42 +77,146 @@
       "number": 1,
       "slug": "arabia-and-its-neighbours",
       "title": "Arabia and its neighbours",
-      "lead": "Before we follow one life, we need a little of the world around it.",
+      "lead": "Before following the child born in Makkah, meet the world around him: its families and caravans, neighbouring kingdoms, and people who questioned the worship of idols.",
       "period": "Arabia in the sixth century CE",
       "place": "The Arabian Peninsula and its neighbours",
-      "art": "./seerah-art/arabia-painterly.png",
-      "artAlt": "A warm painterly Arabian landscape with an acacia tree, distant rocky hills and modest travelling provisions.",
+      "art": "seerah-art/arabian-community-story.jpg",
+      "artAlt": "A caravan and anonymous travellers beside an Arabian settlement and woven tents; conceptual illustration",
       "feature": "neighbours",
       "sections": [
         {
-          "title": "A peninsula, many ways of life",
+          "anchor": "story-1",
+          "title": "The world beyond Makkah",
           "paragraphs": [
-            "Muhammad ﷺ was born into a world of towns, families, trading connections and tribal relationships. Arabia was not one kingdom with a single ruler or one way of living. Understanding that variety helps us follow the story without imagining every person against the same desert background. [A1]",
-            "The Arabian Peninsula lies between the Red Sea to the west and the waters of the Gulf to the east, with the Arabian Sea along its southern edge. Its interior includes large arid regions, but the peninsula also contained cultivated land, oases and established settlements. Geography shaped how people found water, supported households and travelled. [A1]",
-            "Some communities lived mainly in towns. Others relied on herding and moved with their animals. These ways of life were connected: settled people and pastoral families could exchange goods, labour and services. A biography that moves between a town and a foster family in the surrounding region is therefore describing relationships within a wider society, not two completely separate worlds. [A1]"
+            "The roads out of Makkah led beyond the hills into a land of settlements, wells and open country. A town depended on the people who brought goods to it. A herding household depended on water and grazing. Between them lay journeys that had to be made, and relationships that made those journeys possible. [A1, A2]",
+            "Arabia was not one kingdom with one ruler. Much of its interior belonged to tribal communities, while rulers on its northern and southern edges dealt with powers beyond the peninsula. A traveller could leave the protection of one community and enter a different network of authority. [A2]",
+            "The Red Sea lay to the west, the Gulf to the east and the Arabian Sea along the south. The Hijaz, in western Arabia, included Makkah and Yathrib. Farther south was Yemen; beyond the northern routes lay Syria and Iraq. These names will return as people move through the story. [A1, A2]",
+            "Muhammad ﷺ would be born in Makkah, spend part of his infancy in a nursing household outside the town, and later travel for trade. His early life belonged to this connected world of settled families, tribal country and roads beyond home. [A6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/western-arabia-road-story.jpg",
+            "side": "right",
+            "alt": "A well and a road winding through rocky Arabian country; conceptual illustration",
+            "caption": "Roads, water and places to pause. Conceptual landscape, not a traced historical route."
+          }
+        },
+        {
+          "anchor": "story-5",
+          "title": "Where there was water, a different life could grow",
+          "paragraphs": [
+            "Not every family lived among the bare hills of Makkah. Arabia also held cultivated districts and oasis settlements. Farmers and herders, traders and craftspeople met different needs; the people of the peninsula did not all earn their living in the same way. [A1, A2]",
+            "A settled community could tend its land across the seasons. A household with animals needed grazing and water for its herds. Moving with those animals was a way of sustaining a family, not a sign that the country around the towns was empty. [A1, A2]",
+            "These worlds overlapped. People raised outside Makkah entered its markets and households. Families in the town entrusted infants to nursing women from neighbouring tribes. Halimah’s household, which will appear in the childhood chapter, was part of that relationship. [A6]",
+            "For the boy from Makkah, the town and the country would both be places where he was cared for. Keeping both in view helps us follow his childhood without giving every scene the same desert backdrop. [A6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/oasis-settlement-story.png",
+            "side": "left",
+            "alt": "Date palms, a stone well, cultivated ground and modest houses beside rocky country",
+            "caption": "An oasis community. Conceptual illustration; no particular town or historical building is reconstructed."
+          }
+        },
+        {
+          "anchor": "story-2",
+          "title": "A name, a family, a tribe",
+          "paragraphs": [
+            "A person’s name could carry a chain of relationships. A father’s name placed the person in a family; that family belonged to a clan, and the clan to a wider tribe. These connections could tell a stranger who might speak for someone, protect them or answer a claim against them. [A2]",
+            "In Makkah, Quraysh was the wider tribe. Banu Hashim was one of its clans. Muhammad ﷺ was the son of Abdullah, the son of Abdul-Muttalib. The family name Hashim belonged to an earlier ancestor whose descendants included his grandfather and uncles. [A5]",
+            "Kinship brought practical obligations. A family could shelter a child, help a relative in difficulty and stand together when danger came. Later, Abu Talib’s protection of his nephew would show the force of these ties. [A2, A6]",
+            "But belonging did not protect everyone equally. An outsider with a grievance could lack the relatives who made powerful people listen. Enslaved people and those with little wealth faced disadvantages that a respected lineage did not remove. The pact described in the final chapter begins with a trader who could not obtain payment. [A2, A12]",
+            "Generosity and loyalty were admired, yet loyalty could also sustain a quarrel. The same social bonds could shelter someone in need or keep a conflict alive. Both will matter as the story unfolds. [A2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/arabian-community-story.jpg",
+            "side": "right",
+            "alt": "A caravan and anonymous travellers beside an Arabian settlement and woven tents; conceptual illustration",
+            "caption": "Communities and tribal belonging. Conceptual illustration; the people and setting are not identified historical individuals."
+          }
+        },
+        {
+          "anchor": "story-6",
+          "title": "The roads needed more than camels",
+          "paragraphs": [
+            "A merchant needed goods to sell, but goods alone did not make a journey possible. People had to cross country controlled by other communities. Agreements and periods of restraint helped trade continue where fighting could otherwise interrupt it. [A2]",
+            "Markets such as Ukaz, Majannah and Dhu al-Majaz brought people together. The sacred months offered a recognised period of restraint, though that restraint was not always honoured. Trade and public gatherings depended on security as well as on demand for goods. [A2]",
+            "Quraysh made journeys in winter and summer. The Quran later recalled those journeys together with food after hunger and safety after fear. It directed the people enjoying those blessings to worship the Lord of the House. [A4]",
+            "The few verses of Surah Quraysh bring ordinary needs into view: enough to eat, safety to travel, and the sanctuary around which the town’s life was organised. The House was not separate from the livelihoods of the families living near it. [A4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/merchant-goods-story.jpg",
+            "side": "left",
+            "alt": "Trade goods in a shaded Arabian market",
+            "caption": "Trading goods. Conceptual illustration, not a reconstruction of a particular stall."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "A4",
+              "surah": 106,
+              "from": 1,
+              "to": 4,
+              "title": "Surah Quraysh · 106:1–4",
+              "context": "A later Quranic passage recalls the journeys of Quraysh and ties provision and security to worship of the Lord of the House."
+            }
           ]
         },
         {
-          "title": "Who could you rely on?",
+          "anchor": "story-3",
+          "title": "Across the borders and the Red Sea",
           "paragraphs": [
-            "A tribe was a community organised around an understood relationship of descent and belonging. Within a larger tribe were smaller family groups, often called clans. A person’s name and family connections could help others understand where that person belonged and who might stand behind them. [A2]",
-            "This mattered beyond family occasions. Protection, obligations and the settlement of disputes were often tied to kinship and alliances. A person with strong supporters could have resources unavailable to someone without them. The story of Islam’s beginnings will repeatedly return to people whose social positions differed: established merchants, travellers, enslaved people, children and families with fewer protections. [A2]",
-            "Belonging could provide practical help. It could also draw people into loyalties and conflicts. The point is not to treat tribal relationships as wholly good or wholly bad, but to understand why questions of protection and responsibility carry so much weight in the chapters ahead. That is a way of reading the setting, rather than a claim about every household."
+            "To the north-west stood the Byzantine Empire, the eastern Roman Empire. To the north-east was Sasanian Persia. Their rivalry reached into neighbouring Arab communities: Ghassanid rulers were linked with the Byzantines, while the rulers of al-Hirah were connected with Persia. [A2]",
+            "These relationships did not turn the entire peninsula into the territory of either empire. They meant that a traveller moving north encountered a political world different from the clan arrangements of Makkah. The borderlands joined Arabian society to much larger centres of power. [A2]",
+            "Across the Red Sea, Aksum was an African trading empire with a Christian monarchy. Its heartland lay in what is now Ethiopia and Eritrea. Its port of Adulis connected it with overseas trade, and at its height its reach extended into southern Arabia. [A11]",
+            "Yemen therefore belonged to the story of both shores of the sea. Abraha, the ruler associated with the expedition against the Kaaba, held power there in connection with the Abyssinian kingdom. A force beginning in Yemen could bring the politics of the south to the hills around Makkah. [A2]",
+            "Later still, the sea would offer a route away from persecution for some of the first Muslims. That belongs to a later part of the journey; here, remember that the water beside Arabia connected communities as well as separating them. [A13]"
           ]
         },
         {
-          "title": "A connected world",
+          "anchor": "story-4",
+          "title": "Different communities, different beliefs",
           "paragraphs": [
-            "Beyond Arabia were powerful neighbours. The Byzantine Empire was the eastern Roman Empire; the Sasanian Empire ruled from Persia and neighbouring territories. Across the Red Sea was the kingdom of Aksum, associated in Seerah accounts with Abyssinia. Arabia’s northern and southern regions were affected in different ways by neighbouring powers and their allies. [A2]",
-            "These names will become easier to remember as people and journeys bring them into the story. For now, keep a simple idea in mind: Arabia was part of a larger world. Its people were not cut off from trade, political change or the religious communities around them."
+            "In Makkah, the Kaaba remained central to worship, but idols stood within the religious life surrounding it. Elsewhere in Arabia, Jewish and Christian communities lived alongside people practising different forms of worship. The peninsula had no single religious life shared by every household. [A3]",
+            "The sanctuary carried the memory of Abraham and Ishmael. Yet inherited practices could move people away from that worship. Religious authority, like family authority, could be handed down and defended because it belonged to the customs of the community. [A3]",
+            "Amr ibn Luhayy, a leader of Khuza‘ah from an earlier period, appears in accounts of this change. A hadith specifically associates him with setting animals apart in the names of false gods. His story concerns the inherited practices already present before Muhammad’s ﷺ birth; he was not one of the child’s contemporaries. [A10]",
+            "Not everyone accepted the worship around them. Some individuals sought the worship of Allah alone in the tradition of Abraham. Among those remembered by name was Zayd ibn Amr ibn Nufayl. [A3, A8]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "A10",
+              "title": "Sahih al-Bukhari 3521",
+              "meaning": "The Prophet ﷺ identified Amr ibn Luhayy with introducing the practice of releasing animals in dedication to false gods.",
+              "context": "Meaning in brief. This report addresses a particular practice; the wider history of Arabian worship is discussed separately in the biography."
+            }
           ]
         },
         {
-          "title": "More than one religious community",
+          "anchor": "story-7",
+          "title": "Zayd ibn Amr: a different voice in Makkah",
           "paragraphs": [
-            "Religious life also varied. Idol worship had a prominent place in Makkah and other parts of Arabia. Jewish and Christian communities were present in the peninsula and its surrounding regions. The Seerah also remembers individuals who sought worship of Allah alone in association with the tradition of Abraham. These were not all one community with identical beliefs or practices. [A3]",
-            "The coming message would speak into this world. It would address worship and accountability, while also challenging how people treated those with less power. We will meet those teachings in their place in the later story; we do not need to imagine that every later development had already happened at the beginning.",
-            "Our next chapter narrows the view. From the peninsula and its neighbours, we turn to Makkah: the sanctuary, the households around it, and the place Muhammad ﷺ would first call home."
+            "Zayd ibn Amr ibn Nufayl refused meat dedicated to idols. He objected that Allah created the animal, supplied its water and brought forth its food, yet people slaughtered it in another name. Before revelation, Muhammad ﷺ met him at Baldah, outside Makkah. [A8]",
+            "Asma bint Abi Bakr remembered Zayd standing against the Kaaba and declaring his allegiance to Abraham’s religion. She also described him intervening when a man intended to kill his daughter: he offered to support the child himself. [A9]",
+            "His refusal of idol worship was therefore accompanied by a concrete act of care. He took responsibility for a threatened child and offered to continue providing for her. The report gives us an individual in Makkah who challenged both a religious practice and a grave injustice. [A9]",
+            "This episode looks ahead beyond the time of Muhammad’s ﷺ birth to the years before revelation. It shows why the people of Makkah should not be imagined as all thinking and acting alike. [A8, A9]"
+          ],
+          "timeLabel": "Before revelation · a glimpse of a later contemporary",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "A9",
+              "title": "Sahih al-Bukhari 3828",
+              "meaning": "Asma recalled Zayd’s commitment to Abraham’s religion and his offer to maintain girls whose fathers intended to kill them.",
+              "context": "Meaning in brief, in our own words. An individual account, not a claim that every Arabian family followed the same customs."
+            }
+          ]
+        },
+        {
+          "anchor": "story-8",
+          "title": "The town where the story begins",
+          "paragraphs": [
+            "Makkah had its own history of gathering families around the sanctuary. Qusay ibn Kilab, an ancestor of Muhammad ﷺ, brought Quraysh together there and established a place for its leading men to consult. His descendants inherited responsibilities connected with the House and its visitors. [A7]",
+            "By the time of the birth, those responsibilities were shared among families. Hashim’s line was associated with feeding and watering pilgrims. His son Abdul-Muttalib would become the grandfather of the child whose life we are following. [A5, A7]",
+            "The next chapter enters that town more closely: the House, the families who served it, and an army that came from Yemen intending to destroy it. [A5]"
           ]
         }
       ],
@@ -168,58 +272,316 @@
           "id": "A3",
           "title": "The Sealed Nectar · pp. 22–27",
           "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. The biography’s account of the varied religious setting."
+        },
+        {
+          "id": "A4",
+          "title": "Quran 106:1–4",
+          "url": "./quran.html#verse-106-1",
+          "note": "A later revealed passage recalling the journeys of Quraysh, provision, security and worship. Used here as a Quranic window onto the setting, not as a date for the events of this chapter."
+        },
+        {
+          "id": "A5",
+          "title": "The Sealed Nectar · pp. 32–37",
+          "note": "The supplied digital edition: genealogy, Quraysh, Banu Hashim and the family into which Muhammad ﷺ was born."
+        },
+        {
+          "id": "A6",
+          "title": "The Sealed Nectar · pp. 37–41",
+          "note": "The supplied digital edition: birthplace, foster care, guardianship and early work. Supports the brief look ahead at the end of the opening section."
+        },
+        {
+          "id": "A7",
+          "title": "The Sealed Nectar · pp. 18–20",
+          "note": "The supplied digital edition: Qusay, the gathering of Quraysh, Dar al-Nadwah and the distribution of sanctuary duties. Used for the broad historical account; conflicting explanations of how authority changed hands and precise dates are not treated as settled."
+        },
+        {
+          "id": "A8",
+          "title": "Sahih al-Bukhari 3826",
+          "note": "The encounter before revelation at Baldah and Zayd’s rejection of slaughter in the names of idols. The chapter uses an original summary rather than reproducing the English translation.",
+          "url": "https://sunnah.com/bukhari:3826"
+        },
+        {
+          "id": "A9",
+          "title": "Sahih al-Bukhari 3828",
+          "note": "Asma bint Abi Bakr’s report about Zayd’s declaration and his protection of girls. The episode is not assigned to the year of Muhammad’s ﷺ birth or generalised to every family.",
+          "url": "https://sunnah.com/bukhari:3828"
+        },
+        {
+          "id": "A10",
+          "title": "Sahih al-Bukhari 3521",
+          "note": "The specific practice of dedicating animals is linked to Amr ibn Luhayy. This does not independently establish every wider story about the introduction of idols. He belongs to an earlier generation.",
+          "url": "https://sunnah.com/bukhari:3521"
+        },
+        {
+          "id": "A11",
+          "title": "The Metropolitan Museum of Art · The Aksumite Empire",
+          "note": "Kristen Windmuller-Luna, “Monumental Architecture of the Aksumite Empire” (2015). Historical and material context for the empire, its Christian monarchy, Adulis and connections with southern Arabia. Modern country names locate its heartland; they are not ancient borders.",
+          "url": "https://www.metmuseum.org/essays/monumental-architecture-and-stelae-of-the-aksumite-empire",
+          "type": "Historical and material context"
+        },
+        {
+          "id": "A12",
+          "title": "The Sealed Nectar · pp. 40–41",
+          "note": "The Hilf al-Fudul episode supplies the brief forward reference to the unpaid trader. The full episode appears in Chapter 4."
+        },
+        {
+          "id": "A13",
+          "title": "The Sealed Nectar · pp. 63–65",
+          "note": "The supplied digital edition, migration to Abyssinia. A short forward reference only; the migration and its people belong to a later part."
         }
-      ]
+      ],
+      "glance": {
+        "summary": "Makkah belonged to a world of towns, oases and tribal communities, connected by trade to powerful neighbours across the land and sea.",
+        "when": "The setting before revelation",
+        "where": "Arabia and its neighbours",
+        "people": "Quraysh; Qusay; Amr ibn Luhayy; Zayd ibn Amr",
+        "remember": "Connected communities, different beliefs and unequal protection",
+        "source": "Quran 106; Sahih al-Bukhari; historical biography"
+      },
+      "profiles": [
+        {
+          "id": "qusay",
+          "name": "Qusay ibn Kilab",
+          "role": "An ancestor who gathered Quraysh",
+          "relationship": "Earlier generation · sanctuary leadership",
+          "storyAnchor": "story-8",
+          "refs": [
+            "A7"
+          ],
+          "paragraphs": [
+            "Qusay stands several generations before Muhammad ﷺ. He brought members of Quraysh into Makkah and is associated with Dar al-Nadwah, the assembly house where the leading men consulted.",
+            "His place in this chapter explains how families came to share responsibilities around the sanctuary. He was not the grandfather who raised the child; that was Abdul-Muttalib."
+          ],
+          "aliases": [
+            "Qusay ibn Kilab",
+            "Qusay"
+          ]
+        },
+        {
+          "id": "amr-ibn-luhayy",
+          "name": "Amr ibn Luhayy",
+          "role": "A figure in the history of worship",
+          "relationship": "Khuza‘ah · an earlier generation",
+          "storyAnchor": "story-4",
+          "refs": [
+            "A3",
+            "A10"
+          ],
+          "paragraphs": [
+            "Amr ibn Luhayy belongs to the history of religious practices inherited in Makkah. The cited hadith connects him with animals set apart in dedication to false gods.",
+            "He is included to explain the setting, not as someone who met Muhammad ﷺ. The broader biographical account of idols and the precise statement of the hadith are kept distinct."
+          ],
+          "aliases": [
+            "Amr ibn Luhayy"
+          ]
+        },
+        {
+          "id": "zayd-ibn-amr",
+          "name": "Zayd ibn Amr ibn Nufayl",
+          "role": "A seeker of Abraham’s religion",
+          "relationship": "Makkah · before revelation",
+          "storyAnchor": "story-7",
+          "refs": [
+            "A8",
+            "A9"
+          ],
+          "paragraphs": [
+            "Zayd rejected meat dedicated to idols and criticised the practice of naming other beings over what Allah had created and sustained. The Prophet ﷺ encountered him before revelation.",
+            "Asma also remembered his protection of threatened girls. His story gives a named example of someone who questioned the practices of his community and took action to preserve a life."
+          ],
+          "aliases": [
+            "Zayd ibn Amr ibn Nufayl",
+            "Zayd ibn Amr",
+            "Zayd"
+          ]
+        }
+      ],
+      "peopleIntro": "Meet an ancestor, a figure from the history of worship, and a man who challenged the practices around him. They belong to different generations."
     },
     {
       "number": 2,
       "slug": "makkah-a-sanctuary-and-a-home",
       "title": "Makkah: a sanctuary and a home",
-      "lead": "A sacred place was also a town of families, work and belonging.",
+      "lead": "Enter Makkah through the people who served its pilgrims, the family of Abdul-Muttalib, and the Year of the Elephant—the year remembered alongside Muhammad’s ﷺ birth.",
       "period": "Before his birth and the setting of his earliest years",
       "place": "Makkah",
-      "art": "./story-art/the-prophet-and-the-sick-young-boy.webp",
-      "artAlt": "A painterly village and rocky valley from the Stories artwork, used as an illustration of the visual style rather than a view of historical Makkah.",
-      "artSprite": true,
+      "art": "seerah-art/elephant-expedition-story.jpg",
+      "artAlt": "An elephant with an anonymous army travelling through a desert valley; conceptual illustration",
       "feature": "makkah",
       "sections": [
         {
-          "title": "A place people came to",
+          "anchor": "story-1",
+          "title": "The House at the centre of Makkah",
           "paragraphs": [
-            "To understand Makkah, begin with the Kaaba. It was the sanctuary around which the town’s religious significance was organised. People came in connection with pilgrimage, and responsibilities associated with the sanctuary mattered to the families of Makkah. In the Seerah, its history and the history of those families are closely connected. [M1]",
-            "The Quran connects Abraham and Ishmael with raising the foundations of the House. That is a statement within Islamic scripture about the sanctuary’s sacred history. It should not be confused with a modern architectural survey or a claim that every visible detail of today’s building has remained unchanged. [M2]",
-            "By the period into which Muhammad ﷺ was born, the sanctuary existed within a religious setting that included idols and practices later challenged by Islam. Remembering the Kaaba’s importance does not mean assuming that the worship surrounding it was already the same as the worship taught in the later Muslim community. [M1]"
+            "Pilgrims came to Makkah because of the Kaaba. They entered a town in a valley, with families whose standing was tied to the House and to the people who visited it. Receiving those visitors meant practical work: keeping access to the sanctuary, providing water and helping those who needed food. [M1, M9]",
+            "The House had a sacred history reaching beyond Quraysh. Abraham and Ishmael raised its foundations and asked Allah to accept what they had done. The Quran preserves their prayer, directing attention to worship and acceptance rather than to the prestige of a particular family. [M2]",
+            "By the time Muhammad ﷺ was born, idols and practices later challenged by Islam formed part of the worship in Makkah. The House remained central, while the religious life around it had changed. His life would begin among the families who inherited that setting. [M1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/kaaba-sanctuary-story.jpg",
+            "side": "right",
+            "alt": "A simple Kaaba and sanctuary among low buildings and rocky hills",
+            "caption": "The sanctuary at Makkah. Conceptual illustration; the architecture is not a verified reconstruction."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "M2",
+              "surah": 2,
+              "from": 127,
+              "to": 127,
+              "title": "Surah al-Baqarah · 2:127",
+              "context": "The Quran connects the House with Abraham and Ishmael, and with a prayer for acceptance."
+            }
           ]
         },
         {
-          "title": "Quraysh, a tribe; Banu Hashim, a clan",
+          "anchor": "story-6",
+          "title": "Qusay and the families around the sanctuary",
           "paragraphs": [
-            "Quraysh is a name we will meet often. It refers to the tribe associated with Makkah. Banu Hashim was a clan within Quraysh. Muhammad ﷺ belonged to that clan. These names explain social relationships; they are not competing names for the same individual or for two separate towns. [M1]",
-            "His grandfather Abdul-Muttalib appears in the biographical account as an important member of this family and in connection with responsibilities at the sanctuary. Later, he also appears in a much more intimate role: as the grandfather who became responsible for a bereaved child. Public standing and family care belong to the same life story. [M1]",
-            "A person could therefore belong to several circles at once: a household, an extended family, a clan and a wider tribe. Knowing those circles will help explain both the protection Muhammad ﷺ received and the difficult relationships he would face after the beginning of his mission."
+            "Qusay ibn Kilab belonged to an earlier generation of Muhammad’s ﷺ ancestors. After gaining authority in Makkah, he brought Quraysh together around the sanctuary. He is associated with Dar al-Nadwah, the assembly house used by the leading men of the town. [M9]",
+            "His responsibilities brought together consultation, custody of the House and provision for pilgrims. These were sources of honour because other people depended on the service they involved. A visitor needed water and food as well as a place to worship. [M9]",
+            "After him, duties were divided among branches of the family. The sons of Abd Manaf came to hold the provision of food and water, while other duties remained with the descendants of Abd al-Dar. These arrangements help explain why several families, rather than one household, appear in the history of the sanctuary. [M9]",
+            "One of Abd Manaf’s sons was Hashim. From him came the name Banu Hashim, the clan into which Muhammad ﷺ would be born. [M8]"
           ]
         },
         {
-          "title": "Work, travel and provision",
+          "anchor": "story-7",
+          "title": "Hashim: a family name rooted in service",
           "paragraphs": [
-            "Makkah was not only a place of ritual. People needed livelihoods and supplies. The biographical setting includes trading journeys and commercial relationships, while the Quran’s short Surah Quraysh recalls journeys, provision and security in directing attention to the Lord of the House. [M3]",
-            "For a reader coming to the story for the first time, this gives the town more than one dimension. The sanctuary, the needs of families, travel and the work of merchants belonged to the same setting. The later chapter about Khadijah and trade will grow out of these ordinary arrangements, rather than begin in an unrelated world."
+            "Hashim’s own name was Amr. He became known as Hashim, a name associated with breaking bread for the food given to pilgrims. His standing in Makkah was connected with feeding people and with the trading journeys of Quraysh. [M8]",
+            "He married Salma bint Amr of Banu al-Najjar in Yathrib. Their son was Shaybah, the boy later known in Makkah as Abdul-Muttalib. Hashim died while away on a trading journey, and his son grew up with Salma and her people in Yathrib. [M8]",
+            "The grandfather who would one day care for Muhammad ﷺ had therefore spent his own childhood outside Makkah. His family already connected the sanctuary town with Yathrib long before the migration that would make Yathrib known as Madinah. [M8]",
+            "Feeding pilgrims, trading beyond home, and kinship in another town were all part of this family’s history. The name Banu Hashim carries those people and responsibilities with it. [M8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/pilgrim-water-story.png",
+            "side": "left",
+            "alt": "A simple stone well, water skins and bowls among modest stone buildings",
+            "caption": "Providing water for travellers. Conceptual illustration, not a reconstruction of Zamzam or a particular historical household."
+          }
+        },
+        {
+          "anchor": "story-2",
+          "title": "The boy called Abdul-Muttalib",
+          "paragraphs": [
+            "Shaybah remained in Yathrib until his uncle al-Muttalib came for him. The uncle wanted to bring his brother’s son to Makkah. Salma at first resisted parting with him, but eventually agreed that he should go. [M8]",
+            "When the two arrived, people mistook the young traveller for a servant belonging to al-Muttalib. The uncle explained that he was his nephew, the son of Hashim. Yet the name Abdul-Muttalib remained attached to the boy. [M8]",
+            "As an adult, Abdul-Muttalib took on the pilgrim service held by his family. He became a respected figure in Makkah. His mother’s people in Yathrib remained part of his ancestry, even as the sanctuary became the centre of his public life. [M8]",
+            "Among his sons were Abdullah, who would become Muhammad’s ﷺ father, and Abu Talib, who would later bring his nephew into his household. The history of a respected clan would soon become the very personal story of a child needing care. [M1]"
           ]
         },
         {
-          "title": "The Year of the Elephant",
+          "anchor": "story-8",
+          "title": "Zamzam and the work of giving water",
           "paragraphs": [
-            "The traditional biographical account places Muhammad’s ﷺ birth in the Year of the Elephant, usually related to an expedition against Makkah associated with Abraha. The supplied biography gives that wider historical account and places the birth around 570 or 571 CE. Exact calendar conversions and some historical details are discussed differently in Seerah writing. [M4]",
-            "Surah al-Fil recalls the defeat of the people of the elephant. Its five verses do not name Abraha, give a modern calendar date, or state the Prophet’s birth date. Keeping that distinction clear allows us to read the Quranic passage alongside the historical account without making each source say more than it does. [M4, M5]",
-            "The event’s significance in the biography is part of the setting of his birth. It does not require us to invent a scene of his family watching the army, or to describe details for which we have not identified a source."
+            "Abdul-Muttalib was also associated with the recovery of Zamzam. He dug at the site of the buried well and brought its water back into use. Possession of that responsibility was contested by other members of Quraysh, but the well became closely linked with his service to pilgrims. [M8]",
+            "In an arid place, water was a need shared by every visitor. The responsibility was not simply a title attached to his name. It belonged to the practical care of the people arriving at the House. [M8, M9]",
+            "The family that welcomed Muhammad ﷺ was therefore known in the town for more than descent. Its members held duties that brought them into contact with travellers, worshippers and the needs of those away from home. [M8, M9]"
           ]
         },
         {
-          "title": "From a town to a household",
+          "anchor": "story-3",
+          "title": "The journeys of Quraysh",
           "paragraphs": [
-            "The next chapter begins with Abdullah and Aminah, the parents of Muhammad ﷺ. We have moved from a large peninsula to a particular town, and from the town to a family. A reader does not need to remember every office or ancestor to follow what comes next.",
-            "Remember these three connections: Makkah was the town; Quraysh was the tribe; Banu Hashim was the clan. Within those circles, a child was born who would need other people’s care."
+            "Households in Makkah also needed livelihoods. Trading journeys carried goods beyond the town and brought goods back. The sanctuary drew visitors, while agreements and family connections helped Quraysh travel among other communities. [M3, M8]",
+            "The Quran recalls journeys made in winter and summer. It joins them with the blessings of food and security, then calls Quraysh to worship the Lord of the House. Provision and safety appear together because a journey needed both. [M3]",
+            "The families around the Kaaba belonged to this world of pilgrimage and trade. It was that House, and the allegiance of the people who visited it, that Abraha sought to challenge from Yemen. [M4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/merchant-goods-story.jpg",
+            "side": "left",
+            "alt": "Cloth bundles, baskets and jars prepared for trade",
+            "caption": "Goods and journeys. Conceptual illustration."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "M3",
+              "surah": 106,
+              "from": 1,
+              "to": 4,
+              "title": "Surah Quraysh · 106:1–4",
+              "context": "A later revealed passage recalls the journeys, provision and security of Quraysh and calls them to worship the Lord of the House."
+            }
           ]
+        },
+        {
+          "anchor": "story-4",
+          "title": "An army with an elephant",
+          "paragraphs": [
+            "An army was coming north from Yemen towards Makkah. Its commander was Abraha, who held power in Yemen in connection with the Christian kingdom of Abyssinia across the Red Sea. With his soldiers he brought an elephant. Their destination was the Kaaba. [M4]",
+            "Abraha had built a great church at Sana‘a. He wanted it to draw the pilgrims who honoured the House in Makkah. The Arabs did not abandon the Kaaba for his church. He then prepared an expedition to destroy the House itself. [M4]",
+            "The danger reached beyond a dispute between two buildings. Pilgrimage was bound up with the standing of communities and their rulers. Abraha’s army brought the power of his rule in Yemen towards a sanctuary that people elsewhere in Arabia honoured. [M4]",
+            "As the force approached Makkah, Quraysh could not match it in battle. The threat that had begun far to the south was now at the edge of their own town. Abdul-Muttalib would meet the commander. [M4, M7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/elephant-expedition-story.jpg",
+            "side": "left",
+            "alt": "An elephant with an anonymous army travelling through a desert valley; conceptual illustration",
+            "caption": "The elephant expedition, as a conceptual illustration. Equipment, clothing, landscape and numbers are not a verified reconstruction."
+          },
+          "reportLabel": "The expedition · historical Seerah and tafsir accounts",
+          "reportRef": "M7"
+        },
+        {
+          "anchor": "story-9",
+          "title": "The camels and the House",
+          "paragraphs": [
+            "Abraha’s troops seized grazing animals near Makkah. Among them were two hundred camels belonging to Abdul-Muttalib. When he went to the camp, he asked for the animals to be returned. [M7]",
+            "Abraha questioned why a leader of Makkah would speak about camels while saying nothing about the House the army had come to destroy. Abdul-Muttalib answered that he owned the camels; the House had its own Lord to defend it. [M7]",
+            "The camels were returned. Abdul-Muttalib went back to his people and told them to seek shelter in the surrounding heights. He prayed at the Kaaba and then left the town. [M7]",
+            "The people withdrew from the valley. The army remained below, ready to move towards the House. [M4, M7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/western-arabia-road-story.jpg",
+            "side": "right",
+            "alt": "A road between rocky hills in western Arabia",
+            "caption": "The hills around a settlement. Conceptual landscape; it does not locate the army’s camp or an exact escape route."
+          }
+        },
+        {
+          "anchor": "story-10",
+          "title": "The army could not complete its purpose",
+          "paragraphs": [
+            "When the elephant was directed towards Makkah, it would not advance. The force that had travelled from Yemen did not reach the House to destroy it. [M4]",
+            "Allah sent flocks of birds against them, striking them with stones of baked clay. Surah al-Fil recalls the failure of their scheme and describes what became of them. The House survived. [M5]",
+            "The remaining men fled towards Yemen. Abraha died after the retreat. The expedition had failed, and the people of Makkah could return to a House that still stood. [M4, M5]",
+            "Many years later, at Hudaybiyyah, Muhammad ﷺ would refer to the One who had restrained the elephant when his own camel stopped. The expedition was still remembered long after the year associated with his birth. [M6]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "M5",
+              "surah": 105,
+              "from": 1,
+              "to": 5,
+              "title": "Surah al-Fil · 105:1–5",
+              "context": "The Quranic account of the people of the elephant."
+            },
+            {
+              "kind": "hadith",
+              "ref": "M6",
+              "title": "Sahih al-Bukhari 2731–2732",
+              "meaning": "At Hudaybiyyah, the Prophet ﷺ explained that his camel had been restrained by the One who had restrained the elephant.",
+              "context": "Meaning in brief, in our own words. This later report recalls the elephant event; it does not supply every detail of the expedition."
+            }
+          ]
+        },
+        {
+          "anchor": "story-5",
+          "title": "A child in Banu Hashim",
+          "paragraphs": [
+            "The year became known as the Year of the Elephant. In that year, around 570 or 571 CE in the traditional chronology, Aminah bint Wahb gave birth to Muhammad ﷺ in Makkah. Her husband Abdullah had died, and their son began life without his father. [M1, M4]",
+            "Aminah belonged to Banu Zuhrah. Abdullah belonged to Banu Hashim. Their child was connected to both families, while his grandfather Abdul-Muttalib stood ready to welcome him. [M1]",
+            "The man who had faced the commander over his camels and the House now received news of a grandson. The next chapter follows that child into the homes of his mother, his nursing family, his grandfather and his uncle. [M1, M7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/childhood-care-story.jpg",
+            "side": "left",
+            "alt": "An empty infant’s cradle in a quiet room with woven cloth",
+            "caption": "A home ready to receive a child. Conceptual illustration; no identified person or historical interior is depicted."
+          }
         }
       ],
       "reflections": [
@@ -257,6 +619,10 @@
         [
           "Abdul-Muttalib",
           "His paternal grandfather."
+        ],
+        [
+          "Abraha",
+          "The ruler in Yemen identified in the biographical account with the expedition against the Kaaba. His name is not stated in Surah al-Fil."
         ]
       ],
       "references": [
@@ -279,53 +645,317 @@
         },
         {
           "id": "M4",
-          "title": "The Sealed Nectar · pp. 35–37",
-          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. The expedition associated with the Year of the Elephant and the biography’s dating of the birth."
+          "title": "The Sealed Nectar · pp. 34–35, 37",
+          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Pages refer to the supplied digital edition. Page 34 gives the expedition, Abraha’s church, the elephant stopping and Quraysh taking refuge; page 37 places the birth in the Year of the Elephant. These are biographical details, distinct from what the Quran itself states. The precise army and elephant counts are not repeated here."
         },
         {
           "id": "M5",
           "title": "Quran 105:1–5",
           "url": "./quran.html#verse-105-1",
           "note": "The Quranic account; the text does not supply all the details of the later biographical narrative."
+        },
+        {
+          "id": "M6",
+          "title": "Sahih al-Bukhari 2731–2732",
+          "url": "https://sunnah.com/bukhari:2731",
+          "note": "The Hudaybiyyah report includes the Prophet’s later reference to the One who restrained the elephant. It supports the recollection used in the story, not every additional detail in later biographical accounts."
+        },
+        {
+          "id": "M7",
+          "title": "Tafsir Ibn Kathir (abridged) · Surah al-Fil 105:1–5",
+          "url": "https://quran.com/105:1/tafsirs/en-tafisr-ibn-kathir",
+          "note": "Historical tafsir narrative supports the camels, meeting, exchange and withdrawal. These details are not stated in the Quran and are not presented as a Sahih hadith. English dialogue is paraphrased, not a verbatim transcript."
+        },
+        {
+          "id": "M8",
+          "title": "The Sealed Nectar · pp. 32–34",
+          "note": "The supplied digital edition, pp. 32–34: Hashim/Amr, pilgrim food and water, Salma bint Amr of Banu al-Najjar, Shaybah’s childhood in Yathrib, al-Muttalib bringing him to Makkah, the name Abdul-Muttalib, sanctuary responsibilities and the recovery of Zamzam. Historical Seerah material, not all independently established by a single hadith. Dialogue is paraphrased; precise dates are not asserted."
+        },
+        {
+          "id": "M9",
+          "title": "The Sealed Nectar · pp. 18–20",
+          "note": "The supplied digital edition: Qusay, Dar al-Nadwah and the later division of sanctuary responsibilities. Used for the broad sequence; variant accounts of the change of authority are not resolved here."
         }
-      ]
+      ],
+      "glance": {
+        "summary": "Makkah gathered pilgrims and traders around the Kaaba. Then an army came from Yemen, with an elephant and the intention of destroying the House.",
+        "when": "Before and around c. 570/571 CE",
+        "where": "Makkah; the expedition from Yemen",
+        "people": "Hashim, Salma, Abdul-Muttalib, Aminah, Abdullah and Abraha",
+        "remember": "The Year of the Elephant",
+        "source": "Quran 2:127, 105 and 106; Sahih al-Bukhari; historical accounts"
+      },
+      "profiles": [
+        {
+          "id": "hashim",
+          "name": "Hashim ibn Abd Manaf",
+          "role": "The ancestor behind the clan name",
+          "relationship": "Banu Hashim · pilgrim service and trade",
+          "storyAnchor": "story-7",
+          "refs": [
+            "M8"
+          ],
+          "paragraphs": [
+            "Hashim, whose own name was Amr, was associated with preparing food for pilgrims and with the journeys of Quraysh. His descendants were known as Banu Hashim.",
+            "He married Salma of Yathrib and died while away on a trading journey. Their son Shaybah became Abdul-Muttalib, Muhammad’s ﷺ grandfather. Hashim himself belonged to an earlier generation, not to the child’s household."
+          ],
+          "aliases": [
+            "Hashim ibn Abd Manaf",
+            "Hashim"
+          ]
+        },
+        {
+          "id": "salma",
+          "name": "Salma bint Amr",
+          "role": "The grandfather’s mother",
+          "relationship": "Banu al-Najjar · Yathrib",
+          "storyAnchor": "story-7",
+          "refs": [
+            "M8"
+          ],
+          "paragraphs": [
+            "Salma was Hashim’s wife and the mother of Shaybah, later called Abdul-Muttalib. She raised him among her people in Yathrib after Hashim’s death.",
+            "When al-Muttalib came to take his nephew to Makkah, she initially resisted and then agreed. Her place in the family shows an early connection between the household in Makkah and people in Yathrib."
+          ],
+          "aliases": [
+            "Salma bint Amr",
+            "Salma"
+          ]
+        },
+        {
+          "id": "abdul-muttalib",
+          "name": "Abdul-Muttalib",
+          "role": "Grandfather and a leader in Makkah",
+          "relationship": "Son of Hashim and Salma · also called Shaybah",
+          "storyAnchor": "story-2",
+          "refs": [
+            "M1",
+            "M8"
+          ],
+          "paragraphs": [
+            "He came from a childhood in Yathrib to a public life in Makkah. His duties included water and food for pilgrims; the recovery of Zamzam is associated with him.",
+            "In the expedition narrative he met Abraha and led the withdrawal to the hills. In the child’s own story he welcomed Muhammad ﷺ at birth and later became his guardian."
+          ],
+          "aliases": [
+            "Abdul-Muttalib"
+          ]
+        },
+        {
+          "id": "abraha",
+          "name": "Abraha",
+          "role": "The ruler who marched from Yemen",
+          "relationship": "Sana‘a · the Abyssinian connection",
+          "storyAnchor": "story-4",
+          "refs": [
+            "M4",
+            "M7"
+          ],
+          "paragraphs": [
+            "Abraha ruled in Yemen and built a church at Sana‘a that he wanted to draw Arab pilgrims. The historical account identifies him as the commander of the expedition against the Kaaba.",
+            "Surah al-Fil speaks of the people of the elephant without naming him. His name, church and meeting with Abdul-Muttalib belong to the surrounding historical and tafsir accounts."
+          ],
+          "aliases": [
+            "Abraha"
+          ]
+        }
+      ],
+      "peopleIntro": "Meet the family behind Banu Hashim and the commander whose expedition reached Makkah. Their roles in the story are different, and their source notes explain the evidence."
     },
     {
       "number": 3,
       "slug": "a-child-cared-for",
       "title": "A child cared for",
-      "lead": "Before the public mission, there were smaller circles of family and care.",
+      "lead": "Meet the mother, foster family, grandfather and uncle who cared for him—and follow the childhood behind those names.",
       "period": "Birth and childhood · c. 570/571 CE onwards",
       "place": "Makkah and the surrounding region",
-      "art": "./seerah-art/childhood-painterly.png",
-      "artAlt": "A sunlit painterly courtyard with a shaded doorway, palm tree, water pot and an open gate towards a valley.",
+      "art": "seerah-art/childhood-care-story.jpg",
+      "artAlt": "An empty infant cradle in the shade of a woven tent; conceptual illustration",
       "feature": "care",
       "sections": [
         {
-          "title": "The people who cared for him",
+          "anchor": "story-1",
+          "title": "Aminah, Abdullah and their son",
           "paragraphs": [
-            "Before Muhammad ﷺ was known as a messenger, he was a child whose family had already experienced a death. His father, Abdullah, died before his birth. His mother was Aminah bint Wahb. The birth is usually placed around 570 or 571 CE; an exact modern calendar date should not be made the foundation of the story. The broad sequence matters more here: a boy began life without his father, and other people took responsibility for his care. [E1]",
-            "His earliest years also included care outside his immediate household. The traditional account names Halimah, a foster nurse from Banu Sa‘d, among those who nursed and cared for him. Foster nursing meant that another woman fed an infant with her own milk and took part in the child’s upbringing. For a newcomer, this helps explain why accounts of his life speak of a foster mother alongside his birth mother. Those relationships belong to the story of his care. [E2]",
-            "His earliest relationships therefore reached beyond a single home. Aminah and Halimah held different places in his life, but both belong among the people through whom his childhood is remembered. Before the public mission, before the community in Madinah, there were these smaller circles of family and care. Keeping them in view gives the beginning of his biography its human scale.",
-            "When he was about six, his mother died. His paternal grandfather, Abdul-Muttalib, became his guardian. Approximately two years later, his grandfather also died, and his uncle Abu Talib took responsibility for him. These are the relationships to remember: his mother, his grandfather, and then his uncle. The names become easier to follow when we first understand what each person did in his life. [E1]"
+            "Aminah bint Wahb belonged to Banu Zuhrah, a clan of Quraysh. Her husband Abdullah ibn Abdul-Muttalib was a son of Abdul-Muttalib, from Banu Hashim. Through their marriage, two families of Makkah were joined. [E1]",
+            "Abdullah died in Yathrib while away from Makkah. Aminah was still expecting their child. When she gave birth, the boy began life without his father. [E1]",
+            "His grandfather Abdul-Muttalib received the news. He took the child to the Kaaba, gave thanks to Allah and named him Muhammad. The birth is placed in the Year of the Elephant, around 570 or 571 CE. He was born on a Monday, the weekday he would later mention when asked about fasting. [E1, E7]",
+            "His mother nursed him. Thuwaybah, a woman in Abu Lahab’s household, also nursed him before he was entrusted to Halimah. The people who fed and cared for him in infancy would become part of a family story extending beyond his mother’s home. [E1]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "E7",
+              "title": "Sahih Muslim 1162e",
+              "quote": "It is (the day) when I was born and revelation was sent down to me.",
+              "context": "Abu Qatada reported this reply when the Prophet ﷺ was asked about fasting on Monday. It establishes the weekday, rather than an exact calendar date."
+            }
+          ],
+          "illustration": {
+            "src": "seerah-art/childhood-care-story.jpg",
+            "side": "right",
+            "alt": "An empty infant cradle in the shade of a woven tent",
+            "caption": "Infancy and care. Symbolic illustration; no depiction of Muhammad ﷺ or his caregivers."
+          }
+        },
+        {
+          "anchor": "story-4",
+          "title": "Why some families sent their babies to the desert",
+          "paragraphs": [
+            "Women from the surrounding tribes came to Makkah seeking infants to nurse. Families in the town sometimes entrusted their children to these nursing households for part of their earliest years. It was an arrangement that connected settled families with the people of the surrounding country. [E2]",
+            "Parents valued the open surroundings and hoped their children would grow strong outside the town. They also valued the speech of the Bedouin tribes. A child living with a nursing family would hear their Arabic and grow among the people who spoke it. [E2]",
+            "The nursing women took on the work of feeding and raising another child. In return, they hoped for support from the child’s family. For a household facing hardship, the choice of a child could matter to its own livelihood as well as to the family in Makkah. [E2]",
+            "One of the women who made that journey was Halimah bint Abi Dhu’ayb, from Banu Sa‘d ibn Bakr. Her husband was al-Harith ibn Abd al-Uzza. She was already nursing a baby of her own. [E2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/arabian-community-story.jpg",
+            "side": "left",
+            "alt": "Travellers, pack camels and woven tents beside an Arabian settlement",
+            "caption": "Town and tribal households. Conceptual illustration; none of the people represents a named figure."
+          }
+        },
+        {
+          "anchor": "story-5",
+          "title": "Halimah comes to Makkah",
+          "paragraphs": [
+            "Halimah travelled with her husband, her nursing son and other women from her people. It was a year of drought and hunger. Her donkey was weak, and the household’s old she-camel gave little milk. [E2]",
+            "In Makkah, the nursing women hoped to take children whose fathers would reward their care. Muhammad ﷺ had no father. When he was offered to them, they passed him over. [E2]",
+            "The other women found children to take home. Halimah did not want to leave without one. She spoke to her husband and decided to take the orphaned child. [E2]",
+            "She brought him back to where they were staying and fed him. There was enough milk for him and for her own son. Both children were satisfied and slept. Al-Harith then found milk in their she-camel, and he and Halimah were able to drink too. [E2]",
+            "On the return journey, the weak donkey kept pace. At the family’s home, their animals came back fed and with milk. The household associated these blessings with the child who had entered their care. [E2]"
+          ],
+          "reportLabel": "Halimah’s account · an early Seerah report",
+          "reportRef": "E2"
+        },
+        {
+          "anchor": "story-6",
+          "title": "A foster mother, a foster father and siblings",
+          "paragraphs": [
+            "Halimah was more than a woman who fed him for a few days. She took him into her household and shared the work of raising him with her family. Al-Harith was his foster father. Their home became his home during this part of his infancy. [E2]",
+            "Their children included Abdullah, Unaysah and a daughter known as ash-Shayma. They were his foster brother and sisters. Ash-Shayma helped her mother care for him. The child from Makkah was growing within a family that already had children of its own. [E2]",
+            "Nursing also established relationships known as milk kinship. The woman who nursed a child became his foster mother, and the children of that nursing household were linked to him as milk siblings. The Quran later named nursing mothers and nursing sisters among the relationships that restrict marriage. These ties did not replace his parentage: Abdullah remained his father and Aminah his mother. [E9]",
+            "For about two years, he stayed with Halimah until he was weaned. She then took him back to Aminah in Makkah. Halimah wanted him to remain with her a little longer and raised her concern about illness in the town. Aminah agreed, and he returned to the nursing household. [E2]"
           ]
         },
         {
-          "title": "Loss, shelter and responsibility",
+          "anchor": "story-7",
+          "title": "The opening of his chest",
           "paragraphs": [
-            "The account moves quickly across those deaths. Reading it carefully means resisting that speed. A change of guardian is a change in the arrangements of a child’s daily life: who provides a home, who is responsible, and who can be relied upon. We cannot reconstruct his private childhood memories. We can recognise the weight of the events without supplying memories for him.",
-            "Care, in this part of the biography, appears through people accepting responsibility. Alongside a child’s losses are adults whose relationship to him carried practical obligations. That gives the opening of the Seerah a human scale before its public events begin.",
-            "As he grew, work became part of his life. In a later report, the Prophet ﷺ recalled tending sheep for people in Makkah in return for payment. The report does not give a precise age, so it should not be attached to a confidently reconstructed childhood day. It does establish a modest form of paid work within his earlier life. [E3]",
-            "For readers who know him mainly through sermons or major public events, this is worth noticing. Work such as tending animals involves attending to something entrusted to a person’s care. That observation can help us reflect on responsibility. It does not give us permission to invent a private lesson he supposedly learned on a particular hillside, or to explain prophethood as the product of a childhood occupation.",
-            "The Quran later recalls his orphanhood and the shelter given to him. In the closing verses of Surah al-Duha, remembrance of Allah’s care is followed by duties towards the orphan and the person who asks for help. The reader is directed towards conduct: how another vulnerable person is treated. [E4]"
+            "While Muhammad ﷺ was playing with other children, Jibril came to him. He opened his chest, removed his heart and took a clot from it. He then washed the heart with Zamzam water in a golden basin and restored it. [E8]",
+            "The other children ran to his nurse, crying that Muhammad had been killed. They found him alive, but his colour had changed. Anas ibn Malik, who transmitted the report, said that he later saw the marks on the Prophet’s ﷺ chest. [E8]",
+            "Halimah was alarmed and returned him to his mother at about four or five. Aminah had her son at home again. [E2, E8]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "E8",
+              "title": "Sahih Muslim 162c",
+              "context": "Anas ibn Malik transmitted this account of the childhood event and added his own later observation of the marks.",
+              "quote": "Anas b. Malik reported that Gabriel came to the Messenger of Allah (ﷺ) while he was playing with his playmates. He took hold of him and lay him prostrate on the ground and tore open his breast and took out the heart from it and then extracted a blood-clot out of it and said: That was the part of Satan in thee. And then he washed it with the water of Zamzam in a golden basin and then it was joined together and restored to it place. The boys came running to his mother, i. e. his nurse, and said: Verily Muhammad has been murdered. They all rushed toward him (and found him all right) His color was changed, Anas said. I myself saw the marks of needle on his breast."
+            }
           ]
         },
         {
-          "title": "Remembering care; offering care",
+          "anchor": "story-2",
+          "title": "Aminah’s journey to Yathrib",
           "paragraphs": [
-            "His adult life also contains a remembered encounter with his mother’s grave. A report in Sahih Muslim records that he visited and wept, and that those with him were moved to tears. The public role of a messenger did not make this personal history disappear from the account of his life. [E5]",
-            "He would later give exceptional encouragement to the person who cares for an orphan, describing closeness to him in Paradise with the gesture of two fingers held near one another. The report places such care among actions with enduring religious significance. [E6]",
-            "We leave this chapter with a family sequence, a record of loss, and a record of care. The following chapters will introduce the work and relationships of his youth. They begin with a child who had needed others, not with a public figure detached from ordinary human dependence."
+            "Aminah was his mother throughout these years, even while Halimah’s household had a place in his upbringing. After his return from foster care, he lived with her in Makkah until he was about six. [E1, E2]",
+            "She then took him to Yathrib, where Abdullah had been buried. The journey connected the boy with the place where his father’s life had ended. They stayed for a time before setting out for Makkah again. [E1]",
+            "On the return journey Aminah became ill. She died at al-Abwa, between Yathrib and Makkah. The child who had begun life without his father had now lost his mother too. [E1]",
+            "Responsibility for him passed to Abdul-Muttalib. The grandfather who had welcomed him at birth now became his guardian. [E1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/western-arabia-road-story.jpg",
+            "side": "left",
+            "alt": "A winding track and watering well among western Arabian hills",
+            "caption": "Journeys between Makkah and Yathrib. Conceptual landscape, not a reconstruction of Aminah’s death."
+          }
+        },
+        {
+          "anchor": "story-8",
+          "title": "Abdul-Muttalib: the grandfather who became his guardian",
+          "paragraphs": [
+            "Abdul-Muttalib was the father of Abdullah and therefore Muhammad’s ﷺ paternal grandfather. His own father was Hashim, whose name gave Banu Hashim its identity. He was also known by the name Shaybah. [E10]",
+            "He held standing in Makkah through his family and his service at the sanctuary. His responsibilities included providing for pilgrims, and he was associated with the recovery of the well of Zamzam. He was a public figure in the town, but to Muhammad ﷺ he was also the grandfather whose household now sheltered him. [E10]",
+            "A mat was laid for Abdul-Muttalib in the shade of the Kaaba, with his sons sitting around it. The young Muhammad ﷺ would sit on the mat too. When his uncles tried to move him away, his grandfather allowed him to remain beside him and treated him with affection. [E1]",
+            "That guardianship lasted only a short time. When Muhammad ﷺ was about eight, Abdul-Muttalib died. Another member of the family had to take responsibility for the child. [E1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/kaaba-sanctuary-story.jpg",
+            "side": "right",
+            "alt": "A simple Kaaba and sanctuary among low buildings and rocky hills",
+            "caption": "The sanctuary where Abdul-Muttalib served pilgrims. Conceptual illustration; no named people are depicted."
+          }
+        },
+        {
+          "anchor": "story-9",
+          "title": "Abu Talib opens his household",
+          "paragraphs": [
+            "Abu Talib was one of Abdul-Muttalib’s sons and a brother of Abdullah. When his father died, he took his nephew into his own household and cared for him alongside his children. He became the boy’s guardian. [E11]",
+            "Care now meant a continuing place in a family: someone responsible for his upbringing, his daily needs and his protection. Abu Talib’s relationship with Muhammad ﷺ would continue long after this childhood had ended. [E11]",
+            "Abu Talib also travelled for trade. Muhammad ﷺ accompanied him on a journey north towards Syria while still young. These journeys belonged to the working world of the family in which he was growing up. [E11]",
+            "Decades later, after revelation began, that family protection became a public responsibility. Leaders of Quraysh pressed Abu Talib to stop his nephew’s preaching. He continued to protect him and brought members of Banu Hashim and Banu al-Muttalib together in his defence. That later part of the story shows how far the guardianship begun in childhood would reach. [E11]"
+          ],
+          "illustration": {
+            "src": "seerah-art/merchant-goods-story.jpg",
+            "side": "left",
+            "alt": "Trading goods in a shaded Arabian town",
+            "caption": "The trading world of Abu Talib’s household. Conceptual illustration, not his shop or possessions."
+          }
+        },
+        {
+          "anchor": "story-10",
+          "title": "The foster bond in later life",
+          "paragraphs": [
+            "Ash-Shayma was Halimah’s daughter and his foster sister. After Hunayn, she was brought before him, identified herself, and was honoured and allowed to return to her people. [E13]",
+            "In 8 AH, after Hunayn and the events around Ta’if, a delegation of Hawazin asked for their captives to be returned. Banu Sa‘d belonged to that wider tribal family. This was many years after his childhood with Halimah. [E12, E13]",
+            "The delegation chose their people rather than their property. The Prophet ﷺ sought the consent of the Muslims to release the captives, offering compensation for those who retained a claim. Agreement was obtained and the captives were returned. [E12]"
+          ],
+          "timeLabel": "A later connection · 8 AH",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "E12",
+              "title": "Sahih al-Bukhari 3131–3132",
+              "meaning": "When Hawazin requested the return of their people, the Prophet ﷺ arranged the release with the consent of those who held the captives.",
+              "context": "Meaning in brief. This later event belongs to 8 AH; it is included here to explain the lasting place of the foster relationships."
+            }
+          ]
+        },
+        {
+          "anchor": "story-3",
+          "title": "Care remembered, care offered",
+          "paragraphs": [
+            "Years later, Muhammad ﷺ visited his mother’s grave. He wept, and those around him wept too. [E5]",
+            "The Quran recalled his orphanhood and the shelter given to him. In Surah al-Duha, remembrance of that care is followed by duties towards others: the orphan must not be mistreated, and the person who asks must not be driven away. [E4]",
+            "He also taught the lasting value of caring for an orphan. Holding his index and middle fingers near one another, he described the closeness in Paradise of the person who gives that care. [E6]",
+            "His childhood was not a list of names around an isolated child. Aminah was his mother. Halimah and al-Harith took him into a nursing family. Abdul-Muttalib gave him a home after his mother’s death. Abu Talib continued that care when his grandfather died. Each held a different place in his life. [E1, E2, E11]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "E4",
+              "surah": 93,
+              "from": 6,
+              "to": 6,
+              "title": "Surah al-Duha · 93:6",
+              "context": "The Quran recalls orphanhood and the shelter given to him."
+            },
+            {
+              "kind": "quran",
+              "ref": "E4",
+              "surah": 93,
+              "from": 9,
+              "to": 10,
+              "title": "Surah al-Duha · 93:9–10",
+              "context": "Remembered care is followed by duties towards the orphan and the person who asks for help."
+            },
+            {
+              "kind": "hadith",
+              "ref": "E6",
+              "title": "Sahih al-Bukhari 6005",
+              "quote": "I and the person who looks after an orphan and provides for him, will be in Paradise like this",
+              "context": "Sahl ibn Sa‘d reported this teaching, accompanied by the gesture of the index and middle fingers. The excerpt is from the linked English translation."
+            }
           ]
         }
       ],
@@ -337,50 +967,62 @@
       "question": "Who around me needs more reliable care, and what specific responsibility could I take on without making promises I cannot keep?",
       "deeper": [
         {
-          "title": "How certain are the dates?",
-          "text": "The broad childhood sequence and approximate ages are given in the supplied biography, pp. 37–39. These historical details are not all established by one hadith. The separately cited hadith support the particular statements attached to them, rather than every date in the chronology."
+          "title": "A childhood report and a historical account are not the same kind of source",
+          "text": "Sahih Muslim 162c independently records the chest-opening event. The longer account of Halimah’s journey, selection and household blessings is transmitted in Seerah literature and contains transmission uncertainty. It is labelled where it appears and explained in E2, rather than treated as though all its details were authenticated by that hadith."
         },
         {
-          "title": "Reading al-Duha alongside the biography",
-          "text": "Read Quran 93:6–11 as a passage. It remembers care received and directs attention to care owed. This is a connection within the chapter, not a claim that the surah was revealed during his childhood. It belongs to the later period of revelation."
+          "title": "Keeping the chronology clear",
+          "text": "The visits and guardianship belong to childhood. The Hawazin delegation and ash-Shayma’s reunion belong to the much later events after Hunayn in 8 AH. The later section makes that jump explicit. Birth dates and some childhood ages vary between early reports."
         },
         {
-          "title": "What does orphan mean in this account?",
-          "text": "The chapter first describes a child whose father had died. His mother’s later death is a further event. Keeping those events separate makes the changing family relationships easier to follow."
+          "title": "Milk kinship in this chapter",
+          "text": "Nursing created relationships distinct from parentage and guardianship. Quran 4:23 names nursing mothers and sisters in the marriage prohibitions. This chapter introduces those family relationships; it is not a full guide to the legal conditions of nursing."
         }
       ],
       "people": [
         [
-          "Abdullah",
-          "His father."
+          "Aminah bint Wahb",
+          "His mother; a woman of Banu Zuhrah."
         ],
         [
-          "Aminah bint Wahb",
-          "His mother."
+          "Abdullah",
+          "His father; the son of Abdul-Muttalib."
         ],
         [
           "Halimah",
-          "His foster nurse and caregiver."
+          "His foster mother from Banu Sa‘d."
+        ],
+        [
+          "Al-Harith ibn Abd al-Uzza",
+          "Halimah’s husband and head of the nursing household."
+        ],
+        [
+          "Abdullah, Unaysah and ash-Shayma",
+          "Children of Halimah’s household and his foster siblings."
         ],
         [
           "Abdul-Muttalib",
-          "His paternal grandfather and guardian."
+          "His paternal grandfather, who became his guardian after Aminah’s death."
         ],
         [
           "Abu Talib",
-          "His paternal uncle and subsequent guardian."
+          "His paternal uncle and guardian after his grandfather’s death."
+        ],
+        [
+          "Anas ibn Malik",
+          "The companion who transmitted the chest-opening report and described seeing the marks later."
         ]
       ],
       "references": [
         {
           "id": "E1",
-          "title": "The Sealed Nectar · pp. 37–39",
-          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. Birth period, parental deaths, grandfather’s care and uncle’s guardianship. A modern secondary biography, not a single hadith establishing every date."
+          "title": "The Sealed Nectar · pp. 35–39",
+          "note": "The supplied English digital edition, pp. 35–39: Abdullah and Aminah’s families, the majority account of Abdullah’s death before the birth, the naming, Thuwaybah, Aminah’s visit to Yathrib and death at al-Abwa, and the changing guardianship. Reports differ about exact dates and some circumstances. Approximate childhood ages are used; the hadith evidence is identified separately."
         },
         {
           "id": "E2",
           "title": "The Sealed Nectar · pp. 37–39",
-          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. The broad account of Halimah and foster nursing; this chapter does not reconstruct private childhood memories."
+          "note": "The supplied digital edition, pp. 37–39, reproducing Ibn Ishaq’s account preserved in Ibn Hisham: the nursing custom, Halimah, al-Harith, the foster siblings, the dry-year journey, selection of the orphan, reported household blessings, weaning and extended stay. The extended selection-and-blessings account is labelled as an early Seerah report, not a Sahih hadith. Its transmission contains uncertainty about an intermediary; the independently recorded Sahih Muslim 162c does not authenticate every surrounding detail. The text does not adopt a universal no-fee rule, a precise day-by-day childhood scene or an imagined psychological effect."
         },
         {
           "id": "E3",
@@ -404,7 +1046,164 @@
           "id": "E6",
           "title": "Sahih al-Bukhari 6005",
           "url": "https://sunnah.com/bukhari:6005",
-          "note": "Care for an orphan and the gesture of two fingers held near one another. The teaching is paraphrased."
+          "note": "The orphan-care teaching, transmitted by Sahl ibn Sa‘d. The story paraphrases it; the displayed card quotes an English excerpt."
+        },
+        {
+          "id": "E7",
+          "title": "Sahih Muslim 1162e",
+          "url": "https://sunnah.com/muslim:1162e",
+          "note": "Abu Qatada’s report about Monday fasting. The Prophet connects Monday with his birth and revelation. The hadith does not identify a day of the month or a CE date."
+        },
+        {
+          "id": "E8",
+          "title": "Sahih Muslim 162c",
+          "url": "https://sunnah.com/muslim:162c",
+          "note": "Anas ibn Malik’s report of Jibril opening the chest during childhood, washing the heart with Zamzam in a golden basin, the alarm of the other children and the later observed marks. This is separate from accounts of the Night Journey. The hadith does not supply an exact childhood age. The full English text displayed was supplied by the user for this chapter."
+        },
+        {
+          "id": "E9",
+          "title": "Quran 4:23 · nursing relationships",
+          "url": "./quran.html#verse-4-23",
+          "note": "The verse identifies nursing mothers and nursing sisters among the marriage prohibitions. The story introduces milk kinship, not a complete guide to its legal conditions or inheritance rules."
+        },
+        {
+          "id": "E10",
+          "title": "The Sealed Nectar · pp. 32–34",
+          "note": "The supplied edition: Hashim and the family, Shaybah/Abdul-Muttalib’s upbringing, the name Abdul-Muttalib, pilgrim service and the recovery of Zamzam. These are historical biographical accounts, not all independently established by one Sahih report."
+        },
+        {
+          "id": "E11",
+          "title": "The Sealed Nectar · pp. 39–40, 66–67, 74–75",
+          "note": "The supplied edition: Abu Talib’s guardianship and household; the early trading journey; later protection after revelation, pressure from Quraysh and the gathering of kinsmen in defence. The later role is explicitly signposted as an adult-life connection. Exact ages and dates of all the meetings are not treated as settled; the separately debated details of the Bahira episode are not added."
+        },
+        {
+          "id": "E12",
+          "title": "Sahih al-Bukhari 3131–3132",
+          "url": "https://sunnah.com/bukhari:3131",
+          "note": "Hawazin’s request and the process of securing agreement for the release of captives. The chapter heading links their appeal with nursing relationships. The report is not used to invent a speech by Halimah or to imply that the childhood and 8 AH events were contemporary."
+        },
+        {
+          "id": "E13",
+          "title": "The Sealed Nectar · pp. 262, 266",
+          "note": "The supplied edition: ash-Shayma’s later identification, honour and release, and the Hawazin delegation. Ash-Shayma’s reunion is presented as historical Seerah material; it is not mislabelled as the text of Sahih al-Bukhari 3131–3132."
+        }
+      ],
+      "glance": {
+        "summary": "A mother in Makkah, a nursing household among Banu Sa‘d, a grandfather beside the Kaaba and an uncle who gave him a home: the people and events that shaped his care in childhood.",
+        "when": "Birth and childhood, c. 570/571 CE onwards",
+        "where": "Makkah and the surrounding region",
+        "people": "Aminah, Halimah, al-Harith, ash-Shayma, Abdul-Muttalib and Abu Talib",
+        "remember": "Foster care, milk kinship, guardianship and lasting relationships",
+        "source": "The Sealed Nectar; Muslim 162c; Bukhari 3131–3132; Quran 93"
+      },
+      "profiles": [
+        {
+          "id": "aminah",
+          "name": "Aminah bint Wahb",
+          "aliases": [
+            "Aminah bint Wahb",
+            "Aminah"
+          ],
+          "role": "His mother",
+          "relationship": "Banu Zuhrah · wife of Abdullah",
+          "paragraphs": [
+            "Aminah was the daughter of Wahb and belonged to Banu Zuhrah, a clan of Quraysh. She married Abdullah, the son of Abdul-Muttalib. The usual childhood chronology places his death before the birth of their son.",
+            "She remained his mother while a nursing household shared his early care. After his return from Halimah, he lived with her until about six. She took him to Yathrib and died at al-Abwa on the journey back."
+          ],
+          "refs": [
+            "E1",
+            "E2"
+          ],
+          "storyAnchor": "story-2"
+        },
+        {
+          "id": "abdullah",
+          "name": "Abdullah ibn Abdul-Muttalib",
+          "aliases": [
+            "Abdullah ibn Abdul-Muttalib"
+          ],
+          "role": "His father",
+          "relationship": "Banu Hashim · son of Abdul-Muttalib",
+          "paragraphs": [
+            "Abdullah was one of Abdul-Muttalib’s sons. His marriage to Aminah joined a household of Banu Hashim with a woman of Banu Zuhrah.",
+            "He died at Yathrib while away from Makkah. Most accounts followed in this chapter place the death before the birth; other early reports differ. His son’s parentage remained Abdullah’s even when foster care and later guardianship brought other adults into his life."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "storyAnchor": "story-1"
+        },
+        {
+          "id": "halimah",
+          "name": "Halimah al-Sa‘diyyah",
+          "aliases": [
+            "Halimah bint Abi Dhu’ayb",
+            "Halimah"
+          ],
+          "role": "His foster mother",
+          "relationship": "Banu Sa‘d ibn Bakr · wife of al-Harith",
+          "paragraphs": [
+            "Halimah bint Abi Dhu’ayb was the woman of Banu Sa‘d who nursed him and took him into her household. Her husband was al-Harith ibn Abd al-Uzza. Their children included Abdullah, Unaysah and ash-Shayma.",
+            "Her role combined nursing with day-to-day upbringing outside Makkah. The longer account of choosing the orphan in a hard year and the blessings associated with his stay is preserved in Seerah literature; its status is explained separately in the source note."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "storyAnchor": "story-5"
+        },
+        {
+          "id": "shayma",
+          "name": "Ash-Shayma bint al-Harith",
+          "aliases": [
+            "ash-Shayma",
+            "Ash-Shayma"
+          ],
+          "role": "His foster sister",
+          "relationship": "Daughter of Halimah and al-Harith",
+          "paragraphs": [
+            "Ash-Shayma was one of the children of the nursing household. She helped Halimah care for the child from Makkah. Her familiar name is used here because fuller forms vary in the historical accounts.",
+            "She appears again in the later story after Hunayn, when her foster relationship was recognised and she was honoured and released. That reunion belongs to the later adult life, not to the childhood chronology."
+          ],
+          "refs": [
+            "E2",
+            "E13"
+          ],
+          "storyAnchor": "story-6"
+        },
+        {
+          "id": "abdul-muttalib",
+          "name": "Abdul-Muttalib",
+          "aliases": [
+            "Abdul-Muttalib"
+          ],
+          "role": "His grandfather and guardian",
+          "relationship": "Father of Abdullah · son of Hashim",
+          "paragraphs": [
+            "Also known as Shaybah, he was the son of Hashim and Salma. He grew up with his mother’s people in Yathrib before his uncle al-Muttalib brought him to Makkah. His public role included service to pilgrims and the recovery of Zamzam.",
+            "He welcomed his grandson at birth and became responsible for him after Aminah’s death. The grandson’s place beside his mat at the Kaaba gives a personal glimpse of that guardianship. He died when Muhammad ﷺ was about eight."
+          ],
+          "refs": [
+            "E1",
+            "E10"
+          ],
+          "storyAnchor": "story-8"
+        },
+        {
+          "id": "abu-talib",
+          "name": "Abu Talib",
+          "aliases": [
+            "Abu Talib"
+          ],
+          "role": "His uncle and guardian",
+          "relationship": "Brother of Abdullah · son of Abdul-Muttalib",
+          "paragraphs": [
+            "Abu Talib brought his nephew into his household after Abdul-Muttalib’s death. He cared for him alongside his own family and was part of the trading world into which the boy was growing.",
+            "His role continued beyond childhood. After revelation began, he resisted demands to abandon his nephew and helped organise clan protection. That later protection explains why he matters throughout the Makkan period, as well as in this chapter."
+          ],
+          "refs": [
+            "E11"
+          ],
+          "storyAnchor": "story-9"
         }
       ]
     },
@@ -412,45 +1211,145 @@
       "number": 4,
       "slug": "learning-responsibility",
       "title": "Learning responsibility",
-      "lead": "Early work brings the story towards the responsibilities of adult life.",
+      "lead": "A flock to care for. Goods entrusted to a traveller. A merchant who could not obtain payment. Follow Muhammad’s ﷺ early work and the people who came together to challenge injustice in Makkah.",
       "period": "Youth, with a clearly marked look ahead",
       "place": "Makkah and its surrounding region",
-      "art": "./story-art/the-three-men-trapped-in-a-cave.webp",
-      "artAlt": "An illustrative pastoral landscape from the Stories artwork, with animals grazing near a stream.",
-      "artSprite": true,
-      "spritePosition": "100% 100%",
+      "art": "seerah-art/shepherding-story.jpg",
+      "artAlt": "A flock of sheep and goats on a rocky Arabian hillside; conceptual illustration",
       "feature": "responsibility",
       "sections": [
         {
-          "title": "A modest form of work",
+          "anchor": "story-1",
+          "title": "Tending the sheep of Makkah",
           "paragraphs": [
-            "When the Prophet ﷺ later spoke about his earlier life, he recalled tending sheep for people in Makkah in return for payment. The report appears in Sahih al-Bukhari. It places paid work within his remembered experience before the public mission. It does not give a precise age or describe one particular day. [R1]",
-            "This is a small detail compared with the events that will follow, but it belongs in the biography. Before we meet him as a messenger addressing a community, we also meet someone who had worked for other people. The account does not begin with a public figure detached from the need to earn and take responsibility.",
-            "The supplied biography also mentions shepherding among his early occupations and places his later work in trade within the developing story. These are different kinds of source: the hadith directly supports the recalled shepherding, while the biography connects it with a broader narrative of his youth. [R1, R2]"
+            "Before he carried goods on trading journeys, Muhammad ﷺ tended sheep. The animals belonged to people in Makkah, and he received a small payment for looking after them. Work placed something belonging to others in his care. [R1]",
+            "Years later he told his companions that prophets had tended sheep. They asked whether he too had done so. He confirmed that he had shepherded the sheep of the people of Makkah for some qirats. [R1]",
+            "Before the trading journeys and the crowds who would hear him speak, there was this work: a flock belonging to other people, and a payment earned by tending it. [R1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/shepherding-story.jpg",
+            "side": "right",
+            "alt": "A flock of sheep and goats on a rocky Arabian hillside; conceptual illustration",
+            "caption": "Shepherding: a flock and its landscape. Conceptual illustration; no depiction of the Prophet ﷺ."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "R1",
+              "title": "Sahih al-Bukhari 2262",
+              "quote": "Yes, I used to shepherd the sheep of the people of Mecca for some Qirats.",
+              "context": "Abu Hurayrah reported the Prophet’s reply about his own shepherding. Qirats here refers to a small payment. The report does not give a precise age."
+            }
           ]
         },
         {
-          "title": "What the report lets us say",
+          "anchor": "story-5",
+          "title": "The home of Abu Talib",
           "paragraphs": [
-            "Shepherding involves animals entrusted to someone’s attention. Looking after what belongs to another person makes responsibility concrete: someone else is relying on the work being done. That observation can help a modern reader reflect on care and trust. It is an editorial reflection, not an additional statement in the hadith.",
-            "We should stop short of turning that reflection into an invented childhood scene. We do not know from this report which hillside he stood on, what he was thinking, or what conversation he had at the end of a working day. Nor should we explain prophethood as if it were simply the result of experience in one occupation.",
-            "The same care applies to dates. A general account of youth and one authentic report about earlier work do not automatically supply an exact year. This chapter keeps the sequence broad rather than placing an uncertain date beside a vivid reconstruction."
+            "Abu Talib had taken responsibility for his nephew after Abdul-Muttalib’s death. He brought the boy into his own household and cared for him among his children. Family protection continued while the child grew towards a working life. [R5]",
+            "Abu Talib was a son of Abdul-Muttalib and a brother of Abdullah. He therefore stood in two relationships to Muhammad ﷺ: the uncle connected to his father, and the guardian who now gave him a home. [R5]",
+            "He also travelled for trade. While still young, Muhammad ﷺ accompanied him north on a journey towards Syria. The journey brought the boy beyond Makkah in the company of the adult responsible for him. [R5]",
+            "The town’s working world was not separate from the family around him. Relatives cared for children, held responsibilities at the sanctuary and travelled to earn. As he grew older, Muhammad ﷺ entered work himself. [R2, R3, R5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/western-arabia-road-story.jpg",
+            "side": "left",
+            "alt": "A road and resting place in rocky Arabian country",
+            "caption": "A journey beyond home. Conceptual landscape, not a reconstruction of Abu Talib’s route."
+          }
+        },
+        {
+          "anchor": "story-2",
+          "title": "Work and the rights of others",
+          "paragraphs": [
+            "Makkah depended on people bringing things to one another: food, goods for sale, animals, and the work that kept a household supplied. A merchant’s livelihood could take him far from the relatives who normally stood beside him. [R3]",
+            "Trading journeys depended on security. Markets such as Ukaz and Majannah brought communities together, while the sacred months recognised periods when fighting was forbidden. Those restraints made it possible for people to meet and exchange goods, though they did not prevent every conflict. [R3]",
+            "An agreement could still fail the person relying on it. A buyer might receive the goods and then refuse payment. For a visitor without the power of a local clan, recovering what was owed could become a struggle. [R4]",
+            "That is the difficulty at the centre of the pact remembered as Hilf al-Fudul. Before reaching the house where its members gathered, the story passes through a period of fighting around Makkah. [R4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/merchant-market-story.png",
+            "side": "right",
+            "alt": "Cloth, jars, baskets and scales in an empty Arabian market courtyard",
+            "caption": "Goods awaiting a fair exchange. Conceptual illustration; this is not the named merchant’s stall."
+          }
+        },
+        {
+          "anchor": "story-6",
+          "title": "When the sacred peace was broken",
+          "paragraphs": [
+            "Fighting broke out between Quraysh and their allies from Kinana on one side, and Qays Aylan on the other. The conflict became known as the Fijar wars because the restraints of the sacred time had been violated. [R8]",
+            "Muhammad ﷺ was still young. He accompanied his uncles in this conflict and helped them by gathering arrows. His place was alongside the relatives who had cared for him and now faced danger together. [R8]",
+            "When the fighting ended, the need to restrain violence and protect people who had been wronged remained. The pact in Makkah belongs to that setting. Families capable of standing together in conflict could also agree to stand together against injustice. [R4, R8]"
+          ],
+          "reportLabel": "Youth and the Fijar wars · historical Seerah account",
+          "reportRef": "R8"
+        },
+        {
+          "anchor": "story-3",
+          "title": "The merchant who was not paid",
+          "paragraphs": [
+            "A trader from Zubaid arrived in Makkah with goods to sell. His buyer was al-As ibn Wail, a man of Banu Sahm within Quraysh. The goods changed hands, but the payment did not. [R4]",
+            "The trader sought help among the clans of Quraysh. His appeals brought him no remedy. He was a visitor dealing with a local man, and the protections that worked for a powerful household were not securing his right. [R4]",
+            "He then made his complaint public. From a height above Makkah he recited verses describing the wrong he had suffered. A private dispute over payment had become a grievance the town could hear. [R4]",
+            "Al-Zubayr ibn Abdul-Muttalib heard about the complaint and made inquiries. He was one of Muhammad’s ﷺ paternal uncles, another son of the grandfather who had cared for him. This time a member of that family would act in the case of someone from outside Makkah. [R4]",
+            "The next step was a gathering. Representatives of several clans were called to the house of Abdullah ibn Jud‘an. [R4]"
+          ],
+          "reportLabel": "The unpaid trader · the historical account of Hilf al-Fudul",
+          "reportRef": "R4"
+        },
+        {
+          "anchor": "story-7",
+          "title": "The gathering in Abdullah ibn Jud‘an’s house",
+          "paragraphs": [
+            "Abdullah ibn Jud‘an belonged to Banu Taym. His house became the meeting place for representatives of Banu Hashim, Banu al-Muttalib, Banu Asad, Banu Zuhrah and Banu Taym. The gathering brought more than one family’s influence to bear on the problem. [R4]",
+            "Muhammad ﷺ was present. The men agreed to support people in Makkah who had been wronged and to help restore their rights. Their obligation was directed towards the person suffering injustice, rather than being confined to the interests of their own relatives. [R4]",
+            "The agreement became known as Hilf al-Fudul. Its members acted in the trader’s case, and the payment withheld by al-As ibn Wail was recovered. For the man who had arrived with goods to sell, the complaint finally led to a remedy. [R4]",
+            "The names matter because each person held a different place in what happened. The merchant was the person owed payment. Al-As was the buyer who withheld it. Al-Zubayr helped bring the wrong to attention. Abdullah ibn Jud‘an provided the house where representatives could commit themselves to act. [R4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/pact-gathering-story.jpg",
+            "side": "left",
+            "alt": "Mats and cushions arranged for a gathering in an empty courtyard",
+            "caption": "A gathering for justice. Conceptual illustration, not a reconstruction of Abdullah ibn Jud‘an’s house."
+          }
+        },
+        {
+          "anchor": "story-8",
+          "title": "A commitment he valued after revelation",
+          "paragraphs": [
+            "After Islam began, Muhammad ﷺ spoke approvingly of the pact he had witnessed. He valued his part in it and indicated that he would answer a similar call to uphold justice. The commitment made in that house remained something he could praise. [R4]",
+            "The point was practical: people with influence had agreed to use it for someone whose own appeals had failed. In this case, helping did not mean protecting the buyer because he belonged to Makkah. It meant requiring him to return the right of the visiting trader. [R4]",
+            "The Quran later commanded that trusts be returned to those entitled to them and that judgement between people be just. This teaching belongs to the period of revelation; it is placed here beside the earlier episode so the reader can consider the responsibility involved. [R6]",
+            "In another teaching, the Prophet ﷺ explained that helping a person who oppresses others means stopping that oppression. Support for someone cannot be an excuse to leave their wrongdoing untouched. [R7]"
+          ],
+          "timeLabel": "After revelation · teachings beside an earlier commitment",
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "R6",
+              "surah": 4,
+              "from": 58,
+              "to": 58,
+              "title": "Surah al-Nisa · 4:58",
+              "context": "A later Quranic command concerning trusts and just judgement. It does not name Hilf al-Fudul or date the pact."
+            },
+            {
+              "kind": "hadith",
+              "ref": "R7",
+              "title": "Sahih al-Bukhari 2444",
+              "meaning": "When asked how to help someone who was oppressing others, the Prophet ﷺ explained that such help consists in preventing the oppression.",
+              "context": "Meaning in brief, in our own words. A later teaching, placed beside the historical episode without treating it as a narration of that gathering."
+            }
           ]
         },
         {
-          "title": "Protection was not shared equally",
-          "paragraphs": [
-            "The first chapter introduced a society in which family and alliances could affect a person’s protection. Work and trade took place within those relationships. A traveller or someone without influential supporters might not have the same ability to obtain help as an established member of a powerful household. That background matters when the biography later speaks about injustice and assistance. [R3]",
-            "Looking ahead beyond his earliest childhood, the Seerah records a pact known as Hilf al-Fudul, associated with helping people who had been wronged in Makkah. The supplied biography connects the pact with the experience of a merchant who struggled to secure payment. It presents Muhammad ﷺ among those associated with the agreement. This is a later episode from the biographical account, not something dated by the shepherding hadith. [R4]",
-            "The episode belongs in the optional reading here because it raises a question that will return throughout the journey: who will act when a person has been treated unjustly? We do not need to reproduce a speech or assign a confident age in order to recognise that theme."
-          ]
-        },
-        {
+          "anchor": "story-4",
           "title": "Towards a trusted adult life",
           "paragraphs": [
-            "The next part will follow work in trade, marriage to Khadijah, family life and the responsibilities that came with growing trust. Those chapters are planned rather than included in this first part. For now, the early story has established a setting, a family and the beginning of responsibility.",
-            "There is a connection across these four chapters. We have seen how people depended on communities and households, how a child received care, and how work could involve being responsible for what another person entrusted to him. These connections prepare us to read the later life with attention to more than its largest public events.",
-            "At the end of this part, return to the names you now know. Makkah is a home as well as a famous city. Aminah, Halimah, Abdul-Muttalib and Abu Talib are relationships as well as names. And early work belongs beside loss and care in the story of a person whose public mission has not yet begun."
+            "The boy who had needed the shelter of his family was growing into a man entrusted with work. His life had included the care of animals, journeys with his uncle, and a gathering in which people agreed to defend the wronged. [R1, R4, R5]",
+            "His reputation for honesty would bring him into the work of Khadijah bint Khuwaylid, a woman of means who employed others to trade on her behalf. She would hear of his conduct and offer him a journey with her goods. [R2]",
+            "That meeting belongs to the next part, alongside their marriage and the household before revelation. Part 1 closes with the young man among the people of Makkah: working, taking on responsibility, and present when a visitor’s complaint became a shared concern. [R2, R4]"
           ]
         }
       ],
@@ -482,6 +1381,14 @@
         [
           "Hilf al-Fudul",
           "A pact associated in Seerah literature with assisting people wronged in Makkah."
+        ],
+        [
+          "Zubaid merchant",
+          "The unnamed trader whose complaint is recounted in the biography’s account of the pact."
+        ],
+        [
+          "Abdullah ibn Jud‘an",
+          "The man whose house hosted the gathering described in the biographical account."
         ]
       ],
       "references": [
@@ -504,9 +1411,113 @@
         {
           "id": "R4",
           "title": "The Sealed Nectar · pp. 40–41",
-          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. The pact described as the confederacy or Hilf al-Fudul; a biographical account with earlier source references."
+          "note": "Saifur Rahman al-Mubarakpuri; English translation credited to Issam Diab, Dar-us-Salam. Page numbers refer to the supplied digital edition. The pact described as the confederacy or Hilf al-Fudul; a biographical account with earlier source references. Pages 40–41 supply the Zubaid merchant, withheld payment, public complaint, al-Zubayr’s involvement, the gathering at Abdullah ibn Jud‘an’s house and recovery of payment. This is presented as the biography’s historical account, not as though every detail were established by the shepherding hadith."
+        },
+        {
+          "id": "R5",
+          "title": "The Sealed Nectar · pp. 39–40",
+          "note": "The supplied digital edition: Abu Talib’s guardianship and a youthful trading journey north. No precise age or disputed details of the Bahira encounter are needed here."
+        },
+        {
+          "id": "R6",
+          "title": "Quran 4:58",
+          "note": "The command to return trusts and judge justly. A teaching after revelation, not a statement that this verse describes or dates the earlier pact.",
+          "url": "./quran.html#verse-4-58"
+        },
+        {
+          "id": "R7",
+          "title": "Sahih al-Bukhari 2444",
+          "note": "The explanation that one helps a person committing oppression by preventing it. A later teaching, not an independent narration of Hilf al-Fudul.",
+          "url": "https://sunnah.com/bukhari:2444"
+        },
+        {
+          "id": "R8",
+          "title": "The Sealed Nectar · p. 40",
+          "note": "The Fijar wars and his presence with his uncles, helping gather arrows. Historical Seerah material; exact age, dates, battle details and the extent of participation are not expanded. The pact follows in the biography’s sequence, not at an age supplied by the shepherding hadith."
         }
-      ]
+      ],
+      "glance": {
+        "summary": "Muhammad ﷺ earned a small payment tending sheep. In Makkah, a merchant’s unpaid debt would also bring people together in a pact to defend those who had been wronged.",
+        "when": "Early work and youth; later teachings clearly marked",
+        "where": "Makkah and its surroundings",
+        "people": "Abu Talib, al-Zubayr, Abdullah ibn Jud‘an and the visiting trader",
+        "remember": "Paid work and responsibility for others",
+        "source": "Sahih al-Bukhari 2262 and 2444; Quran 4:58; historical Seerah"
+      },
+      "profiles": [
+        {
+          "id": "abu-talib",
+          "name": "Abu Talib",
+          "role": "Uncle, guardian and trader",
+          "relationship": "Son of Abdul-Muttalib · brother of Abdullah",
+          "storyAnchor": "story-5",
+          "refs": [
+            "R5"
+          ],
+          "paragraphs": [
+            "Abu Talib took his nephew into his household after the death of Abdul-Muttalib. The family care described in the childhood chapter continued while the boy grew older.",
+            "He travelled for trade and took Muhammad ﷺ on a youthful journey north. His place here connects the guardian’s household with the working world beyond Makkah."
+          ],
+          "aliases": [
+            "Abu Talib"
+          ]
+        },
+        {
+          "id": "al-zubayr",
+          "name": "Al-Zubayr ibn Abdul-Muttalib",
+          "role": "The uncle who responded to the complaint",
+          "relationship": "Banu Hashim · a paternal uncle",
+          "storyAnchor": "story-3",
+          "refs": [
+            "R4"
+          ],
+          "paragraphs": [
+            "Al-Zubayr was a son of Abdul-Muttalib and therefore one of Muhammad’s ﷺ paternal uncles. In the account of the pact, he heard about the unpaid trader and made inquiries.",
+            "He belongs to the older generation involved in responding to the grievance. He should not be confused with al-Zubayr ibn al-Awwam, a different person who appears in the later story of the companions."
+          ],
+          "aliases": [
+            "Al-Zubayr ibn Abdul-Muttalib",
+            "Al-Zubayr",
+            "al-Zubayr"
+          ]
+        },
+        {
+          "id": "ibn-judan",
+          "name": "Abdullah ibn Jud‘an",
+          "role": "The host of the gathering",
+          "relationship": "Banu Taym · Makkah",
+          "storyAnchor": "story-7",
+          "refs": [
+            "R4"
+          ],
+          "paragraphs": [
+            "Abdullah ibn Jud‘an was an established elder of Banu Taym. Representatives of the participating clans gathered in his house.",
+            "Providing that meeting place helped people from several families agree to act together. His role in this episode is the host of the pact, distinct from both the trader seeking payment and the buyer who withheld it."
+          ],
+          "aliases": [
+            "Abdullah ibn Jud‘an"
+          ]
+        },
+        {
+          "id": "al-as",
+          "name": "Al-As ibn Wail",
+          "role": "The buyer who withheld payment",
+          "relationship": "Banu Sahm · Quraysh",
+          "storyAnchor": "story-3",
+          "refs": [
+            "R4"
+          ],
+          "paragraphs": [
+            "Al-As ibn Wail was the local buyer named in the historical account of the Zubaid merchant’s complaint. He received the goods but evaded payment.",
+            "The pact’s response was to secure the trader’s money from him. The case makes the difference between loyalty to a local person and assistance to the person whose right had been denied."
+          ],
+          "aliases": [
+            "Al-As ibn Wail",
+            "al-As ibn Wail"
+          ]
+        }
+      ],
+      "peopleIntro": "Meet the guardian, the uncle who responded, the host of the gathering and the buyer whose refusal brought the trader’s complaint into public view."
     }
   ]
 }

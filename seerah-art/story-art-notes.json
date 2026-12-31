@@ -1,0 +1,65 @@
+{
+  "style": "Warm painterly Stories-style illustrations. Conceptual, not a reconstruction; no portrayal of Prophet Muhammad or his family/companions.",
+  "assets": [
+    {
+      "file": "arabian-community-story.jpg",
+      "sourceGeneratedImage": "exec-0e11de20-dd3f-49dd-ae9f-7fd8eebccf76.png",
+      "format": "JPEG, quality 86; original image retained"
+    },
+    {
+      "file": "elephant-expedition-story.jpg",
+      "sourceGeneratedImage": "exec-9fcbc6f8-7c0d-48c6-a2bc-42ab9246f286.png",
+      "format": "JPEG, quality 86; original image retained"
+    },
+    {
+      "file": "childhood-care-story.jpg",
+      "sourceGeneratedImage": "exec-be56b7b8-132d-41fd-ab2d-2f0954d9dd0a.png",
+      "format": "JPEG, quality 86; original image retained"
+    },
+    {
+      "file": "shepherding-story.jpg",
+      "sourceGeneratedImage": "exec-bf00e490-94a5-44f8-8510-6d26552024cf.png",
+      "format": "JPEG, quality 86; original image retained"
+    },
+    {
+      "file": "kaaba-sanctuary-story.jpg",
+      "sourceGeneratedImage": "exec-46ecad96-5594-410c-8c96-f65cf16fd7a7.png",
+      "format": "JPEG, quality 86; original retained"
+    },
+    {
+      "file": "merchant-goods-story.jpg",
+      "sourceGeneratedImage": "exec-c1ea0eb2-ce60-4952-9929-84c1a254dc4d.png",
+      "format": "JPEG, quality 86; original retained"
+    },
+    {
+      "file": "western-arabia-road-story.jpg",
+      "sourceGeneratedImage": "exec-d0f5af5a-6fc2-4cc1-b03b-e2aaf6eb00a2.png",
+      "format": "JPEG, quality 86; original retained"
+    },
+    {
+      "file": "pact-gathering-story.jpg",
+      "sourceGeneratedImage": "exec-21344956-0173-4001-a525-c95675c96583.png",
+      "format": "JPEG, quality 86; original retained"
+    },
+    {
+      "file": "golden-camel-walk-v2.png",
+      "sourceGeneratedImage": "exec-940399fd-3cf9-496c-acb6-4d639f00c4bf.png",
+      "format": "Transparent PNG; four walking frames in a 2×2 sheet"
+    },
+    {
+      "file": "oasis-settlement-story.png",
+      "sourceGeneratedImage": "exec-4490ce84-05f3-44d5-a334-601426dd91ca.png",
+      "format": "Original generated PNG; conceptual setting with no people."
+    },
+    {
+      "file": "pilgrim-water-story.png",
+      "sourceGeneratedImage": "exec-96bd5e10-8d87-47d3-a6d2-3303a706ae15.png",
+      "format": "Original generated PNG; conceptual setting with no people."
+    },
+    {
+      "file": "merchant-market-story.png",
+      "sourceGeneratedImage": "exec-6c12c7c5-d95f-4aea-ac11-1f80bcfdb8fa.png",
+      "format": "Original generated PNG; conceptual setting with no people."
+    }
+  ]
+}

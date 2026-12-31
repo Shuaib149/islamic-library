@@ -7,32 +7,40 @@
  try{const saved=localStorage.getItem('muslimduas:seerah:reduce-motion');if(saved!==null)chosen=saved==='true'}catch{}
  function applyMotion(){if(!motion)return;motion.checked=chosen??preference.matches;document.body.classList.toggle('seerah-reduced-motion',motion.checked)}
  if(motion){motion.onchange=()=>{chosen=motion.checked;try{localStorage.setItem('muslimduas:seerah:reduce-motion',String(chosen))}catch{}applyMotion()};preference.addEventListener('change',applyMotion);applyMotion()}
- const reduce=()=>motion?.checked||preference.matches;
- function routePath(){
-  const grid=$('seerahRoute');if(!grid||innerWidth<=700)return;
-  const rect=grid.getBoundingClientRect(),points=[...grid.querySelectorAll('.seerah-stop')].map(b=>{const r=b.getBoundingClientRect();return{x:r.x-rect.x+r.width/2,y:r.y-rect.y+r.height/2}}),svg=grid.querySelector('svg');
-  svg.setAttribute('viewBox',`0 0 ${rect.width} ${rect.height}`);let d=`M ${points[0].x} ${points[0].y}`;
-  for(let i=1;i<points.length;i++){const a=points[i-1],b=points[i];d+=i===5?` C ${rect.width+20} ${a.y}, ${rect.width+20} ${b.y}, ${b.x} ${b.y}`:` L ${b.x} ${b.y}`}
-  svg.querySelector('path').setAttribute('d',d);
+ const reduce=()=>motion?motion.checked:preference.matches;
+ const readingKey='muslimduas:seerah:reading:v1';
+ function readingPositions(){try{const value=JSON.parse(localStorage.getItem(readingKey)||'{}');return value&&typeof value==='object'&&!Array.isArray(value)?value:{}}catch{return {}}}
+ function paintSavedPositions(){const positions=readingPositions();let any=false;for(const label of document.querySelectorAll('[data-chapter-position]')){const saved=positions[label.dataset.chapterPosition];const percent=Math.round(Math.max(0,Math.min(1,Number(saved?.progress)||0))*100);label.textContent=percent?'Saved place '+percent+'%':'';label.hidden=!percent;if(percent)label.closest('a').title='Saved reading position: '+percent+'%';else label.closest('a').removeAttribute('title');any=any||percent>0}const note=document.querySelector('[data-saved-journey]');if(note)note.hidden=!any}
+ paintSavedPositions();addEventListener('storage',e=>{if(e.key===readingKey)paintSavedPositions()});
+ const walk=$('seerahWalk');
+ if(walk){
+  const stages=[...walk.querySelectorAll('[data-walk-stage]')],links=[...document.querySelectorAll('[data-stage-link]')],svg=walk.querySelector('svg'),road=svg.querySelector('[data-walk-road]'),done=svg.querySelector('[data-walk-done]'),clip=svg.querySelector('[data-walk-clip]'),cursor=svg.querySelector('[data-walk-cursor]'),sidebar=document.querySelector('.seerah-stage-sidebar');let length=0,active=0,frame=0,previousY=null,walkTimer,walkInterval,pose=0;
+  const setPose=n=>{pose=n;const image=cursor.querySelector('[data-camel-frame]');image.setAttribute('x',String(-(n%2)*768));image.setAttribute('y',String(-Math.floor(n/2)*512));image.dataset.camelFrame=String(n)};
+  function stopWalking(){clearTimeout(walkTimer);clearInterval(walkInterval);walkInterval=null;cursor.classList.remove('is-walking')}
+  function startWalking(){if(reduce())return;cursor.classList.add('is-walking');if(!walkInterval)walkInterval=setInterval(()=>setPose((pose+1)%4),130);clearTimeout(walkTimer);walkTimer=setTimeout(stopWalking,200)}
+  motion?.addEventListener('change',()=>{if(reduce())stopWalking()});preference.addEventListener('change',()=>{if(reduce())stopWalking()});document.addEventListener('visibilitychange',()=>{if(document.hidden)stopWalking()});
+  const headerHeight=()=>document.querySelector('body>header')?.getBoundingClientRect().height||0;
+  function highlight(number){if(active===number)return;active=number;links.forEach((a,i)=>{if(i+1===number)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');a.classList.toggle('is-passed',i+1<number)});stages.forEach((s,i)=>{s.classList.toggle('is-current',i+1===number);s.classList.toggle('is-passed',i+1<number)});document.querySelector('[data-stage-now]').textContent='Part '+number+' · '+D.parts[number-1].title;
+   const link=links[number-1],nav=link.closest('nav'),list=link.closest('ol');if(innerWidth<=700){const x=link.offsetLeft+link.offsetWidth/2-list.clientWidth/2;list.scrollTo({left:Math.max(0,x),behavior:'instant'})}else{const r=link.getBoundingClientRect(),b=nav.getBoundingClientRect();if(r.top<b.top+40)nav.scrollTop-=b.top+40-r.top;else if(r.bottom>b.bottom-40)nav.scrollTop+=r.bottom-b.bottom+40}
+  }
+  function update(){frame=0;if(!length)return;const rect=walk.getBoundingClientRect(),header=headerHeight(),probe=Math.min(innerHeight-30,header+(innerWidth<=700?sidebar.getBoundingClientRect().height+100:Math.min(220,innerHeight*.28)));let selected=1;for(const s of stages)if(s.getBoundingClientRect().top<=probe)selected=Number(s.dataset.walkStage);highlight(selected);
+   const target=Math.max(0,Math.min(rect.height,probe-rect.top));let lo=0,hi=length;for(let i=0;i<15;i++){const m=(lo+hi)/2;if(road.getPointAtLength(m).y<target)lo=m;else hi=m}const at=(lo+hi)/2,p=road.getPointAtLength(at),before=road.getPointAtLength(Math.max(0,at-2)),after=road.getPointAtLength(Math.min(length,at+2)),angle=Math.atan2(after.y-before.y,after.x-before.x)*180/Math.PI+90;
+   const size=innerWidth<=700?.58:.95;cursor.setAttribute('transform',`translate(${p.x} ${p.y}) scale(${size} ${size})`);clip.setAttribute('height',String(Math.max(0,p.y)));for(const stage of stages){const point=stage.querySelector('[data-stage-point]'),r=point.getBoundingClientRect();point.classList.toggle('is-under-camel',Math.abs(r.top+r.height/2-probe)<(innerWidth<=700?48:68))}if(previousY!==null&&Math.abs(p.y-previousY)>1)startWalking();previousY=p.y;walk.dataset.walkProgress=String(Math.round(at/length*100));
+  }
+  const schedule=()=>{if(!frame)frame=requestAnimationFrame(update)};
+  function draw(){const rect=walk.getBoundingClientRect(),mobile=innerWidth<=700,points=stages.map(s=>{const r=s.querySelector('[data-stage-point]').getBoundingClientRect();return{x:r.left-rect.left+r.width/2,y:r.top-rect.top+r.height/2}});svg.setAttribute('viewBox',`0 0 ${rect.width} ${rect.height}`);let d=`M ${points[0].x} 12`;let last={x:points[0].x,y:12};for(let i=0;i<points.length;i++){const p=points[i],bend=mobile?0:(i%2?34:-34);d+=` C ${last.x+bend} ${last.y+(p.y-last.y)*.45}, ${p.x-bend} ${last.y+(p.y-last.y)*.7}, ${p.x} ${p.y}`;last=p}d+=` L ${last.x} ${rect.height-18}`;road.setAttribute('d',d);length=road.getTotalLength();done.setAttribute('d',d);clip.setAttribute('width',String(rect.width));schedule();
+  }
+  links.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const target=$(a.hash.slice(1));document.dispatchEvent(new Event('reader:navigate'));window.scrollTo({top:window.scrollY+target.getBoundingClientRect().top-headerHeight()-(innerWidth<=700?sidebar.getBoundingClientRect().height+30:35),behavior:reduce()?'instant':'smooth'});history.pushState(null,'',a.hash)}));
+  addEventListener('scroll',schedule,{passive:true});addEventListener('resize',draw);new ResizeObserver(draw).observe(walk);new ResizeObserver(schedule).observe(document.querySelector('body>header'));new ResizeObserver(schedule).observe(sidebar);document.fonts.ready.then(()=>{draw();if(/^#part-\d+$/.test(location.hash)){const target=$(location.hash.slice(1));if(target)window.scrollTo({top:window.scrollY+target.getBoundingClientRect().top-headerHeight()-(innerWidth<=700?sidebar.getBoundingClientRect().height+30:35),behavior:'instant'})}});draw();
  }
- let active=1;
- function selectPart(number,scroll=false,update=true){
-  const part=D.parts[number-1];if(!part||!$('seerahPart'))return;active=number;
-  for(const stop of document.querySelectorAll('[data-seerah-part]'))stop.setAttribute('aria-pressed',String(Number(stop.dataset.seerahPart)===number));
-  $('seerahPartTitle').textContent=part.title;$('seerahPartPeriod').textContent=part.period;$('seerahPartPurpose').textContent=part.purpose;$('seerahPartKicker').textContent='Part '+String(number).padStart(2,'0')+(number===1?' / Chapters 01–04':' / Planned');$('seerahPartCount').textContent='Exploring part '+number+' of 10';
-  const area=$('seerahPartChapters');area.replaceChildren();
-  if(part.available){for(const c of D.chapters){const link=node('a',null,'seerah-chapter-link'),copy=node('span');link.href=c.href;copy.append(node('strong',c.title),node('small',c.minutes+' min read · Chapter '+c.number));link.append(node('span',String(c.number).padStart(2,'0'),'seerah-ch-number'),copy,node('span','↗'));area.append(link)}}
-  else{const panel=node('div',null,'seerah-planned'),back=node('a','Read Part 1 →','seerah-pill');back.href='#part-1';panel.append(node('p','This part is planned. Its chapters will be added after the Part 1 design and reading experience have been reviewed.'),back);area.append(panel)}
-  $('seerahPreviousPart').disabled=number===1;$('seerahNextPart').disabled=number===10;$('seerahPartStatus').textContent=part.title+(part.available?': four chapters available.':': planned.');
-  if(update)history.replaceState(null,'','#part-'+number);
-  if(scroll)$('seerahPart').scrollIntoView({block:'start',behavior:reduce()?'instant':'smooth'});
- }
- if($('seerahRoute')){
-  $('seerahRoute').addEventListener('click',e=>{const b=e.target.closest('[data-seerah-part]');if(b)selectPart(Number(b.dataset.seerahPart),true)});
-  $('seerahPreviousPart').onclick=()=>selectPart(active-1);$('seerahNextPart').onclick=()=>selectPart(active+1);
-  const route=()=>{const match=location.hash.match(/^#part-(\d+)$/);if(match)selectPart(Number(match[1]),true,false)};
-  window.addEventListener('hashchange',route);if(/^#part-\d+$/.test(location.hash))route();
-  addEventListener('resize',routePath);document.fonts.ready.then(routePath);routePath();
+ const reader=document.querySelector('[data-chapter-slug]'),tracker=document.querySelector('[data-reader-tracker]');
+ if(reader&&tracker){
+  const sections=[...reader.querySelectorAll('.seerah-story-section')],jump=$('seerahSectionJump'),fill=tracker.querySelector('[data-reader-fill]'),bar=tracker.querySelector('[role=progressbar]'),label=tracker.querySelector('[data-reader-current]'),percent=tracker.querySelector('[data-reader-percent]'),resume=tracker.querySelector('[data-reader-resume]'),slug=reader.dataset.chapterSlug;let frame=0,lastSaved=0;
+  const saved=readingPositions()[slug];if(saved&&/^story-\d+$/.test(saved.anchor)&&$(saved.anchor)){resume.href='#'+saved.anchor;resume.textContent='Return to your saved place · '+Math.round(Math.max(0,Math.min(1,Number(saved.progress)||0))*100)+'%';resume.hidden=false}
+  function update(){frame=0;const top=sections[0].getBoundingClientRect().top,bottom=sections.at(-1).getBoundingClientRect().bottom,probe=(document.querySelector('body>header')?.getBoundingClientRect().height||0)+tracker.getBoundingClientRect().height+40;const progress=Math.max(0,Math.min(1,(probe-top)/(bottom-top)));let current=sections[0];for(const s of sections)if(s.getBoundingClientRect().top<=probe)current=s;const value=Math.round(progress*100);fill.style.width=value+'%';bar.setAttribute('aria-valuenow',String(value));percent.textContent=value+'%';label.textContent=current.querySelector('h2').textContent;jump.value=current.id;const camel=tracker.querySelector('[data-reader-camel]');camel.style.left=`calc(${value}% - ${Math.round(progress*24)}px)`;
+   if(top<probe&&bottom>0&&Date.now()-lastSaved>700){lastSaved=Date.now();try{const state=readingPositions();state[slug]={anchor:current.id,progress,updatedAt:Date.now()};localStorage.setItem(readingKey,JSON.stringify(state))}catch{}}
+  }
+  const schedule=()=>{if(!frame)frame=requestAnimationFrame(update)};jump.addEventListener('change',()=>{document.dispatchEvent(new Event('reader:navigate'));window.scrollTo({top:window.scrollY+$(jump.value).getBoundingClientRect().top-(document.querySelector('body>header')?.getBoundingClientRect().height||0)-tracker.getBoundingClientRect().height-20,behavior:reduce()?'instant':'smooth'})});addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);new ResizeObserver(schedule).observe(document.querySelector('body>header'));document.fonts.ready.then(schedule);schedule();
  }
  for(const feature of document.querySelectorAll('[data-seerah-stepper]')){
   const steps=[...feature.querySelectorAll('[data-seerah-step]')],next=feature.querySelector('[data-seerah-next-step]'),description=feature.querySelector('.seerah-feature-description');let current=0;
