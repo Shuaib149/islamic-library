@@ -13,7 +13,7 @@ function frame(main,chapter,file){
  let html=read('islam.html').replace(/<body\b[^>]*>/,'<body class="library-shell seerah-page '+(chapter?'seerah-chapter-page':'seerah-journey-page')+'">').replace(/<main\b[\s\S]*?<\/main>/,()=>main);
  html=html.replace(/<!-- SEO:START -->[\s\S]*?<!-- SEO:END -->/g,'').replace(/<link[^>]*href="learn\.css[^\"]*"[^>]*>/g,'');
  const title=(chapter?chapter.title:D.title)+' | MuslimDuas',description=chapter?chapter.lead:'An illustrated ten-part Seerah journey. Read Part 1: Arabia, Makkah, childhood and early responsibility.';
- html=html.replace('</head>',`<title>${esc(title)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="https://muslimduas.com/${file}"><link rel="stylesheet" href="seerah.css?v=118"></head>`);
+ html=html.replace('</head>',`<title>${esc(title)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="https://muslimduas.com/${file}"><link rel="stylesheet" href="seerah.css?v=119"></head>`);
  html=html.replace('</body>','<script src="seerah.js?v=118"></script></body>');return nav(html);
 }
 const cards=D.chapters.map(c=>`<a class="seerah-chapter-link" href="${href(c)}"><span class="seerah-ch-number">${pad(c.number)}</span><span><strong>${esc(c.title)}</strong><small>${minutes(c)} min read · Chapter ${c.number}</small></span><span aria-hidden="true">↗</span></a>`).join('');
