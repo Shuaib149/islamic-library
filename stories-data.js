@@ -435,5 +435,60 @@ window.STORIES_DATA=[
         "alt": "The third man offers advice while both honest men listen, with the gold still in the jar."
       }
     ]
+  },
+  {
+    "id": "people-of-the-cave",
+    "publishedAt": "2027-01-01T16:30:30+01:00",
+    "title": "The People of the Cave",
+    "topic": "Faith, courage & trust in Allah",
+    "summary": "Young believers seek refuge in a cave, where Allah preserves them through an extraordinary sleep—a sign of His promise of resurrection.",
+    "sourceType": "quran",
+    "narrator": "The Quran · Surah Al-Kahf",
+    "authenticity": "Quranic account — Surah Al-Kahf 18:9–26.",
+    "references": [
+      {
+        "label": "Surah Al-Kahf — Ayahs 9–26",
+        "url": "https://quran.com/18/9-26"
+      }
+    ],
+    "narration": [
+      "In Surah Al-Kahf, Allah tells us about a group of young people known as the People of the Cave (Ashab al-Kahf). They believed in their Lord and Allah increased them in guidance.",
+      "Their community worshipped other gods, but the young believers refused to do so. They declared that the Lord of the heavens and the earth was their Lord and that they would worship no one besides Him.",
+      "Having separated themselves from their people's worship, they sought refuge in a cave. There, they asked Allah to grant them mercy and guide them through their difficulty.",
+      "Allah caused the youths to sleep for many years. The Quran describes how the sunlight passed to either side of their cave, while they rested in an open space inside it.",
+      "Although they were asleep, they would have appeared awake to anyone who saw them. Allah turned them from side to side, and their dog lay at the entrance with its forelegs stretched forward.",
+      "When Allah awakened them, the young people asked one another how long they had stayed. Some thought it had been a day or part of one. Others acknowledged that their Lord knew the answer best.",
+      "They needed food, so they decided to send one of their companions to the city with their silver money.",
+      "The others told him to find the purest food and bring some back. They urged him to be discreet so that no one would learn where they were. They feared that discovery might expose them to harm or force them to abandon their faith.",
+      "Allah caused the People of the Cave to be discovered so that others would know that His promise of resurrection is true and the Last Hour will surely come.",
+      "The Quran tells us that the youths remained in their cave for three hundred years, with nine more added. It reminds us that Allah knows best the length of their stay. When people speculate about their number, we are taught to leave that knowledge to Allah rather than argue about it."
+    ],
+    "moral": [
+      "The young believers held on to their faith when the people around them worshipped others besides Allah. They asked for His guidance and took practical steps to protect themselves.",
+      "We can learn from their courage, their dua and their trust in Allah. We do not always know what the future will bring, but Allah's knowledge and power are beyond our own.",
+      "Their extraordinary sleep reminds us that Allah has power over life and death. Our attention should be on the lessons of the Quran rather than guesses about details it has not established for us."
+    ],
+    "lessons": [
+      "Stand firm in worshipping Allah alone, even when it is difficult.",
+      "Ask Allah for mercy and guidance in times of uncertainty.",
+      "Keep the company of people who help you do what is right.",
+      "Trust Allah while taking sensible steps to stay safe.",
+      "Remember that Allah's promise of resurrection is true.",
+      "Say in sha Allah when speaking about what you intend to do in the future (18:23–24).",
+      "Do not turn uncertain details into facts or arguments."
+    ],
+    "reflection": [
+      "Why did the young believers take refuge in the cave?",
+      "What did they ask Allah for when they entered it?",
+      "Why did they tell their companion to be careful when seeking food?",
+      "What does this story teach you about trusting Allah and standing firm in your faith?"
+    ],
+    "href": "./the-people-of-the-cave.html#story",
+    "sourceNote": "This story is a child-friendly retelling of the cited Quranic passage, not a word-for-word translation. Its moral, lessons and reflection questions are separate educational reflections. Illustrations are artistic interpretations of ordinary people and the setting; they do not establish the youths' appearance, number, names or location. Only parts of the group are shown.",
+    "image": {
+      "src": "./story-art/the-people-of-the-cave.webp",
+      "alt": "Young believers approaching a rocky cave in a rugged landscape; an artistic interpretation showing only part of the group",
+      "position": "0 0"
+    }
   }
 ];

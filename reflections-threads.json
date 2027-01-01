@@ -34,6 +34,11 @@
     "title": "The Jar of Gold and the Two Honest Men",
     "kind": "story"
   },
+  "story:people-of-the-cave": {
+    "file": "the-people-of-the-cave.html",
+    "title": "The People of the Cave",
+    "kind": "story"
+  },
   "dua:after-salah": {
     "file": "duas-after-salah.html",
     "title": "After Salah",

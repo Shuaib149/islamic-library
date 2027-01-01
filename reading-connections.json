@@ -314,6 +314,19 @@
       ]
     },
     {
+      "id": "people-of-the-cave",
+      "type": "stories",
+      "title": "The People of the Cave",
+      "reference": "Surah Al-Kahf — Ayahs 9–26",
+      "url": "./the-people-of-the-cave.html#story",
+      "topics": [
+        "trust",
+        "protection",
+        "hardship",
+        "prayer"
+      ]
+    },
+    {
       "id": "quran-duas",
       "type": "duas",
       "title": "Quranic duas",
@@ -336,7 +349,7 @@
     {
       "id": "stories",
       "type": "stories",
-      "title": "Stories with hadith references",
+      "title": "Stories with Quran and hadith references",
       "reference": "Narrations, lessons and sources",
       "url": "./stories.html",
       "topics": [
@@ -1625,6 +1638,12 @@
       "integrity",
       "sincerity",
       "provision"
+    ],
+    "the-people-of-the-cave.html": [
+      "trust",
+      "protection",
+      "hardship",
+      "prayer"
     ]
   },
   "fallback": [

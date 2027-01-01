@@ -44,7 +44,14 @@ The owner authorised the production database update and comments service deploym
 ## Part 5 chapter registrations
 
 - Updated the previously authorised comments service with the four Part 5 Seerah chapter registrations. There are now 89 public discussion threads and the corresponding allowed private page contexts.
-- Current deployed Worker version: `04735c50-74aa-4394-b6d7-bee34a6c8c90`.
+- Part 5 Worker version: `04735c50-74aa-4394-b6d7-bee34a6c8c90`.
 - No database migration or website deployment was performed for this registration update.
 - Live read-only checks confirmed all four new chapter discussions respond with empty public lists, comments and private submissions remain enabled, and unauthenticated moderator inbox access redirects to Cloudflare Access (HTTP 302).
 - All nine local Worker test groups passed. No real messages or notifications were sent. The owner retains the website publishing step.
+
+
+## The People of the Cave story registration
+
+- Registered `story:people-of-the-cave` and the allowed private page context for `the-people-of-the-cave.html` in the previously authorised comments service. There are now 90 discussion threads.
+- Current deployed Worker version: `29dc1b90-4778-4d79-aa92-2189234ffa19`.
+- All nine local Worker test groups passed. No database migration or website deployment was performed. No real messages or notifications were sent.
