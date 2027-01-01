@@ -324,6 +324,11 @@
     "title": "A welcome among the palms",
     "kind": "page"
   },
+  "page:seerah-aishah-and-the-trial-of-slander": {
+    "file": "seerah-aishah-and-the-trial-of-slander.html",
+    "title": "Aishah and the trial of slander",
+    "kind": "page"
+  },
   "page:seerah-arabia-and-its-neighbours": {
     "file": "seerah-arabia-and-its-neighbours.html",
     "title": "Arabia and its neighbours",
@@ -339,6 +344,11 @@
     "title": "Badr: the day of decision",
     "kind": "page"
   },
+  "page:seerah-banu-qurayzah-and-sads-judgement": {
+    "file": "seerah-banu-qurayzah-and-sads-judgement.html",
+    "title": "Banu Qurayzah and Sad’s judgement",
+    "kind": "page"
+  },
   "page:seerah-building-a-place-for-one-another": {
     "file": "seerah-building-a-place-for-one-another.html",
     "title": "Building a place for one another",
@@ -347,6 +357,11 @@
   "page:seerah-care-loss-and-responsibility": {
     "file": "seerah-care-loss-and-responsibility.html",
     "title": "Care, loss and responsibility",
+    "kind": "page"
+  },
+  "page:seerah-hudaybiyyah-a-difficult-peace": {
+    "file": "seerah-hudaybiyyah-a-difficult-peace.html",
+    "title": "Hudaybiyyah: a difficult peace",
     "kind": "page"
   },
   "page:seerah-learning-responsibility": {
@@ -417,6 +432,11 @@
   "page:seerah-the-road-to-a-new-home": {
     "file": "seerah-the-road-to-a-new-home.html",
     "title": "The road to a new home",
+    "kind": "page"
+  },
+  "page:seerah-the-trench-and-the-confederates": {
+    "file": "seerah-the-trench-and-the-confederates.html",
+    "title": "The Trench and the Confederates",
     "kind": "page"
   },
   "page:seerah-the-warning-at-safa": {

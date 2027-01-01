@@ -73,7 +73,10 @@
       "title": "Siege, difficult judgements and a treaty",
       "period": "c. 5–6 AH",
       "purpose": "The siege, its aftermath and the difficult peace at Hudaybiyyah.",
-      "available": false
+      "available": true,
+      "art": "seerah-art/trench-at-madinah-part8.png",
+      "artAlt": "A hand-dug trench, baskets and digging tool outside an Arabian oasis",
+      "artCaption": "The Trench, and the community tested within it"
     },
     {
       "number": 9,
@@ -10905,7 +10908,2117 @@
         },
         {
           "title": "What does Part 8 continue?",
-          "text": "The next part follows the siege of the Confederates, its aftermath and the treaty of Hudaybiyyah. Those chapters remain planned until separately completed."
+          "text": "Part 8 follows the siege of the Confederates, Banu Qurayzah and its aftermath, the slander episode as a thematic passage, and the treaty of Hudaybiyyah."
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "part": 8,
+      "slug": "the-trench-and-the-confederates",
+      "title": "The Trench and the Confederates",
+      "lead": "This time the threat came from more than one direction. As allied forces approached Madinah, the believers dug into the hard ground beyond their homes. Hunger, cold and fear would test the community behind that trench.",
+      "period": "Commonly dated to 5 AH · c. 627 CE",
+      "place": "The approaches to Madinah and the defended oasis",
+      "art": "seerah-art/trench-at-madinah-part8.png",
+      "artAlt": "A hand-dug trench, baskets and digging tool outside an Arabian oasis",
+      "sections": [
+        {
+          "title": "More than one army on the horizon",
+          "paragraphs": [
+            "Quraysh was not coming alone. Its force joined allies that included Ghatafan, while leaders from the exiled Banu al-Nadir helped bring the coalition together. Abu Sufyan was among its leading commanders. Historical accounts describe an army far larger than the force defending Madinah. The confrontation became known as al-Ahzab: the Confederates. [T1]",
+            "Madinah’s gardens, rocky ground and settlements already limited the ways an army could approach. Along a more exposed side, the defenders began digging a trench. Salman al-Farisi is credited in the biographical accounts with proposing a defence familiar from his Persian background. The work itself is firmly present in the authenticated reports. [T1, T2]",
+            "Before an enemy could be held back, earth had to be broken and carried away. The plan required the people who lived in the town to work together outside it. [T2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/trench-at-madinah-part8.png",
+            "alt": "A hand-dug trench, baskets and digging tool outside an Arabian oasis",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "Earth on their backs",
+          "paragraphs": [
+            "The emigrants and helpers carried soil on their backs as they dug. Anas remembered them affirming their commitment to Muhammad ﷺ, and remembered his prayer for both groups and for the good of the Hereafter. Shared labour was accompanied by words that helped them continue. [T2]",
+            "Food was scarce. The workers ate what could be put together from small quantities of barley, even when it was difficult to swallow. Their hunger was not hidden behind the account of their resolve. [T2]",
+            "Jabir ibn Abdullah saw how hungry the Messenger ﷺ was and went home to ask his wife what they could prepare. The need he had noticed at the trench followed him through the doorway. [T3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "T2",
+              "title": "Sahih al-Bukhari 4100",
+              "meaning": "Anas remembered emigrants and helpers digging, carrying soil, affirming their commitment and eating meagre food.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-2"
+        },
+        {
+          "title": "A small pot for more than a few",
+          "paragraphs": [
+            "Jabir’s wife had barley and a young goat. She ground the grain while he prepared the animal, and they began cooking. Jabir meant to invite Muhammad ﷺ with only a few others, because the food was little. Instead, the Messenger ﷺ called the people of the trench to come. [T3]",
+            "Jabir returned to a household that had prepared for a few guests, now followed by many. Muhammad ﷺ gave instructions about the pot and dough, and the report describes his blessing the food. People ate until they were satisfied, while food remained. Jabir preserved this as an extraordinary provision during hunger. [T3]",
+            "The report remembers his wife’s preparation as well as his invitation. The meal began with two people using what their household possessed. [T3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "T3",
+              "title": "Sahih al-Bukhari 4102",
+              "meaning": "Jabir described the small household meal, the invitation to the trench workers and the blessing through which the people ate their fill.",
+              "context": "A reported miracle, not a reconstruction of extra dialogue or the exact appearance of the household."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "Hearts brought to the throat",
+          "paragraphs": [
+            "The coalition reached the oasis. The trench obstructed an easy mounted advance, but it did not remove the danger of a siege. People remained under pressure with hostile forces nearby and families behind them. [T1]",
+            "Surah al-Ahzab describes the fear without softening it: eyes strained, hearts rose to throats, and the believers were shaken. Some voices claimed that the promises had been deception; others wanted permission to leave. [T4]",
+            "Other believers saw the same confederate armies and held to what Allah and His Messenger had promised. The Quran records different responses within the same emergency, rather than pretending that everyone felt or acted alike. [T5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/trench-at-madinah-part8.png",
+            "alt": "A hand-dug trench, baskets and digging tool outside an Arabian oasis",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "T4",
+              "surah": 33,
+              "from": 10,
+              "to": 11,
+              "title": "Surah al-Ahzab · 33:10–11",
+              "context": "Read with 33:12–13 for the voices of doubt, and 33:22 for the believers’ response."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "News, wounds and an interrupted prayer",
+          "paragraphs": [
+            "The defenders needed to know what was happening beyond their own position. When Muhammad ﷺ asked who would bring news, al-Zubayr repeatedly volunteered. Jabir remembered the trust expressed in calling him a special helper. [T6]",
+            "The siege also left wounds. Sad ibn Muadh was struck in the arm, and Muhammad ﷺ had a tent placed in the mosque so that he could visit him nearby. The injury would follow Sad into the events after the coalition’s departure. [T7]",
+            "On another remembered day, Umar arrived after sunset, distressed that the pressure had kept him from the afternoon prayer. Muhammad ﷺ said he too had not prayed it. They made ablution, prayed Asr and then Maghrib. Even the daily rhythm described in Part 7 could be disrupted by the siege. [T8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "An early Arabian courtyard with mudbrick walls and palm-trunk shade",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "T8",
+              "title": "Sahih al-Bukhari 596",
+              "meaning": "Jabir remembered the afternoon prayer delayed during the Trench, followed by Asr and then Maghrib after sunset.",
+              "context": "An account of this emergency; not a general permission to disregard prayer times."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "The alliance was not one household",
+          "paragraphs": [
+            "The coalition brought together groups with different interests. Biography describes Nuaym ibn Masud, a man of Ghatafan who had accepted Islam without his former allies knowing, moving between the parties and helping create distrust among them. It also describes the breakdown of the agreement with Banu Qurayzah and the added danger felt within Madinah. [T1]",
+            "These negotiations and exchanges help explain why the siege depended on more than numbers. The groups outside the town had to keep trusting one another, supplying themselves and agreeing to continue. Those connections were becoming strained. [T1]",
+            "The Quran describes those who supported the attacking coalition from among the People of the Scripture when it turns to the aftermath. The conflict with that particular group will be followed in the next chapter. [T9]"
+          ],
+          "illustration": {
+            "src": "seerah-art/fortified-gardens-part8.png",
+            "alt": "A closed wooden gate and fortified mudbrick dwellings among date gardens",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "timeLabel": "Historical biographical setting · details of the exchanges have separate transmission",
+          "anchor": "story-6"
+        },
+        {
+          "title": "Hudhayfah in the cold night",
+          "paragraphs": [
+            "On a night of violent wind and bitter cold, the companions were silent when Muhammad ﷺ called for someone to bring news of the enemy. Then he named Hudhayfah ibn al-Yaman. Hudhayfah went with a clear instruction: gather information without provoking the opposing force. [T10]",
+            "Inside the enemy camp, he saw Abu Sufyan warming himself by a fire. He considered using his bow, then remembered the instruction and held back. His task was to return with news. After he did, the cold overtook him again, and the Messenger ﷺ covered him with a cloak. He slept until morning. [T10]",
+            "Hudhayfah later told this memory when someone spoke easily of the courage he would have shown had he been there. The remembered cold and silence gave that claim a harder measure. [T10]"
+          ],
+          "illustration": {
+            "src": "seerah-art/departure-provisions-part5.png",
+            "alt": "A waterskin and tied journey provisions beside a doorway",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "T10",
+              "title": "Sahih Muslim 1788",
+              "meaning": "Hudhayfah recalled the cold, his mission for news, restraint when he saw Abu Sufyan and the cloak after his return.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-7"
+        },
+        {
+          "title": "The armies left without their purpose",
+          "paragraphs": [
+            "The Quran recalls Allah’s favour through a wind and forces the believers could not see. It says that the attackers were turned back in their anger without obtaining what they had sought, and that Allah spared the believers that battle. The siege ended without the coalition taking Madinah. [T11]",
+            "Sulayman ibn Surad remembered Muhammad ﷺ saying after the confederates had been driven away that the Muslims would now go out against them rather than face the same kind of advance upon themselves. The balance of the conflict was changing. [T12]",
+            "But the end of the siege did not mean that every weapon could be put away or every wounded person had recovered. Sad remained injured, and the conflict with Banu Qurayzah still had to be faced. [T7, T9]"
+          ],
+          "illustration": {
+            "src": "seerah-art/trench-at-madinah-part8.png",
+            "alt": "A hand-dug trench, baskets and digging tool outside an Arabian oasis",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "T11",
+              "surah": 33,
+              "from": 25,
+              "to": 25,
+              "title": "Surah al-Ahzab · 33:25",
+              "context": "Read with 33:9 for the wind and unseen support; no angels or divine action are depicted in the illustrations."
+            }
+          ],
+          "anchor": "story-8"
+        }
+      ],
+      "references": [
+        {
+          "id": "T1",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "Historical siege setting, Salman’s proposal, coalition, Nuaym’s role and agreement breakdown, pp. 195–200. The wider exchanges are not assigned a blanket sahih grade. Collective polemical descriptions are not reproduced.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=195",
+          "type": "Historical biography · chronology and setting"
+        },
+        {
+          "id": "T2",
+          "title": "Sahih al-Bukhari 4100",
+          "note": "Anas’s account of digging, carrying soil, words of commitment, prayer and poor food.",
+          "url": "https://sunnah.com/bukhari:4100"
+        },
+        {
+          "id": "T3",
+          "title": "Sahih al-Bukhari 4102",
+          "note": "Jabir’s household meal and miraculous provision. His wife is not named in this report; no name is invented for her.",
+          "url": "https://sunnah.com/bukhari:4102"
+        },
+        {
+          "id": "T4",
+          "title": "Quran 33:10",
+          "note": "Fear and trial, read through 33:13 for the different reactions.",
+          "url": "./quran.html#verse-33-10"
+        },
+        {
+          "id": "T5",
+          "title": "Quran 33:22",
+          "note": "The believers’ response to seeing the confederates; not a claim that no one experienced fear.",
+          "url": "./quran.html#verse-33-22"
+        },
+        {
+          "id": "T6",
+          "title": "Sahih al-Bukhari 4113",
+          "note": "Al-Zubayr repeatedly offers to bring news and is called a special helper.",
+          "url": "https://sunnah.com/bukhari:4113"
+        },
+        {
+          "id": "T7",
+          "title": "Sahih al-Bukhari 4122",
+          "note": "Aishah’s report of Sad’s injury and the mosque tent; also follows the later judgement and his death.",
+          "url": "https://sunnah.com/bukhari:4122"
+        },
+        {
+          "id": "T8",
+          "title": "Sahih al-Bukhari 596",
+          "note": "Jabir’s account of Umar, delayed Asr, ablution and subsequent Maghrib.",
+          "url": "https://sunnah.com/bukhari:596"
+        },
+        {
+          "id": "T9",
+          "title": "Quran 33:26",
+          "note": "The Quran’s transition to those who supported the coalition and were brought down from strongholds.",
+          "url": "./quran.html#verse-33-26"
+        },
+        {
+          "id": "T10",
+          "title": "Sahih Muslim 1788",
+          "note": "Hudhayfah’s recollection of wind, cold, information-gathering, restraint and the cloak. Additional speeches from other versions are not merged into it.",
+          "url": "https://sunnah.com/muslim:1788"
+        },
+        {
+          "id": "T11",
+          "title": "Quran 33:25",
+          "note": "The attackers’ departure, read with 33:9 for the wind and unseen support.",
+          "url": "./quran.html#verse-33-25"
+        },
+        {
+          "id": "T12",
+          "title": "Sahih al-Bukhari 4110",
+          "note": "Sulayman ibn Surad’s memory of the statement after the confederates’ departure; tied to this historical conflict.",
+          "url": "https://sunnah.com/bukhari:4110"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "salman",
+          "name": "Salman al-Farisi",
+          "role": "The companion associated with the defensive proposal",
+          "relationship": "Companion from Persia",
+          "storyAnchor": "story-1",
+          "refs": [
+            "T1",
+            "T2"
+          ],
+          "paragraphs": [
+            "Biography credits him with proposing a trench defence familiar from his background. The authenticated digging reports establish the shared work without naming the original proposer.",
+            "His contribution shows how experience acquired outside Arabia could help the community meet a new danger."
+          ],
+          "aliases": [
+            "Salman al-Farisi"
+          ]
+        },
+        {
+          "id": "abu-sufyan",
+          "name": "Abu Sufyan",
+          "role": "A leading commander outside Madinah",
+          "relationship": "Qurayshi opponent at this stage",
+          "storyAnchor": "story-1",
+          "refs": [
+            "T1",
+            "T10"
+          ],
+          "paragraphs": [
+            "He was among the leaders of the coalition. Hudhayfah remembered seeing him beside a fire during the cold night.",
+            "His later acceptance of Islam belongs to a later part of the journey."
+          ],
+          "aliases": [
+            "Abu Sufyan"
+          ]
+        },
+        {
+          "id": "jabir",
+          "name": "Jabir ibn Abdullah",
+          "role": "The companion who noticed hunger",
+          "relationship": "Ansari companion and narrator",
+          "storyAnchor": "story-2",
+          "refs": [
+            "T3",
+            "T8"
+          ],
+          "paragraphs": [
+            "He returned home to prepare food when he saw the Messenger’s hunger. His memories also preserve the prayer delayed during the siege.",
+            "His account connects the trench with the ordinary resources of a household."
+          ],
+          "aliases": [
+            "Jabir ibn Abdullah"
+          ]
+        },
+        {
+          "id": "jabirs-wife",
+          "name": "Jabir’s wife",
+          "role": "The woman who ground the barley and prepared the meal",
+          "relationship": "Her personal name is not given in the cited report",
+          "storyAnchor": "story-3",
+          "refs": [
+            "T3"
+          ],
+          "paragraphs": [
+            "She worked with Jabir using the barley and young goat they had. Her preparation belongs to the account of the meal offered to the workers.",
+            "Keeping her role visible does not require inventing a name or additional conversation."
+          ],
+          "aliases": [
+            "Jabir’s wife"
+          ]
+        },
+        {
+          "id": "zubayr",
+          "name": "Al-Zubayr ibn al-Awwam",
+          "role": "The companion who repeatedly volunteered for news",
+          "relationship": "Close companion entrusted with information",
+          "storyAnchor": "story-5",
+          "refs": [
+            "T6"
+          ],
+          "paragraphs": [
+            "He answered the call to bring information about the enemy. The repeated offer was remembered by Jabir.",
+            "He is the same companion who had responded after Uhud in Part 7."
+          ],
+          "aliases": [
+            "Al-Zubayr ibn al-Awwam",
+            "al-Zubayr"
+          ]
+        },
+        {
+          "id": "umar",
+          "name": "Umar ibn al-Khattab",
+          "role": "The companion distressed by the missed prayer",
+          "relationship": "A companion sharing the siege’s pressure",
+          "storyAnchor": "story-5",
+          "refs": [
+            "T8"
+          ],
+          "paragraphs": [
+            "He came after sunset and spoke of not having managed Asr. The report then follows the community making that prayer before Maghrib.",
+            "His memory gives a practical measure of how the siege disrupted the day."
+          ],
+          "aliases": [
+            "Umar ibn al-Khattab",
+            "Umar"
+          ]
+        },
+        {
+          "id": "nuaym",
+          "name": "Nuaym ibn Masud",
+          "role": "The man moving between the coalition’s parties",
+          "relationship": "A man of Ghatafan whose Islam was initially not known to them",
+          "storyAnchor": "story-6",
+          "refs": [
+            "T1"
+          ],
+          "paragraphs": [
+            "Historical biography describes his efforts to unsettle trust within the alliance. The detailed exchanges belong to that biographical tradition.",
+            "The chapter distinguishes this source level from the directly cited Quran and hadith accounts."
+          ],
+          "aliases": [
+            "Nuaym ibn Masud"
+          ]
+        },
+        {
+          "id": "hudhayfah",
+          "name": "Hudhayfah ibn al-Yaman",
+          "role": "The companion sent into the cold for information",
+          "relationship": "Narrator of the night mission",
+          "storyAnchor": "story-7",
+          "refs": [
+            "T10"
+          ],
+          "paragraphs": [
+            "He remembered reluctance, obedience and restraint rather than presenting himself as fearless. He returned with news and was covered against the cold.",
+            "The account ends in care and sleep, after the difficult task was done."
+          ],
+          "aliases": [
+            "Hudhayfah ibn al-Yaman"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Salman al-Farisi",
+          "The companion associated with the defensive proposal"
+        ],
+        [
+          "Abu Sufyan",
+          "A leading commander outside Madinah"
+        ],
+        [
+          "Jabir ibn Abdullah",
+          "The companion who noticed hunger"
+        ],
+        [
+          "Jabir’s wife",
+          "The woman who ground the barley and prepared the meal"
+        ],
+        [
+          "Al-Zubayr ibn al-Awwam",
+          "The companion who repeatedly volunteered for news"
+        ],
+        [
+          "Umar ibn al-Khattab",
+          "The companion distressed by the missed prayer"
+        ],
+        [
+          "Nuaym ibn Masud",
+          "The man moving between the coalition’s parties"
+        ],
+        [
+          "Hudhayfah ibn al-Yaman",
+          "The companion sent into the cold for information"
+        ]
+      ],
+      "glance": {
+        "summary": "A coalition threatened Madinah. The community dug a trench, endured hunger and fear, gathered news and saw the besieging forces depart without taking the town.",
+        "when": "Commonly 5 AH · c. 627 CE",
+        "where": "Madinah’s exposed approaches and defended oasis",
+        "people": "Salman, Abu Sufyan, Jabir and his wife, al-Zubayr, Umar, Nuaym and Hudhayfah",
+        "remember": "Shared work, hunger, different responses to fear and restraint",
+        "source": "Quran 33:9–25; Bukhari 4100–4102, 4113 and 596; Muslim 1788"
+      },
+      "connection": {
+        "title": "What helped a besieged town endure",
+        "note": "A thematic guide based on T1–T12, not an exact trench map.",
+        "steps": [
+          [
+            "Prepare",
+            "A trench requires collective labour before it can offer protection."
+          ],
+          [
+            "Sustain",
+            "Small household resources help hungry workers."
+          ],
+          [
+            "Understand",
+            "Information and the coalition’s relationships matter."
+          ],
+          [
+            "Remain steady",
+            "Faith, restraint and care continue through the cold and fear."
+          ]
+        ]
+      },
+      "reflections": [
+        "A useful contribution can come from experience outside the group’s usual habits.",
+        "Restraint can be the faithful completion of a task, even when a more dramatic act is possible."
+      ],
+      "question": "What does Hudhayfah’s account change about the way you imagine courage under pressure?",
+      "deeper": [
+        {
+          "title": "How certain are the year and army totals?",
+          "text": "The common biographical chronology places the siege in 5 AH, with other chronological discussions in the sources. The narrative avoids making a disputed day, duration or exact coalition total central to the story."
+        },
+        {
+          "title": "Is Salman’s proposal in the digging hadith?",
+          "text": "The trench work is authenticated in Bukhari. Salman’s role as proposer is supplied separately by historical biography; the source notes do not pretend the short digging report says more than it does."
+        },
+        {
+          "title": "What does the illustration establish?",
+          "text": "Only a conceptual setting for labour and defence. It is not a map of the trench’s exact course or evidence for the appearance of particular tools or buildings."
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "part": 8,
+      "slug": "banu-qurayzah-and-sads-judgement",
+      "title": "Banu Qurayzah and Sad’s judgement",
+      "lead": "The confederate armies had gone, but Madinah’s crisis was not over. A second siege followed, ending in a judgement with grave consequences for Banu Qurayzah and in the death of Sad ibn Muadh, who had already been wounded.",
+      "period": "After the Confederates · commonly 5 AH",
+      "place": "Madinah, Banu Qurayzah’s strongholds and the mosque",
+      "art": "seerah-art/fortified-gardens-part8.png",
+      "artAlt": "A closed wooden gate and fortified mudbrick dwellings among date gardens",
+      "sections": [
+        {
+          "title": "Arms laid down, then another departure",
+          "paragraphs": [
+            "Muhammad ﷺ returned from the Trench, put down his arms and washed. Aishah reported that Jibril came and told him to go towards Banu Qurayzah. The respite after the coalition’s departure was brief. The companions were called out again. [Q1]",
+            "The Quran connects the following events with a group from the People of the Scripture who had supported the attacking coalition. Historical biography supplies the fuller account of the agreement’s breakdown and the leadership of Kaab ibn Asad within Banu Qurayzah. [Q2, Q3]",
+            "This was a particular clan and a particular conflict. Banu Qurayzah was not another name for every Jewish person in Madinah or beyond it. [Q2, Q3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/fortified-gardens-part8.png",
+            "alt": "A closed wooden gate and fortified mudbrick dwellings among date gardens",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "One instruction, two understandings",
+          "paragraphs": [
+            "The companions were told not to pray Asr except at Banu Qurayzah. On the way, the prayer time came. Some understood the instruction as requiring them to wait until they reached the destination; others understood it as an order to hurry, not to let the prayer time pass. [Q4]",
+            "The groups acted differently. When the difference was reported to Muhammad ﷺ, Ibn Umar said that he rebuked neither of them. The remembered disagreement concerns how to carry out that instruction, not indifference to it. [Q4]",
+            "The march continued towards the fortified settlement. Before following its outcome, this small account lets us see people making a serious decision without all reaching the same interpretation. [Q4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hijrah-coastal-road-part6.png",
+            "alt": "A winding western Arabian trail through barren hills",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "Q4",
+              "title": "Sahih al-Bukhari 4119",
+              "meaning": "Ibn Umar described the two understandings of the instruction concerning Asr on the way to Banu Qurayzah, and the absence of rebuke for either group.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-2"
+        },
+        {
+          "title": "Inside the strongholds",
+          "paragraphs": [
+            "Banu Qurayzah was besieged. Their fortified homes had offered protection during the crisis; now they were the focus of the military action. Historical accounts follow discussions within the clan before the surrender. [Q3]",
+            "The Quran describes the people being brought down from their strongholds and speaks plainly of killing and captivity. Its short passage establishes the gravity of the outcome without giving a full day-by-day account or an execution headcount. [Q2]",
+            "The surrender led to an agreed adjudicator. Abu Said al-Khudri reported that the people accepted the decision of Sad ibn Muadh. He was sent for while still suffering from the wound received during the Trench. [Q5, Q6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/fortified-gardens-part8.png",
+            "alt": "A closed wooden gate and fortified mudbrick dwellings among date gardens",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "Q2",
+              "surah": 33,
+              "from": 26,
+              "to": 27,
+              "title": "Surah al-Ahzab · 33:26–27",
+              "context": "The passage follows the departure of the confederates and records killing, captivity and transfer of property. It does not supply an exact casualty total."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "The wounded man who was called to decide",
+          "paragraphs": [
+            "Sad was a leader of Aws, who had earlier ties with Banu Qurayzah. His wound had required a tent in the mosque so that Muhammad ﷺ could visit him close by. He had not recovered when he was brought to make the judgement. [Q3, Q6]",
+            "He came riding a donkey. As he approached, the helpers were told to rise to receive their leader. Muhammad ﷺ explained that these people had accepted his decision. The report places the judgement with Sad rather than leaving its author unnamed. [Q5]",
+            "The man being received was both a community leader and an injured person. The responsibilities of the moment had reached someone whose own life was still in danger. [Q5, Q6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "An early Arabian courtyard with mudbrick walls and palm-trunk shade",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-4"
+        },
+        {
+          "title": "What the judgement required",
+          "paragraphs": [
+            "Sad’s decision called for the fighting men to be put to death and the women and children to be taken captive. Aishah’s account also mentions the distribution of property. Muhammad ﷺ affirmed the judgement in the cited narrations. [Q5, Q6]",
+            "The aftermath therefore involved executions and the enslavement of surviving women and children. These consequences should remain visible when we read about a surrender or a verdict; neither word, on its own, tells the whole human outcome. [Q2, Q5, Q6]",
+            "The Quran records that some were killed and some made captive. The brief authenticated judgement reports do not give the total often supplied by longer biographical narratives. This chapter does not turn a contested number into a precise count. [Q2, Q5]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "Q5",
+              "title": "Sahih Muslim 1768a",
+              "meaning": "Abu Said reported acceptance of Sad’s decision, his ruling that the fighters be executed and the women and children made captive, and the Prophet’s affirmation.",
+              "context": "The narrative records the judgement and its consequences in this historical conflict. It is not an instruction for private violence or a rule about people today."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "A surviving captive’s memory",
+          "paragraphs": [
+            "Atiyyah al-Qurazi later described being among the captives. He said that boys were examined for signs of puberty: those judged to have reached it were killed, while those without those signs were spared execution. He was among the latter. [Q7]",
+            "His testimony makes the human boundary of the judgement more difficult, not less. The reported assessment was not a modern register of ages or a documented individual combat history for every person examined. We should not invent those missing details. [Q7]",
+            "Atiyyah survived and transmitted his own memory. His voice belongs within the account of what happened to Banu Qurayzah, alongside the accounts preserved by the Muslim companions. [Q7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/fortified-gardens-part8.png",
+            "alt": "A closed wooden gate and fortified mudbrick dwellings among date gardens",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "Q7",
+              "title": "Sunan Abi Dawud 4404",
+              "meaning": "Atiyyah remembered the puberty assessment among male captives and said that he was among those spared execution.",
+              "context": "Graded sahih by al-Albani in the linked edition. The report does not give Atiyyah’s exact age."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "Sad’s wound opened again",
+          "paragraphs": [
+            "The judgement did not mean Sad’s own danger had passed. Aishah reported that his wound opened again and that he died from it. The tent set up for his care became part of the memory of his final days. [Q6]",
+            "The Messenger ﷺ spoke of the Throne of the Most Merciful shaking at Sad’s death, as Jabir transmitted. The report marks the honour given to him; the artwork does not attempt to picture that unseen event. [Q8]",
+            "Sad had helped shape the welcome in Yathrib, stood through the community’s trials and lived to give this judgement. His death joined a heavy aftermath to another loss among the helpers. [Q3, Q6, Q8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "Q8",
+              "title": "Sahih al-Bukhari 3803",
+              "meaning": "Jabir reported the statement that the Throne of the Most Merciful shook at Sad ibn Muadh’s death.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-7"
+        },
+        {
+          "title": "Gifts, provision and a changed town",
+          "paragraphs": [
+            "Anas preserved a different memory of the changed resources after Banu al-Nadir and Banu Qurayzah. Some helpers had earlier provided date palms to Muhammad ﷺ. With the new circumstances, those gifts could be returned. Anas’s family sent him to ask about theirs. [Q9]",
+            "Some had been given to Umm Aiman. She objected to losing what she had received, and Muhammad ﷺ offered her other provision in their place. Anas remembered the effort to resolve the matter, rather than treating her existing claim as something to ignore. [Q9]",
+            "The end of the military crisis changed households and property as well as the town’s security. It left executions, captivity, bereavement and new obligations. Following the Seerah means allowing those consequences to remain in view as the journey continues. [Q2, Q6, Q9]"
+          ],
+          "illustration": {
+            "src": "seerah-art/yathrib-garden-part5.png",
+            "alt": "Date palms and a shaded oasis household",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "timeLabel": "A remembered consequence · not assigned to a single day",
+          "anchor": "story-8"
+        }
+      ],
+      "references": [
+        {
+          "id": "Q1",
+          "title": "Sahih al-Bukhari 4117",
+          "note": "Aishah’s report of return, washing and Jibril’s direction towards Banu Qurayzah.",
+          "url": "https://sunnah.com/bukhari:4117"
+        },
+        {
+          "id": "Q2",
+          "title": "Quran 33:26",
+          "note": "Read 33:26–27: support for the coalition, strongholds, killing, captivity and property. It names no execution total.",
+          "url": "./quran.html#verse-33-26"
+        },
+        {
+          "id": "Q3",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "Historical siege setting, Kaab ibn Asad, Aws ties, surrender and aftermath, pp. 201–204. Exact counts and extended private conversations are not adopted as authenticated detail.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=201",
+          "type": "Historical biography · chronology and setting"
+        },
+        {
+          "id": "Q4",
+          "title": "Sahih al-Bukhari 4119",
+          "note": "Ibn Umar’s report of Asr, different interpretations and no rebuke of either group.",
+          "url": "https://sunnah.com/bukhari:4119"
+        },
+        {
+          "id": "Q5",
+          "title": "Sahih Muslim 1768a",
+          "note": "Abu Said’s account of accepted arbitration, the ruling and affirmation. The Arabic muqatilah is rendered fighters; Q7 is retained rather than implying individualized combat records for all the male captives.",
+          "url": "https://sunnah.com/muslim:1768a"
+        },
+        {
+          "id": "Q6",
+          "title": "Sahih al-Bukhari 4122",
+          "note": "Aishah’s account includes the wound, tent, judgement concerning men, women, children and property, and Sad’s subsequent death.",
+          "url": "https://sunnah.com/bukhari:4122"
+        },
+        {
+          "id": "Q7",
+          "title": "Sunan Abi Dawud 4404",
+          "note": "Atiyyah’s own memory of male captives assessed by puberty signs, and his survival. Sahih grading by al-Albani in the linked edition; exact age not stated.",
+          "url": "https://sunnah.com/abudawud:4404",
+          "type": "Hadith · sahih (al-Albani)"
+        },
+        {
+          "id": "Q8",
+          "title": "Sahih al-Bukhari 3803",
+          "note": "Jabir’s report of the honour at Sad’s death. The unseen is not illustrated.",
+          "url": "https://sunnah.com/bukhari:3803"
+        },
+        {
+          "id": "Q9",
+          "title": "Sahih al-Bukhari 4120",
+          "note": "Anas’s account of date palms returned after Banu Qurayzah/Banu al-Nadir and the provision made for Umm Aiman; not a complete account of property distribution.",
+          "url": "https://sunnah.com/bukhari:4120"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "aishah",
+          "name": "Aishah",
+          "role": "The narrator of the departure and Sad’s injury",
+          "relationship": "Wife of Muhammad ﷺ",
+          "storyAnchor": "story-1",
+          "refs": [
+            "Q1",
+            "Q6"
+          ],
+          "paragraphs": [
+            "Her report links the end of the Trench to the departure towards Banu Qurayzah. She also preserved the wound and death of Sad.",
+            "Her narration is one of the primary accounts followed here."
+          ],
+          "aliases": [
+            "Aishah"
+          ]
+        },
+        {
+          "id": "kaab-asad",
+          "name": "Kaab ibn Asad",
+          "role": "A leader within the besieged clan",
+          "relationship": "Leader of Banu Qurayzah in the biographical account",
+          "storyAnchor": "story-1",
+          "refs": [
+            "Q3"
+          ],
+          "paragraphs": [
+            "Biography identifies him among those leading the clan during the breakdown of relations and the siege.",
+            "The detailed internal discussions attributed to him are not reconstructed as a fully authenticated private conversation."
+          ],
+          "aliases": [
+            "Kaab ibn Asad"
+          ]
+        },
+        {
+          "id": "ibn-umar",
+          "name": "Abdullah ibn Umar",
+          "role": "The narrator of the difference over Asr",
+          "relationship": "Companion and transmitter",
+          "storyAnchor": "story-2",
+          "refs": [
+            "Q4"
+          ],
+          "paragraphs": [
+            "His account preserves the two readings of the same instruction. Neither group is portrayed as simply refusing the command.",
+            "He reported that Muhammad ﷺ rebuked neither."
+          ],
+          "aliases": [
+            "Abdullah ibn Umar",
+            "Ibn Umar"
+          ]
+        },
+        {
+          "id": "abu-said",
+          "name": "Abu Said al-Khudri",
+          "role": "The narrator of the accepted adjudicator",
+          "relationship": "Ansari companion",
+          "storyAnchor": "story-3",
+          "refs": [
+            "Q5"
+          ],
+          "paragraphs": [
+            "His report identifies the acceptance of Sad’s judgement, the reception of Sad and the ruling that followed.",
+            "It is a short account of a grave decision, not a complete census or minute-by-minute history."
+          ],
+          "aliases": [
+            "Abu Said al-Khudri"
+          ]
+        },
+        {
+          "id": "sad",
+          "name": "Sad ibn Muadh",
+          "role": "The wounded leader chosen to give judgement",
+          "relationship": "Leader of Aws and an earlier ally of Banu Qurayzah",
+          "storyAnchor": "story-3",
+          "refs": [
+            "Q3",
+            "Q5",
+            "Q6"
+          ],
+          "paragraphs": [
+            "He was already seriously wounded when called. His decision and the later reopening of his wound belong to the same final period of his life.",
+            "He is distinct from Sad ibn Ubadah, the Khazraji leader mentioned elsewhere in the Seerah."
+          ],
+          "aliases": [
+            "Sad ibn Muadh",
+            "Sad"
+          ]
+        },
+        {
+          "id": "atiyyah",
+          "name": "Atiyyah al-Qurazi",
+          "role": "The survivor who described the assessment of captives",
+          "relationship": "A boy among Banu Qurayzah’s captives",
+          "storyAnchor": "story-6",
+          "refs": [
+            "Q7"
+          ],
+          "paragraphs": [
+            "He said that he was spared execution because he had not reached the puberty signs used in the examination.",
+            "His testimony is retained without assigning him an exact age or inventing an individual trial record."
+          ],
+          "aliases": [
+            "Atiyyah al-Qurazi"
+          ]
+        },
+        {
+          "id": "anas",
+          "name": "Anas ibn Malik",
+          "role": "The young man sent to ask about a family gift",
+          "relationship": "Ansari companion and narrator",
+          "storyAnchor": "story-8",
+          "refs": [
+            "Q9"
+          ],
+          "paragraphs": [
+            "His family asked him to seek the return of palms previously provided. The account follows the conversation with Umm Aiman and the arrangement for her.",
+            "It brings household claims into the aftermath of the military events."
+          ],
+          "aliases": [
+            "Anas ibn Malik",
+            "Anas"
+          ]
+        },
+        {
+          "id": "umm-aiman",
+          "name": "Umm Aiman",
+          "role": "The woman whose provision had to be addressed",
+          "relationship": "A member of the Messenger’s wider household circle",
+          "storyAnchor": "story-8",
+          "refs": [
+            "Q9"
+          ],
+          "paragraphs": [
+            "She had received palms and objected when their earlier owners sought them back. The report remembers alternative provision offered to her.",
+            "Her voice remains present in an account about changing resources."
+          ],
+          "aliases": [
+            "Umm Aiman"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Aishah",
+          "The narrator of the departure and Sad’s injury"
+        ],
+        [
+          "Kaab ibn Asad",
+          "A leader within the besieged clan"
+        ],
+        [
+          "Abdullah ibn Umar",
+          "The narrator of the difference over Asr"
+        ],
+        [
+          "Abu Said al-Khudri",
+          "The narrator of the accepted adjudicator"
+        ],
+        [
+          "Sad ibn Muadh",
+          "The wounded leader chosen to give judgement"
+        ],
+        [
+          "Atiyyah al-Qurazi",
+          "The survivor who described the assessment of captives"
+        ],
+        [
+          "Anas ibn Malik",
+          "The young man sent to ask about a family gift"
+        ],
+        [
+          "Umm Aiman",
+          "The woman whose provision had to be addressed"
+        ]
+      ],
+      "glance": {
+        "summary": "After the Confederates, Banu Qurayzah was besieged and surrendered to Sad’s judgement. Executions and captivity followed, while Sad himself died of his wound.",
+        "when": "After the Trench · commonly 5 AH",
+        "where": "Banu Qurayzah’s strongholds and Madinah",
+        "people": "Aishah, Kaab ibn Asad, Ibn Umar, Abu Said, Sad, Atiyyah, Anas and Umm Aiman",
+        "remember": "Read the judgement, the surviving testimony and the consequences together",
+        "source": "Quran 33:26–27; Bukhari 4117, 4119, 4122; Muslim 1768a; Abu Dawud 4404"
+      },
+      "connection": {
+        "title": "Following the accounts without losing the people",
+        "note": "A source-based sequence, not a scene of violence. Sources Q1–Q9.",
+        "steps": [
+          [
+            "Departure",
+            "A new march follows the end of the siege."
+          ],
+          [
+            "Surrender",
+            "The besieged accept Sad’s decision."
+          ],
+          [
+            "Consequences",
+            "Executions and captivity affect men, women and children."
+          ],
+          [
+            "Afterwards",
+            "A survivor’s testimony, Sad’s death and household claims remain."
+          ]
+        ]
+      },
+      "reflections": [
+        "A difficult historical account calls for accuracy rather than omission or embellishment.",
+        "People affected by an event should not disappear behind a label such as victory, surrender or judgement."
+      ],
+      "question": "How does including Atiyyah’s testimony change the questions you bring to this account?",
+      "deeper": [
+        {
+          "title": "Why not give the familiar execution total?",
+          "text": "The Quran and the short judgement reports cited here do not supply a total. Larger figures belong to longer biographical transmissions and have been debated. The text states what these primary references establish without pretending to resolve every historical dispute."
+        },
+        {
+          "title": "Does fighters mean a modern record of each person’s combat?",
+          "text": "No such record is supplied. Atiyyah’s report explicitly describes an assessment by puberty signs. It is included so the word fighters does not conceal that aspect of the transmitted account."
+        },
+        {
+          "title": "Does this describe all Jewish people?",
+          "text": "No. Banu Qurayzah was a particular clan in a particular wartime conflict. The account supplies no basis for hostility towards Jewish people or collective blame today."
+        },
+        {
+          "title": "Is the date of the next chapter certain?",
+          "text": "The slander episode’s placement relative to the siege differs between chronological reconstructions. The next chapter is a thematic passage, not a claim to settle that sequence."
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "part": 8,
+      "slug": "aishah-and-the-trial-of-slander",
+      "title": "Aishah and the trial of slander",
+      "lead": "A lost necklace delayed her return to camp. By the time Aishah came back, the travellers had gone. What followed would test a household and expose how deeply a community could wound someone through words.",
+      "period": "The middle Madinan years · dating and sequence disputed",
+      "place": "A returning caravan and the households of Madinah",
+      "art": "seerah-art/aishah-necklace-journey-part8.png",
+      "artAlt": "A plain bead necklace and travel provisions beside an empty Arabian track",
+      "sections": [
+        {
+          "title": "The empty place where the camp had been",
+          "paragraphs": [
+            "Aishah had accompanied Muhammad ﷺ on a journey after her name was chosen by lot among his wives. On the return towards Madinah, the party prepared to move at night. She had gone away from the camp for a private need; when she returned, she discovered that her necklace was missing and went back to look for it. [I1]",
+            "The men lifting her covered howdah assumed she was inside. They placed it on the camel and the travellers left. Aishah found the necklace, then came back to a camp without anyone to answer her call. She stayed where she had been, expecting that her absence would be noticed and someone would return. Sleep overtook her there. [I1]",
+            "The account begins with an absence no one had intended. It does not begin with evidence for the accusation that would later be spread. [I1, I5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/aishah-necklace-journey-part8.png",
+            "alt": "A plain bead necklace and travel provisions beside an empty Arabian track",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "timeLabel": "A thematic passage · not a claim that this necessarily followed the previous chapter",
+          "anchor": "story-1"
+        },
+        {
+          "title": "Safwan brought her back",
+          "paragraphs": [
+            "Safwan ibn al-Muattal was behind the departing party. In the morning he saw her and recognised her, having seen her before the veiling command. Aishah woke when she heard his words acknowledging return to Allah. She covered her face, and he brought his camel down for her to mount. [I2]",
+            "She reported no further conversation between them. Safwan led the camel until they reached the others during their midday halt. The journey back to the group became the material from which people fashioned a false accusation against both of them. [I2, I5]",
+            "Safwan’s action had brought a stranded traveller back to her companions. The Quran’s later judgement would leave no doubt about the falsehood of what was said. [I2, I5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hijrah-coastal-road-part6.png",
+            "alt": "A winding western Arabian trail through barren hills",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-2"
+        },
+        {
+          "title": "Ill at home, unaware of the talk",
+          "paragraphs": [
+            "Back in Madinah, Aishah became ill. For about a month, people repeated the slander while she did not know what was being said. She noticed a change in the manner of Muhammad’s ﷺ visits, but did not yet understand why. [I3]",
+            "She learned from Umm Mistah during an outing after her illness had begun to ease. Umm Mistah spoke angrily about her son, and Aishah objected to hearing a man who had taken part at Badr spoken of that way. Then Umm Mistah told her what had been repeated. [I3]",
+            "Her illness worsened. With permission, Aishah went to her parents, Abu Bakr and Umm Ruman, to ask about the news. What had moved through other people’s conversations had now reached the person it was hurting. [I3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-3"
+        },
+        {
+          "title": "What the household witnesses actually knew",
+          "paragraphs": [
+            "Revelation concerning the accusation had not yet come. Muhammad ﷺ consulted Usamah ibn Zayd and Ali ibn Abi Talib. Usamah spoke of the good he knew in Aishah; Ali advised asking the household helper, who could speak from her knowledge. Neither response supplied evidence for the rumour. [I4]",
+            "Barirah was asked whether she had seen anything suspicious. She spoke of no wrongdoing, only an ordinary household failing: Aishah could fall asleep and leave dough where a domestic animal could reach it. That was what her actual knowledge amounted to. [I4]",
+            "Zaynab bint Jahsh, another wife of Muhammad ﷺ, was also asked. She guarded what she claimed to have seen or heard and spoke only of good. Aishah remembered her restraint, despite the rivalry that could exist between them. [I1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "I4",
+              "title": "Sahih al-Bukhari 2661",
+              "meaning": "The account preserves consultation and Barirah’s answer from household knowledge. It does not turn the rumour into established evidence.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "Aishah spoke for herself",
+          "paragraphs": [
+            "Aishah wept through nights and days, unable to sleep. An Ansari woman came to sit and weep with her. Her parents were there when Muhammad ﷺ came, sat and addressed what he had been told, saying that Allah would make innocence clear and that anyone who had sinned should repent. [I2]",
+            "She asked her father to answer, then her mother. Neither knew what to say. Aishah answered herself: Allah knew she was innocent. Repetition had made the story seem settled in people’s minds, and a false confession would not become true because others believed it. [I2]",
+            "She turned to the example of Yusuf’s father, seeking patience and Allah’s help against what was being asserted. Her trust did not require her to admit something she had not done. [I2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/aishah-necklace-journey-part8.png",
+            "alt": "A plain bead necklace and travel provisions beside an empty Arabian track",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "I2",
+              "title": "Sahih al-Bukhari 4750",
+              "meaning": "Aishah remembered waiting for revelation, speaking of her innocence and turning to Allah for help; she was not required to manufacture a confession.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "Revelation declared her innocence",
+          "paragraphs": [
+            "Before the household dispersed, revelation came. When it had passed, Muhammad ﷺ told Aishah that Allah had declared her innocent. She directed her thanks to Allah. The burden of the accusation had not been removed by discovering a new piece of gossip, but by the revelation she then remembered. [I2, I5]",
+            "Surah al-Nur called the accusation a slander carried by a group and held its participants responsible. It asked why believers had not thought well of one another and why the accusers had produced no witnesses. [I5]",
+            "The passage also confronted the people who treated repeating it as a small thing. Words spoken without knowledge could be very great in Allah’s sight. Innocence was declared, and the community’s conduct was corrected. [I6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "An early Arabian courtyard with mudbrick walls and palm-trunk shade",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "I6",
+              "surah": 24,
+              "from": 15,
+              "to": 16,
+              "title": "Surah al-Nur · 24:15–16",
+              "context": "Read with 24:11–20 for the declaration about slander, the failure of evidence and the responsibility of those repeating it."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "The aid Abu Bakr wanted to stop",
+          "paragraphs": [
+            "Mistah ibn Uthathah was among those who had repeated the accusation. Abu Bakr had been helping him because of kinship and need. After what had been said about his daughter, Abu Bakr swore that he would give him no more. [I7]",
+            "Then came the instruction not to let people of means swear off help to relatives, the needy and emigrants, but to pardon and overlook. The verse asked whether they did not wish Allah to forgive them. Abu Bakr said that he did, and resumed the support. [I7, I8]",
+            "The falsehood was not made harmless by that act. Abu Bakr changed what he would do with his own hurt and the help within his power to give. [I7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/yathrib-garden-part5.png",
+            "alt": "Date palms and a shaded oasis household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "I8",
+              "surah": 24,
+              "from": 22,
+              "to": 22,
+              "title": "Surah al-Nur · 24:22",
+              "context": "Bukhari 6679 connects Abu Bakr’s response and renewed aid to this teaching."
+            }
+          ],
+          "anchor": "story-7"
+        },
+        {
+          "title": "A warning for everyone who passes a story on",
+          "paragraphs": [
+            "Abdullah ibn Ubayy was identified in the transmitted account as a leading carrier of the slander. But responsibility did not belong only to one instigator. The Quran addressed the people who received it, spoke it and allowed it to circulate. [I3, I5, I6]",
+            "It told the believers not to repeat such conduct, and warned against loving the spread of shameful allegations among them. Refusing to pass on a claim without knowledge was part of protecting another person’s dignity. [I9]",
+            "Aishah’s ordeal belongs to a particular household, but the correction reached far beyond its doorway. Hearing a story did not make it known; saying that others had said it did not remove the speaker’s responsibility. [I6, I9]"
+          ],
+          "illustration": {
+            "src": "seerah-art/aishah-necklace-journey-part8.png",
+            "alt": "A plain bead necklace and travel provisions beside an empty Arabian track",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "I9",
+              "surah": 24,
+              "from": 19,
+              "to": 19,
+              "title": "Surah al-Nur · 24:19",
+              "context": "The teaching follows the slander passage; it concerns the harm of circulating such allegations, not suppressing truthful reports of abuse."
+            }
+          ],
+          "anchor": "story-8"
+        }
+      ],
+      "references": [
+        {
+          "id": "I1",
+          "title": "Sahih al-Bukhari 4141",
+          "note": "Aishah’s extended account: journey, howdah, lost necklace and later Zaynab’s restraint. The source combines transmitted portions; it is not a shorthand date for every scene.",
+          "url": "https://sunnah.com/bukhari:4141"
+        },
+        {
+          "id": "I2",
+          "title": "Sahih al-Bukhari 4750",
+          "note": "Parallel account, followed for Safwan’s return, Aishah’s reply, revelation and declaration of innocence. Similar reports are not independent events.",
+          "url": "https://sunnah.com/bukhari:4750"
+        },
+        {
+          "id": "I3",
+          "title": "Sahih al-Bukhari 4141",
+          "note": "Illness, Umm Mistah’s disclosure, the parents and identification of the leading instigator. The accusation is stated as false, not left as unresolved suspicion.",
+          "url": "https://sunnah.com/bukhari:4141"
+        },
+        {
+          "id": "I4",
+          "title": "Sahih al-Bukhari 2661",
+          "note": "Consultation, Usamah, Ali and the household testimony. Ali’s advice to ask the helper is not recast as an allegation by him.",
+          "url": "https://sunnah.com/bukhari:2661"
+        },
+        {
+          "id": "I5",
+          "title": "Quran 24:11",
+          "note": "Read 24:11–14: slander, responsibility, thinking well and the absence of the required evidence.",
+          "url": "./quran.html#verse-24-11"
+        },
+        {
+          "id": "I6",
+          "title": "Quran 24:15",
+          "note": "Words without knowledge and the duty not to repeat the calumny, 24:15–18.",
+          "url": "./quran.html#verse-24-15"
+        },
+        {
+          "id": "I7",
+          "title": "Sahih al-Bukhari 6679",
+          "note": "Abu Bakr’s oath concerning Mistah, the verse and the restoration of support.",
+          "url": "https://sunnah.com/bukhari:6679"
+        },
+        {
+          "id": "I8",
+          "title": "Quran 24:22",
+          "note": "Forgiveness and continuing aid; not a demand that an abuse survivor remain unsafe.",
+          "url": "./quran.html#verse-24-22"
+        },
+        {
+          "id": "I9",
+          "title": "Quran 24:19",
+          "note": "Warning about spreading shameful allegations, within the specific slander passage.",
+          "url": "./quran.html#verse-24-19"
+        },
+        {
+          "id": "I10",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "Banu al-Mustaliq and the slander in historical biography, pp. 207–210. Dating as 5 or 6 AH and relation to the siege are disputed. The chapter is thematic and does not settle that chronology.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=207",
+          "type": "Historical biography · chronology and setting"
+        },
+        {
+          "id": "I11",
+          "title": "Quran 33:37",
+          "note": "Background for Zaynab’s earlier marriage to Zayd and later marriage to Muhammad ﷺ; read with 33:4–5 for naming adopted children. The slander chapter does not conflate her with Aishah or with Zaynab bint Khuzaymah.",
+          "url": "./quran.html#verse-33-37"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "aishah",
+          "name": "Aishah",
+          "role": "The woman whose own narration carries the account",
+          "relationship": "Wife of Muhammad ﷺ and daughter of Abu Bakr",
+          "storyAnchor": "story-1",
+          "refs": [
+            "I1",
+            "I2"
+          ],
+          "paragraphs": [
+            "Her account preserves the return journey, illness, shock, speech and relief. She is not merely the person others discuss.",
+            "The cited revelation declares the accusation false."
+          ],
+          "aliases": [
+            "Aishah"
+          ]
+        },
+        {
+          "id": "safwan",
+          "name": "Safwan ibn al-Muattal",
+          "role": "The companion who brought a stranded traveller back",
+          "relationship": "Companion returning behind the party",
+          "storyAnchor": "story-2",
+          "refs": [
+            "I2"
+          ],
+          "paragraphs": [
+            "He recognised Aishah, provided the camel and led it back to the group. She reported no conversation beyond his initial words of return to Allah.",
+            "The accusation against him was part of the same slander."
+          ],
+          "aliases": [
+            "Safwan ibn al-Muattal"
+          ]
+        },
+        {
+          "id": "umm-mistah",
+          "name": "Umm Mistah",
+          "role": "The woman who told Aishah what had been said",
+          "relationship": "Mother of Mistah",
+          "storyAnchor": "story-3",
+          "refs": [
+            "I3"
+          ],
+          "paragraphs": [
+            "Aishah learned of the accusation from her. The disclosure changed an illness whose surrounding unease Aishah had not yet understood.",
+            "She is distinct from Umm Ruman, Aishah’s mother."
+          ],
+          "aliases": [
+            "Umm Mistah"
+          ]
+        },
+        {
+          "id": "umm-ruman",
+          "name": "Umm Ruman",
+          "role": "The mother with her daughter through the ordeal",
+          "relationship": "Mother of Aishah and wife of Abu Bakr",
+          "storyAnchor": "story-3",
+          "refs": [
+            "I2",
+            "I3"
+          ],
+          "paragraphs": [
+            "Aishah went to her parents and asked her mother what was happening. Both parents were present during the later conversation.",
+            "The account preserves their distress and inability to answer everything for her."
+          ],
+          "aliases": [
+            "Umm Ruman"
+          ]
+        },
+        {
+          "id": "barirah",
+          "name": "Barirah",
+          "role": "The household witness who spoke from what she knew",
+          "relationship": "A woman serving in the household",
+          "storyAnchor": "story-4",
+          "refs": [
+            "I4"
+          ],
+          "paragraphs": [
+            "She was asked about anything suspicious and reported no wrongdoing. Her answer remained with what she had actually observed.",
+            "The account does not make her an eyewitness to the return journey or date her later emancipation here."
+          ],
+          "aliases": [
+            "Barirah"
+          ]
+        },
+        {
+          "id": "usamah",
+          "name": "Usamah ibn Zayd",
+          "role": "The trusted companion consulted about the household",
+          "relationship": "Son of Zayd ibn Harithah",
+          "storyAnchor": "story-4",
+          "refs": [
+            "I4"
+          ],
+          "paragraphs": [
+            "He spoke of the good he knew of Aishah and the place she held in the household.",
+            "He is distinct from his father Zayd, whose earlier marriage is part of Zaynab’s background."
+          ],
+          "aliases": [
+            "Usamah ibn Zayd"
+          ]
+        },
+        {
+          "id": "zaynab",
+          "name": "Zaynab bint Jahsh",
+          "role": "The wife who refused to claim knowledge she did not have",
+          "relationship": "Wife of Muhammad ﷺ; previously married to Zayd",
+          "storyAnchor": "story-4",
+          "refs": [
+            "I1",
+            "I11"
+          ],
+          "paragraphs": [
+            "Asked about Aishah, she spoke only of good and guarded what she claimed to have seen or heard. Aishah remembered that restraint.",
+            "Her earlier marriage and later marriage to Muhammad ﷺ are addressed in 33:37. She is distinct from Zaynab bint Khuzaymah."
+          ],
+          "aliases": [
+            "Zaynab bint Jahsh"
+          ]
+        },
+        {
+          "id": "abu-bakr",
+          "name": "Abu Bakr",
+          "role": "The father who resumed aid after a painful betrayal",
+          "relationship": "Father of Aishah and relative supporting Mistah",
+          "storyAnchor": "story-3",
+          "refs": [
+            "I3",
+            "I7"
+          ],
+          "paragraphs": [
+            "He had provided financial help to Mistah, then swore to stop after the slander. He restored it in response to the instruction to forgive.",
+            "His care for his daughter and his hurt are not erased by the later act of pardon."
+          ],
+          "aliases": [
+            "Abu Bakr"
+          ]
+        },
+        {
+          "id": "mistah",
+          "name": "Mistah ibn Uthathah",
+          "role": "The relative whose participation damaged a bond",
+          "relationship": "A recipient of Abu Bakr’s help and a Badr participant",
+          "storyAnchor": "story-7",
+          "refs": [
+            "I3",
+            "I7"
+          ],
+          "paragraphs": [
+            "His earlier participation at Badr did not make his repetition of the slander right. Abu Bakr’s response and restored aid belong to the aftermath.",
+            "The narrative preserves both the wrongdoing and the possibility of forgiveness."
+          ],
+          "aliases": [
+            "Mistah ibn Uthathah",
+            "Mistah"
+          ]
+        },
+        {
+          "id": "abdullah-ubayy",
+          "name": "Abdullah ibn Ubayy",
+          "role": "The man identified as a leading carrier of the accusation",
+          "relationship": "A prominent figure within Madinah",
+          "storyAnchor": "story-8",
+          "refs": [
+            "I3"
+          ],
+          "paragraphs": [
+            "The transmitted account identifies his major role in carrying the slander.",
+            "The Quranic correction also reaches the wider people repeating it, so blame is not reduced to one name."
+          ],
+          "aliases": [
+            "Abdullah ibn Ubayy"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Aishah",
+          "The woman whose own narration carries the account"
+        ],
+        [
+          "Safwan ibn al-Muattal",
+          "The companion who brought a stranded traveller back"
+        ],
+        [
+          "Umm Mistah",
+          "The woman who told Aishah what had been said"
+        ],
+        [
+          "Umm Ruman",
+          "The mother with her daughter through the ordeal"
+        ],
+        [
+          "Barirah",
+          "The household witness who spoke from what she knew"
+        ],
+        [
+          "Usamah ibn Zayd",
+          "The trusted companion consulted about the household"
+        ],
+        [
+          "Zaynab bint Jahsh",
+          "The wife who refused to claim knowledge she did not have"
+        ],
+        [
+          "Abu Bakr",
+          "The father who resumed aid after a painful betrayal"
+        ],
+        [
+          "Mistah ibn Uthathah",
+          "The relative whose participation damaged a bond"
+        ],
+        [
+          "Abdullah ibn Ubayy",
+          "The man identified as a leading carrier of the accusation"
+        ]
+      ],
+      "glance": {
+        "summary": "A delayed return from camp became the occasion for a false accusation. Aishah endured illness and grief before revelation declared her innocence and corrected the community’s speech.",
+        "when": "Middle Madinan period · date and sequence disputed",
+        "where": "The return journey and homes in Madinah",
+        "people": "Aishah, Safwan, her parents, Umm Mistah, Barirah, Usamah, Zaynab and Mistah",
+        "remember": "Repetition is not evidence; testimony and dignity require care",
+        "source": "Quran 24:11–22; Bukhari 4141, 4750, 2661 and 6679"
+      },
+      "connection": {
+        "title": "From a missing necklace to a lasting correction",
+        "note": "A thematic sequence within the account, not a resolution of the disputed year. Sources I1–I10.",
+        "steps": [
+          [
+            "An absence",
+            "Aishah returns to find the camp gone."
+          ],
+          [
+            "A false story",
+            "Help on the road is turned into an accusation."
+          ],
+          [
+            "Truth established",
+            "Household testimony and revelation reject the slander."
+          ],
+          [
+            "Conduct corrected",
+            "Speech, forgiveness and continued support are addressed."
+          ]
+        ]
+      },
+      "reflections": [
+        "Before repeating a claim, distinguish what you know from what you have merely heard.",
+        "Protecting another person’s dignity can require speaking truthfully and refusing to add to a story."
+      ],
+      "question": "What could you do when a damaging story reaches you but you have no knowledge that it is true?",
+      "deeper": [
+        {
+          "title": "Why is this not assigned a fixed place after the siege?",
+          "text": "The Banu al-Mustaliq expedition and slander are dated differently in biographical reconstructions. The long narration also contains names that matter for chronology, including Sad ibn Muadh. This chapter is placed thematically; it does not silently resolve the disagreement by giving an exact year."
+        },
+        {
+          "title": "Is this the lost-necklace report about tayammum?",
+          "text": "No. The separate account concerning a necklace and dry ablution must not be merged into this return-journey and slander account merely because both mention a necklace."
+        },
+        {
+          "title": "Why include Zaynab’s earlier marriage in her profile?",
+          "text": "It helps distinguish the people and family relationships. Quran 33:37 addresses her marriage after Zayd’s divorce; this is separate from the accusation against Aishah. No imagined private thoughts or conversations are added."
+        },
+        {
+          "title": "Does avoiding slander mean never reporting harm?",
+          "text": "No. The lesson concerns false allegations and speech without knowledge. It is not a reason to silence a person seeking help or making a truthful report of abuse."
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "part": 8,
+      "slug": "hudaybiyyah-a-difficult-peace",
+      "title": "Hudaybiyyah: a difficult peace",
+      "lead": "They had come to visit the Sacred House, not to take Makkah by force. At Hudaybiyyah, the road stopped, envoys crossed between the camps, and an agreement asked the companions to accept a return they had not expected.",
+      "period": "Dhul-Qadah, 6 AH · c. 628 CE",
+      "place": "The approaches to Makkah and the camp at Hudaybiyyah",
+      "art": "seerah-art/hudaybiyyah-camp-part8.png",
+      "artAlt": "Blank parchment and a reed pen beside a quiet camp, tree and well",
+      "sections": [
+        {
+          "title": "Pilgrims on a guarded road",
+          "paragraphs": [
+            "Muhammad ﷺ set out towards Makkah intending umrah. The travellers brought sacrificial animals and entered the state of pilgrimage. Jabir remembered about fourteen hundred with him; other narrations give a different nearby total. They were going towards the House from which many had been separated for years. [H1, H2]",
+            "Quraysh blocked the approach. Khalid ibn al-Walid, still on the opposing side, was ahead with cavalry. Muhammad ﷺ directed the party onto another route, avoiding that immediate encounter. The company moved through the rough ground towards Hudaybiyyah. [H3]",
+            "Their purpose did not remove the possibility of conflict. It shaped the choices made as they came close to it. [H3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hijrah-coastal-road-part6.png",
+            "alt": "A winding western Arabian trail through barren hills",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "A camel stopped, and a camp took shape",
+          "paragraphs": [
+            "Al-Qaswa, the Messenger’s camel, knelt and would not go on. People called it stubbornness. Muhammad ﷺ rejected that description and connected the halt with Allah’s protection of the sanctuary, recalling the elephant. He stated his willingness to accept a proposal that honoured Allah’s sacred limits. [H3]",
+            "They camped beside a well with little water. The long narration describes the people exhausting it, then the Messenger ﷺ directing an arrow to be placed in it and water becoming sufficient for them. The company could remain while messages passed between the camps. [H3]",
+            "A stopped journey had become a place of waiting. The next steps would depend on conversation and negotiation as well as the road. [H3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hudaybiyyah-camp-part8.png",
+            "alt": "Blank parchment and a reed pen beside a quiet camp, tree and well",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-2"
+        },
+        {
+          "title": "Men carrying messages between the sides",
+          "paragraphs": [
+            "Budayl ibn Warqa came with men of Khuzaah. Muhammad ﷺ told him that they had not come to fight and offered a truce. Budayl took the message back to Quraysh. An explanation given in one camp had to reach the other before it could change anything. [H3, H1]",
+            "Urwah ibn Masud also came to speak. He questioned the strength of the companions’ loyalty, then watched the respect with which they treated Muhammad ﷺ. On returning, he advised his people to consider the reasonable offer before them. [H3]",
+            "The envoys did not all begin with the same view. Each encounter added to what Quraysh knew of the people it was refusing entry. [H3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hudaybiyyah-camp-part8.png",
+            "alt": "Blank parchment and a reed pen beside a quiet camp, tree and well",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-3"
+        },
+        {
+          "title": "Uthman away, and a pledge beneath a tree",
+          "paragraphs": [
+            "Uthman ibn Affan was sent into Makkah as an envoy. While he was away, a report spread that he had been killed. Historical biography connects that alarming news with the pledge taken from the companions beneath a tree. The news of his death was not true. [H1, H4]",
+            "Ibn Umar later explained that Uthman’s absence from the pledge was because he had been sent on that mission. Muhammad ﷺ placed one of his hands with the other on Uthman’s behalf. His work as envoy did not exclude him from the commitment. [H4]",
+            "Surah al-Fath speaks of Allah’s pleasure with the believers who pledged under the tree and of the reassurance He sent into their hearts. The pledge belongs to the danger of that day, before its outcome was clear. [H5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hudaybiyyah-camp-part8.png",
+            "alt": "Blank parchment and a reed pen beside a quiet camp, tree and well",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "H5",
+              "surah": 48,
+              "from": 18,
+              "to": 18,
+              "title": "Surah al-Fath · 48:18",
+              "context": "The pledge is connected to its historical setting; the painting’s tree is conceptual, not an identification of the original tree."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "The words Ali was asked to change",
+          "paragraphs": [
+            "Suhayl ibn Amr came to settle terms for Quraysh. Ali ibn Abi Talib wrote the agreement. Suhayl objected to the opening formula and to the title Messenger of Allah, since Quraysh did not acknowledge that claim. Muhammad ﷺ accepted wording identifying him as Muhammad son of Abdullah. [H3, H6]",
+            "Ali could not bring himself to remove the title. In al-Bara’s account, Muhammad ﷺ removed it himself. He had not surrendered his belief in his mission by accepting a description that the other party would sign. [H6]",
+            "The disagreement over words was part of making an agreement possible between people who still did not share the same faith. The treaty did not require them to pretend that difference had disappeared. [H6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hudaybiyyah-camp-part8.png",
+            "alt": "Blank parchment and a reed pen beside a quiet camp, tree and well",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H6",
+              "title": "Sahih Muslim 1783a",
+              "meaning": "Al-Bara described Ali writing the treaty, the dispute over the title and the Prophet ﷺ removing the words himself.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "Terms that were hard to accept",
+          "paragraphs": [
+            "The agreement provided for a cessation of war for ten years. The pilgrims would return that year and come back the next, remaining in Makkah for three days with their weapons sheathed. Historical biography also records that tribes could join either side’s alliance. [H1, H6, H7]",
+            "The return clause was unequal: a man coming from Quraysh to Muhammad ﷺ was to be returned, even if he had become Muslim, while the reverse movement did not carry the same requirement. The companions found this particularly painful. [H1, H8]",
+            "Peace had not arrived as a set of easy terms. It required a promise to be kept when its immediate cost could be seen more clearly than its future benefit. [H7, H8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hijrah-coastal-road-part6.png",
+            "alt": "A winding western Arabian trail through barren hills",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H7",
+              "title": "Sunan Abi Dawud 2766",
+              "meaning": "The report specifies ten years without war, with security and an undertaking against treachery.",
+              "context": "Graded hasan by al-Albani in the linked edition; this establishes a proposed ten-year term, not that peace actually lasted ten years."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "Abu Jandal arrived in fetters",
+          "paragraphs": [
+            "As the terms were being settled, Abu Jandal came from Makkah in chains. He had accepted Islam and suffered for it. Suhayl, his father, demanded that he be the first man returned under the condition. Muhammad ﷺ sought an exception, but Suhayl refused. [H8]",
+            "Abu Jandal appealed to the Muslims and showed what he had endured. He was sent back. The report does not ask us to imagine that the scene was painless for those watching, or that his suffering was a small matter. [H8]",
+            "The clause now had a face and a family relationship. A negotiator’s demand was being applied to his own son in front of the people who had come hoping to enter the sanctuary. [H8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/departure-provisions-part5.png",
+            "alt": "A waterskin and tied journey provisions beside a doorway",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-7"
+        },
+        {
+          "title": "Umar could not yet see the opening",
+          "paragraphs": [
+            "Umar questioned how they could accept what seemed a humiliation when they believed their cause was true. He also asked about the promise of visiting the House. Muhammad ﷺ answered that the promise had not specified that year. [H9, H3]",
+            "Umar then went to Abu Bakr, who urged him to hold fast to the Messenger ﷺ and trust that Allah would not abandon him. The account preserves Umar’s distress and questions rather than making every companion understand the agreement immediately. [H9]",
+            "Later, Sahl ibn Hunayf recalled how strongly people had wanted to resist that day. His memory reminds us that the outcome they eventually recognised had not been obvious to them at the time. [H9]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hudaybiyyah-camp-part8.png",
+            "alt": "Blank parchment and a reed pen beside a quiet camp, tree and well",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H9",
+              "title": "Sahih al-Bukhari 4844",
+              "meaning": "Sahl recalled the desire to resist and Umar’s questions to the Prophet ﷺ and Abu Bakr.",
+              "context": "A later recollection of Hudaybiyyah, not a scene from the later conflict in which it was narrated."
+            }
+          ],
+          "anchor": "story-8"
+        },
+        {
+          "title": "Umm Salamah saw what might help",
+          "paragraphs": [
+            "When the agreement had been completed, Muhammad ﷺ instructed the companions to offer their sacrifices and shave. They did not rise, even after the instruction was repeated. He went to Umm Salamah and told her what had happened. [H3]",
+            "She advised him to go out, offer his own sacrifice and have his head shaved without beginning another exchange. He followed her advice. When the companions saw him act, they began doing the same for one another. [H3]",
+            "A woman travelling with the company had helped him find a way through its grief and hesitation. Her counsel belongs to the public outcome of Hudaybiyyah, not only to a private conversation behind it. [H3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H3",
+              "title": "Sahih al-Bukhari 2731–2732",
+              "meaning": "The long account preserves Umm Salamah’s advice and the companions beginning the rites after seeing the Messenger ﷺ act.",
+              "context": "This evidence card summarises the counsel; the linked account also supplies the route, envoys, negotiations and later consequences."
+            }
+          ],
+          "anchor": "story-9"
+        },
+        {
+          "title": "The people the terms still affected",
+          "paragraphs": [
+            "After the return to Madinah, Abu Basir came seeking refuge. He was handed over under the agreement, escaped after killing one of his escorts and returned. Realising he could not remain, he went to the coast. Abu Jandal and others later joined him, and attacks on Quraysh’s caravans followed. Quraysh eventually asked that they be received and the restriction relaxed. [H3, H1]",
+            "Women who emigrated were addressed separately. Umm Kulthum bint Uqbah was among those who came, and her relatives sought her return. She was not sent back after the revelation concerning believing women emigrants. Their situation was not treated as identical to that of Abu Jandal. [H10, H11]",
+            "The treaty’s life continued beyond the day of signing. Its consequences reached people still trying to leave Makkah, and further guidance shaped how the community responded to them. [H10, H11]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hijrah-coastal-road-part6.png",
+            "alt": "A winding western Arabian trail through barren hills",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H10",
+              "title": "Sahih al-Bukhari 2711–2712",
+              "meaning": "The report distinguishes returned male emigrants from believing women, naming Umm Kulthum and linking the decision not to return her to Quran 60:10.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "timeLabel": "Consequences after the treaty · not all on the signing day",
+          "anchor": "story-10"
+        },
+        {
+          "title": "A victory they had not recognised at first",
+          "paragraphs": [
+            "The pilgrims returned without performing the umrah they had intended that year. Yet Surah al-Fath announced a clear opening. Anas explicitly identified that opening with Hudaybiyyah. The Quran’s description was different from the first disappointment many companions had felt. [H12, H13]",
+            "The surah also spoke of entering the Sacred Mosque safely, with heads shaved or hair shortened, if Allah willed. The hoped-for visit had not been abandoned; its fulfilment lay ahead. [H14]",
+            "Part 9 will follow the changing horizon after this agreement. For now, the party had come home with an unfulfilled visit, a binding peace and a promise whose meaning would become clearer as the next part of the story unfolded. [H1, H14]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hudaybiyyah-camp-part8.png",
+            "alt": "Blank parchment and a reed pen beside a quiet camp, tree and well",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "H12",
+              "surah": 48,
+              "from": 1,
+              "to": 1,
+              "title": "Surah al-Fath · 48:1",
+              "context": "Bukhari 4834 identifies the opening with Hudaybiyyah. The fulfilment of the visit in 48:27 belongs to the continuing journey."
+            }
+          ],
+          "anchor": "story-11"
+        }
+      ],
+      "references": [
+        {
+          "id": "H1",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "Historical treaty setting and consequences, pp. 213–231. The truce, future visit and later developments are not compressed into one day.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=213",
+          "type": "Historical biography · chronology and setting"
+        },
+        {
+          "id": "H2",
+          "title": "Sahih al-Bukhari 4154",
+          "note": "Jabir gives fourteen hundred at Hudaybiyyah. Other reports give fifteen hundred; the text does not force the totals into one universal exact census.",
+          "url": "https://sunnah.com/bukhari:4154"
+        },
+        {
+          "id": "H3",
+          "title": "Sahih al-Bukhari 2731",
+          "note": "The combined 2731–2732 account: route, al-Qaswa, well, envoys, negotiations, Abu Jandal, questions, Umm Salamah and later Abu Basir. Events are narrated as reported miracles or actions; imagined private conversations are not added.",
+          "url": "https://sunnah.com/bukhari:2731"
+        },
+        {
+          "id": "H4",
+          "title": "Sahih al-Bukhari 3698",
+          "note": "Ibn Umar explains Uthman’s mission and the pledge made on his behalf. The rumour of his death comes from the biographical setting, not invented as a fact that he died.",
+          "url": "https://sunnah.com/bukhari:3698"
+        },
+        {
+          "id": "H5",
+          "title": "Quran 48:18",
+          "note": "Allah’s pleasure with those who pledged under the tree and reassurance.",
+          "url": "./quran.html#verse-48-18"
+        },
+        {
+          "id": "H6",
+          "title": "Sahih Muslim 1783a",
+          "note": "Al-Bara names Ali as writer, the disputed title, its removal and the future three-day visit with sheathed arms. No claim about modern literacy is inferred from this event.",
+          "url": "https://sunnah.com/muslim:1783a"
+        },
+        {
+          "id": "H7",
+          "title": "Sunan Abi Dawud 2766",
+          "note": "Ten-year cessation and undertaking against treachery; hasan by al-Albani in the linked edition. The agreed term is distinguished from the later duration actually observed.",
+          "url": "https://sunnah.com/abudawud:2766",
+          "type": "Hadith · hasan (al-Albani)"
+        },
+        {
+          "id": "H8",
+          "title": "Sahih al-Bukhari 2711",
+          "note": "The combined 2711–2712 report supports the painful return condition and Abu Jandal’s return, followed by the separate treatment of believing women.",
+          "url": "https://sunnah.com/bukhari:2711"
+        },
+        {
+          "id": "H9",
+          "title": "Sahih al-Bukhari 4844",
+          "note": "Sahl’s later recollection includes Umar’s questions and Abu Bakr’s reassurance; the full promise/year exchange is also in H3.",
+          "url": "https://sunnah.com/bukhari:4844"
+        },
+        {
+          "id": "H10",
+          "title": "Sahih al-Bukhari 2711",
+          "note": "Umm Kulthum bint Uqbah’s migration and the refusal to return her after revelation concerning believing women.",
+          "url": "https://sunnah.com/bukhari:2711"
+        },
+        {
+          "id": "H11",
+          "title": "Quran 60:10",
+          "note": "Believing women emigrants, examination and non-return; associated financial and marital provisions are not reduced to a slogan.",
+          "url": "./quran.html#verse-60-10"
+        },
+        {
+          "id": "H12",
+          "title": "Quran 48:1",
+          "note": "The clear opening/manifest victory announced in al-Fath.",
+          "url": "./quran.html#verse-48-1"
+        },
+        {
+          "id": "H13",
+          "title": "Sahih al-Bukhari 4834",
+          "note": "Anas identifies the opening in 48:1 with Hudaybiyyah.",
+          "url": "https://sunnah.com/bukhari:4834"
+        },
+        {
+          "id": "H14",
+          "title": "Quran 48:27",
+          "note": "The promised entry to the Sacred Mosque, safely, if Allah wills. The following year’s visit is not narrated as already accomplished on the treaty day.",
+          "url": "./quran.html#verse-48-27"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "budayl",
+          "name": "Budayl ibn Warqa",
+          "role": "The envoy who carried an explanation back",
+          "relationship": "A man of Khuzaah involved in the discussions",
+          "storyAnchor": "story-3",
+          "refs": [
+            "H3"
+          ],
+          "paragraphs": [
+            "He came to the Muslim camp, heard the purpose of the journey and took the message to Quraysh.",
+            "His place in the account is the movement of information between the parties."
+          ],
+          "aliases": [
+            "Budayl ibn Warqa"
+          ]
+        },
+        {
+          "id": "urwah",
+          "name": "Urwah ibn Masud",
+          "role": "The visitor who reassessed the companions’ loyalty",
+          "relationship": "A negotiator visiting the Muslim camp",
+          "storyAnchor": "story-3",
+          "refs": [
+            "H3"
+          ],
+          "paragraphs": [
+            "He arrived questioning whether the companions would stand by Muhammad ﷺ, then advised his people to take the offer seriously.",
+            "He is distinct from Urwah ibn al-Zubayr, a later transmitter of several reports."
+          ],
+          "aliases": [
+            "Urwah ibn Masud"
+          ]
+        },
+        {
+          "id": "uthman",
+          "name": "Uthman ibn Affan",
+          "role": "The envoy represented at the pledge",
+          "relationship": "Companion sent into Makkah",
+          "storyAnchor": "story-4",
+          "refs": [
+            "H4"
+          ],
+          "paragraphs": [
+            "He was away on the mission when the pledge took place. Muhammad ﷺ pledged on his behalf.",
+            "The report of his death that circulated was false; his absence did not mean refusal to join."
+          ],
+          "aliases": [
+            "Uthman ibn Affan"
+          ]
+        },
+        {
+          "id": "suhayl",
+          "name": "Suhayl ibn Amr",
+          "role": "The negotiator who insisted on the difficult terms",
+          "relationship": "Qurayshi representative and father of Abu Jandal",
+          "storyAnchor": "story-5",
+          "refs": [
+            "H3",
+            "H8"
+          ],
+          "paragraphs": [
+            "He negotiated the wording and return condition, then demanded the return of his own son.",
+            "He was not yet Muslim in this chapter; later changes belong to the continuing journey."
+          ],
+          "aliases": [
+            "Suhayl ibn Amr"
+          ]
+        },
+        {
+          "id": "ali",
+          "name": "Ali ibn Abi Talib",
+          "role": "The companion writing the agreement",
+          "relationship": "Cousin and son-in-law of Muhammad ﷺ",
+          "storyAnchor": "story-5",
+          "refs": [
+            "H6"
+          ],
+          "paragraphs": [
+            "He wrote the treaty but would not himself erase the title Messenger of Allah. The Prophet ﷺ removed it.",
+            "The report shows the difficulty of a specific concession rather than abandonment of belief."
+          ],
+          "aliases": [
+            "Ali ibn Abi Talib"
+          ]
+        },
+        {
+          "id": "abu-jandal",
+          "name": "Abu Jandal",
+          "role": "The son whose chains made the condition visible",
+          "relationship": "Son of Suhayl, a Muslim suffering in Makkah",
+          "storyAnchor": "story-7",
+          "refs": [
+            "H8",
+            "H3"
+          ],
+          "paragraphs": [
+            "He reached the camp in fetters but was sent back under the agreement. Later, he joined the group on the coast.",
+            "His later escape does not make the pain of his return disappear."
+          ],
+          "aliases": [
+            "Abu Jandal"
+          ]
+        },
+        {
+          "id": "umar",
+          "name": "Umar ibn al-Khattab",
+          "role": "The companion who questioned the cost of the peace",
+          "relationship": "Companion troubled by the immediate outcome",
+          "storyAnchor": "story-8",
+          "refs": [
+            "H9"
+          ],
+          "paragraphs": [
+            "He asked how the terms could be accepted and sought reassurance from Abu Bakr as well as Muhammad ﷺ.",
+            "The sources preserve his difficulty rather than inventing instant understanding."
+          ],
+          "aliases": [
+            "Umar ibn al-Khattab",
+            "Umar"
+          ]
+        },
+        {
+          "id": "abu-bakr",
+          "name": "Abu Bakr",
+          "role": "The companion who urged trust through disappointment",
+          "relationship": "Close companion and fellow emigrant",
+          "storyAnchor": "story-8",
+          "refs": [
+            "H9"
+          ],
+          "paragraphs": [
+            "He reassured Umar that Allah would not abandon His Messenger.",
+            "His role here is counsel in a moment when the agreement’s benefits were not yet obvious."
+          ],
+          "aliases": [
+            "Abu Bakr"
+          ]
+        },
+        {
+          "id": "umm-salamah",
+          "name": "Umm Salamah",
+          "role": "The adviser whose practical counsel moved the camp",
+          "relationship": "Wife travelling with Muhammad ﷺ",
+          "storyAnchor": "story-9",
+          "refs": [
+            "H3"
+          ],
+          "paragraphs": [
+            "She advised action when repeated instructions had met no response. Muhammad ﷺ followed her counsel, and the companions began the rites.",
+            "Her contribution is part of the resolution of the public difficulty."
+          ],
+          "aliases": [
+            "Umm Salamah"
+          ]
+        },
+        {
+          "id": "abu-basir",
+          "name": "Abu Basir",
+          "role": "The emigrant whose return led to another confrontation",
+          "relationship": "A Muslim who came to Madinah after the treaty",
+          "storyAnchor": "story-10",
+          "refs": [
+            "H3"
+          ],
+          "paragraphs": [
+            "Returned under the condition, he escaped and eventually went to the coast. Others joined him, and Quraysh sought a change after attacks on its caravans.",
+            "The report does not put him in the camp at the original signing."
+          ],
+          "aliases": [
+            "Abu Basir"
+          ]
+        },
+        {
+          "id": "umm-kulthum",
+          "name": "Umm Kulthum bint Uqbah",
+          "role": "The emigrant who was not sent back",
+          "relationship": "A believing woman who left Makkah during the truce",
+          "storyAnchor": "story-10",
+          "refs": [
+            "H10",
+            "H11"
+          ],
+          "paragraphs": [
+            "Her relatives sought her return. The report connects the refusal to send her back with the revelation about believing women emigrants.",
+            "She is distinct from Umm Kulthum, the daughter of Muhammad ﷺ."
+          ],
+          "aliases": [
+            "Umm Kulthum bint Uqbah"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Budayl ibn Warqa",
+          "The envoy who carried an explanation back"
+        ],
+        [
+          "Urwah ibn Masud",
+          "The visitor who reassessed the companions’ loyalty"
+        ],
+        [
+          "Uthman ibn Affan",
+          "The envoy represented at the pledge"
+        ],
+        [
+          "Suhayl ibn Amr",
+          "The negotiator who insisted on the difficult terms"
+        ],
+        [
+          "Ali ibn Abi Talib",
+          "The companion writing the agreement"
+        ],
+        [
+          "Abu Jandal",
+          "The son whose chains made the condition visible"
+        ],
+        [
+          "Umar ibn al-Khattab",
+          "The companion who questioned the cost of the peace"
+        ],
+        [
+          "Abu Bakr",
+          "The companion who urged trust through disappointment"
+        ],
+        [
+          "Umm Salamah",
+          "The adviser whose practical counsel moved the camp"
+        ],
+        [
+          "Abu Basir",
+          "The emigrant whose return led to another confrontation"
+        ],
+        [
+          "Umm Kulthum bint Uqbah",
+          "The emigrant who was not sent back"
+        ]
+      ],
+      "glance": {
+        "summary": "Pilgrims were stopped outside Makkah. Negotiations produced a painful truce, tested by Abu Jandal’s return, before guidance named Hudaybiyyah a clear opening.",
+        "when": "Dhul-Qadah, 6 AH · c. 628 CE",
+        "where": "Hudaybiyyah and the approaches to Makkah",
+        "people": "Uthman, Ali, Suhayl, Abu Jandal, Umar, Abu Bakr, Umm Salamah and later emigrants",
+        "remember": "A difficult peace, a promise kept and counsel that made a difference",
+        "source": "Quran 48:1, 18, 27 and 60:10; Bukhari 2731–2732, 2711–2712; Muslim 1783a"
+      },
+      "connection": {
+        "title": "What the agreement asked them to carry",
+        "note": "A broad guide based on H1–H14, not a modern treaty template.",
+        "steps": [
+          [
+            "A purpose",
+            "The company seeks umrah and avoids an immediate battle."
+          ],
+          [
+            "A commitment",
+            "The pledge precedes the final agreement."
+          ],
+          [
+            "A cost",
+            "Abu Jandal’s return makes the hard condition immediate."
+          ],
+          [
+            "An opening",
+            "Counsel, restraint and later guidance reveal more than first disappointment."
+          ]
+        ]
+      },
+      "reflections": [
+        "The first emotional meaning of an event may not be the whole meaning it later acquires.",
+        "Listening carefully to practical counsel can help a group act when repeated instructions have not moved it."
+      ],
+      "question": "Which moment at Hudaybiyyah most challenges the way you think about strength and restraint?",
+      "deeper": [
+        {
+          "title": "Did the treaty guarantee that war would stop for exactly ten years?",
+          "text": "Ten years was the agreed term, supported by the hasan report at Abu Dawud 2766. Later breaches meant that the relationship did not remain unchanged for ten years. Agreed duration and actual history are different questions."
+        },
+        {
+          "title": "Why mention women emigrants separately?",
+          "text": "Quran 60:10 and the accompanying report establish that believing women were not returned in the way male emigrants were under the condition. Umm Kulthum is a named example, not an invented exception."
+        },
+        {
+          "title": "Did they perform the intended umrah before returning?",
+          "text": "No. They ended their state of pilgrimage outside Makkah and returned. The agreed later visit belongs to the next part of the journey."
+        },
+        {
+          "title": "Are the people under the tree an exact count?",
+          "text": "Jabir’s report gives fourteen hundred; other narrations give a nearby different total. The narrative uses about fourteen hundred rather than claiming that every source gives an identical census."
         }
       ]
     }
