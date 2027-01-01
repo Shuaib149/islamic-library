@@ -1,0 +1,29 @@
+{
+  "method": "Built-in image generation",
+  "artifacts": [
+    {
+      "name": "prayer-and-fasting-part7",
+      "prompt": "Use case: illustration-story. Asset: one finished full-bleed landscape painting, 1536 by 1024, for MuslimDuas Seerah Part 7. Warm Stories-style oil/gouache storybook painting, visible brushwork, tactile sandstone and woven fibres, muted olive green, ochre, terracotta and parchment cream, beautifully composed and calm, believable natural lighting. Conceptual early seventh-century Arabian setting, not an exact historical reconstruction. Absolutely no human figures, Prophet, companions, family members, angels, faces, silhouettes, supernatural lights, inscriptions, text, labels, borders or watermark. No modern objects or later domes or minarets. An empty simple Madinan household courtyard viewed from a shaded palm-trunk doorway towards date palms and dawn sky. In the near foreground a plain earthenware water cup, a small woven tray holding a few dates and a folded coarse cloth on a low earthen ledge. Rough mudbrick walls, modest palm-frond shade. Theme: a day shaped by prayer and fasting; everyday household still life. Distinct from a mosque-building scene. No ornate carpets or later mosque architecture.",
+      "source": "/Users/khan/.codex/generated_images/01a289cc-2dbf-7730-98c5-b86f1f58b49a/exec-0612a28c-7a1c-47da-9b02-d1c4a3978737.png",
+      "destination": "seerah-art/prayer-and-fasting-part7.png"
+    },
+    {
+      "name": "badr-wells-part7",
+      "prompt": "Use case: illustration-story. Asset: one finished full-bleed landscape painting, 1536 by 1024, for MuslimDuas Seerah Part 7. Warm Stories-style oil/gouache storybook painting, visible brushwork, tactile sandstone and woven fibres, muted olive green, ochre, terracotta and parchment cream, beautifully composed and calm, believable natural lighting. Conceptual early seventh-century Arabian setting, not an exact historical reconstruction. Absolutely no human figures, Prophet, companions, family members, angels, faces, silhouettes, supernatural lights, inscriptions, text, labels, borders or watermark. No modern objects or later domes or minarets. A wide still valley between low barren western Arabian hills, shallow stone-lined well in the foreground with a plain leather water bucket on its rope, a small worn waterskin and tied travel bundle beside it; distant sparse palm grove. Dawn light after a cool night, sandy ochre earth and pale blue sky. Theme: the wells at Badr and the vulnerability of a small travelling community. No battlefield combat, soldiers, bodies, blood, flags, swords or fantasy armour. Believable modest well; not a precise site reconstruction.",
+      "source": "/Users/khan/.codex/generated_images/01a289cc-2dbf-7730-98c5-b86f1f58b49a/exec-5d5da6fb-2a16-405c-9949-aeed23070383.png",
+      "destination": "seerah-art/badr-wells-part7.png"
+    },
+    {
+      "name": "uhud-mountain-part7",
+      "prompt": "Use case: illustration-story. Asset: one finished full-bleed landscape painting, 1536 by 1024, for MuslimDuas Seerah Part 7. Warm Stories-style oil/gouache storybook painting, visible brushwork, tactile sandstone and woven fibres, muted olive green, ochre, terracotta and parchment cream, beautifully composed and calm, believable natural lighting. Conceptual early seventh-century Arabian setting, not an exact historical reconstruction. Absolutely no human figures, Prophet, companions, family members, angels, faces, silhouettes, supernatural lights, inscriptions, text, labels, borders or watermark. No modern objects or later domes or minarets. A broad red-brown rugged mountain ridge beyond a small rocky hill in the north Arabian oasis landscape. In the near foreground an ordinary wooden recurve bow and plain leather quiver resting on rocks, with a handful of simple reed arrows, a glimpse of green date palms far below. Warm late-afternoon light with reflective restrained mood. Theme: the archers' position and the lessons of Uhud. No soldiers, bodies, blood, flags, helmets, maps or modern buildings. Mountain setting is conceptual, not a reconstruction of today's visitor site.",
+      "source": "/Users/khan/.codex/generated_images/01a289cc-2dbf-7730-98c5-b86f1f58b49a/exec-f713c60c-1b88-416d-8f04-f14d0c4950c6.png",
+      "destination": "seerah-art/uhud-mountain-part7.png"
+    },
+    {
+      "name": "household-care-part7",
+      "prompt": "Use case: illustration-story. Asset: one finished full-bleed landscape painting, 1536 by 1024, for MuslimDuas Seerah Part 7. Warm Stories-style oil/gouache storybook painting, visible brushwork, tactile sandstone and woven fibres, muted olive green, ochre, terracotta and parchment cream, beautifully composed and calm, believable natural lighting. Conceptual early seventh-century Arabian setting, not an exact historical reconstruction. Absolutely no human figures, Prophet, companions, family members, angels, faces, silhouettes, supernatural lights, inscriptions, text, labels, borders or watermark. No modern objects or later domes or minarets. An intimate empty modest early Arabian household interior opening into a palm-shaded courtyard. A simple hand-operated stone quern with wooden handle on an earthen floor, a small woven grain basket, earthenware water jug, patched coarse linen and a shallow wooden food bowl on a low shelf. Gentle side light and an olive date-palm glimpse outside. Theme: Fatimah's household work, family care and patient responsibility. No luxurious furnishings, bedchamber scene, ceremonial objects or modern implements.",
+      "source": "/Users/khan/.codex/generated_images/01a289cc-2dbf-7730-98c5-b86f1f58b49a/exec-b4e914f9-f9af-4c30-8508-78013f98858b.png",
+      "destination": "seerah-art/household-care-part7.png"
+    }
+  ]
+}

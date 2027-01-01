@@ -63,7 +63,10 @@
       "title": "A community with households and frontiers",
       "period": "c. 1–5 AH · thematic passages",
       "purpose": "Family life and worship alongside the community’s public trials.",
-      "available": false
+      "available": true,
+      "art": "seerah-art/badr-wells-part7.png",
+      "artAlt": "A stone-lined well and travel provisions in a quiet Arabian valley",
+      "artCaption": "Badr, and the responsibilities beyond a victory"
     },
     {
       "number": 8,
@@ -8855,6 +8858,2054 @@
         {
           "title": "Does 1 AH mean the arrival was on 1 Muharram?",
           "text": "No. The later calendar takes the migration year as its era. Its first month is not a claim about the date of the arrival itself."
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "part": 7,
+      "slug": "worship-and-the-life-between-prayers",
+      "title": "Worship and the life between prayers",
+      "lead": "A call could gather people in the courtyard. Revelation would also change the direction they faced, the hours they ate and the way they understood an ordinary day. In Madinah, worship entered the life of a growing community.",
+      "period": "c. 1–2 AH · with thematic household memories",
+      "place": "Madinah and Quba",
+      "art": "seerah-art/prayer-and-fasting-part7.png",
+      "artAlt": "A water cup and dates in a simple palm-shaded Madinan courtyard",
+      "sections": [
+        {
+          "title": "The work waiting at home",
+          "paragraphs": [
+            "Away from the congregation, there was work to do at home. Aishah was later asked how Muhammad ﷺ spent his time in his house. She described him serving his family; when prayer came, he went out to pray. The person leading the community also attended to the people sharing his home. [W1]",
+            "Her memory brings us close to the ordinary life between public events. Helping the household was not beneath him. Prayer interrupted that work at its appointed time, but the work itself had a place in his day. [W1]",
+            "These household memories stretch across the Madinan years. Beside them, we can follow changes that marked the early community: a new direction for prayer and a month of fasting. [W2, W5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "W1",
+              "title": "Sahih al-Bukhari 676",
+              "meaning": "Aishah described the Prophet ﷺ serving his family at home and going out when the time for prayer arrived.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "timeLabel": "A household memory · not dated to one particular day",
+          "anchor": "story-1"
+        },
+        {
+          "title": "Turning towards the Kaaba",
+          "paragraphs": [
+            "For sixteen or seventeen months after reaching Madinah, Muhammad ﷺ prayed towards Jerusalem. Al-Bara ibn Azib remembered both that direction and his wish to face the Kaaba. Then the command came to turn towards the Sacred Mosque in Makkah. [W2, W3]",
+            "The Kaaba stood in the town he had left, but the instruction was not simply a traveller’s longing for home. The Quran made it a direction to be followed wherever the believers were. Their worship was being gathered around a shared qiblah. [W3]",
+            "Some companions worried about believers who had died before the change. Had their earlier prayers been lost? Al-Bara connected their concern with the assurance that Allah would not let their faith go to waste. Obedience before the change had not become worthless because a new command had come. [W2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "An early Arabian courtyard with mudbrick walls and palm-trunk shade",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "W3",
+              "surah": 2,
+              "from": 144,
+              "to": 144,
+              "title": "Surah al-Baqarah · 2:144",
+              "context": "The command concerns the direction of prayer. The earlier prayers are addressed in 2:143 and the accompanying report."
+            }
+          ],
+          "anchor": "story-2"
+        },
+        {
+          "title": "News reached Quba during prayer",
+          "paragraphs": [
+            "At Quba, people were already standing in the dawn prayer when a messenger arrived. He brought news that revelation had instructed the Messenger ﷺ to face the Kaaba. They had been facing towards the north; during the prayer, they turned towards Makkah. [W4]",
+            "They did not need to wait until Muhammad ﷺ came in person. Reliable news of his instruction was enough for them to act. A message carried from one congregation to another changed the direction of their rows. [W4]",
+            "Al-Bara’s account describes an afternoon prayer and a message reaching another congregation; Ibn Umar’s account describes Quba the next morning. Keeping those memories distinct helps us follow the news without making every congregation turn at one instant. [W2, W4]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "W4",
+              "title": "Sahih al-Bukhari 7251",
+              "meaning": "The worshippers at Quba turned towards the Kaaba during dawn prayer after a messenger brought news of the instruction.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "A month given a new rhythm",
+          "paragraphs": [
+            "The community already knew fasting. Aishah recalled the fast of Ashura before Ramadan became obligatory. Then Ramadan became the required month, while fasting Ashura remained a choice. Historical chronology places the Ramadan obligation in 2 AH. [W5, W12]",
+            "The Quran connected fasting with taqwa: becoming mindful of Allah. It named Ramadan as the month in which the Quran was sent down, and provided for the sick and the traveller to make up other days. The purpose included guidance and gratitude, not hardship for its own sake. [W6]",
+            "Food, work and rest would now be arranged around the fast. Revelation was shaping the hours of the household as well as the direction of the prayer rows. [W6, W7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/prayer-and-fasting-part7.png",
+            "alt": "A water cup and dates in a simple palm-shaded Madinan courtyard",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "W6",
+              "surah": 2,
+              "from": 183,
+              "to": 183,
+              "title": "Surah al-Baqarah · 2:183",
+              "context": "Read with 2:184–185 for the passage’s provisions concerning sickness, travel and making up days."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "The tired man who missed his meal",
+          "paragraphs": [
+            "Qays ibn Sirma had been working during the day while fasting. At sunset he asked his wife for food. She went to obtain some, but before she returned, sleep overcame him. Under the practice then followed, sleeping before eating meant going without food until the next sunset. [W7]",
+            "The following day, he collapsed. Muhammad ﷺ was told what had happened. Al-Bara’s account connects this hardship with the revelation permitting eating and drinking through the night until dawn, alongside the other permissions in 2:187. The companions were glad at that relief. [W7, W8]",
+            "Behind a rule about the hours of fasting stood a working man and a household trying to find him something to eat. Their difficulty helps us understand the mercy in the change. [W7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "W7",
+              "title": "Sahih al-Bukhari 1915",
+              "meaning": "Al-Bara remembered Qays’s exhaustion and missed meal, and the relief associated with the revelation of 2:187.",
+              "context": "This is the earlier practice described in the report, not a rule for Muslims to follow today."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "Before the light of dawn",
+          "paragraphs": [
+            "Bilal’s call could be heard while it was still night. People were told that they could continue eating and drinking until Ibn Umm Maktum called at dawn. Ibn Umm Maktum was blind; others informed him when the morning had come. The responsibility of the call was shared. [W9]",
+            "Anas ibn Malik preserved the encouragement to take the pre-dawn meal because there was blessing in it. Worship did not require people to make themselves needlessly weak by refusing the food permitted to them. [W10]",
+            "Between the night call and the beginning of the fast, there was room for a meal and preparation for the day. The voices gathering the town for worship also helped households know when that time had ended. [W9, W10]"
+          ],
+          "illustration": {
+            "src": "seerah-art/prayer-and-fasting-part7.png",
+            "alt": "A water cup and dates in a simple palm-shaded Madinan courtyard",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "W10",
+              "title": "Sahih al-Bukhari 1923",
+              "meaning": "Anas reported the encouragement to take suhur, the pre-dawn meal, because it contains blessing.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "Room for happiness too",
+          "paragraphs": [
+            "Aishah also remembered watching an Abyssinian spear display while Muhammad ﷺ stood so that she could see. He remained with her until she had finished watching. Attention to her enjoyment belonged to the household memories she passed on. [W11]",
+            "Those memories prevent us from imagining Madinah only as a succession of solemn public events. Serving family, allowing time for lawful enjoyment and going out to prayer could belong to the same life. [W1, W11]",
+            "Soon the story would move beyond the oasis, towards Badr. Before following that road, it is worth keeping this daily world in view: homes with work waiting, meals before dawn and people turning together when guidance reached them. [W4, W9, W12]"
+          ],
+          "illustration": {
+            "src": "seerah-art/yathrib-garden-part5.png",
+            "alt": "Date palms and a shaded oasis household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-7"
+        }
+      ],
+      "references": [
+        {
+          "id": "W1",
+          "title": "Sahih al-Bukhari 676",
+          "note": "Aishah’s description of service at home; a recurring household memory, not an event dated here to 1 AH.",
+          "url": "https://sunnah.com/bukhari:676"
+        },
+        {
+          "id": "W2",
+          "title": "Sahih al-Bukhari 40",
+          "note": "Al-Bara’s sixteen or seventeen months, afternoon prayer, message to another congregation and concern for earlier prayers.",
+          "url": "https://sunnah.com/bukhari:40"
+        },
+        {
+          "id": "W3",
+          "title": "Quran 2:144",
+          "note": "The qiblah command; 2:143 supplies the reassurance about earlier faith/prayer.",
+          "url": "./quran.html#verse-2-144"
+        },
+        {
+          "id": "W4",
+          "title": "Sahih al-Bukhari 7251",
+          "note": "Ibn Umar’s separate report of the Quba congregation turning during dawn prayer.",
+          "url": "https://sunnah.com/bukhari:7251"
+        },
+        {
+          "id": "W5",
+          "title": "Sahih al-Bukhari 4504",
+          "note": "Aishah distinguishes the earlier Ashura fast from the later obligatory Ramadan fast.",
+          "url": "https://sunnah.com/bukhari:4504"
+        },
+        {
+          "id": "W6",
+          "title": "Quran 2:183",
+          "note": "Read 2:183–185 together: purpose of fasting, Ramadan, and provisions for the sick and travellers.",
+          "url": "./quran.html#verse-2-183"
+        },
+        {
+          "id": "W7",
+          "title": "Sahih al-Bukhari 1915",
+          "note": "Al-Bara’s account of Qays ibn Sirma and the earlier night-time restriction. His wife is not named in this report.",
+          "url": "https://sunnah.com/bukhari:1915"
+        },
+        {
+          "id": "W8",
+          "title": "Quran 2:187",
+          "note": "Eating and drinking until dawn and completing the fast until night; the retelling is not a complete fasting manual.",
+          "url": "./quran.html#verse-2-187"
+        },
+        {
+          "id": "W9",
+          "title": "Sahih al-Bukhari 617",
+          "note": "Bilal’s night call and Ibn Umm Maktum’s dawn call; others informed the blind caller that dawn had come.",
+          "url": "https://sunnah.com/bukhari:617"
+        },
+        {
+          "id": "W10",
+          "title": "Sahih al-Bukhari 1923",
+          "note": "Anas’s concise report encouraging suhur.",
+          "url": "https://sunnah.com/bukhari:1923"
+        },
+        {
+          "id": "W11",
+          "title": "Sahih al-Bukhari 5190",
+          "note": "Aishah watching the Abyssinian display. The narration is not assigned to a specific early year.",
+          "url": "https://sunnah.com/bukhari:5190"
+        },
+        {
+          "id": "W12",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "Historical dating of the early qiblah/Ramadan changes in 2 AH and the transition towards Badr; exact modern calendar conversions are not asserted.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=131",
+          "type": "Historical biography · chronology and setting"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "aishah",
+          "name": "Aishah",
+          "role": "The witness to life within the household",
+          "relationship": "Wife of Muhammad ﷺ and daughter of Abu Bakr",
+          "storyAnchor": "story-1",
+          "refs": [
+            "W1",
+            "W5",
+            "W11"
+          ],
+          "paragraphs": [
+            "Her reports preserve service at home, a change in fasting practice and time allowed for enjoyment. She helps us see daily life alongside public history.",
+            "These memories come from the Madinan years; the chapter does not date every one of them to the first year."
+          ],
+          "aliases": [
+            "Aishah"
+          ]
+        },
+        {
+          "id": "al-bara",
+          "name": "Al-Bara ibn Azib",
+          "role": "The companion who remembered a change of direction",
+          "relationship": "Madinan companion and narrator",
+          "storyAnchor": "story-2",
+          "refs": [
+            "W2",
+            "W7"
+          ],
+          "paragraphs": [
+            "Al-Bara preserved the change of qiblah and the concern for people who had prayed before it. He also narrated the fasting difficulty of Qays.",
+            "His accounts connect a public instruction with the questions and needs it raised among ordinary believers."
+          ],
+          "aliases": [
+            "Al-Bara ibn Azib"
+          ]
+        },
+        {
+          "id": "ibn-umar",
+          "name": "Abdullah ibn Umar",
+          "role": "The narrator of the news reaching Quba",
+          "relationship": "Son of Umar ibn al-Khattab",
+          "storyAnchor": "story-3",
+          "refs": [
+            "W4",
+            "W9"
+          ],
+          "paragraphs": [
+            "Ibn Umar’s report places the Quba congregation in dawn prayer when the news arrived. He also transmitted the distinction between the two morning calls.",
+            "His memories keep different congregations and different responsibilities visible."
+          ],
+          "aliases": [
+            "Abdullah ibn Umar",
+            "Ibn Umar"
+          ]
+        },
+        {
+          "id": "qays",
+          "name": "Qays ibn Sirma",
+          "role": "A fasting worker whose hardship was remembered",
+          "relationship": "An Ansari companion",
+          "storyAnchor": "story-5",
+          "refs": [
+            "W7"
+          ],
+          "paragraphs": [
+            "He fell asleep before his evening food arrived and later collapsed during the following day. His experience appears in the report about relief in the fasting rules.",
+            "The report also remembers his wife going to obtain food, although it does not give her name."
+          ],
+          "aliases": [
+            "Qays ibn Sirma"
+          ]
+        },
+        {
+          "id": "bilal",
+          "name": "Bilal ibn Rabah",
+          "role": "The caller heard during the night",
+          "relationship": "Companion entrusted with the call to prayer",
+          "storyAnchor": "story-6",
+          "refs": [
+            "W9"
+          ],
+          "paragraphs": [
+            "Bilal’s call in this report came before dawn. Hearing it did not yet require the household to stop eating.",
+            "The instruction distinguishes his role from Ibn Umm Maktum’s dawn call."
+          ],
+          "aliases": [
+            "Bilal ibn Rabah",
+            "Bilal"
+          ]
+        },
+        {
+          "id": "ibn-umm-maktum",
+          "name": "Ibn Umm Maktum",
+          "role": "The caller who depended on others for the dawn time",
+          "relationship": "Blind companion and caller to prayer",
+          "storyAnchor": "story-6",
+          "refs": [
+            "W9"
+          ],
+          "paragraphs": [
+            "Others told him when dawn had arrived, and he then gave the call. His public responsibility depended on practical cooperation.",
+            "He was part of the community’s worship, with support that enabled him to carry out his task."
+          ],
+          "aliases": [
+            "Ibn Umm Maktum"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Aishah",
+          "The witness to life within the household"
+        ],
+        [
+          "Al-Bara ibn Azib",
+          "The companion who remembered a change of direction"
+        ],
+        [
+          "Abdullah ibn Umar",
+          "The narrator of the news reaching Quba"
+        ],
+        [
+          "Qays ibn Sirma",
+          "A fasting worker whose hardship was remembered"
+        ],
+        [
+          "Bilal ibn Rabah",
+          "The caller heard during the night"
+        ],
+        [
+          "Ibn Umm Maktum",
+          "The caller who depended on others for the dawn time"
+        ]
+      ],
+      "glance": {
+        "summary": "Prayer changed direction towards the Kaaba, Ramadan fasting became obligatory, and household memories show the work, nourishment and kindness around worship.",
+        "when": "Early Madinah · chiefly 1–2 AH; some memories undated",
+        "where": "Madinah’s homes, mosque and Quba",
+        "people": "Aishah, Al-Bara, Ibn Umar, Qays, Bilal and Ibn Umm Maktum",
+        "remember": "Guidance shaped daily routines and made provision for human need",
+        "source": "Quran 2:143–144, 183–187; Bukhari 40, 676, 7251, 1915 and 617"
+      },
+      "connection": {
+        "title": "One day, several responsibilities",
+        "note": "A thematic guide based on W1–W11; not one reconstructed day.",
+        "steps": [
+          [
+            "At home",
+            "Service to family belongs within a life of worship."
+          ],
+          [
+            "In the rows",
+            "Revelation directs the congregation towards the Kaaba."
+          ],
+          [
+            "Through Ramadan",
+            "Fasting brings a shared rhythm, with provision for difficulty."
+          ],
+          [
+            "Before dawn",
+            "The callers and the pre-dawn meal help households prepare."
+          ]
+        ]
+      },
+      "reflections": [
+        "Attention to a family member can be a meaningful responsibility alongside public service.",
+        "Relief for human need is part of the teaching, not a failure to take worship seriously."
+      ],
+      "question": "What change would help your daily worship and your care for other people support one another?",
+      "deeper": [
+        {
+          "title": "Are these scenes all from one year?",
+          "text": "No. The qiblah and Ramadan changes belong to the early Madinan sequence. Service at home, the calls and the display are thematic memories; their reports do not place every scene in 1–2 AH."
+        },
+        {
+          "title": "Does sleeping before eating still prevent a meal?",
+          "text": "No. The earlier restriction explains Qays’s difficulty; 2:187 establishes the later permission to eat and drink at night until dawn. This chapter is narrative, not a full guide to fasting rules."
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "part": 7,
+      "slug": "badr-the-day-of-decision",
+      "title": "Badr: the day of decision",
+      "lead": "They had set out towards a trading caravan. What awaited them was an army. At the wells of Badr, a small community faced a battle it had not left Madinah prepared to fight on that scale.",
+      "period": "Ramadan, 2 AH · c. 624 CE",
+      "place": "The road from Madinah and the valley of Badr",
+      "art": "seerah-art/badr-wells-part7.png",
+      "artAlt": "A stone-lined well and travel provisions in a quiet Arabian valley",
+      "sections": [
+        {
+          "title": "A caravan on the road",
+          "paragraphs": [
+            "The road carrying Quraysh’s trade also connected Makkah with the struggle that had driven the emigrants from it. In Ramadan of 2 AH, Muhammad ﷺ went out to intercept a caravan returning under Abu Sufyan. It was an expedition against Quraysh’s trade, not a journey begun with a general summons to a great battle. [D1, D2]",
+            "Kab ibn Malik later explained why missing Badr had not brought the blame attached to missing some later expeditions: the original intention had been the caravan. The encounter with the enemy army came without a prior appointment between the two forces. [D1]",
+            "Abu Sufyan sought help from Makkah and brought the caravan out of danger. The Makkan force nevertheless continued towards Badr. A trading expedition had become the setting for a much larger confrontation. [D2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hijrah-coastal-road-part6.png",
+            "alt": "A winding western Arabian trail through barren hills",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "The party that had gone out",
+          "paragraphs": [
+            "There were a little over three hundred Muslims. Reports give slightly different totals; Umar’s account in Sahih Muslim gives 319 facing about a thousand opponents. Whatever the precise count, the difference in size was plain. [D3, D4]",
+            "These were emigrants and helpers, people who had only recently begun sharing a town and its responsibilities. They were now away from that town together, with an army where they had expected a caravan. [D2, D4]",
+            "The Quran remembers their preference for the less formidable of the two groups. It does not pretend that every believer had set out eager for this battle. Their fear and their limited expectations are part of the account. [D5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/badr-wells-part7.png",
+            "alt": "A stone-lined well and travel provisions in a quiet Arabian valley",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "D5",
+              "surah": 8,
+              "from": 7,
+              "to": 8,
+              "title": "Surah al-Anfal · 8:7–8",
+              "context": "The passage distinguishes the desired caravan from the armed confrontation that followed."
+            }
+          ],
+          "anchor": "story-2"
+        },
+        {
+          "title": "Al-Miqdad’s answer",
+          "paragraphs": [
+            "Al-Miqdad ibn al-Aswad came forward with a declaration of support. He would not tell Muhammad ﷺ to go and fight alone. The companions would stand with him on every side. Abdullah ibn Masud, who witnessed the moment, remembered how it brightened the Messenger’s face. [D6]",
+            "The words mattered because the situation had changed. Supporting a caravan expedition was one thing; remaining together before an army was another. Al-Miqdad made that companionship plain. [D6]",
+            "There was still a battle to face, but the answer had given reassurance before it. A small party was making clear that its leader would not be left to bear the danger alone. [D6]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "D6",
+              "title": "Sahih al-Bukhari 3952",
+              "meaning": "Ibn Masud remembered al-Miqdad promising support on every side, and the Messenger’s visible happiness at that assurance.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "At the wells, a correction",
+          "paragraphs": [
+            "Water-carriers from Quraysh were caught and questioned. One said that Abu Jahl and other leading men were with the approaching force, but that he knew nothing about Abu Sufyan. Some companions struck him when he gave that answer and stopped when he gave the answer they wanted. [D7]",
+            "Muhammad ﷺ had been praying. When he finished, he corrected what had happened: they struck the man when he told the truth and released him when he lied. He then identified places where opponents would fall. [D7]",
+            "The pressure of the moment had not made the mistreatment invisible. The account preserves the correction as well as the coming victory. [D7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/badr-wells-part7.png",
+            "alt": "A stone-lined well and travel provisions in a quiet Arabian valley",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "D7",
+              "title": "Sahih Muslim 1779",
+              "meaning": "The report preserves the interrogation of a Qurayshi water-carrier and the Prophet’s correction of companions who struck him when he answered truthfully.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "A cloak slipping from his shoulders",
+          "paragraphs": [
+            "Before the fighting, Muhammad ﷺ turned towards the qiblah and raised his hands. He asked Allah to fulfil His promise and pleaded for the small band before him. He continued until his cloak slipped from his shoulders. [D4]",
+            "Abu Bakr picked it up, placed it back and reassured him that Allah would fulfil what He had promised. The prayer did not come from someone untouched by the weight of the danger. Abu Bakr was beside him as he carried it. [D4]",
+            "Surah al-Anfal recalls the appeal for help and the answer of support with angels. It directs the believers to understand victory as coming from Allah, rather than from their numbers or confidence. [D8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/departure-provisions-part5.png",
+            "alt": "A waterskin and tied journey provisions beside a doorway",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "D8",
+              "surah": 8,
+              "from": 9,
+              "to": 10,
+              "title": "Surah al-Anfal · 8:9–10",
+              "context": "The Quran identifies divine support; the illustration depicts only an ordinary setting, never angels."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "When the fighting began",
+          "paragraphs": [
+            "Among those who came forward for the opening duels were Hamzah, Ali ibn Abi Talib and Ubaydah ibn al-Harith. The men opposing them included Utbah, Shaybah and al-Walid. A report in Bukhari names the combatants, while historical biography supplies the fuller sequence of those first encounters. [D9, D2]",
+            "The battle then spread beyond the individual duels. By its end, the Qurayshi force had broken and prominent opponents had been killed. Later, al-Bara recalled seventy of their men killed and seventy taken prisoner. Badr had changed the balance of a struggle that had begun long before the move to Madinah. [D10]",
+            "The Quran reminded the believers that Allah had helped them at Badr when they were weak. The event was to be remembered with gratitude, not as proof that they could never face hardship again. [D11]"
+          ],
+          "illustration": {
+            "src": "seerah-art/badr-wells-part7.png",
+            "alt": "A stone-lined well and travel provisions in a quiet Arabian valley",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "D11",
+              "surah": 3,
+              "from": 123,
+              "to": 123,
+              "title": "Surah Al Imran · 3:123",
+              "context": "A Quranic remembrance of help at Badr, within a passage that also addresses later trials."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "The questions victory did not remove",
+          "paragraphs": [
+            "Prisoners now had to be dealt with. Abu Bakr favoured ransom; Umar argued for a harsher course against leading opponents. The decision to take ransom was followed by Quranic correction. Umar later found Muhammad ﷺ and Abu Bakr weeping over that warning. [D4, D12]",
+            "The passage does not turn success in battle into a claim that every decision afterwards was beyond correction. It addresses the desire for worldly gain and then speaks to the captives about what Allah knew in their hearts. [D12]",
+            "Another memory reaches back to an old kindness. Muhammad ﷺ said that, had al-Mutim ibn Adi been alive and asked for these prisoners, he would have released them for his sake. A man who had once offered protection in Makkah had not been forgotten. [D13, D2]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "D12",
+              "surah": 8,
+              "from": 70,
+              "to": 70,
+              "title": "Surah al-Anfal · 8:70",
+              "context": "Read with the correction concerning captives in 8:67–69; the account is historical, not a modern instruction about prisoners."
+            }
+          ],
+          "anchor": "story-7"
+        },
+        {
+          "title": "A household still waiting in Madinah",
+          "paragraphs": [
+            "Not every act of service at the time of Badr happened in the valley. Uthman ibn Affan had remained with his sick wife, the Messenger’s daughter Ruqayyah. Muhammad ﷺ told him that he would receive the reward and share of a participant. Caring for her was the responsibility given to him. [D14, D2]",
+            "Ruqayyah died during this period. For the family, news of victory did not erase bereavement. The daughter who had shared migration with Uthman would not be there to welcome the returning travellers. [D2]",
+            "Badr ended with gratitude, prisoners and graves, and with people whose work had kept them away from the battlefield. The community had survived a decisive encounter. It still had to live with everything that followed it. [D10, D14]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-8"
+        }
+      ],
+      "references": [
+        {
+          "id": "D1",
+          "title": "Sahih al-Bukhari 3951",
+          "note": "Kab ibn Malik distinguishes the original caravan expedition from the unexpected meeting of armies.",
+          "url": "https://sunnah.com/bukhari:3951"
+        },
+        {
+          "id": "D2",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "Historical Badr setting and subsequent chapters, pp. 132–147: caravan route, escape, duels, losses and Ruqayyah’s death. Exact totals or detailed speeches are not borrowed without primary support.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=132",
+          "type": "Historical biography · chronology and setting"
+        },
+        {
+          "id": "D3",
+          "title": "Sahih al-Bukhari 3959",
+          "note": "Al-Bara gives a little over three hundred and ten; the chapter does not force the varying reports into one universal exact total.",
+          "url": "https://sunnah.com/bukhari:3959"
+        },
+        {
+          "id": "D4",
+          "title": "Sahih Muslim 1763",
+          "note": "Umar’s report gives 319 against about a thousand, the supplication and cloak, Abu Bakr’s reassurance, the ransom consultation and ensuing correction.",
+          "url": "https://sunnah.com/muslim:1763"
+        },
+        {
+          "id": "D5",
+          "title": "Quran 8:7",
+          "note": "The preferred less-armed group and the encounter’s larger purpose, 8:7–8.",
+          "url": "./quran.html#verse-8-7"
+        },
+        {
+          "id": "D6",
+          "title": "Sahih al-Bukhari 3952",
+          "note": "Ibn Masud’s memory of al-Miqdad’s assurance; original summary rather than a reconstructed long speech.",
+          "url": "https://sunnah.com/bukhari:3952"
+        },
+        {
+          "id": "D7",
+          "title": "Sahih Muslim 1779",
+          "note": "Consultation, the water-carrier’s interrogation and correction. This version names Sad ibn Ubadah in consultation; the chapter does not merge his name with the separate Sad ibn Muadh speech in biography.",
+          "url": "https://sunnah.com/muslim:1779"
+        },
+        {
+          "id": "D8",
+          "title": "Quran 8:9",
+          "note": "The appeal and divine support, 8:9–10.",
+          "url": "./quran.html#verse-8-9"
+        },
+        {
+          "id": "D9",
+          "title": "Sahih al-Bukhari 3965",
+          "note": "The named duel participants. Ubaydah ibn al-Harith is distinct from Abu Ubaydah ibn al-Jarrah.",
+          "url": "https://sunnah.com/bukhari:3965"
+        },
+        {
+          "id": "D10",
+          "title": "Sahih al-Bukhari 3039",
+          "note": "Al-Bara’s later comparison records seventy Quraysh killed and seventy captured at Badr; the main narration concerns Uhud.",
+          "url": "https://sunnah.com/bukhari:3039"
+        },
+        {
+          "id": "D11",
+          "title": "Quran 3:123",
+          "note": "Help at Badr when the believers were weak; do not read this as a promise of immunity from later loss.",
+          "url": "./quran.html#verse-3-123"
+        },
+        {
+          "id": "D12",
+          "title": "Quran 8:67",
+          "note": "Read 8:67–70 for the correction concerning captives and the address to them. No modern rules of conflict are inferred from the narrative.",
+          "url": "./quran.html#verse-8-67"
+        },
+        {
+          "id": "D13",
+          "title": "Sahih al-Bukhari 3139",
+          "note": "Jubayr ibn Mutim’s report of the conditional offer in remembrance of al-Mutim. His earlier protection is historical context, separately supplied by D2 and Part 5.",
+          "url": "https://sunnah.com/bukhari:3139"
+        },
+        {
+          "id": "D14",
+          "title": "Sahih al-Bukhari 3698",
+          "note": "Ibn Umar explains Uthman’s absence: his wife, the Prophet’s daughter, was ill and he was granted a participant’s reward/share. Her name and death are supplied by historical biography.",
+          "url": "https://sunnah.com/bukhari:3698"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "abu-sufyan",
+          "name": "Abu Sufyan",
+          "role": "The caravan leader who sought a safer road",
+          "relationship": "A leading Qurayshi opponent at this stage",
+          "storyAnchor": "story-1",
+          "refs": [
+            "D2"
+          ],
+          "paragraphs": [
+            "He led the trading caravan and sought help from Makkah when it was threatened. Getting the goods out of danger did not bring the approaching army home.",
+            "He was not yet Muslim in this chapter. Later changes in his life must not be moved back into Badr."
+          ],
+          "aliases": [
+            "Abu Sufyan"
+          ]
+        },
+        {
+          "id": "miqdad",
+          "name": "Al-Miqdad ibn al-Aswad",
+          "role": "The companion who promised to stand beside him",
+          "relationship": "An early Muslim and participant at Badr",
+          "storyAnchor": "story-3",
+          "refs": [
+            "D6"
+          ],
+          "paragraphs": [
+            "His assurance delighted Muhammad ﷺ. Ibn Masud remembered the moment with particular admiration.",
+            "His role here is the promise of support when the danger had grown beyond the expedition’s original expectation."
+          ],
+          "aliases": [
+            "Al-Miqdad ibn al-Aswad"
+          ]
+        },
+        {
+          "id": "abu-bakr",
+          "name": "Abu Bakr",
+          "role": "The companion who replaced the fallen cloak",
+          "relationship": "Fellow emigrant and close companion",
+          "storyAnchor": "story-5",
+          "refs": [
+            "D4"
+          ],
+          "paragraphs": [
+            "He stood beside Muhammad ﷺ during the urgent prayer and reassured him. After the battle, he supported taking ransom.",
+            "The same report remembers both his companionship and the correction that followed the decision about captives."
+          ],
+          "aliases": [
+            "Abu Bakr"
+          ]
+        },
+        {
+          "id": "ali",
+          "name": "Ali ibn Abi Talib",
+          "role": "A young companion in the opening combat",
+          "relationship": "Cousin of Muhammad ﷺ",
+          "storyAnchor": "story-6",
+          "refs": [
+            "D9"
+          ],
+          "paragraphs": [
+            "Ali was among the named men who fought the opening duels. His place in the battle continued a relationship begun in the early Makkan household.",
+            "The identification comes from the report naming the combatants, not from the conceptual painting."
+          ],
+          "aliases": [
+            "Ali ibn Abi Talib"
+          ]
+        },
+        {
+          "id": "hamzah",
+          "name": "Hamzah ibn Abd al-Muttalib",
+          "role": "The uncle who fought at Badr",
+          "relationship": "Paternal uncle and companion",
+          "storyAnchor": "story-6",
+          "refs": [
+            "D9"
+          ],
+          "paragraphs": [
+            "Hamzah joined Ali and Ubaydah in the named opening encounters. The uncle who had strengthened the Makkan believers was now beside them in a different trial.",
+            "His death belongs to Uhud in the next chapter."
+          ],
+          "aliases": [
+            "Hamzah ibn Abd al-Muttalib",
+            "Hamzah"
+          ]
+        },
+        {
+          "id": "umar",
+          "name": "Umar ibn al-Khattab",
+          "role": "The witness who preserved the prayer and the difficult aftermath",
+          "relationship": "Companion and narrator of the Badr account",
+          "storyAnchor": "story-7",
+          "refs": [
+            "D4"
+          ],
+          "paragraphs": [
+            "Umar transmitted the report about the supplication and captives. He favoured a different course from Abu Bakr after the battle.",
+            "The account preserves disagreement and correction rather than smoothing them out."
+          ],
+          "aliases": [
+            "Umar ibn al-Khattab",
+            "Umar"
+          ]
+        },
+        {
+          "id": "uthman",
+          "name": "Uthman ibn Affan",
+          "role": "The companion entrusted with care at home",
+          "relationship": "Husband of Ruqayyah",
+          "storyAnchor": "story-8",
+          "refs": [
+            "D14"
+          ],
+          "paragraphs": [
+            "Remaining with his sick wife did not mean his service was disregarded. He was promised the reward and share of a Badr participant.",
+            "Ibn Umar later explained this when someone treated his absence as a failing."
+          ],
+          "aliases": [
+            "Uthman ibn Affan"
+          ]
+        },
+        {
+          "id": "ruqayyah",
+          "name": "Ruqayyah",
+          "role": "The daughter whose illness kept a husband at her side",
+          "relationship": "Daughter of Muhammad ﷺ and Khadijah",
+          "storyAnchor": "story-8",
+          "refs": [
+            "D14",
+            "D2"
+          ],
+          "paragraphs": [
+            "Ruqayyah and Uthman had shared migration before Madinah. She was seriously ill at the time of Badr and died in that period.",
+            "Her story keeps family loss within a chapter often remembered only for victory."
+          ],
+          "aliases": [
+            "Ruqayyah"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Abu Sufyan",
+          "The caravan leader who sought a safer road"
+        ],
+        [
+          "Al-Miqdad ibn al-Aswad",
+          "The companion who promised to stand beside him"
+        ],
+        [
+          "Abu Bakr",
+          "The companion who replaced the fallen cloak"
+        ],
+        [
+          "Ali ibn Abi Talib",
+          "A young companion in the opening combat"
+        ],
+        [
+          "Hamzah ibn Abd al-Muttalib",
+          "The uncle who fought at Badr"
+        ],
+        [
+          "Umar ibn al-Khattab",
+          "The witness who preserved the prayer and the difficult aftermath"
+        ],
+        [
+          "Uthman ibn Affan",
+          "The companion entrusted with care at home"
+        ],
+        [
+          "Ruqayyah",
+          "The daughter whose illness kept a husband at her side"
+        ]
+      ],
+      "glance": {
+        "summary": "A caravan expedition became an unexpected confrontation. A small Muslim force prevailed at Badr, then faced decisions about captives and loss within its own households.",
+        "when": "Ramadan, 2 AH · c. 624 CE",
+        "where": "Badr, south-west of Madinah",
+        "people": "Abu Sufyan, Al-Miqdad, Abu Bakr, Ali, Hamzah, Umar, Uthman and Ruqayyah",
+        "remember": "Help, courage and gratitude did not remove the need for correction",
+        "source": "Quran 8:7–10, 67–70 and 3:123; Muslim 1763, 1779; Bukhari 3951–3952"
+      },
+      "connection": {
+        "title": "From an expedition to its consequences",
+        "note": "A broad sequence, not a tactical map. Sources D1–D14.",
+        "steps": [
+          [
+            "The caravan",
+            "The party sets out towards Quraysh’s trade."
+          ],
+          [
+            "The encounter",
+            "An army replaces the expected caravan as the immediate danger."
+          ],
+          [
+            "The appeal",
+            "Companions offer support and Muhammad ﷺ asks Allah for help."
+          ],
+          [
+            "The aftermath",
+            "Captives, correction and household grief follow the victory."
+          ]
+        ]
+      },
+      "reflections": [
+        "Success still calls for accountability; gratitude should make us more willing to learn.",
+        "Care for someone who is ill may be a responsibility as weighty as a more visible public role."
+      ],
+      "question": "How do you keep gratitude and honest self-examination together when something goes well?",
+      "deeper": [
+        {
+          "title": "Why not simply say there were exactly 313?",
+          "text": "Authenticated accounts use different totals: Al-Bara gives a little over 310, while Umar’s account in Muslim 1763 gives 319. The narrative therefore uses a little over three hundred and identifies the difference."
+        },
+        {
+          "title": "What about captives teaching children to write?",
+          "text": "That familiar biographical detail needs separate transmission assessment. It is not made the centre of this chapter or labelled a sahih hadith on the strength of the reports linked here."
+        },
+        {
+          "title": "Was this merely an unprovoked meeting on the road?",
+          "text": "No. The initial expedition aimed to intercept Quraysh’s caravan within the continuing conflict after expulsion and persecution. The later meeting with the army was unexpected in relation to that original aim; both points are retained."
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "part": 7,
+      "slug": "uhud-loss-and-steadfastness",
+      "title": "Uhud: loss and steadfastness",
+      "lead": "Beyond Madinah’s palms stood Uhud. There, an early advantage gave way to confusion and loss. The people who returned carried wounds, remembered the dead and had to learn how to stand together again.",
+      "period": "Shawwal, 3 AH · c. 625 CE",
+      "place": "The slopes and plain of Uhud, north of Madinah",
+      "art": "seerah-art/uhud-mountain-part7.png",
+      "artAlt": "A bow and quiver on a rocky hill beneath a red Arabian mountain ridge",
+      "sections": [
+        {
+          "title": "An army beyond the oasis",
+          "paragraphs": [
+            "A year after Badr, Quraysh brought an army towards Madinah under Abu Sufyan. The community had to decide how to meet it. Historical accounts describe discussion about remaining within the town or going out, followed by the march towards Uhud. The Quran recalls Muhammad ﷺ leaving his household to assign the believers their battle positions. [U1, U2]",
+            "Not everyone who began the march stayed. Abdullah ibn Ubayy withdrew with a group before the battle. The remaining force continued towards the mountain. The Quran also remembers two groups coming close to losing heart, while Allah remained their protecting friend. [U1, U2]",
+            "The people taking their places were not beyond fear or disagreement. Their position had to be organised while those pressures were already present. [U2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/uhud-mountain-part7.png",
+            "alt": "A bow and quiver on a rocky hill beneath a red Arabian mountain ridge",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "U2",
+              "surah": 3,
+              "from": 121,
+              "to": 122,
+              "title": "Surah Al Imran · 3:121–122",
+              "context": "The passage recalls the assignment of battle positions and the vulnerability of two groups; the detailed march sequence is historical biography."
+            }
+          ],
+          "anchor": "story-1"
+        },
+        {
+          "title": "The position they were told to keep",
+          "paragraphs": [
+            "Fifty archers were placed under Abdullah ibn Jubayr. Their instruction was firm: they must remain where they had been stationed, whether the Muslims seemed to be winning or losing. They were not to leave until Muhammad ﷺ sent for them. [U3]",
+            "The order mattered even if the fighting below appeared to have ended. Their position was part of the protection of the whole force, not an assignment they could abandon as soon as something more rewarding came into view. [U3, U1]",
+            "At first, the opposing force gave way. Then some of the archers saw the spoils and wanted to leave. Abdullah reminded them of the instruction, but many went down. [U3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/uhud-mountain-part7.png",
+            "alt": "A bow and quiver on a rocky hill beneath a red Arabian mountain ridge",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "U3",
+              "title": "Sahih al-Bukhari 3039",
+              "meaning": "Al-Bara described fifty archers under Abdullah ibn Jubayr, their instruction to stay in position, and the departure of men who wanted the spoils.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-2"
+        },
+        {
+          "title": "An opening, then confusion",
+          "paragraphs": [
+            "The abandoned position left an opening. Historical accounts identify Khalid ibn al-Walid, then fighting for Quraysh, with the cavalry attack that helped turn the battle. The Muslims who had seen the enemy retreat now faced danger from another direction. [U1]",
+            "The Quran describes loss of resolve, disagreement over the command and disobedience after the desired advantage had appeared. It distinguishes those wanting worldly gain from those seeking the Hereafter. It also speaks of forgiveness. [U4]",
+            "Men moved away while Muhammad ﷺ called from behind them. News and fear ran through the scattered force; biography records a report that he had been killed. He was alive, but the confusion and the wounds were real. [U1, U5]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "U4",
+              "surah": 3,
+              "from": 152,
+              "to": 152,
+              "title": "Surah Al Imran · 3:152",
+              "context": "The Quranic account includes the failure, the different motives within the force and forgiveness; it does not reduce every participant to one motive."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "A shield, and water carried back and forth",
+          "paragraphs": [
+            "Abu Talhah remained in front of Muhammad ﷺ with his shield. He was an experienced archer; when men passed carrying arrows, the Messenger ﷺ directed them to supply him. As the Prophet ﷺ looked towards the enemy, Abu Talhah urged him to remain protected. [U6]",
+            "Anas saw another kind of service on the same field. Aishah and Umm Sulaym carried waterskins, giving people water, returning to fill them and coming back again. Their work continued while the battle was still dangerous. [U6]",
+            "Those memories give the day more than one shape. There were people defending at close quarters and people making repeated journeys with water. The community depended on both. [U6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/departure-provisions-part5.png",
+            "alt": "A waterskin and tied journey provisions beside a doorway",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "U6",
+              "title": "Sahih al-Bukhari 4064",
+              "meaning": "Anas remembered Abu Talhah shielding the Prophet ﷺ and Aishah and Umm Sulaym repeatedly carrying water to the people.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "A daughter beside her wounded father",
+          "paragraphs": [
+            "Muhammad ﷺ was wounded. Ali ibn Abi Talib brought water in his shield, and Fatimah washed the blood from her father’s face. When washing did not stop the bleeding, a piece of mat was burned and its ash applied to the wound. [U7]",
+            "Here were a daughter and a close companion attending to immediate hurt. The person receiving revelation could be injured; those around him had to bring water, stay beside him and try to stop the blood. [U7]",
+            "The account is a memory of care under difficult conditions. Its importance does not depend on turning the treatment into a medical instruction for readers today. [U7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "U7",
+              "title": "Sahih al-Bukhari 243; 5722",
+              "meaning": "Sahl ibn Sad remembered Ali bringing water and Fatimah tending the wound. The fuller parallel report describes the burned mat helping to stop the bleeding.",
+              "context": "A historical account of treatment, not present-day medical guidance."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "Hamzah would not return",
+          "paragraphs": [
+            "Hamzah, the Messenger’s uncle, was among those killed. Wahshi later described how his owner, Jubayr ibn Mutim, had offered him freedom if he killed Hamzah in revenge for a relative lost at Badr. He waited for an opening and struck with his spear. [U8]",
+            "The uncle who had stood with the believers in Makkah and fought at Badr would not return to Madinah. The family’s loss was also the community’s loss. Uhud had taken people whose courage had supported others through earlier years. [U8, U1]",
+            "Wahshi’s narration belongs to his later recollection, after he had become Muslim. The promise of freedom and his account of the killing are retained here without adding every familiar detail told about Hamzah’s body. [U8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/uhud-mountain-part7.png",
+            "alt": "A bow and quiver on a rocky hill beneath a red Arabian mountain ridge",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-6"
+        },
+        {
+          "title": "A shroud too short",
+          "paragraphs": [
+            "Musab ibn Umayr was also dead. He had taught the Quran in Yathrib before the migration and helped prepare the welcome described in earlier parts of this journey. Now there was only a short cloth to cover him. [U9, U10]",
+            "Khabbab remembered the difficulty: if they covered Musab’s head, his feet were exposed; if they covered his feet, his head was exposed. Muhammad ﷺ instructed them to cover his head and place idhkhir grass over his feet. The shortage became part of the memory of his burial. [U9]",
+            "Al-Bara counted seventy Muslim dead at Uhud. A number can tell us the scale of the loss; the cloth around Musab helps us remember that each life within it had a history. [U3, U9]"
+          ],
+          "illustration": {
+            "src": "seerah-art/departure-provisions-part5.png",
+            "alt": "A waterskin and tied journey provisions beside a doorway",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "U9",
+              "title": "Sahih al-Bukhari 1276",
+              "meaning": "Khabbab remembered Musab’s short shroud and the instruction to cover his head and put idhkhir over his feet.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-7"
+        },
+        {
+          "title": "The wounded answered again",
+          "paragraphs": [
+            "The Qurayshi force left, but the danger was not necessarily over. Aishah recalled that Muhammad ﷺ feared it might return and asked who would follow its track. Seventy men were selected; Abu Bakr and al-Zubayr were among them. [U11]",
+            "She connected their response with the Quran’s praise of those who answered Allah and His Messenger after being wounded. The companions did not first become unhurt before taking up another responsibility. [U11, U12]",
+            "Continuing did not make Uhud a victory without loss. It showed that a wounded community could still respond, while carrying the knowledge of what had gone wrong. [U4, U12]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hijrah-coastal-road-part6.png",
+            "alt": "A winding western Arabian trail through barren hills",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "U12",
+              "surah": 3,
+              "from": 172,
+              "to": 172,
+              "title": "Surah Al Imran · 3:172",
+              "context": "Aishah connected this verse with those who responded after Uhud; the following scene is not collapsed into the fighting itself."
+            }
+          ],
+          "anchor": "story-8"
+        },
+        {
+          "title": "After failure, consultation remained",
+          "paragraphs": [
+            "The Quran did not tell Muhammad ﷺ to abandon the people around him. It recalled his gentleness, instructed him to pardon them and seek forgiveness for them, and directed him to consult them in affairs. Once resolved, he was to place his trust in Allah. [U13]",
+            "Another verse reminded the believers that Muhammad ﷺ was a messenger, and that messengers before him had passed away. Their worship and commitment could not depend on imagining that he could never die. [U14]",
+            "Uhud left a mountain associated with grief, loyalty, error and renewed responsibility. The dead were not forgotten; the living still had to learn, care for one another and make decisions together. [U9, U13]"
+          ],
+          "illustration": {
+            "src": "seerah-art/uhud-mountain-part7.png",
+            "alt": "A bow and quiver on a rocky hill beneath a red Arabian mountain ridge",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "U13",
+              "surah": 3,
+              "from": 159,
+              "to": 159,
+              "title": "Surah Al Imran · 3:159",
+              "context": "Read within the Quran’s account of the community’s trial: gentleness, pardon, consultation, resolve and trust remain together."
+            }
+          ],
+          "anchor": "story-9"
+        }
+      ],
+      "references": [
+        {
+          "id": "U1",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "Historical Uhud setting, march, withdrawal, cavalry movement and rumours, pp. 155–185. Individual motives, exact battlefield choreography and graphic mutilation stories are not reconstructed.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=155",
+          "type": "Historical biography · chronology and setting"
+        },
+        {
+          "id": "U2",
+          "title": "Quran 3:121",
+          "note": "Departure, assigned positions and the two vulnerable groups, 3:121–122.",
+          "url": "./quran.html#verse-3-121"
+        },
+        {
+          "id": "U3",
+          "title": "Sahih al-Bukhari 3039",
+          "note": "The fifty archers, Abdullah ibn Jubayr’s reminder, departure for spoils, reversal and seventy Muslim casualties.",
+          "url": "https://sunnah.com/bukhari:3039"
+        },
+        {
+          "id": "U4",
+          "title": "Quran 3:152",
+          "note": "The Quran distinguishes motives, identifies disobedience and speaks of forgiveness.",
+          "url": "./quran.html#verse-3-152"
+        },
+        {
+          "id": "U5",
+          "title": "Quran 3:153",
+          "note": "Flight and the Messenger’s call from behind the retreating force.",
+          "url": "./quran.html#verse-3-153"
+        },
+        {
+          "id": "U6",
+          "title": "Sahih al-Bukhari 4064",
+          "note": "Anas’s account of Abu Talhah, arrows and shield, and Aishah and Umm Sulaym carrying water.",
+          "url": "https://sunnah.com/bukhari:4064"
+        },
+        {
+          "id": "U7",
+          "title": "Sahih al-Bukhari 243",
+          "note": "Sahl’s memory of Ali, Fatimah and the burned mat; compare the fuller parallel at https://sunnah.com/bukhari:5722. Not medical advice.",
+          "url": "https://sunnah.com/bukhari:243"
+        },
+        {
+          "id": "U8",
+          "title": "Sahih al-Bukhari 4072",
+          "note": "Wahshi’s later recollection of the promise of freedom and killing Hamzah. His later conversion is distinguished from his role at Uhud.",
+          "url": "https://sunnah.com/bukhari:4072"
+        },
+        {
+          "id": "U9",
+          "title": "Sahih al-Bukhari 1276",
+          "note": "Khabbab’s account of Musab’s short shroud and idhkhir.",
+          "url": "https://sunnah.com/bukhari:1276"
+        },
+        {
+          "id": "U10",
+          "title": "Sahih al-Bukhari 3925",
+          "note": "Al-Bara’s account of Musab’s Quran teaching before the Prophet’s arrival in Madinah; a link back to Parts 5–6.",
+          "url": "https://sunnah.com/bukhari:3925"
+        },
+        {
+          "id": "U11",
+          "title": "Sahih al-Bukhari 4077",
+          "note": "Aishah’s recollection of seventy men selected after Uhud, including Abu Bakr and al-Zubayr.",
+          "url": "https://sunnah.com/bukhari:4077"
+        },
+        {
+          "id": "U12",
+          "title": "Quran 3:172",
+          "note": "Those responding after injury, linked explicitly to Uhud by Aishah’s account.",
+          "url": "./quran.html#verse-3-172"
+        },
+        {
+          "id": "U13",
+          "title": "Quran 3:159",
+          "note": "Gentleness, pardon, consultation and trust within the Uhud passage.",
+          "url": "./quran.html#verse-3-159"
+        },
+        {
+          "id": "U14",
+          "title": "Quran 3:144",
+          "note": "The Messenger’s mortality and the believers’ continuing obligation. The verse does not say he died at Uhud.",
+          "url": "./quran.html#verse-3-144"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "abdullah-jubayr",
+          "name": "Abdullah ibn Jubayr",
+          "role": "The commander who reminded the archers to stay",
+          "relationship": "Companion entrusted with the archers’ position",
+          "storyAnchor": "story-2",
+          "refs": [
+            "U3"
+          ],
+          "paragraphs": [
+            "His task was to keep fifty archers at the appointed position. When others wanted to collect spoils, he reminded them of the order.",
+            "The report distinguishes his insistence from the choice made by men who left."
+          ],
+          "aliases": [
+            "Abdullah ibn Jubayr"
+          ]
+        },
+        {
+          "id": "abu-talhah",
+          "name": "Abu Talhah",
+          "role": "The archer who shielded the Messenger ﷺ",
+          "relationship": "Ansari companion",
+          "storyAnchor": "story-4",
+          "refs": [
+            "U6"
+          ],
+          "paragraphs": [
+            "Anas remembered him standing with a shield and receiving more arrows. His immediate concern was protecting Muhammad ﷺ from enemy fire.",
+            "He is distinct from Talhah ibn Ubaydullah, another companion associated with Uhud."
+          ],
+          "aliases": [
+            "Abu Talhah"
+          ]
+        },
+        {
+          "id": "aishah",
+          "name": "Aishah",
+          "role": "The woman Anas saw carrying water",
+          "relationship": "Wife of Muhammad ﷺ",
+          "storyAnchor": "story-4",
+          "refs": [
+            "U6"
+          ],
+          "paragraphs": [
+            "She repeatedly brought water to the people during the battle. Her role in this memory is active service under danger.",
+            "Anas names her alongside Umm Sulaym; neither woman is left as an unnamed figure at the edge of the account."
+          ],
+          "aliases": [
+            "Aishah"
+          ]
+        },
+        {
+          "id": "umm-sulaym",
+          "name": "Umm Sulaym",
+          "role": "The helper who returned to refill the waterskins",
+          "relationship": "Mother of Anas ibn Malik",
+          "storyAnchor": "story-4",
+          "refs": [
+            "U6"
+          ],
+          "paragraphs": [
+            "Anas saw her carrying water with Aishah and returning for more. The report remembers sustained practical help.",
+            "Her work belongs alongside the defence and treatment described in the same chapter."
+          ],
+          "aliases": [
+            "Umm Sulaym"
+          ]
+        },
+        {
+          "id": "ali",
+          "name": "Ali ibn Abi Talib",
+          "role": "The companion who brought water in his shield",
+          "relationship": "Cousin and son-in-law of Muhammad ﷺ",
+          "storyAnchor": "story-5",
+          "refs": [
+            "U7"
+          ],
+          "paragraphs": [
+            "At the wounded Messenger’s side, his shield became a vessel for water. Fatimah washed the wound as he brought it.",
+            "This memory shows care after injury, alongside his better-known role in combat."
+          ],
+          "aliases": [
+            "Ali ibn Abi Talib"
+          ]
+        },
+        {
+          "id": "fatimah",
+          "name": "Fatimah",
+          "role": "The daughter who tended the wound",
+          "relationship": "Daughter of Muhammad ﷺ and wife of Ali",
+          "storyAnchor": "story-5",
+          "refs": [
+            "U7"
+          ],
+          "paragraphs": [
+            "She washed blood from her father’s face and helped with the effort to stop the bleeding. The wound was a family concern as well as a public one.",
+            "The treatment is preserved as a historical report, not a remedy recommended to readers."
+          ],
+          "aliases": [
+            "Fatimah"
+          ]
+        },
+        {
+          "id": "hamzah",
+          "name": "Hamzah ibn Abd al-Muttalib",
+          "role": "The uncle lost at Uhud",
+          "relationship": "Paternal uncle and early supporter",
+          "storyAnchor": "story-6",
+          "refs": [
+            "U8",
+            "U1"
+          ],
+          "paragraphs": [
+            "He had shared the Makkan struggle and fought at Badr. Wahshi’s later testimony explains the promise of freedom that led him to target Hamzah.",
+            "His death carried the cost of the battle into the Messenger’s own family."
+          ],
+          "aliases": [
+            "Hamzah ibn Abd al-Muttalib",
+            "Hamzah"
+          ]
+        },
+        {
+          "id": "musab",
+          "name": "Musab ibn Umayr",
+          "role": "The teacher remembered at his burial",
+          "relationship": "Early believer and Quran teacher in Yathrib",
+          "storyAnchor": "story-7",
+          "refs": [
+            "U9",
+            "U10"
+          ],
+          "paragraphs": [
+            "Before the Hijrah, he had helped people learn the Quran. At Uhud, his death was followed by a burial with only a short cloth available.",
+            "The same person belongs to both scenes: the teacher preparing a welcome and the companion mourned after battle."
+          ],
+          "aliases": [
+            "Musab ibn Umayr"
+          ]
+        },
+        {
+          "id": "abdullah-ubayy",
+          "name": "Abdullah ibn Ubayy",
+          "role": "The leader who turned back before the battle",
+          "relationship": "A prominent Khazraji figure in Madinah",
+          "storyAnchor": "story-1",
+          "refs": [
+            "U1"
+          ],
+          "paragraphs": [
+            "Historical biography places him at the withdrawal of part of the force before Uhud. His decision reduced the company continuing towards the mountain.",
+            "His place in the story should not be confused with Abdullah ibn Jubayr, who remained responsible for the archers."
+          ],
+          "aliases": [
+            "Abdullah ibn Ubayy"
+          ]
+        },
+        {
+          "id": "khalid",
+          "name": "Khalid ibn al-Walid",
+          "role": "The Qurayshi cavalry commander at this stage",
+          "relationship": "An opponent at Uhud who would later become Muslim",
+          "storyAnchor": "story-3",
+          "refs": [
+            "U1"
+          ],
+          "paragraphs": [
+            "Historical accounts associate him with the mounted attack after the archers left their position. At this stage he fought on the Qurayshi side.",
+            "His later service to the Muslim community belongs to a later part of the journey, not to this battle."
+          ],
+          "aliases": [
+            "Khalid ibn al-Walid"
+          ]
+        },
+        {
+          "id": "wahshi",
+          "name": "Wahshi",
+          "role": "The man who later described how Hamzah was killed",
+          "relationship": "Enslaved at the time of Uhud; later a Muslim",
+          "storyAnchor": "story-6",
+          "refs": [
+            "U8"
+          ],
+          "paragraphs": [
+            "His owner promised him freedom for killing Hamzah in revenge for a relative lost at Badr. Wahshi later narrated how he waited and used his spear.",
+            "His recollection comes from a later stage of his life. Remembering the timing avoids presenting him as a Muslim participant at Uhud."
+          ],
+          "aliases": [
+            "Wahshi"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Abdullah ibn Jubayr",
+          "The commander who reminded the archers to stay"
+        ],
+        [
+          "Abu Talhah",
+          "The archer who shielded the Messenger ﷺ"
+        ],
+        [
+          "Aishah",
+          "The woman Anas saw carrying water"
+        ],
+        [
+          "Umm Sulaym",
+          "The helper who returned to refill the waterskins"
+        ],
+        [
+          "Ali ibn Abi Talib",
+          "The companion who brought water in his shield"
+        ],
+        [
+          "Fatimah",
+          "The daughter who tended the wound"
+        ],
+        [
+          "Hamzah ibn Abd al-Muttalib",
+          "The uncle lost at Uhud"
+        ],
+        [
+          "Musab ibn Umayr",
+          "The teacher remembered at his burial"
+        ],
+        [
+          "Abdullah ibn Ubayy",
+          "The leader who turned back before the battle"
+        ],
+        [
+          "Khalid ibn al-Walid",
+          "The Qurayshi cavalry commander at this stage"
+        ],
+        [
+          "Wahshi",
+          "The man who later described how Hamzah was killed"
+        ]
+      ],
+      "glance": {
+        "summary": "An early advantage at Uhud gave way to reversal after men left the archers’ position. Companions defended, carried water and treated wounds, while the community mourned and learned to continue.",
+        "when": "Shawwal, 3 AH · c. 625 CE",
+        "where": "Uhud, north of Madinah",
+        "people": "Abdullah ibn Jubayr, Abu Talhah, Aishah, Umm Sulaym, Ali, Fatimah, Hamzah and Musab",
+        "remember": "Correction, grief, forgiveness and continued consultation",
+        "source": "Quran 3:121–159, 172; Bukhari 3039, 4064, 4072 and 1276"
+      },
+      "connection": {
+        "title": "The different responsibilities of one hard day",
+        "note": "A thematic guide based on U3, U6–U13, not a tactical animation.",
+        "steps": [
+          [
+            "Keep the position",
+            "Abdullah reminds the archers of the instruction."
+          ],
+          [
+            "Protect and supply",
+            "A shield and repeated journeys with water support the wounded."
+          ],
+          [
+            "Care and mourn",
+            "Family and companions tend injuries and bury those lost."
+          ],
+          [
+            "Respond again",
+            "The wounded answer another call; consultation continues."
+          ]
+        ]
+      },
+      "reflections": [
+        "A responsibility can matter most when it seems least rewarding to keep it.",
+        "Learning from failure requires truthfulness without stripping people of the possibility of forgiveness."
+      ],
+      "question": "When a shared effort goes wrong, how can you combine honest correction with care for the people involved?",
+      "deeper": [
+        {
+          "title": "Does the chapter blame every person who was there?",
+          "text": "No. The Quran distinguishes motives and speaks of forgiveness. The accounts also name people who stayed, defended, carried water and treated wounds."
+        },
+        {
+          "title": "Are the familiar graphic stories all included?",
+          "text": "No. Hamzah’s death is grounded in Wahshi’s report. Additional details about mutilation and particular people’s actions are not combined into a dramatic scene without their own transmission assessment."
+        },
+        {
+          "title": "Why end with consultation?",
+          "text": "Because 3:159 keeps pardon, seeking forgiveness and consultation together within this trial. The narrative should not end before that guidance becomes visible."
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "part": 7,
+      "slug": "care-loss-and-responsibility",
+      "title": "Care, loss and responsibility",
+      "lead": "Battles were not the whole life of Madinah. A daughter worked at a hand-mill, widowed women began again, and news from beyond the oasis brought more grief. Care at home and responsibility beyond it grew together.",
+      "period": "c. 2–5 AH · thematic passages and events before the siege",
+      "place": "Madinah’s households, gardens and the roads beyond",
+      "art": "seerah-art/household-care-part7.png",
+      "artAlt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+      "sections": [
+        {
+          "title": "A new household, with work still to do",
+          "paragraphs": [
+            "Between Badr and Uhud, Fatimah and Ali ibn Abi Talib married. The Messenger’s daughter was beginning a household with the cousin who had grown up within his care. Their family would become an important part of the life of Madinah. [C1]",
+            "Family closeness did not spare Fatimah hard work. In a memory that is not dated precisely, she went to ask her father for help because grinding with a hand-mill had hurt her hands. She did not find him, and told Aishah what had brought her. [C2]",
+            "When Muhammad ﷺ heard, he visited Fatimah and Ali at night and taught them words of remembrance before sleep: thirty-three praises of Allah’s perfection, thirty-three expressions of thanks and thirty-four declarations of His greatness. He described this as better for them than the servant they had sought. [C2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "C2",
+              "title": "Sahih al-Bukhari 5361",
+              "meaning": "Ali remembered Fatimah’s difficulty with the hand-mill and the teaching of remembrance before sleep.",
+              "context": "The source establishes the household need and teaching; it does not date the visit or suggest that other people should withhold practical help."
+            }
+          ],
+          "timeLabel": "Family life · the hand-mill memory is not precisely dated",
+          "anchor": "story-1"
+        },
+        {
+          "title": "Hafsah, and a father looking for an answer",
+          "paragraphs": [
+            "Hafsah bint Umar lost her husband, Khunays ibn Hudhafah, in Madinah. Her father Umar approached Uthman about marriage; after considering it, Uthman declined. Umar then approached Abu Bakr, who gave no answer. Umar felt the silence more keenly than the refusal. [C3]",
+            "Later, Muhammad ﷺ proposed and married Hafsah. Abu Bakr explained why he had remained silent: he had heard the Messenger ﷺ mention her and would not disclose what he had been told. The earlier silence had not meant indifference to Umar’s daughter. [C3]",
+            "Hafsah entered the household as a widow with her own earlier marriage and loss. Her story also preserves a father’s concern and a friendship briefly strained by something he did not yet understand. [C3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/yathrib-garden-part5.png",
+            "alt": "Date palms and a shaded oasis household",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "C3",
+              "title": "Sahih al-Bukhari 5122",
+              "meaning": "Umar recalled seeking a husband for the widowed Hafsah, the later proposal from Muhammad ﷺ, and Abu Bakr’s explanation of his silence.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "timeLabel": "Marriage generally dated to 3 AH",
+          "anchor": "story-2"
+        },
+        {
+          "title": "When Abu Salamah died",
+          "paragraphs": [
+            "Umm Salamah had already known separation, migration and the effort of bringing a family to Madinah. Now her husband Abu Salamah died. The household that had survived those journeys had lost one of its parents. Historical chronology places his death in 4 AH. [C1, C4]",
+            "Muhammad ﷺ came to him, closed his eyes and supplicated for forgiveness, an elevated place among the guided, and care for the descendants left behind. The prayer attended both to the man who had died and to the family that remained. [C4]",
+            "For Umm Salamah, this was personal bereavement. The accounts allow her to remain a grieving wife before telling us about the next chapter of her life. [C4, C5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "C4",
+              "title": "Sahih Muslim 920a",
+              "meaning": "Umm Salamah remembered the Messenger ﷺ closing Abu Salamah’s eyes and praying for him and the family he left behind.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "A prayer spoken through grief",
+          "paragraphs": [
+            "Umm Salamah had learned to turn to Allah in calamity: to acknowledge that we belong to Him and will return to Him, and to ask for reward in the loss and something better in its place. When Abu Salamah died, she made that supplication. [C5]",
+            "She later married Muhammad ﷺ, and remembered that marriage as Allah’s answer. Her account does not make the earlier love or grief unreal. It tells how a person who could not yet see what came next still turned towards her Lord. [C5]",
+            "The Quran speaks of those tested through fear, hunger and loss, who remember their belonging to Allah and receive His mercy. We can read that teaching beside her experience without pretending these verses were first revealed at her husband’s death. [C6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/prayer-and-fasting-part7.png",
+            "alt": "A water cup and dates in a simple palm-shaded Madinan courtyard",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "C6",
+              "surah": 2,
+              "from": 155,
+              "to": 157,
+              "title": "Surah al-Baqarah · 2:155–157",
+              "context": "A general teaching about trial, patience and mercy; not an invented occasion of revelation at Abu Salamah’s death."
+            }
+          ],
+          "timeLabel": "4 AH · and a general Quranic teaching",
+          "anchor": "story-4"
+        },
+        {
+          "title": "News from the roads: al-Raji",
+          "paragraphs": [
+            "Beyond the town, a small party under Asim ibn Thabit was pursued and surrounded. Some were killed where they resisted; men who accepted an assurance of safety were taken captive. The promise was broken. Khubayb ibn Adi was among those brought to Makkah and sold there. [C7]",
+            "In the household holding him, a child once came close while he had a borrowed razor. The child’s mother was frightened. Khubayb noticed and reassured her that he would not kill the child. His captivity did not make the child answerable for what was being done to him. [C7]",
+            "Before his execution outside the sanctuary, he asked to pray two rakahs. Abu Hurayrah’s report preserves his captivity, his conduct and that final request. These are memories of a particular companion, not an unnamed loss between larger battles. [C7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hijrah-coastal-road-part6.png",
+            "alt": "A winding western Arabian trail through barren hills",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "C7",
+              "title": "Sahih al-Bukhari 4086",
+              "meaning": "The report follows Asim’s party and Khubayb’s captivity, including his reassurance about a child and prayer before execution.",
+              "context": "This is a distinct event from the killing of the reciters at Bir Maunah."
+            }
+          ],
+          "timeLabel": "After Uhud · al-Raji",
+          "anchor": "story-5"
+        },
+        {
+          "title": "The reciters who did not come home",
+          "paragraphs": [
+            "Another loss followed at Bir Maunah. Anas remembered seventy Ansari men whom the community called the reciters. They gathered wood during the day and prayed at night. Their lives had combined work with worship before they were sent out. [C8]",
+            "They were betrayed and killed at the well. When the news reached Muhammad ﷺ, he supplicated in the dawn prayer against the responsible tribes for a month. The loss remained present in the congregation long after the message had arrived. [C8]",
+            "Remembering the reciters means remembering what they had been doing before their deaths too. These were people whose labour and worship had belonged to the daily life of the town. [C8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/badr-wells-part7.png",
+            "alt": "A stone-lined well and travel provisions in a quiet Arabian valley",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "C8",
+              "title": "Sahih al-Bukhari 4090",
+              "meaning": "Anas described the seventy reciters, their work and prayer, their betrayal at Bir Maunah and a month of supplication after the news.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "timeLabel": "c. 4 AH · Bir Maunah",
+          "anchor": "story-6"
+        },
+        {
+          "title": "Conflict among neighbours",
+          "paragraphs": [
+            "Relations within and around Madinah also became strained. The Jewish clan Banu al-Nadir had fortified homes and date gardens. A conflict with the Messenger ﷺ ended in their expulsion. Ibn Abbas identified Surah al-Hashr with this event; its opening verses describe the departure and the failure of strongholds to keep their inhabitants secure. [C9, C10]",
+            "Historical biography describes a breakdown of the agreement and a plot against Muhammad ﷺ. Those details and the usual placement in 4 AH belong to the historical account; the Quran itself does not narrate that entire sequence. During the confrontation, some date palms were cut or burned, as Ibn Umar’s report and 59:5 record. [C1, C11]",
+            "This was a conflict involving a particular clan, agreements and decisions. It does not mean that every Jewish resident had taken the same action, or that religious identity alone explains every relationship in the oasis. The diversity introduced in Part 6 remained part of the setting. [C1, C9]"
+          ],
+          "illustration": {
+            "src": "seerah-art/yathrib-garden-part5.png",
+            "alt": "Date palms and a shaded oasis household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "timeLabel": "Banu al-Nadir · historical chronology discussed in the notes",
+          "anchor": "story-7"
+        },
+        {
+          "title": "What resources were for",
+          "paragraphs": [
+            "The event also raised the question of resources that came under the Messenger’s administration. Surah al-Hashr names relatives, orphans, the needy and travellers, and warns against wealth circulating only among the rich. Material responsibility was part of the community’s public life. [C12]",
+            "A later recollection transmitted from Umar describes Muhammad ﷺ providing for his family’s yearly needs from the property under his care and using what remained for other community purposes. Family provision and public responsibility were both present. [C13]",
+            "Those obligations belonged in the same story as courage on a battlefield. A community that could survive an attack still had to decide how people would be fed and how resources would be used. [C12, C13]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "C12",
+              "surah": 59,
+              "from": 7,
+              "to": 7,
+              "title": "Surah al-Hashr · 59:7",
+              "context": "Read within the passage on fay, the resources discussed after Banu al-Nadir; this is not a claim that every form of wealth has the same legal rules."
+            }
+          ],
+          "anchor": "story-8"
+        },
+        {
+          "title": "The lives a community had to hold together",
+          "paragraphs": [
+            "Fatimah’s work, Hafsah’s widowhood and Umm Salamah’s bereavement were not separate from the history of Madinah. They show the people and needs within the town that armies approached and companions travelled out from. [C2, C3, C5]",
+            "Other families carried the news of al-Raji and Bir Maunah. Prayer gave those losses a place in public life, while care still had to be offered at home. No single victory had brought an end to vulnerability. [C7, C8]",
+            "Part 8 will follow the siege, its aftermath and the difficult peace at Hudaybiyyah. The people entering those trials already had years of shared prayer, family ties, grief and responsibility behind them. [C1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "An early Arabian courtyard with mudbrick walls and palm-trunk shade",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-9"
+        }
+      ],
+      "references": [
+        {
+          "id": "C1",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "Historical context for the post-Uhud events, al-Raji, Bir Maunah and Banu al-Nadir, pp. 186–193; family chronology in the household chapter, pp. 311–312. Dates are approximate; the hand-mill episode is not assigned a year.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=186",
+          "type": "Historical biography · chronology and setting"
+        },
+        {
+          "id": "C2",
+          "title": "Sahih al-Bukhari 5361",
+          "note": "Ali’s account of Fatimah’s hand-mill difficulty and remembrance before sleep. The report mentions a request connected with enslaved servants in that historical setting; this is not modern endorsement of slavery or of denying household help.",
+          "url": "https://sunnah.com/bukhari:5361"
+        },
+        {
+          "id": "C3",
+          "title": "Sahih al-Bukhari 5122",
+          "note": "Umar’s account of Hafsah’s widowhood, his approaches to Uthman and Abu Bakr, and the eventual marriage. The short report does not date Khunays’s death to a particular battle wound.",
+          "url": "https://sunnah.com/bukhari:5122"
+        },
+        {
+          "id": "C4",
+          "title": "Sahih Muslim 920a",
+          "note": "Closing Abu Salamah’s eyes and supplication for him and those left behind.",
+          "url": "https://sunnah.com/muslim:920a"
+        },
+        {
+          "id": "C5",
+          "title": "Sahih Muslim 918b",
+          "note": "Umm Salamah’s own account of the calamity supplication, Abu Salamah’s death and her later marriage. It does not promise that every bereaved person will remarry.",
+          "url": "https://sunnah.com/muslim:918b"
+        },
+        {
+          "id": "C6",
+          "title": "Quran 2:155",
+          "note": "The general passage on trial, return to Allah and mercy, 2:155–157; not dated to this household bereavement.",
+          "url": "./quran.html#verse-2-155"
+        },
+        {
+          "id": "C7",
+          "title": "Sahih al-Bukhari 4086",
+          "note": "Abu Hurayrah’s transmitted account of Asim’s party, Khubayb’s captivity, the child and prayer before execution. He is the transmitter, not portrayed as an eyewitness travelling with the party.",
+          "url": "https://sunnah.com/bukhari:4086"
+        },
+        {
+          "id": "C8",
+          "title": "Sahih al-Bukhari 4090",
+          "note": "Anas’s description of the seventy reciters, betrayal and month of qunut. The report’s account of abrogated recitation is not inserted into the current Quran text.",
+          "url": "https://sunnah.com/bukhari:4090"
+        },
+        {
+          "id": "C9",
+          "title": "Sahih al-Bukhari 4882",
+          "note": "Ibn Abbas identifies Surah al-Hashr with Banu al-Nadir.",
+          "url": "https://sunnah.com/bukhari:4882"
+        },
+        {
+          "id": "C10",
+          "title": "Quran 59:2",
+          "note": "The Quranic account of expulsion and strongholds; do not treat it as a full date-by-date narrative.",
+          "url": "./quran.html#verse-59-2"
+        },
+        {
+          "id": "C11",
+          "title": "Sahih al-Bukhari 4031",
+          "note": "Ibn Umar’s report of cutting/burning palms at al-Buwayrah, linked to 59:5.",
+          "url": "https://sunnah.com/bukhari:4031"
+        },
+        {
+          "id": "C12",
+          "title": "Quran 59:7",
+          "note": "The recipients and warning against concentration of wealth in the specific fay passage.",
+          "url": "./quran.html#verse-59-7"
+        },
+        {
+          "id": "C13",
+          "title": "Sahih al-Bukhari 5358",
+          "note": "A later recollection of provision for family and other uses of the property; the chapter does not retell the later inheritance dispute.",
+          "url": "https://sunnah.com/bukhari:5358"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "fatimah",
+          "name": "Fatimah",
+          "role": "The daughter whose household work hurt her hands",
+          "relationship": "Daughter of Muhammad ﷺ and wife of Ali",
+          "storyAnchor": "story-1",
+          "refs": [
+            "C1",
+            "C2"
+          ],
+          "paragraphs": [
+            "Her marriage belongs to the early Madinan family story. The hand-mill report gives a close view of work and the request she brought to her father.",
+            "She was neither distant from family care nor protected from all of its difficulty."
+          ],
+          "aliases": [
+            "Fatimah"
+          ]
+        },
+        {
+          "id": "ali",
+          "name": "Ali ibn Abi Talib",
+          "role": "The husband who preserved a night-time teaching",
+          "relationship": "Cousin and son-in-law of Muhammad ﷺ",
+          "storyAnchor": "story-1",
+          "refs": [
+            "C2"
+          ],
+          "paragraphs": [
+            "Ali narrated the visit to his and Fatimah’s home and the remembrance taught before sleep. His memory preserves the words within a household relationship.",
+            "The report does not specify the year, so it is presented as a thematic memory."
+          ],
+          "aliases": [
+            "Ali ibn Abi Talib"
+          ]
+        },
+        {
+          "id": "hafsah",
+          "name": "Hafsah bint Umar",
+          "role": "A widow beginning another household",
+          "relationship": "Daughter of Umar and later wife of Muhammad ﷺ",
+          "storyAnchor": "story-2",
+          "refs": [
+            "C3"
+          ],
+          "paragraphs": [
+            "Her first husband, Khunays, died in Madinah. Umar’s account follows his search for a suitable marriage and the Messenger’s proposal.",
+            "Her earlier marriage and loss are part of her story before she enters this new household."
+          ],
+          "aliases": [
+            "Hafsah bint Umar"
+          ]
+        },
+        {
+          "id": "umar",
+          "name": "Umar ibn al-Khattab",
+          "role": "The father who did not yet understand a silence",
+          "relationship": "Father of Hafsah",
+          "storyAnchor": "story-2",
+          "refs": [
+            "C3"
+          ],
+          "paragraphs": [
+            "He approached Uthman and Abu Bakr on his widowed daughter’s behalf. Only later did he learn why Abu Bakr had said nothing.",
+            "His narration preserves concern, hurt and an eventual explanation."
+          ],
+          "aliases": [
+            "Umar ibn al-Khattab",
+            "Umar"
+          ]
+        },
+        {
+          "id": "umm-salamah",
+          "name": "Umm Salamah",
+          "role": "The bereaved wife who made the calamity supplication",
+          "relationship": "Wife of Abu Salamah, later wife of Muhammad ﷺ",
+          "storyAnchor": "story-3",
+          "refs": [
+            "C4",
+            "C5"
+          ],
+          "paragraphs": [
+            "She remembered both her husband’s death and the prayer she made afterwards. Her own narration connects grief, supplication and the marriage that followed.",
+            "Her later experience is not a formula promising every bereaved reader the same outward outcome."
+          ],
+          "aliases": [
+            "Umm Salamah"
+          ]
+        },
+        {
+          "id": "abu-salamah",
+          "name": "Abu Salamah",
+          "role": "The husband and father whose family remained",
+          "relationship": "Early emigrant and husband of Umm Salamah",
+          "storyAnchor": "story-3",
+          "refs": [
+            "C1",
+            "C4"
+          ],
+          "paragraphs": [
+            "His death followed a life that had already involved migration and separation. Muhammad ﷺ prayed for him and for the descendants he left behind.",
+            "The report keeps the needs of the living within the prayer for the dead."
+          ],
+          "aliases": [
+            "Abu Salamah"
+          ]
+        },
+        {
+          "id": "asim",
+          "name": "Asim ibn Thabit",
+          "role": "The leader of the party overtaken on the road",
+          "relationship": "Companion appointed to lead the mission",
+          "storyAnchor": "story-5",
+          "refs": [
+            "C7"
+          ],
+          "paragraphs": [
+            "His party was pursued and surrounded. He resisted and was killed before some remaining men were taken captive.",
+            "He belongs to the al-Raji account, distinct from the separate loss of the reciters at Bir Maunah."
+          ],
+          "aliases": [
+            "Asim ibn Thabit"
+          ]
+        },
+        {
+          "id": "khubayb",
+          "name": "Khubayb ibn Adi",
+          "role": "The captive who would not threaten a child",
+          "relationship": "Companion taken to Makkah after the betrayal",
+          "storyAnchor": "story-5",
+          "refs": [
+            "C7"
+          ],
+          "paragraphs": [
+            "The woman holding him remembered his reassurance when her child came near. The report also preserves his request to pray before execution.",
+            "His conduct towards a vulnerable child is part of the account of his own vulnerability."
+          ],
+          "aliases": [
+            "Khubayb ibn Adi"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Fatimah",
+          "The daughter whose household work hurt her hands"
+        ],
+        [
+          "Ali ibn Abi Talib",
+          "The husband who preserved a night-time teaching"
+        ],
+        [
+          "Hafsah bint Umar",
+          "A widow beginning another household"
+        ],
+        [
+          "Umar ibn al-Khattab",
+          "The father who did not yet understand a silence"
+        ],
+        [
+          "Umm Salamah",
+          "The bereaved wife who made the calamity supplication"
+        ],
+        [
+          "Abu Salamah",
+          "The husband and father whose family remained"
+        ],
+        [
+          "Asim ibn Thabit",
+          "The leader of the party overtaken on the road"
+        ],
+        [
+          "Khubayb ibn Adi",
+          "The captive who would not threaten a child"
+        ]
+      ],
+      "glance": {
+        "summary": "Family work and widowhood unfolded beside further public losses. The community faced betrayed missions, conflict with Banu al-Nadir and responsibilities for the resources under its care.",
+        "when": "c. 2–5 AH · thematic passages; some memories undated",
+        "where": "Madinah, al-Raji, Bir Maunah and Banu al-Nadir’s gardens",
+        "people": "Fatimah, Ali, Hafsah, Umar, Umm Salamah, Abu Salamah, Asim and Khubayb",
+        "remember": "Grief calls for care; public resources carry obligations",
+        "source": "Quran 2:155–157 and 59:2–7; Bukhari 5361, 5122, 4086, 4090; Muslim 918b, 920a"
+      },
+      "connection": {
+        "title": "The responsibilities behind the public story",
+        "note": "A thematic guide, not one day or a claim that every event occurred in this exact order. Sources C1–C13.",
+        "steps": [
+          [
+            "At home",
+            "Work and family needs continue between public events."
+          ],
+          [
+            "After loss",
+            "Widows and children have lives that need care and a future."
+          ],
+          [
+            "Beyond the oasis",
+            "News from missions becomes grief within the community."
+          ],
+          [
+            "With resources",
+            "Provision and responsibility must reach beyond the already wealthy."
+          ]
+        ]
+      },
+      "reflections": [
+        "A public achievement does not erase the private grief someone may be carrying.",
+        "Spiritual support and practical provision should not be used as excuses to neglect one another."
+      ],
+      "question": "Whose work or grief might be easy to overlook while you focus on the more visible events around you?",
+      "deeper": [
+        {
+          "title": "Why are some memories not assigned a precise year?",
+          "text": "The marriage chronology and public events give a broad setting, but the hand-mill narration does not date the visit. The chapter marks that distinction rather than inventing a day."
+        },
+        {
+          "title": "How certain is the Banu al-Nadir chronology?",
+          "text": "The Quran and authenticated reports establish the expulsion and relevant acts. Historical sequencing differs: 4 AH after Uhud is a common biographical arrangement, while earlier datings also occur. The chapter does not force all transmitted chronologies into one exact date."
+        },
+        {
+          "title": "Are all Madinah’s Jewish communities treated as one group?",
+          "text": "No. Banu al-Nadir is a particular clan in a particular conflict. Their story is not generalised into accusations against every Jewish person or every resident of the oasis."
+        },
+        {
+          "title": "What does Part 8 continue?",
+          "text": "The next part follows the siege of the Confederates, its aftermath and the treaty of Hudaybiyyah. Those chapters remain planned until separately completed."
         }
       ]
     }

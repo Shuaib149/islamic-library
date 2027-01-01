@@ -334,9 +334,19 @@
     "title": "Arise and warn",
     "kind": "page"
   },
+  "page:seerah-badr-the-day-of-decision": {
+    "file": "seerah-badr-the-day-of-decision.html",
+    "title": "Badr: the day of decision",
+    "kind": "page"
+  },
   "page:seerah-building-a-place-for-one-another": {
     "file": "seerah-building-a-place-for-one-another.html",
     "title": "Building a place for one another",
+    "kind": "page"
+  },
+  "page:seerah-care-loss-and-responsibility": {
+    "file": "seerah-care-loss-and-responsibility.html",
+    "title": "Care, loss and responsibility",
     "kind": "page"
   },
   "page:seerah-learning-responsibility": {
@@ -424,9 +434,19 @@
     "title": "Trade and marriage to Khadijah",
     "kind": "page"
   },
+  "page:seerah-uhud-loss-and-steadfastness": {
+    "file": "seerah-uhud-loss-and-steadfastness.html",
+    "title": "Uhud: loss and steadfastness",
+    "kind": "page"
+  },
   "page:seerah-when-belief-became-costly": {
     "file": "seerah-when-belief-became-costly.html",
     "title": "When belief became costly",
+    "kind": "page"
+  },
+  "page:seerah-worship-and-the-life-between-prayers": {
+    "file": "seerah-worship-and-the-life-between-prayers.html",
+    "title": "Worship and the life between prayers",
     "kind": "page"
   },
   "page:seerah": {
