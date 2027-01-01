@@ -23,10 +23,19 @@ The owner authorised the production database update and comments service deploym
 
 - Applied `0002_private_submissions.sql` successfully to the existing production D1 database. Metadata-only checks confirmed both `private_submissions` and `private_submission_log`, plus the recorded migration. Existing public comments were not modified.
 - Deployed the updated `muslimduas-reflections` Worker with 81 public discussion threads and the allowed page registry, private feedback/corrections, and Contact Us submission support.
-- Current deployed Worker version: `29a95e35-3cbf-4ec0-90c5-6ef4adc4d60d`.
+- Worker version at private-inbox launch: `29a95e35-3cbf-4ec0-90c5-6ef4adc4d60d`.
 - The existing route `muslimduas.com/api/reflections*` and daily cleanup schedule `17 3 * * *` remain registered. Private messages expire after 90 days; private action logs after one year.
 - Live `/api/reflections/config` returns HTTP 200, `enabled:true`, `privateSubmissions:true` and `Cache-Control: no-store`.
 - Live comments for the newly registered first-revelation chapter return HTTP 200 with an empty public list.
 - Unauthenticated `/api/reflections/admin/session` and `/api/reflections/admin/inbox` both redirect to the configured Cloudflare Access sign-in. GET `/api/reflections/private` returns HTTP 404; private submissions have no public read endpoint or publishing operation.
 - All nine local Worker test groups passed before deployment. No real visitor submissions or notification emails were sent during deployment verification.
 - No website files were pushed or published by the assistant. After the owner publishes the rebuilt website, complete one real security challenge and confirm a private message appears only in the authenticated inbox. This live visitor check remains outstanding.
+
+
+## Part 4 chapter registrations
+
+- Updated the previously authorised comments service with the four Part 4 Seerah chapter registrations. There are now 85 public discussion threads and the corresponding allowed private page contexts.
+- Current deployed Worker version: `f70e8400-d4e2-49de-a62d-58ba776fe6d6`.
+- No database migration or website deployment was performed for this registration update.
+- Live read-only checks confirmed all four chapter discussions return HTTP 200, private submissions remain enabled, and unauthenticated private inbox access still redirects to Cloudflare Access.
+- No real messages or notifications were sent. The owner retains the website publishing step.

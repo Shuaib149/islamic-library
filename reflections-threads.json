@@ -334,9 +334,24 @@
     "title": "Makkah: a sanctuary and a home",
     "kind": "page"
   },
+  "page:seerah-new-strength-continuing-hardship": {
+    "file": "seerah-new-strength-continuing-hardship.html",
+    "title": "New strength, continuing hardship",
+    "kind": "page"
+  },
   "page:seerah-rebuilding-the-kaaba": {
     "file": "seerah-rebuilding-the-kaaba.html",
     "title": "Rebuilding the Kaaba",
+    "kind": "page"
+  },
+  "page:seerah-refuge-across-the-sea": {
+    "file": "seerah-refuge-across-the-sea.html",
+    "title": "Refuge across the sea",
+    "kind": "page"
+  },
+  "page:seerah-the-boycott-and-the-people-who-endured-it": {
+    "file": "seerah-the-boycott-and-the-people-who-endured-it.html",
+    "title": "The boycott and the people who endured it",
     "kind": "page"
   },
   "page:seerah-the-first-believers": {
@@ -362,6 +377,11 @@
   "page:seerah-trade-and-marriage-to-khadijah": {
     "file": "seerah-trade-and-marriage-to-khadijah.html",
     "title": "Trade and marriage to Khadijah",
+    "kind": "page"
+  },
+  "page:seerah-when-belief-became-costly": {
+    "file": "seerah-when-belief-became-costly.html",
+    "title": "When belief became costly",
     "kind": "page"
   },
   "page:seerah": {

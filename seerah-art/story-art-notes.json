@@ -100,6 +100,34 @@
       "file": "safa-setting-part3.png",
       "sourceGeneratedImage": "exec-32bdc45f-74dd-4145-bdf0-3edb7611279b.png",
       "format": "Original generated PNG; conceptual setting without people, angels or supernatural lighting."
+    },
+    {
+      "file": "pressure-courtyard-part4.png",
+      "sourceGeneratedImage": "exec-ad947c43-2fe3-4ac1-8427-0eb34c680f33.png",
+      "format": "Original generated PNG; conceptual setting without people.",
+      "method": "Built-in image generation",
+      "prompt": "Warm painterly Stories-style oil/gouache illustration; golden natural light, sandstone, woven fibres, muted olive and ochre. Quiet shaded Arabian courtyard and prayer mat: worship under pressure. No people, sacred figures, text or supernatural imagery."
+    },
+    {
+      "file": "red-sea-refuge-part4.png",
+      "sourceGeneratedImage": "exec-c073b672-e123-4a44-9f9b-061893254991.png",
+      "format": "Original generated PNG; conceptual setting without people.",
+      "method": "Built-in image generation",
+      "prompt": "Warm painterly Stories-style oil/gouache illustration; golden natural light, sandstone, woven fibres, muted olive and ochre. Empty Red Sea shore, wooden boat and travel bundles: refuge across the sea. No people, sacred figures, text or supernatural imagery."
+    },
+    {
+      "file": "open-door-strength-part4.png",
+      "sourceGeneratedImage": "exec-9476f7bb-d038-4204-a3a2-eb25cccac9d3.png",
+      "format": "Original generated PNG; conceptual setting without people.",
+      "method": "Built-in image generation",
+      "prompt": "Warm painterly Stories-style oil/gouache illustration; golden natural light, sandstone, woven fibres, muted olive and ochre. Open household doorway and sunlit Arabian lane: new strength in faith. No people, sacred figures, text or supernatural imagery."
+    },
+    {
+      "file": "boycott-valley-part4.png",
+      "sourceGeneratedImage": "exec-ca0d25c9-1990-4f01-9847-2f5c98d5777c.png",
+      "format": "Original generated PNG; conceptual setting without people.",
+      "method": "Built-in image generation",
+      "prompt": "Warm painterly Stories-style oil/gouache illustration; golden natural light, sandstone, woven fibres, muted olive and ochre. Households in a rugged valley, nearly empty grain basket: endurance during the boycott. No people, sacred figures, text or supernatural imagery."
     }
   ]
 }

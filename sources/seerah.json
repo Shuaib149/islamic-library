@@ -33,7 +33,10 @@
       "title": "Believing under pressure",
       "period": "c. 613–619 CE",
       "purpose": "Faith, persecution, refuge and the community’s endurance.",
-      "available": false
+      "available": true,
+      "art": "seerah-art/red-sea-refuge-part4.png",
+      "artAlt": "A wooden boat and travel bundles on an empty Red Sea shore",
+      "artCaption": "Refuge across the Red Sea"
     },
     {
       "number": 5,
@@ -3955,7 +3958,1566 @@
         },
         {
           "title": "Where does the story go next?",
-          "text": "Part 4 follows increasing opposition and the different ways people experienced protection, pressure and refuge. It has not been built in this part."
+          "text": "Part 4 follows increasing opposition, refuge in Abyssinia, new believers and the boycott. Continue with When belief became costly."
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "part": 4,
+      "slug": "when-belief-became-costly",
+      "title": "When belief became costly",
+      "lead": "At the Kaaba, in homes and under the open sun, the first Muslims faced pressure to abandon their faith. Some had a clan to stand behind them. Others had almost no protection at all.",
+      "period": "Increasing persecution · c. 613–615 CE and the wider Makkan years",
+      "place": "Makkah",
+      "art": "seerah-art/pressure-courtyard-part4.png",
+      "artAlt": "A shaded prayer mat beside a timber doorway, with Arabian hills beyond",
+      "sections": [
+        {
+          "title": "The warning becomes a threat",
+          "paragraphs": [
+            "The call at Safa had carried the message into the hearing of Quraysh. Now belief began to cost people more than an argument with a neighbour. Those determined to stop the new faith could threaten a livelihood, turn relatives against a convert, or lay hands on someone who had no powerful protector. [P1]",
+            "A family name could make an attacker hesitate. It could also become the means of pressure: the people closest to a believer often knew exactly how to confine or punish them. Enslaved Muslims faced a still harsher danger, because the people who controlled their work and movements also demanded control over their worship. [P1]",
+            "The believers had heard the same message, but they would not all pass through the same ordeal. To follow these years, we need to follow the people as well as the opposition. [P1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/pressure-courtyard-part4.png",
+            "alt": "A shaded prayer mat beside a timber doorway, with Arabian hills beyond",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "Bilal and the freedom Abu Bakr gave him",
+          "paragraphs": [
+            "Bilal ibn Rabah was enslaved in Makkah. Umayyah ibn Khalaf tried to force him back to the worship of the idols, laying him on the heated ground with a heavy stone upon him. Bilal kept affirming the oneness of Allah. [P2]",
+            "Abu Bakr helped bring his enslavement to an end. The fact of that liberation is also preserved in Sahih al-Bukhari: Umar later spoke with honour about both the man who freed him and Bilal himself. [P3]",
+            "The man his persecutors treated as powerless was remembered by the believers with respect. Abu Bakr’s help did not stop at admiring his courage; it changed Bilal’s circumstances. Money and influence could be used to protect someone whose own strength could not make him free. [P3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/western-arabia-road-story.jpg",
+            "alt": "An open road between the rocky hills of western Arabia",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "P3",
+              "title": "Sahih al-Bukhari 3754",
+              "meaning": "Umar honoured Abu Bakr for freeing Bilal, and honoured Bilal himself.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "P2",
+          "anchor": "story-2"
+        },
+        {
+          "title": "Sumayyah, Yasir and their son",
+          "paragraphs": [
+            "Sumayyah bint Khayyat and her husband Yasir had accepted Islam, as had their son Ammar. Their family did not have the protection that sheltered more powerful households. They were among the vulnerable believers whose faith exposed them to persecution. [P4]",
+            "Sumayyah was killed for her faith. She is remembered as the first martyr of Islam. She was a mother as well as a believer: her place in this story cannot be reduced to the manner of her death. Yasir also died during the persecution, while Ammar survived. [P4]",
+            "Survival brought its own burden. The Quran distinguishes the person forced into words of unbelief while faith remains secure in the heart from the person who willingly embraces unbelief. Its words leave room for coercion and human vulnerability; they do not make a public display of invulnerability the measure of every believer. [P5]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "P5",
+              "surah": 16,
+              "from": 106,
+              "to": 106,
+              "title": "Surah al-Nahl · 16:106",
+              "context": "The verse’s distinction concerning coercion. It is not used to reconstruct an exact conversation with Ammar."
+            }
+          ],
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "P4",
+          "anchor": "story-3"
+        },
+        {
+          "title": "A daughter steps forward",
+          "paragraphs": [
+            "Even at the Kaaba, Muhammad ﷺ was not safe from humiliation. While he was praying, Abu Jahl sat nearby with other men. Camel refuse was brought and placed on his back as he prostrated. The onlookers laughed. [P6]",
+            "Abdullah ibn Masud saw what was happening but lacked the support to intervene. Then Fatimah came and removed the refuse from her father. He raised his head and prayed against those responsible. [P6]",
+            "The cruelty had reached into the family. Fatimah did not hear about a distant injury after the danger had passed; she went to her father where he had been attacked. A daughter stepped forward when the men watching could not or would not help. [P6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/kaaba-sanctuary-story.jpg",
+            "alt": "An empty conceptual sanctuary courtyard",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "P6",
+              "title": "Sahih al-Bukhari 240",
+              "meaning": "Ibn Masud witnessed the humiliation at the Kaaba and Fatimah removing the refuse from her father’s back.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "Abu Bakr intervenes",
+          "paragraphs": [
+            "On another occasion, Muhammad ﷺ was praying in the Hijr beside the Kaaba when Uqbah ibn Abi Muayt tightened a garment around his neck. Abu Bakr seized the attacker and pushed him away. [P7]",
+            "His protest centred on the reason for the assault: a man was being attacked because he declared Allah to be his Lord. Abu Bakr stepped between his friend and the man harming him, just as his resources had helped Bilal. [P7]",
+            "These were different incidents, with different witnesses and actions. Together they show why protection was more than a word in the Makkan years. A person had to be willing to act when an assault began. [P6, P7]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "P7",
+              "title": "Sahih al-Bukhari 3856",
+              "meaning": "Abu Bakr pulled Uqbah away when he was choking the Prophet ﷺ during prayer.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "Khabbab asks for help",
+          "paragraphs": [
+            "Khabbab ibn al-Aratt came with a complaint that the believers could no longer keep inside themselves. Muhammad ﷺ was resting in the shade of the Kaaba, with a cloak beneath him. Khabbab asked for help and for prayer to Allah. [P8]",
+            "The answer placed their ordeal beside the endurance of earlier believers. It also looked ahead to a time when a traveller could cross the country without fearing people who would harm him. The suffering of the present was real; it was not the final horizon of the message. [P8]",
+            "Khabbab’s question has remained in the account. Asking for relief did not erase his faith or his place among the companions. The story of endurance includes the voice of someone asking how much longer it must continue. [P8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/pressure-courtyard-part4.png",
+            "alt": "A shaded prayer mat beside a timber doorway, with Arabian hills beyond",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "P8",
+              "title": "Sahih al-Bukhari 3612",
+              "meaning": "Khabbab asked the Prophet ﷺ to pray for the persecuted believers. The reply recalled earlier steadfastness and promised a future of greater safety.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "Faith, with room to seek safety",
+          "paragraphs": [
+            "The Quran speaks plainly about believers being tested. Faith was not a promise that every relative would become kind or every powerful person would step aside. But a test was not permission for an oppressor to do wrong. [P9]",
+            "The responses in this chapter are different: Bilal endured, Abu Bakr freed and intervened, Fatimah helped her father, and Khabbab asked for relief. These actions belong beside one another. The injured person and the person able to help do not carry the same responsibility. [P3, P6, P7, P8]",
+            "Soon some believers would leave Makkah. Their next step would carry them away from familiar homes and across the sea. To preserve their worship, they would seek the protection of a ruler outside Quraysh’s reach. [P1]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "P9",
+              "surah": 29,
+              "from": 2,
+              "to": 3,
+              "title": "Surah al-Ankabut · 29:2–3",
+              "context": "A Quranic teaching about the testing of faith; no exact date of revelation is inferred for the scenes above."
+            }
+          ],
+          "anchor": "story-7"
+        }
+      ],
+      "references": [
+        {
+          "id": "P1",
+          "title": "The Sealed Nectar · persecution and the first migration, pp. 59–64",
+          "note": "Historical overview and approximate chronology. The book’s individual reports are assessed separately below; it is not treated as a collection in which every detail is sahih.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=59"
+        },
+        {
+          "id": "P2",
+          "title": "Ibn Hisham · Bilal’s persecution and liberation",
+          "note": "Early historical account transmitted from Ibn Ishaq; the heat, stone and affirmation are historical Seerah details. The liberation itself has independent sahih support in P3. No price or exact dialogue is reconstructed.",
+          "url": "https://www.islamweb.net/ar/library/content/58/351/"
+        },
+        {
+          "id": "P3",
+          "title": "Sahih al-Bukhari 3754",
+          "note": "Jabir reports Umar’s praise of Abu Bakr and Bilal, including Abu Bakr’s freeing of Bilal.",
+          "url": "https://sunnah.com/bukhari:3754"
+        },
+        {
+          "id": "P4",
+          "title": "Sumayyah and the family of Yasir · historical accounts",
+          "note": "Sumayyah’s martyrdom and her relationship to Ammar are established in Muslim biographical tradition. The family’s suffering and Yasir’s death are historical reports, not a quotation from the Sahih collections. Graphic details and a reconstructed final conversation are omitted.",
+          "url": "https://www.islamweb.net/ar/library/content/1554/1906/",
+          "type": "Historical biography"
+        },
+        {
+          "id": "P5",
+          "title": "Quran 16:106",
+          "note": "The exception concerning coercion while the heart remains secure in faith. The verse is presented directly, without asserting a particular chain for a detailed report about Ammar.",
+          "url": "./quran.html#verse-16-106"
+        },
+        {
+          "id": "P6",
+          "title": "Sahih al-Bukhari 240",
+          "note": "Ibn Masud’s account of the attack during prostration and Fatimah’s intervention. An exact age for Fatimah is not supplied.",
+          "url": "https://sunnah.com/bukhari:240"
+        },
+        {
+          "id": "P7",
+          "title": "Sahih al-Bukhari 3856",
+          "note": "Abdullah ibn Amr’s report of Uqbah’s assault and Abu Bakr’s intervention. A separate incident from P6.",
+          "url": "https://sunnah.com/bukhari:3856"
+        },
+        {
+          "id": "P8",
+          "title": "Sahih al-Bukhari 3612",
+          "note": "Khabbab’s request in the shade of the Kaaba, earlier believers’ endurance, and the promise of safety. No exact year is assigned.",
+          "url": "https://sunnah.com/bukhari:3612"
+        },
+        {
+          "id": "P9",
+          "title": "Quran 29:2–3",
+          "note": "The testing of faith, included as teaching rather than an exact revelation chronology.",
+          "url": "./quran.html#verse-29-2"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "bilal",
+          "name": "Bilal ibn Rabah",
+          "role": "An enslaved believer who became free",
+          "relationship": "Abu Bakr secured his freedom",
+          "storyAnchor": "story-2",
+          "refs": [
+            "P2",
+            "P3"
+          ],
+          "paragraphs": [
+            "Bilal was an early Muslim whose enslaved status exposed him to coercion. His persecutors tried to make him abandon the worship of Allah alone.",
+            "Abu Bakr freed him. Umar’s later words about both men preserve the community’s respect for Bilal."
+          ],
+          "aliases": [
+            "Bilal ibn Rabah"
+          ]
+        },
+        {
+          "id": "sumayyah",
+          "name": "Sumayyah bint Khayyat",
+          "role": "A mother remembered for steadfast faith",
+          "relationship": "Wife of Yasir; mother of Ammar",
+          "storyAnchor": "story-3",
+          "refs": [
+            "P4"
+          ],
+          "paragraphs": [
+            "Sumayyah accepted Islam with her family and was killed during the persecution. She is remembered in Muslim historical tradition as Islam’s first martyr.",
+            "Her profile belongs alongside the men and women who formed the community, rather than only in a list of injuries."
+          ],
+          "aliases": [
+            "Sumayyah bint Khayyat",
+            "Sumayyah"
+          ]
+        },
+        {
+          "id": "yasir",
+          "name": "Yasir",
+          "role": "A father caught in the persecution",
+          "relationship": "Husband of Sumayyah; father of Ammar",
+          "storyAnchor": "story-3",
+          "refs": [
+            "P4"
+          ],
+          "paragraphs": [
+            "Yasir and his household were among those without strong protection in Makkah. Historical accounts describe his death during the persecution.",
+            "His son Ammar survived; their family’s loss is part of the cost borne by the early community."
+          ],
+          "aliases": [
+            "Yasir"
+          ]
+        },
+        {
+          "id": "ammar",
+          "name": "Ammar ibn Yasir",
+          "role": "A son who survived his family’s ordeal",
+          "relationship": "Son of Sumayyah and Yasir",
+          "storyAnchor": "story-3",
+          "refs": [
+            "P4",
+            "P5"
+          ],
+          "paragraphs": [
+            "Ammar belonged to a family of early believers who suffered severe persecution. Both his parents died.",
+            "The discussion of coercion cites Quran 16:106 directly; it does not invent a conversation or equate every historical detail with a sahih narration."
+          ],
+          "aliases": [
+            "Ammar ibn Yasir",
+            "Ammar"
+          ]
+        },
+        {
+          "id": "abu-bakr",
+          "name": "Abu Bakr",
+          "role": "A companion who put help into action",
+          "relationship": "Friend and early supporter of Muhammad ﷺ",
+          "storyAnchor": "story-2",
+          "refs": [
+            "P3",
+            "P7"
+          ],
+          "paragraphs": [
+            "Abu Bakr freed Bilal and intervened when Uqbah assaulted the Prophet ﷺ.",
+            "His role combines personal loyalty with practical action on behalf of someone being harmed."
+          ],
+          "aliases": [
+            "Abu Bakr"
+          ]
+        },
+        {
+          "id": "fatimah",
+          "name": "Fatimah",
+          "role": "A daughter who helped her father",
+          "relationship": "Daughter of Muhammad ﷺ",
+          "storyAnchor": "story-4",
+          "refs": [
+            "P6"
+          ],
+          "paragraphs": [
+            "Fatimah removed the camel refuse from her father’s back during the attack at the Kaaba.",
+            "The authenticated report preserves her intervention. The chapter does not assign her an exact age in that scene."
+          ],
+          "aliases": [
+            "Fatimah"
+          ]
+        },
+        {
+          "id": "khabbab",
+          "name": "Khabbab ibn al-Aratt",
+          "role": "The companion who asked for relief",
+          "relationship": "A witness to the pressure on believers",
+          "storyAnchor": "story-6",
+          "refs": [
+            "P8"
+          ],
+          "paragraphs": [
+            "Khabbab brought the believers’ complaint while the Prophet ﷺ rested in the shade of the Kaaba.",
+            "His request for help and prayer is preserved alongside the reply about patience and future safety."
+          ],
+          "aliases": [
+            "Khabbab ibn al-Aratt",
+            "Khabbab"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Bilal ibn Rabah",
+          "An enslaved believer who became free"
+        ],
+        [
+          "Sumayyah bint Khayyat",
+          "A mother remembered for steadfast faith"
+        ],
+        [
+          "Yasir",
+          "A father caught in the persecution"
+        ],
+        [
+          "Ammar ibn Yasir",
+          "A son who survived his family’s ordeal"
+        ],
+        [
+          "Abu Bakr",
+          "A companion who put help into action"
+        ],
+        [
+          "Fatimah",
+          "A daughter who helped her father"
+        ],
+        [
+          "Khabbab ibn al-Aratt",
+          "The companion who asked for relief"
+        ]
+      ],
+      "glance": {
+        "summary": "Belief exposed people to different dangers. The community’s response included endurance, freeing the enslaved, intervention and asking Allah for relief.",
+        "when": "The years after the public call; individual incidents are not dated exactly",
+        "where": "Homes, streets and the Kaaba in Makkah",
+        "people": "Bilal, Sumayyah, Yasir, Ammar, Abu Bakr, Fatimah and Khabbab",
+        "remember": "Protection was unequal; suffering is not a measure of a person’s worth",
+        "source": "Quran 16:106 and 29:2–3; Sahih al-Bukhari; early Seerah"
+      },
+      "connection": {
+        "title": "Different needs, different ways to help",
+        "note": "Actions in P3, P6–P8. This is a relationship guide, not a day-by-day timeline.",
+        "steps": [
+          [
+            "Freedom",
+            "Abu Bakr helped end Bilal’s enslavement."
+          ],
+          [
+            "Intervention",
+            "Fatimah and Abu Bakr acted when the Prophet ﷺ was harmed."
+          ],
+          [
+            "Relief",
+            "Khabbab asked for help and prayer."
+          ],
+          [
+            "Refuge",
+            "Some believers would seek safety beyond Makkah."
+          ]
+        ]
+      },
+      "reflections": [
+        "Admiring someone’s courage is different from using the means available to protect them.",
+        "A person can ask for relief without losing the dignity of their faith."
+      ],
+      "question": "When someone has less protection than you, what practical help could make a difference?",
+      "deeper": [
+        {
+          "title": "Are all the accounts equally strong?",
+          "text": "The attacks at the Kaaba, Bilal’s liberation and Khabbab’s request have specific Sahih al-Bukhari references. Details of Bilal’s ordeal and the family of Yasir are labelled historical accounts. Their source notes explain the distinction."
+        },
+        {
+          "title": "Does endurance forbid seeking safety?",
+          "text": "No such conclusion is drawn here. The next chapter follows believers seeking refuge in Abyssinia. These stories should not be used to tell a person experiencing abuse that they must remain in danger."
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "part": 4,
+      "slug": "refuge-across-the-sea",
+      "title": "Refuge across the sea",
+      "lead": "Leaving Makkah did not mean leaving their faith behind. Across the Red Sea, Muslim families found protection under a Christian king—and then had to defend their right to remain.",
+      "period": "First departures traditionally c. 615 CE; the refuge continued for years",
+      "place": "Makkah, the Red Sea and Abyssinia",
+      "art": "seerah-art/red-sea-refuge-part4.png",
+      "artAlt": "A wooden boat and travel bundles on an empty Red Sea shore",
+      "sections": [
+        {
+          "title": "A shore beyond Quraysh’s reach",
+          "paragraphs": [
+            "For some believers, remaining in Makkah had become too dangerous. Muhammad ﷺ allowed a group to seek refuge in Abyssinia, across the Red Sea. Its ruler, known as the Negus, offered the possibility of protection beyond the reach of the people persecuting them. [F1]",
+            "The first group was small; later, more believers followed. Uthman ibn Affan and Ruqayyah, the Prophet’s ﷺ daughter, were among those who left. This was a journey made by households as well as individual men. [F1, F2]",
+            "They were leaving the town where the message had begun while Muhammad ﷺ remained there. Their faith now had to be lived at a distance from him, among people with another language, another ruler and a different religious tradition. [F1, F3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/red-sea-refuge-part4.png",
+            "alt": "A wooden boat and travel bundles on an empty Red Sea shore",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "F1",
+          "anchor": "story-1"
+        },
+        {
+          "title": "A place to worship without harassment",
+          "paragraphs": [
+            "Umm Salamah, who went to Abyssinia with the emigrants, remembered the protection they found. They could worship Allah without the harassment that had surrounded them in Makkah. Their host was a ruler whose justice mattered in the daily lives of people who had come with little power of their own. [F3]",
+            "Ja’far ibn Abi Talib was there, with other believers whose lives had been uprooted. His wife Asma bint Umays would remain connected to this migration for years. They were not simply passing through a port on their way to the next chapter. [F3, F5]",
+            "Abyssinia was the name used in these accounts for a realm in the Horn of Africa. It should not be imagined as identical in all its borders to a modern country. The map in the first chapter gives broad orientation rather than a precise route for every family. [F1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "alt": "A quiet household courtyard with mats and clay vessels",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-2"
+        },
+        {
+          "title": "Envoys arrive from Makkah",
+          "paragraphs": [
+            "Safety across the sea did not end Quraysh’s efforts. Amr ibn al-As and Abdullah ibn Abi Rabiah came with gifts and a demand that the emigrants be handed over. They presented them as young people who had broken with their own people’s religion without adopting the king’s. [F3]",
+            "The Negus would not return people who had sought his protection without hearing from them. He summoned the Muslims. Ja’far answered on their behalf. [F3]",
+            "What had been a place of refuge now depended on a hearing. The emigrants had to explain who they were, why they had come and what the message asked of them. Their own account would be heard beside the accusations brought from home. [F3]"
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "Ja’far explains the change",
+          "paragraphs": [
+            "Ja’far described a society in which idols were worshipped and the strong mistreated the weak. Then he spoke about the Messenger they knew for honesty and trustworthiness, and the call to worship Allah alone. Truthful speech, honouring trusts, caring for relatives and treating neighbours well belonged to that same call. [F3]",
+            "The king asked to hear something of the revelation. Ja’far recited from Surah Maryam. The account remembers the king and his bishops being moved to tears. [F3]",
+            "The passage below is a short selection from the surah, offered for the reader to explore its account of Maryam. It is not a claim that the report identifies these exact verses as the complete recitation at court. [F4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/early-learning-courtyard-part3.png",
+            "alt": "Mats arranged in an empty shaded courtyard",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "F4",
+              "surah": 19,
+              "from": 16,
+              "to": 21,
+              "title": "Surah Maryam · 19:16–21",
+              "context": "An excerpt for reading alongside the historical account of Ja’far’s recitation. The report names the surah but not a complete verse range."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "The question they could not evade",
+          "paragraphs": [
+            "A further accusation concerned what the Muslims believed about Isa, Jesus the son of Maryam. The emigrants were summoned again. Ja’far stated their belief in him as Allah’s servant and messenger, without abandoning the teaching they had received. The Negus maintained their protection. [F3]",
+            "The hearing did not require the refugees to pretend that religious differences had disappeared. They had to speak truthfully while relying on a king who had the power to send them back. [F3]",
+            "In Umm Salamah’s account, justice meant that gifts and influence did not purchase their expulsion. The envoys failed to secure the result they had travelled to obtain. The emigrants could remain. [F3]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "F3",
+              "title": "Musnad Ahmad 1740 · Umm Salamah’s account",
+              "meaning": "The Negus heard the emigrants, listened to Ja’far, and refused to surrender them to the Makkan envoys.",
+              "context": "Original summary of Umm Salamah’s extended report. Shuayb al-Arnaut grades its chain hasan; it is not labelled a Sahih al-Bukhari narration."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "Asma remembers the years away",
+          "paragraphs": [
+            "Years later, after the migration to Madinah, Asma bint Umays heard Umar say that those who had migrated earlier to the Prophet ﷺ had a greater claim to him. She refused to let their years in Abyssinia be treated as years that did not count. [F5]",
+            "The people near him had his company and teaching. Those across the sea had lived far away for his sake, with fear and hardship of their own. Asma took the matter to Muhammad ﷺ. He affirmed the reward of two migrations for her and the people of the ship. [F5]",
+            "That later exchange belongs here as a glimpse forward. It lets us hear a woman from among the emigrants explain what the long absence had meant. Their refuge was a part of the community’s history, not time spent outside it. [F5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/red-sea-refuge-part4.png",
+            "alt": "A wooden boat and travel bundles on an empty Red Sea shore",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "F5",
+              "title": "Sahih al-Bukhari 4230",
+              "meaning": "Asma defended the experience of the emigrants to Abyssinia. The Prophet ﷺ affirmed two migrations for the people of the ship.",
+              "context": "A later event, around the return at Khaybar in 7 AH, included as a clearly marked look ahead."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "Remembering the ruler who sheltered them",
+          "paragraphs": [
+            "The bond with the Negus was remembered long after the first boat journeys. When he died, Muhammad ﷺ told his companions and led the funeral prayer for him. His death was marked by prayer among the community he had once sheltered at a distance. [F6]",
+            "The account of the refuge begins with Muslims seeking justice under a Christian ruler. The later funeral prayer belongs to a later stage in his life; the two moments should not be collapsed into a claim that he had openly declared Islam before the refugees arrived. [F3, F6]",
+            "For the families who left, safety had come through crossing a frontier. For those still in Makkah, another kind of opening was approaching: people who had opposed the message would join it. [F1]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "F6",
+              "title": "Sahih al-Bukhari 1333",
+              "meaning": "The Prophet ﷺ announced the Negus’s death and led the companions in his funeral prayer.",
+              "context": "A later event showing how he was remembered; the report does not date his acceptance of Islam to the first arrival of the refugees."
+            }
+          ],
+          "anchor": "story-7"
+        }
+      ],
+      "references": [
+        {
+          "id": "F1",
+          "title": "The Sealed Nectar · the first migration, pp. 63–65",
+          "note": "Historical outline of the first and later departures; dates and passenger totals vary. Abyssinia is a historical regional designation, not a claim about modern borders.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=63"
+        },
+        {
+          "id": "F2",
+          "title": "Ruqayyah and Uthman · emigration to Abyssinia",
+          "note": "Their migration as a married couple is part of the historical biography. This chapter does not repeat the additional first-since-Lot saying as an authenticated hadith.",
+          "url": "https://www.islamweb.net/en/fatwa/348412/refraining-from-marriage-in-non-muslim-country-for-fear-of-persecution",
+          "type": "Historical biography"
+        },
+        {
+          "id": "F3",
+          "title": "Musnad Ahmad 1740 · Umm Salamah",
+          "note": "Extended first-person report of refuge, the Makkan envoys and Ja’far’s replies. Chain graded hasan by Shuayb al-Arnaut. Dialogue is summarised, not reproduced as an invented transcript. Numbering differs between Musnad editions.",
+          "url": "https://hdith.com/h/RBHJPj0Rq_",
+          "type": "Hadith · hasan chain (al-Arnaut)"
+        },
+        {
+          "id": "F4",
+          "title": "Quran 19:16–21",
+          "note": "Unchanged library text. The passage is an illustrative selection from Maryam; it is not presented as the exact full court recitation.",
+          "url": "./quran.html#verse-19-16"
+        },
+        {
+          "id": "F5",
+          "title": "Sahih al-Bukhari 4230",
+          "note": "Abu Musa’s report, including Asma’s exchange with Umar and the affirmation of two migrations. It belongs to the later return around Khaybar, not the first departure.",
+          "url": "https://sunnah.com/bukhari:4230"
+        },
+        {
+          "id": "F6",
+          "title": "Sahih al-Bukhari 1333",
+          "note": "The Negus’s death and funeral prayer. This later event does not establish an exact date for his conversion.",
+          "url": "https://sunnah.com/bukhari:1333"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "ruqayyah",
+          "name": "Ruqayyah",
+          "role": "A daughter who became an emigrant",
+          "relationship": "Daughter of Muhammad ﷺ; wife of Uthman",
+          "storyAnchor": "story-1",
+          "refs": [
+            "F2"
+          ],
+          "paragraphs": [
+            "Ruqayyah migrated to Abyssinia with Uthman. The pressure on the first Muslims reached into the Prophet’s ﷺ own family.",
+            "Her departure makes the journey a family story as well as a change of place."
+          ],
+          "aliases": [
+            "Ruqayyah"
+          ]
+        },
+        {
+          "id": "uthman",
+          "name": "Uthman ibn Affan",
+          "role": "An early believer who crossed the sea",
+          "relationship": "Husband of Ruqayyah",
+          "storyAnchor": "story-1",
+          "refs": [
+            "F2"
+          ],
+          "paragraphs": [
+            "Uthman was among the believers who sought refuge in Abyssinia. He travelled with Ruqayyah.",
+            "Their departure should not be confused with the later migration to Madinah."
+          ],
+          "aliases": [
+            "Uthman ibn Affan"
+          ]
+        },
+        {
+          "id": "umm-salamah",
+          "name": "Umm Salamah",
+          "role": "An emigrant whose account preserves the hearing",
+          "relationship": "Later a wife of the Prophet ﷺ",
+          "storyAnchor": "story-2",
+          "refs": [
+            "F3"
+          ],
+          "paragraphs": [
+            "Umm Salamah experienced the refuge and narrated the extended account of the Negus and the Makkan envoys.",
+            "Her later title as a wife of the Prophet ﷺ does not mean they were married when she first went to Abyssinia."
+          ],
+          "aliases": [
+            "Umm Salamah"
+          ]
+        },
+        {
+          "id": "jafar",
+          "name": "Ja’far ibn Abi Talib",
+          "role": "The spokesman at the royal hearing",
+          "relationship": "Cousin of Muhammad ﷺ; husband of Asma",
+          "storyAnchor": "story-2",
+          "refs": [
+            "F3",
+            "F5"
+          ],
+          "paragraphs": [
+            "Ja’far spoke for the Muslims before the Negus, explaining their worship and the change in their conduct.",
+            "He remained associated with the refuge for years; Abu Musa later met him there."
+          ],
+          "aliases": [
+            "Ja’far ibn Abi Talib",
+            "Ja’far"
+          ]
+        },
+        {
+          "id": "asma",
+          "name": "Asma bint Umays",
+          "role": "A woman who defended the emigrants’ experience",
+          "relationship": "Wife of Ja’far during the refuge",
+          "storyAnchor": "story-2",
+          "refs": [
+            "F5"
+          ],
+          "paragraphs": [
+            "Asma lived through the migration to Abyssinia and later challenged the suggestion that the people of the ship had less claim to the Prophet ﷺ.",
+            "Her account led to his affirmation of their two migrations."
+          ],
+          "aliases": [
+            "Asma bint Umays"
+          ]
+        },
+        {
+          "id": "negus",
+          "name": "The Negus",
+          "role": "The ruler who heard the refugees",
+          "relationship": "An-Najashi: the title of the ruler of Abyssinia",
+          "storyAnchor": "story-1",
+          "refs": [
+            "F3",
+            "F6"
+          ],
+          "paragraphs": [
+            "The Negus refused to surrender the refugees without hearing their account, and maintained their protection.",
+            "The Prophet ﷺ later led his funeral prayer. The sources distinguish the refuge from that later event."
+          ],
+          "aliases": [
+            "The Negus",
+            "the Negus"
+          ]
+        },
+        {
+          "id": "amr",
+          "name": "Amr ibn al-As",
+          "role": "An envoy seeking the emigrants’ return",
+          "relationship": "Represented Quraysh at this stage",
+          "storyAnchor": "story-3",
+          "refs": [
+            "F3"
+          ],
+          "paragraphs": [
+            "Amr came to the Negus seeking the return of the Muslims to Makkah.",
+            "This is his role at this point in the story. It does not erase his later acceptance of Islam."
+          ],
+          "aliases": [
+            "Amr ibn al-As"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Ruqayyah",
+          "A daughter who became an emigrant"
+        ],
+        [
+          "Uthman ibn Affan",
+          "An early believer who crossed the sea"
+        ],
+        [
+          "Umm Salamah",
+          "An emigrant whose account preserves the hearing"
+        ],
+        [
+          "Ja’far ibn Abi Talib",
+          "The spokesman at the royal hearing"
+        ],
+        [
+          "Asma bint Umays",
+          "A woman who defended the emigrants’ experience"
+        ],
+        [
+          "The Negus",
+          "The ruler who heard the refugees"
+        ],
+        [
+          "Amr ibn al-As",
+          "An envoy seeking the emigrants’ return"
+        ]
+      ],
+      "glance": {
+        "summary": "Muslim families found refuge across the Red Sea. Ja’far explained their faith before the Negus, and women such as Umm Salamah and Asma preserved what life away from home had meant.",
+        "when": "Departures traditionally from c. 615 CE; some remained until 7 AH",
+        "where": "Across the Red Sea to Abyssinia",
+        "people": "Ruqayyah, Uthman, Ja’far, Asma, Umm Salamah and the Negus",
+        "remember": "The first refuge and the later migration to Madinah were different journeys",
+        "source": "Quran 19; Musnad Ahmad 1740 (hasan chain); Sahih al-Bukhari 4230 and 1333"
+      },
+      "connection": {
+        "title": "One journey, several voices",
+        "note": "F2–F6 connect these roles; the later return and funeral prayer are clearly marked looks ahead.",
+        "steps": [
+          [
+            "A family",
+            "Ruqayyah and Uthman leave together."
+          ],
+          [
+            "A witness",
+            "Umm Salamah preserves the account of the hearing."
+          ],
+          [
+            "A spokesman",
+            "Ja’far explains the message before the Negus."
+          ],
+          [
+            "A voice remembered",
+            "Asma insists that the emigrants’ years away mattered."
+          ]
+        ]
+      },
+      "reflections": [
+        "Seeking protection can be an act of preserving faith and life.",
+        "Justice begins by hearing the person whose future others are trying to decide."
+      ],
+      "question": "Whose account of a difficult journey might be missing if we listen only to the most familiar voices?",
+      "deeper": [
+        {
+          "title": "Was every emigrant on the same boat?",
+          "text": "The sources describe more than one departure and later movements. The chapter avoids a single passenger list or an invented shared voyage for everyone."
+        },
+        {
+          "title": "How strong is the court account?",
+          "text": "The extended account is in Musnad Ahmad 1740, with its chain graded hasan by al-Arnaut. The source card identifies that assessment. The later accounts of Asma and the funeral prayer have separate Sahih al-Bukhari references."
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "part": 4,
+      "slug": "new-strength-continuing-hardship",
+      "title": "New strength, continuing hardship",
+      "lead": "Hamzah’s acceptance brought a powerful relative into the community. Umar’s acceptance brought a former opponent. Their faith gave the Muslims new strength, but neither conversion made the danger disappear.",
+      "period": "Traditionally around the sixth year of the mission · c. 616 CE",
+      "place": "Makkah",
+      "art": "seerah-art/open-door-strength-part4.png",
+      "artAlt": "Sunlight entering an open Arabian household doorway",
+      "sections": [
+        {
+          "title": "An opponent within the family circle",
+          "paragraphs": [
+            "Before Umar ibn al-Khattab accepted Islam, he opposed those who had done so. Said ibn Zayd later remembered Umar restraining and mistreating him because of his faith. This was no distant disagreement between strangers. Said was married to Umar’s sister, Fatimah bint al-Khattab. [N1, N2]",
+            "The household relationships introduced among the first believers now carried real strain. For Said and Fatimah, belonging to Umar’s family did not at first make their faith safe. [N1, N2]",
+            "When Umar later joined the community, he therefore joined people who knew what his opposition had meant. His change was not merely the addition of another respected name to a list. A person who had used his strength against believers would stand among them. [N1, N3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/open-door-strength-part4.png",
+            "alt": "Sunlight entering an open Arabian household doorway",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "Hamzah hears what happened at Safa",
+          "paragraphs": [
+            "Hamzah ibn Abdul-Muttalib, an uncle of Muhammad ﷺ, returned from hunting with his bow. A woman who had witnessed Abu Jahl abusing his nephew near Safa told him what had happened. Hamzah went to confront Abu Jahl and declared that he followed Muhammad’s ﷺ religion. [N4]",
+            "The early historical account describes him striking Abu Jahl with the bow. It also describes his remaining committed to Islam. The episode begins with family anger, but Hamzah’s place among the believers did not end when that confrontation was over. [N4]",
+            "Quraysh now had to reckon with an uncle who offered more than the protection of kinship. Hamzah shared the faith for which his nephew was being opposed. His acceptance brought a new source of confidence to the Muslims. [N4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/western-arabia-road-story.jpg",
+            "alt": "A road leading between the hills towards a town",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "N4",
+          "anchor": "story-2"
+        },
+        {
+          "title": "A prayer that left the door open",
+          "paragraphs": [
+            "Muhammad ﷺ prayed that Allah would strengthen Islam through whichever of two men was dearer to Him: Umar or Abu Jahl. The narration identifies Umar as the one through whom that prayer was answered. [N5]",
+            "Abu Jahl had appeared repeatedly as an opponent. Umar had also caused harm. Yet the prayer did not treat a person’s present hostility as proof that change could never come. [N1, N5]",
+            "The Quran’s call not to despair of Allah’s mercy gives a wider teaching about turning back to Him. It is placed here for reflection, not as a claim that this verse was the passage Umar heard at the moment of his conversion. [N6]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "N5",
+              "title": "Jami at-Tirmidhi 3681",
+              "meaning": "The Prophet ﷺ asked Allah to strengthen Islam through the dearer to Him of Umar or Abu Jahl.",
+              "context": "Al-Tirmidhi describes the report as hasan sahih gharib; the linked Darussalam grading is hasan."
+            },
+            {
+              "kind": "quran",
+              "ref": "N6",
+              "surah": 39,
+              "from": 53,
+              "to": 53,
+              "title": "Surah al-Zumar · 39:53",
+              "context": "A teaching about hope in Allah’s mercy. The chapter does not identify it as the cause or exact date of Umar’s conversion."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "The news reaches Umar’s door",
+          "paragraphs": [
+            "Umar accepted Islam. News spread, and a crowd gathered against him. His son Abdullah later remembered him inside the house, afraid of what the people would do. [N7]",
+            "Al-As ibn Wail, whose clan had an alliance with Umar’s, came to him. After hearing the threat, he declared his protection. He then went out to the crowd and turned them away. [N7]",
+            "This authenticated scene is worth keeping beside every account of Umar’s strength. Acceptance of Islam did not make him untouched by fear or independent of protection. He too needed someone able to stop a crowd at his door. [N7]",
+            "It also shows how an older alliance could shelter a new Muslim. The protection did not require al-As to share Umar’s new faith. In Makkah, belief and the means of keeping a person safe could follow different lines. [N7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/open-door-strength-part4.png",
+            "alt": "Sunlight entering an open Arabian household doorway",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "N7",
+              "title": "Sahih al-Bukhari 3864",
+              "meaning": "Abdullah ibn Umar remembered the threat against his father and al-As ibn Wail’s protection, which made the hostile crowd withdraw.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "The strength the companions remembered",
+          "paragraphs": [
+            "Abdullah ibn Masud remembered Umar’s acceptance as a turning point in the Muslims’ strength. His brief testimony preserves the effect on people who had already lived through the pressure. [N3]",
+            "It does not tell us that every enslaved believer was suddenly free, or that those seeking refuge could all return without danger. It tells us that the community gained strength. That change can be honoured without making the earlier suffering vanish from the story. [N3]",
+            "Hamzah’s kinship and resolve, and Umar’s new commitment, changed who stood beside Muhammad ﷺ. The men who had tried to isolate the message were now confronted by people they could not simply ignore. [N3, N4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/pact-gathering-story.jpg",
+            "alt": "Empty mats arranged for a gathering in a courtyard",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "N3",
+              "title": "Sahih al-Bukhari 3863",
+              "meaning": "Ibn Masud remembered the Muslims gaining strength after Umar accepted Islam.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "The believers who were already there",
+          "paragraphs": [
+            "Said and Fatimah had not waited for Umar’s permission to believe. Their commitment came first, during the years when his opposition made their own lives harder. Their story therefore reaches beyond the day their relative became a Muslim. [N1, N2]",
+            "Now Umar belonged to the community he had tried to resist. The change placed his strength beside people who had already suffered for the message. Ibn Masud’s memory of greater confidence belongs beside Said’s memory of the harm that came before it. [N1, N3]",
+            "These are two parts of one life, and neither needs to disappear. The early believers had room for someone who changed, while the surviving accounts still let the people he had hurt speak in their own names. [N1, N3]"
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "A stronger circle, a harder test",
+          "paragraphs": [
+            "The believers could take heart from new support, while still needing protection and refuge. Hamzah and Umar had joined them; others remained far away in Abyssinia, and the vulnerable still had to live among those who opposed them. [N3, N4, N8]",
+            "Quraysh would next turn pressure towards the families who continued to shelter Muhammad ﷺ. The coming boycott would reach beyond the people who had accepted Islam to relatives who refused to surrender him. [N8]",
+            "The next test would be felt in households: in buying food, arranging a marriage, speaking to a relative and deciding whether to help a neighbour whom others had ordered them to avoid. [N8]"
+          ],
+          "anchor": "story-7"
+        }
+      ],
+      "references": [
+        {
+          "id": "N1",
+          "title": "Sahih al-Bukhari 3862",
+          "note": "Said ibn Zayd remembered being restrained by Umar because of Islam before Umar’s own conversion.",
+          "url": "https://sunnah.com/bukhari:3862"
+        },
+        {
+          "id": "N2",
+          "title": "The Sealed Nectar · accounts of Umar’s conversion, pp. 69–71",
+          "note": "Historical family relationships and conversion narratives. The detailed sister’s-house and Ta Ha scene is not presented here as a sahih transcript, nor is a precise interval after Hamzah’s conversion asserted.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=69"
+        },
+        {
+          "id": "N3",
+          "title": "Sahih al-Bukhari 3863",
+          "note": "Ibn Masud’s testimony about strength after Umar accepted Islam. The short report does not authenticate every dramatic conversion narrative.",
+          "url": "https://sunnah.com/bukhari:3863"
+        },
+        {
+          "id": "N4",
+          "title": "Ibn Hisham · Hamzah’s acceptance of Islam",
+          "note": "Historical report from Ibn Ishaq, whose introductory transmission is through an unnamed man of Aslam. The Safa/bow episode is labelled historical, not given an unqualified sahih grading. No exact speech is quoted.",
+          "url": "https://www.islamweb.net/ar/library/content/58/319/",
+          "type": "Historical biography"
+        },
+        {
+          "id": "N5",
+          "title": "Jami at-Tirmidhi 3681",
+          "note": "Prayer for strength through Umar or Abu Jahl. Al-Tirmidhi: hasan sahih gharib; Darussalam grading on the linked page: hasan.",
+          "url": "https://sunnah.com/tirmidhi:3681",
+          "type": "Hadith · hasan (Darussalam)"
+        },
+        {
+          "id": "N6",
+          "title": "Quran 39:53",
+          "note": "The wider teaching of hope and repentance; not identified as the conversion passage.",
+          "url": "./quran.html#verse-39-53"
+        },
+        {
+          "id": "N7",
+          "title": "Sahih al-Bukhari 3864",
+          "note": "Abdullah ibn Umar’s report of his father’s fear, the crowd, and al-As ibn Wail’s protection.",
+          "url": "https://sunnah.com/bukhari:3864"
+        },
+        {
+          "id": "N8",
+          "title": "Sahih al-Bukhari 3882; historical boycott chronology",
+          "note": "The boycott is remembered in a later authenticated narration. The broad sequence into the next chapter does not make every event in this chapter occur within one fixed month.",
+          "url": "https://sunnah.com/bukhari:3882"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "hamzah",
+          "name": "Hamzah ibn Abdul-Muttalib",
+          "role": "An uncle who became a believer",
+          "relationship": "Paternal uncle of Muhammad ﷺ",
+          "storyAnchor": "story-2",
+          "refs": [
+            "N4"
+          ],
+          "paragraphs": [
+            "Hamzah’s acceptance of Islam brought the commitment of a close relative into the community.",
+            "The early historical report connects his acceptance with a confrontation after Abu Jahl’s abuse at Safa. The chapter marks the report’s historical status."
+          ],
+          "aliases": [
+            "Hamzah ibn Abdul-Muttalib",
+            "Hamzah"
+          ]
+        },
+        {
+          "id": "umar",
+          "name": "Umar ibn al-Khattab",
+          "role": "An opponent who joined the believers",
+          "relationship": "His acceptance strengthened the community",
+          "storyAnchor": "story-1",
+          "refs": [
+            "N1",
+            "N3",
+            "N7"
+          ],
+          "paragraphs": [
+            "Umar had opposed Muslims before becoming one himself. Said ibn Zayd remembered that harm.",
+            "After accepting Islam, Umar also faced threats. His son’s account preserves his need for protection alongside the community’s increased confidence."
+          ],
+          "aliases": [
+            "Umar ibn al-Khattab",
+            "Umar"
+          ]
+        },
+        {
+          "id": "said",
+          "name": "Said ibn Zayd",
+          "role": "An early believer who remembered coercion",
+          "relationship": "Husband of Fatimah bint al-Khattab",
+          "storyAnchor": "story-1",
+          "refs": [
+            "N1",
+            "N2"
+          ],
+          "paragraphs": [
+            "Said’s faith preceded Umar’s acceptance of Islam. His own testimony records Umar’s pressure on him.",
+            "His experience reminds us that a famous convert’s story includes people who had already borne the cost of belief."
+          ],
+          "aliases": [
+            "Said ibn Zayd"
+          ]
+        },
+        {
+          "id": "fatimah-khattab",
+          "name": "Fatimah bint al-Khattab",
+          "role": "A believer within Umar’s family",
+          "relationship": "Umar’s sister; wife of Said ibn Zayd",
+          "storyAnchor": "story-1",
+          "refs": [
+            "N2"
+          ],
+          "paragraphs": [
+            "Fatimah accepted Islam before Umar in the historical family account.",
+            "She is a different person from Fatimah, the daughter of Muhammad ﷺ. Her profile does not make every detail of the familiar conversion scene equally well authenticated."
+          ],
+          "aliases": [
+            "Fatimah bint al-Khattab"
+          ]
+        },
+        {
+          "id": "al-as",
+          "name": "Al-As ibn Wail",
+          "role": "The man who turned the crowd away",
+          "relationship": "A protector through an existing clan alliance",
+          "storyAnchor": "story-4",
+          "refs": [
+            "N7"
+          ],
+          "paragraphs": [
+            "Al-As declared protection for Umar and confronted those threatening him. The crowd withdrew.",
+            "The report illustrates how protection could operate through alliances without being a declaration of shared faith."
+          ],
+          "aliases": [
+            "Al-As ibn Wail",
+            "al-As ibn Wail",
+            "al-As"
+          ]
+        },
+        {
+          "id": "abdullah-umar",
+          "name": "Abdullah ibn Umar",
+          "role": "The son who preserved a household memory",
+          "relationship": "Son of Umar ibn al-Khattab",
+          "storyAnchor": "story-4",
+          "refs": [
+            "N7"
+          ],
+          "paragraphs": [
+            "Abdullah’s report remembers the threat at his father’s house.",
+            "It supplies a grounded scene from Umar’s acceptance of Islam, without requiring the chapter to reconstruct every step that led to it."
+          ],
+          "aliases": [
+            "Abdullah ibn Umar",
+            "His son Abdullah"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Hamzah ibn Abdul-Muttalib",
+          "An uncle who became a believer"
+        ],
+        [
+          "Umar ibn al-Khattab",
+          "An opponent who joined the believers"
+        ],
+        [
+          "Said ibn Zayd",
+          "An early believer who remembered coercion"
+        ],
+        [
+          "Fatimah bint al-Khattab",
+          "A believer within Umar’s family"
+        ],
+        [
+          "Al-As ibn Wail",
+          "The man who turned the crowd away"
+        ],
+        [
+          "Abdullah ibn Umar",
+          "The son who preserved a household memory"
+        ]
+      ],
+      "glance": {
+        "summary": "Hamzah and Umar joined the believers. The Muslims gained strength, while Umar’s own need for protection shows that hostility had not ended.",
+        "when": "Traditionally c. 616 CE; precise conversion scenes and dates vary",
+        "where": "Safa, family homes and the streets of Makkah",
+        "people": "Hamzah, Umar, Said, Fatimah bint al-Khattab, Abdullah ibn Umar and al-As",
+        "remember": "Increased strength did not mean an end to vulnerability",
+        "source": "Sahih al-Bukhari 3862–3864; Jami at-Tirmidhi 3681; early Seerah"
+      },
+      "connection": {
+        "title": "What changed—and what remained",
+        "note": "N1, N3–N5 and N7 support these contrasts; the guide is not an exact timeline.",
+        "steps": [
+          [
+            "Before",
+            "Umar had opposed people such as Said."
+          ],
+          [
+            "A new commitment",
+            "Hamzah and Umar accepted the message."
+          ],
+          [
+            "Strength",
+            "Ibn Masud remembered greater confidence."
+          ],
+          [
+            "Protection",
+            "Umar still needed the crowd turned away."
+          ]
+        ]
+      },
+      "reflections": [
+        "A person’s past harm should not be erased, even when their change is real.",
+        "Strength is more useful when it becomes protection for others."
+      ],
+      "question": "How can we welcome a person’s change while still listening to those they previously hurt?",
+      "deeper": [
+        {
+          "title": "Why not tell every detail of Umar’s famous conversion scene?",
+          "text": "The sister’s-house account is widely told in historical biography, but its detailed transmission needs separate assessment. This chapter centres the authenticated reports and does not present an exact speech, sword journey or verse range as certain."
+        },
+        {
+          "title": "Was Hamzah’s acceptance only family loyalty?",
+          "text": "The historical account connects his first public declaration with anger over his nephew’s treatment, then describes his continuing commitment to Islam. Kinship explains the immediate confrontation; it does not exhaust his life as a believer."
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "part": 4,
+      "slug": "the-boycott-and-the-people-who-endured-it",
+      "title": "The boycott and the people who endured it",
+      "lead": "When Muhammad’s ﷺ relatives would not surrender him, Quraysh tried to isolate their households. Food, trade and family ties became instruments of pressure—and people inside Makkah began to challenge the pact.",
+      "period": "Traditionally c. 616/617–619 CE · about three years",
+      "place": "Makkah and the quarter known as the Shib of Abu Talib",
+      "art": "seerah-art/boycott-valley-part4.png",
+      "artAlt": "Stone households in a rugged valley beside a nearly empty grain basket",
+      "sections": [
+        {
+          "title": "The pact reaches into the household",
+          "paragraphs": [
+            "Quraysh could not remove Muhammad ﷺ without confronting the relatives who protected him. A pact was made against Banu Hashim and Banu al-Muttalib: the pressure would fall on families, not only on individual converts. [B1, B2]",
+            "Trade and marriage ties were restricted. The demand was that his protectors give him up. The clans gathered with Abu Talib in the quarter remembered as his shib, a valley or enclosed neighbourhood among Makkah’s hills. [B1]",
+            "For those inside, an argument in the councils of Quraysh became the question of what could be bought and who would dare to deal with them. A family’s ordinary dealings with the town were now being used against it. [B1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/boycott-valley-part4.png",
+            "alt": "Stone households in a rugged valley beside a nearly empty grain basket",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "B1",
+          "anchor": "story-1"
+        },
+        {
+          "title": "Relatives who would not surrender him",
+          "paragraphs": [
+            "Abu Talib had cared for Muhammad ﷺ as a child. Now he continued to protect him through the hostility directed at his mission. Members of the two clans stood with that protection, including people who had not accepted Islam. Abu Lahab took the opposing side. [B1]",
+            "The distinction matters. The boycott was not a single enclosure containing every Muslim in Makkah, nor were all the people affected believers. It fell on the kinship groups who refused to abandon their relative. [B1, B2]",
+            "Khadijah shared these hard years with her husband. The household that had provided reassurance at the beginning of revelation now endured deprivation with the families around it. [B1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "alt": "A shaded household courtyard with woven mats and vessels",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "B1",
+          "anchor": "story-2"
+        },
+        {
+          "title": "When food becomes difficult to obtain",
+          "paragraphs": [
+            "Restrictions on buying and selling made food scarce and expensive. Historical accounts describe severe hunger and attempts to obtain provisions despite the pact. The pressure reached people whose only part in the dispute was belonging to the wrong household. [B1, B3]",
+            "A boycott is easy to describe as an agreement. For a family living through it, its force lies in repeated needs: another meal, another purchase, another relative who must decide whether to approach. The harm accumulates through ordinary life. [B1]",
+            "The Quran’s description of the demanding path places freeing a person and feeding someone in hunger beside faith, patience and mercy. Those teachings provide a moral lens for reading these years. They are not presented as a dated announcement that the pact had begun. [B4]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "B4",
+              "surah": 90,
+              "from": 12,
+              "to": 17,
+              "title": "Surah al-Balad · 90:12–17",
+              "context": "The demanding path of liberation, feeding, faith, patience and mercy. This is a teaching connection, not a claim about the precise occasion of revelation."
+            }
+          ],
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "B1",
+          "anchor": "story-3"
+        },
+        {
+          "title": "Food for Khadijah",
+          "paragraphs": [
+            "Hakim ibn Hizam was Khadijah’s nephew. A historical account describes him trying to bring wheat to her while she was with the families in the shib. Abu Jahl tried to stop it. Abu al-Bakhtari objected to preventing a man from bringing his aunt her food. [B3]",
+            "The scene shows that the pact did not make every person outside the quarter indifferent. Kinship could still move someone to carry provisions, while enforcing the boycott required others to intervene in that act of care. [B3]",
+            "Hakim’s connection here is a family one, and this action is not presented as evidence that he had already accepted Islam. The history contains different reasons for helping; the help still mattered to the household that needed food. [B3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/pilgrim-water-story.png",
+            "alt": "Clay water jars and provisions in an empty shaded setting",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "B3",
+          "anchor": "story-4"
+        },
+        {
+          "title": "One person finds others willing to act",
+          "paragraphs": [
+            "Hisham ibn Amr worked to bring the pact to an end. He approached Zuhayr ibn Abi Umayyah, whose mother belonged to Abdul-Muttalib’s family. The relatives enduring the boycott were also Zuhayr’s maternal kin. [B5]",
+            "One man alone might be dismissed. Hisham sought others, including al-Mutim ibn Adi, Abu al-Bakhtari and Zamah ibn al-Aswad. They agreed to challenge the document together. [B5]",
+            "Their action moved the objection out of private sympathy. People who disliked the suffering now had to be prepared to say so where the pact was defended. Solidarity needed more than one person quietly wishing that someone else would end it. [B5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/pact-gathering-story.jpg",
+            "alt": "Mats prepared for a gathering in a quiet Arabian courtyard",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "B5",
+          "anchor": "story-5"
+        },
+        {
+          "title": "The pact is challenged",
+          "paragraphs": [
+            "Zuhayr spoke publicly against the boycott. Abu Jahl resisted, but the men who had agreed together supported the challenge. Al-Mutim moved to have the document torn up. The pact lost the acceptance it needed to continue. [B5]",
+            "The historical chronology places the end of the boycott around 619 CE, after roughly three years. Exact calendar conversions and descriptions of its duration differ. The important change for the households was that their isolation could end. [B1]",
+            "The account does not require us to pretend that everyone involved had become Muslim. Some of those who helped break the boycott acted without sharing the faith of the people they were protecting. [B1, B5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/boycott-valley-part4.png",
+            "alt": "Stone households in a rugged valley beside a nearly empty grain basket",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "B5",
+          "anchor": "story-6"
+        },
+        {
+          "title": "A place remembered years later",
+          "paragraphs": [
+            "Long after these years, Muhammad ﷺ spoke of the place where Quraysh had pledged themselves against his people. Sahih al-Bukhari preserves that memory at Khaif Bani Kinanah. The boycott had become part of the geography of a life remembered. [B2]",
+            "He also remembered al-Mutim’s standing. After Badr, he said he would have released the captives for him if he had been alive to ask. That later report honours a debt of regard; it does not by itself narrate every step of al-Mutim’s actions during the boycott. [B6]",
+            "The two reports belong to later moments. They show that the years of pressure, and people connected with protection, were not forgotten when the balance of power changed. [B2, B6]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "B2",
+              "title": "Sahih al-Bukhari 3882",
+              "meaning": "The Prophet ﷺ later identified the place where the Makkan opponents had pledged themselves against his people.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            },
+            {
+              "kind": "hadith",
+              "ref": "B6",
+              "title": "Sahih al-Bukhari 3139",
+              "meaning": "Speaking of the captives after Badr, the Prophet ﷺ expressed the regard he would have shown al-Mutim had he been alive to ask for them.",
+              "context": "A later authenticated statement; it is not used as the sole source for the historical account of the boycott’s ending."
+            }
+          ],
+          "anchor": "story-7"
+        },
+        {
+          "title": "Leaving the quarter, carrying the years",
+          "paragraphs": [
+            "The pact had ended. The families could emerge from the isolation imposed on them. But ending an agreement did not return the years they had spent under its pressure, and it did not bring the opposition to the message to a final close. [B1]",
+            "Part 4 has followed different forms of help: a person freed, an attacker pushed away, a king hearing refugees, a crowd turned back, food carried to a relative, and people joining to challenge a pact. None of those acts explains the whole story alone. Together they show how endurance was sustained by relationships. [B2, B3, B5, B6]",
+            "The next part begins with loss. Khadijah and Abu Talib, whose care and protection have accompanied this story from its earlier chapters, would die. The search for a place where the message could be heard would continue beyond Makkah. [B7]"
+          ],
+          "anchor": "story-8"
+        }
+      ],
+      "references": [
+        {
+          "id": "B1",
+          "title": "The Sealed Nectar · general social boycott, pp. 75–77",
+          "note": "Historical outline of the pact, the two clans, Khadijah and the shib. Approximate dates c. 616/617–619 CE; not every Muslim was confined and not every affected relative was Muslim. The document’s reported destruction by insects is not asserted here as an independently authenticated sahih event.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=75"
+        },
+        {
+          "id": "B2",
+          "title": "Sahih al-Bukhari 3882",
+          "note": "A later remembrance of the place where opponents made their pact. This brief authenticated report supports the boycott’s memory but does not supply every historical detail.",
+          "url": "https://sunnah.com/bukhari:3882"
+        },
+        {
+          "id": "B3",
+          "title": "Ibn Sayyid al-Nas · Uyun al-Athar, the clans in the shib",
+          "note": "Historical account of Hakim carrying wheat to his aunt Khadijah and the confrontation with Abu Jahl. No exact dialogue, quantity or conversion date is inferred.",
+          "url": "https://islamweb.net/ar/library/content/1048/90/",
+          "type": "Historical biography"
+        },
+        {
+          "id": "B4",
+          "title": "Quran 90:12–17",
+          "note": "Liberation, feeding in hunger, faith, patience and mercy; included as teaching, without attaching an exact revelation date to the boycott.",
+          "url": "./quran.html#verse-90-12"
+        },
+        {
+          "id": "B5",
+          "title": "The economic and social blockade · its revocation",
+          "note": "Historical account drawing on the early Seerah tradition: Hisham’s efforts, Zuhayr’s kinship, and the group challenging the pact. Direct speeches are paraphrased briefly rather than reconstructed.",
+          "url": "https://www.islamweb.net/en/article/154570/the-economic-and-social-blockade-towards-the-end-of-the-seventh-year-of-prophethood-%E2%80%93-i",
+          "type": "Historical biography"
+        },
+        {
+          "id": "B6",
+          "title": "Sahih al-Bukhari 3139",
+          "note": "Jubayr ibn Mutim reports the Prophet’s ﷺ statement about his father and the captives. The statement is later than the Makkan boycott.",
+          "url": "https://sunnah.com/bukhari:3139"
+        },
+        {
+          "id": "B7",
+          "title": "The Sealed Nectar · the Year of Grief, pp. 78–80",
+          "note": "The deaths of Abu Talib and Khadijah lead into the next part. No single exact order or interval between their deaths is fixed here.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=78"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "abu-talib",
+          "name": "Abu Talib",
+          "role": "The uncle who continued to protect him",
+          "relationship": "Guardian in childhood; protector during the mission",
+          "storyAnchor": "story-1",
+          "refs": [
+            "B1"
+          ],
+          "paragraphs": [
+            "Abu Talib refused to surrender his nephew despite the pressure on their clan.",
+            "His protection is distinguished from accepting Islam; those who stood against the boycott did not all share one belief."
+          ],
+          "aliases": [
+            "Abu Talib"
+          ]
+        },
+        {
+          "id": "khadijah",
+          "name": "Khadijah",
+          "role": "The wife who shared the hardship",
+          "relationship": "An early believer and the heart of his household",
+          "storyAnchor": "story-2",
+          "refs": [
+            "B1",
+            "B3"
+          ],
+          "paragraphs": [
+            "Khadijah lived through the boycott with Muhammad ﷺ. Her nephew Hakim’s effort to bring her food gives the hardship a household setting.",
+            "Her death lies ahead in Part 5, after years in which her care has been central to the story."
+          ],
+          "aliases": [
+            "Khadijah"
+          ]
+        },
+        {
+          "id": "hakim",
+          "name": "Hakim ibn Hizam",
+          "role": "A nephew who tried to bring provisions",
+          "relationship": "Khadijah’s nephew",
+          "storyAnchor": "story-4",
+          "refs": [
+            "B3"
+          ],
+          "paragraphs": [
+            "Hakim’s attempt to bring wheat to his aunt is preserved in the historical account.",
+            "The act is placed in its family context, without assuming that he had already become Muslim."
+          ],
+          "aliases": [
+            "Hakim ibn Hizam"
+          ]
+        },
+        {
+          "id": "hisham",
+          "name": "Hisham ibn Amr",
+          "role": "The organiser who found others willing to object",
+          "relationship": "Worked to end the pact",
+          "storyAnchor": "story-5",
+          "refs": [
+            "B5"
+          ],
+          "paragraphs": [
+            "Hisham approached men inside Makkah and built support for challenging the boycott.",
+            "His role shows how an objection could become effective when people agreed to act together."
+          ],
+          "aliases": [
+            "Hisham ibn Amr"
+          ]
+        },
+        {
+          "id": "zuhayr",
+          "name": "Zuhayr ibn Abi Umayyah",
+          "role": "A relative who challenged the pact publicly",
+          "relationship": "His mother was Atikah bint Abdul-Muttalib",
+          "storyAnchor": "story-5",
+          "refs": [
+            "B5"
+          ],
+          "paragraphs": [
+            "Zuhayr’s maternal family included those suffering under the boycott. He joined the effort to revoke it and spoke publicly.",
+            "His action belongs to the historical Seerah account; the chapter does not reconstruct his speech word for word."
+          ],
+          "aliases": [
+            "Zuhayr ibn Abi Umayyah"
+          ]
+        },
+        {
+          "id": "mutim",
+          "name": "Al-Mutim ibn Adi",
+          "role": "A participant in ending the boycott",
+          "relationship": "A Makkan notable remembered with regard",
+          "storyAnchor": "story-5",
+          "refs": [
+            "B5",
+            "B6"
+          ],
+          "paragraphs": [
+            "Al-Mutim was among those who challenged the pact in the historical account.",
+            "A later sahih report preserves the Prophet’s ﷺ regard for him, while remaining distinct from the detailed history of the boycott."
+          ],
+          "aliases": [
+            "Al-Mutim ibn Adi",
+            "al-Mutim ibn Adi",
+            "Al-Mutim",
+            "al-Mutim"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Abu Talib",
+          "The uncle who continued to protect him"
+        ],
+        [
+          "Khadijah",
+          "The wife who shared the hardship"
+        ],
+        [
+          "Hakim ibn Hizam",
+          "A nephew who tried to bring provisions"
+        ],
+        [
+          "Hisham ibn Amr",
+          "The organiser who found others willing to object"
+        ],
+        [
+          "Zuhayr ibn Abi Umayyah",
+          "A relative who challenged the pact publicly"
+        ],
+        [
+          "Al-Mutim ibn Adi",
+          "A participant in ending the boycott"
+        ]
+      ],
+      "glance": {
+        "summary": "The boycott targeted the clans protecting Muhammad ﷺ. Families endured restrictions and hunger while relatives and other people in Makkah worked to break the pact.",
+        "when": "Approximately c. 616/617–619 CE; traditionally about three years",
+        "where": "The shib associated with Abu Talib and the wider town",
+        "people": "Abu Talib, Khadijah, Hakim, Hisham, Zuhayr and al-Mutim",
+        "remember": "Shared protection did not always mean shared belief",
+        "source": "Quran 90:12–17; Sahih al-Bukhari 3882 and 3139; historical Seerah"
+      },
+      "connection": {
+        "title": "How a pact loses its hold",
+        "note": "B1, B3 and B5 are historical accounts; the later authenticated memory is B2.",
+        "steps": [
+          [
+            "Pressure",
+            "Trade and family dealings become weapons."
+          ],
+          [
+            "Care",
+            "Provisions are carried to a relative."
+          ],
+          [
+            "Cooperation",
+            "Hisham finds others willing to object."
+          ],
+          [
+            "Public action",
+            "The pact is challenged and brought to an end."
+          ]
+        ]
+      },
+      "reflections": [
+        "Private sympathy matters more when it becomes practical help.",
+        "It is possible to recognise the good someone did without pretending all beliefs or actions were the same."
+      ],
+      "question": "What turns concern for an isolated household into support they can actually use?",
+      "deeper": [
+        {
+          "title": "What does shib mean here?",
+          "text": "A shib is a valley or pass, and the name here also denotes a quarter associated with Abu Talib. The illustration is conceptual; it is not a surveyed reconstruction of the neighbourhood."
+        },
+        {
+          "title": "What about the document and the insects?",
+          "text": "That detail appears in historical Seerah accounts with transmissions requiring separate assessment. The main narrative centres the boycott and the human effort to revoke it; it does not present every familiar detail as an authenticated sahih narration."
+        },
+        {
+          "title": "Did the boycott include every Muslim?",
+          "text": "The pact targeted Banu Hashim and Banu al-Muttalib because they sheltered the Prophet ﷺ. The affected kinship groups and the Muslim community were overlapping groups, not identical lists."
         }
       ]
     }
