@@ -43,7 +43,10 @@
       "title": "Loss, hope and a place of refuge",
       "period": "c. 619–622 CE",
       "purpose": "Personal loss and the opening towards Madinah.",
-      "available": false
+      "available": true,
+      "art": "seerah-art/yathrib-garden-part5.png",
+      "artAlt": "Date palms and an open household doorway in a quiet oasis garden",
+      "artCaption": "A welcome taking root in Yathrib"
     },
     {
       "number": 6,
@@ -5518,6 +5521,1655 @@
         {
           "title": "Did the boycott include every Muslim?",
           "text": "The pact targeted Banu Hashim and Banu al-Muttalib because they sheltered the Prophet ﷺ. The affected kinship groups and the Muslim community were overlapping groups, not identical lists."
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "part": 5,
+      "slug": "loss-and-the-road-to-taif",
+      "title": "Loss and the road to Ta’if",
+      "lead": "The boycott ended, but relief did not last. Khadijah and Abu Talib died, leaving two different absences in Muhammad’s ﷺ life. Beyond Makkah, the search for support led to one of his hardest days.",
+      "period": "Around 619–620 CE · the period remembered as the Year of Grief",
+      "place": "Makkah and Ta’if",
+      "art": "seerah-art/taif-orchard-part5.png",
+      "artAlt": "A rocky highland path beside a shaded orchard wall near Taif",
+      "sections": [
+        {
+          "title": "The people who had stood beside him",
+          "paragraphs": [
+            "Khadijah had been there when the first revelation frightened him. Abu Talib had sheltered him from childhood and refused to surrender him when Quraysh demanded it. Their help was different, but both had stood close through years of pressure. [L1, L2]",
+            "After the boycott came their deaths. The broad chronology places these losses around the tenth year of the mission. Accounts differ about which death came first and the interval between them; the loss of both belongs to the same difficult period. [L2]",
+            "One absence reached into the home he had shared with his wife and children. The other removed a protector whose name had made hostile men hesitate. The end of the boycott had not brought the settled safety the household might have hoped for. [L1, L2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "alt": "A quiet household courtyard with woven mats and clay vessels",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "At Abu Talib’s bedside",
+          "paragraphs": [
+            "Muhammad ﷺ went to Abu Talib as death approached. Abu Jahl and Abdullah ibn Abi Umayyah were there. He asked his uncle to declare that none was worthy of worship except Allah, while the other men pressed him to remain with the religion of Abdul-Muttalib. [L3]",
+            "Abu Talib did not make the declaration his nephew urged upon him. The uncle’s protection had been real, but protection and acceptance of the message were not the same. [L3]",
+            "The Quran’s words about guidance place a limit beside the love of a close relative. Muhammad ﷺ could invite and care, but could not place faith in another person’s heart. [L4]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "L3",
+              "title": "Sahih al-Bukhari 3884",
+              "meaning": "At Abu Talib’s deathbed, the Prophet ﷺ urged him to affirm Allah’s oneness while others pressed him to retain his ancestral religion.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            },
+            {
+              "kind": "quran",
+              "ref": "L4",
+              "surah": 28,
+              "from": 56,
+              "to": 56,
+              "title": "Surah al-Qasas · 28:56",
+              "context": "The narration connects this verse with Abu Talib. No exact interval between every related revelation is reconstructed."
+            }
+          ],
+          "anchor": "story-2"
+        },
+        {
+          "title": "Khadijah was not forgotten",
+          "paragraphs": [
+            "Khadijah’s death did not end her place in his life. Years later, Aishah noticed how often he spoke about her. When a sheep was slaughtered, portions were sent to Khadijah’s friends. The relationships around his first wife still received his care. [L5]",
+            "Aishah had never met her. Yet she knew that Khadijah’s name, her children and her friendships remained part of the household’s memory. The woman who first reassured him had not become a name mentioned only when the story of revelation was told. [L5]",
+            "Another day, Halah bint Khuwaylid, Khadijah’s sister, asked permission to enter. Her manner of asking brought Khadijah back to his mind. A familiar voice at a doorway could reach across the years. [L6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/wrapped-covering-part3.png",
+            "alt": "A folded covering in a quiet household setting",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "L5",
+              "title": "Sahih al-Bukhari 3818",
+              "meaning": "Aishah remembered his frequent mention of Khadijah and his gifts of meat to her friends.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            },
+            {
+              "kind": "hadith",
+              "ref": "L6",
+              "title": "Sahih al-Bukhari 3821",
+              "meaning": "Halah’s request to enter reminded him of her sister Khadijah.",
+              "context": "A later household memory, not a scene dated to the days immediately after Khadijah’s death."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "A household continues",
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "L12",
+          "paragraphs": [
+            "Sawdah bint Zamah entered the household after Khadijah’s death. She was an early believer who had known migration to Abyssinia with her husband, al-Sakran ibn Amr, and then widowhood. She brought a life of her own into the marriage. [L12]",
+            "Her arrival did not make Khadijah forgotten. The later memories of gifts to Khadijah’s friends and the recognition of Halah’s voice belong beside the continuing life of the family. Remembering one wife did not mean the story of the household had ended with her. [L5, L6, L12]",
+            "Sawdah would remain part of that story in Madinah. Aishah later narrated an arrangement in which Sawdah gave her turn to her. That is a later household event, not something placed on the day of this marriage. [L13]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "alt": "A quiet household courtyard in warm natural light",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-4"
+        },
+        {
+          "title": "A road into the highlands",
+          "paragraphs": [
+            "With Abu Talib gone, Makkah offered less protection. Muhammad ﷺ went to Ta’if, seeking a hearing and support among Thaqif. Zayd ibn Harithah accompanied him in the historical Seerah account. [L2]",
+            "The journey carried the message beyond the town whose leaders had tried to silence it. But the men he approached did not give the support he sought. The early historical account describes abuse and people driving him away. [L2, L7]",
+            "Ta’if would not become the refuge he needed. He had left Makkah looking for an opening; now he had to leave this town too, without the welcome he had sought. [L7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/taif-orchard-part5.png",
+            "alt": "A rocky highland path beside a shaded orchard wall near Taif",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "L7",
+          "anchor": "story-5"
+        },
+        {
+          "title": "The day he remembered as hardest",
+          "paragraphs": [
+            "Years later, Aishah asked whether he had known a day harder than Uhud. He answered by recalling the rejection connected with Ibn Abd Yalil and the people he had approached. He had left overwhelmed with sorrow, only becoming fully aware of his surroundings at Qarn al-Thaalib. [L8]",
+            "Then Jibril called to him. The angel of the mountains offered to bring the two mountains together over the people. Muhammad ﷺ declined. He hoped that among their descendants would be people who worshipped Allah alone. [L8]",
+            "His answer looked beyond the men who had refused him. The day’s suffering was not denied; he himself named its weight. Yet he did not make that moment of rejection the final judgement on everyone who might come after them. [L8]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "L8",
+              "title": "Sahih al-Bukhari 3231",
+              "meaning": "In his later answer to Aishah, the Prophet ﷺ recalled deep sorrow after rejection and chose hope for future believers over the destruction offered by the angel of the mountains.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "Returning under protection",
+          "paragraphs": [
+            "The return to Makkah still required protection. Al-Mutim ibn Adi granted it, and the historical account describes his family helping make that protection public. The town he re-entered had not become welcoming; a man willing to stand behind him made a difference. [L9]",
+            "Al-Mutim had already appeared among the men opposing the boycott. His help did not depend on his accepting Islam. It belonged to the network of obligations and choices through which a threatened person could enter his own town. [L9]",
+            "Later, after Badr, Muhammad ﷺ expressed the regard he would have shown al-Mutim had he been alive to ask for the captives’ release. That later authenticated statement preserves his regard without turning every detail of the return into a sahih narration. [L10]"
+          ],
+          "illustration": {
+            "src": "seerah-art/western-arabia-road-story.jpg",
+            "alt": "An open road between the hills of western Arabia",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "L9",
+          "anchor": "story-7"
+        },
+        {
+          "title": "Grief did not close every road",
+          "paragraphs": [
+            "Khadijah’s place could not be filled by a new protector, nor could Abu Talib’s death be answered simply by finding someone willing to grant safe entry. These were different losses in a life whose work still continued. [L2, L5, L9]",
+            "The search for a hearing went on. Visitors came to Makkah, people returned to their tribes, and the message could travel with them. Ta’if had refused him, but it was not the last community he would address. [L2]",
+            "The next chapters follow reassurance through the Night Journey and the people of Yathrib beginning to respond. They do not erase this period’s sorrow. They carry the story forward from it. [L2]"
+          ],
+          "anchor": "story-8"
+        }
+      ],
+      "references": [
+        {
+          "id": "L1",
+          "title": "Sahih al-Bukhari 3",
+          "note": "Khadijah’s reassurance at the beginning of revelation; recalled from Part 3 rather than retold as a new event.",
+          "url": "https://sunnah.com/bukhari:3"
+        },
+        {
+          "id": "L2",
+          "title": "The Sealed Nectar · the Year of Grief and the call beyond Makkah",
+          "note": "Historical chronology, the differing roles of the two losses, and the journey beyond Makkah. Exact order and intervals between the deaths are not fixed here.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=78"
+        },
+        {
+          "id": "L3",
+          "title": "Sahih al-Bukhari 3884",
+          "note": "The deathbed invitation to Abu Talib. The source distinguishes his protection from accepting Islam.",
+          "url": "https://sunnah.com/bukhari:3884"
+        },
+        {
+          "id": "L4",
+          "title": "Quran 28:56",
+          "note": "Guidance is Allah’s; connected to Abu Talib in the narration, without forcing a complete chronology of related verses.",
+          "url": "./quran.html#verse-28-56"
+        },
+        {
+          "id": "L5",
+          "title": "Sahih al-Bukhari 3818",
+          "note": "Aishah’s later memory of Khadijah being mentioned and her friends receiving gifts.",
+          "url": "https://sunnah.com/bukhari:3818"
+        },
+        {
+          "id": "L6",
+          "title": "Sahih al-Bukhari 3821",
+          "note": "Halah’s visit and the recognition of Khadijah’s manner of asking permission. This belongs to a later period.",
+          "url": "https://sunnah.com/bukhari:3821"
+        },
+        {
+          "id": "L7",
+          "title": "Ibn Ishaq’s account of the journey to Ta’if",
+          "note": "Historical account preserved in the early Seerah tradition. Details of the crowd and journey are not given the same grading as L8. The famous long garden supplication has a transmission problem and is not quoted as authenticated.",
+          "url": "https://hadithunlocked.com/history/2/24",
+          "type": "Historical biography"
+        },
+        {
+          "id": "L8",
+          "title": "Sahih al-Bukhari 3231",
+          "note": "Aishah’s question about the hardest day, the rejection, sorrow, the angel of the mountains and the hope for descendants. The report does not supply every detail of the familiar orchard narrative.",
+          "url": "https://sunnah.com/bukhari:3231"
+        },
+        {
+          "id": "L9",
+          "title": "The return under al-Mutim’s protection",
+          "note": "Historical account of entry into Makkah after Ta’if; distinguished from the later authenticated statement in L10.",
+          "url": "https://sirah-atlas.com/en/articles/the-trial-in-taif",
+          "type": "Historical biography"
+        },
+        {
+          "id": "L10",
+          "title": "Sahih al-Bukhari 3139",
+          "note": "The later statement concerning al-Mutim and the Badr captives; it is not itself a detailed report of the Ta’if return.",
+          "url": "https://sunnah.com/bukhari:3139"
+        },
+        {
+          "id": "L11",
+          "title": "Assessment of the well-known Ta’if supplication",
+          "note": "The source discusses disconnected transmission and al-Albani’s weakening of the report. It is not reproduced as established prophetic wording.",
+          "url": "https://www.islamweb.com/ar/fatwa/52427/",
+          "type": "Transmission assessment"
+        },
+        {
+          "id": "L12",
+          "title": "The Sealed Nectar · marriage to Sawdah",
+          "note": "Historical account of Sawdah’s early faith, migration, widowhood and marriage after Khadijah. No precise interval or invented domestic scene is supplied.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=81",
+          "type": "Historical biography"
+        },
+        {
+          "id": "L13",
+          "title": "Sahih al-Bukhari 5212",
+          "note": "Aishah’s later account of Sawdah giving her turn. It establishes a later household arrangement, not the date of the Makkan marriage.",
+          "url": "https://sunnah.com/bukhari:5212"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "khadijah",
+          "name": "Khadijah",
+          "role": "The wife whose care remained remembered",
+          "relationship": "First wife and an early believer",
+          "storyAnchor": "story-1",
+          "refs": [
+            "L1",
+            "L5"
+          ],
+          "paragraphs": [
+            "Khadijah reassured him when revelation began and shared the years of pressure.",
+            "After her death, her name and her friends remained part of his care."
+          ],
+          "aliases": [
+            "Khadijah"
+          ]
+        },
+        {
+          "id": "abu-talib",
+          "name": "Abu Talib",
+          "role": "The uncle whose protection had sheltered him",
+          "relationship": "Guardian from childhood",
+          "storyAnchor": "story-1",
+          "refs": [
+            "L2",
+            "L3"
+          ],
+          "paragraphs": [
+            "Abu Talib’s protection had restrained opponents of his nephew.",
+            "The deathbed narration distinguishes that protection from acceptance of Islam."
+          ],
+          "aliases": [
+            "Abu Talib"
+          ]
+        },
+        {
+          "id": "aishah",
+          "name": "Aishah",
+          "role": "The wife who preserved memories and questions",
+          "relationship": "A later narrator of these accounts",
+          "storyAnchor": "story-3",
+          "refs": [
+            "L5",
+            "L6",
+            "L8"
+          ],
+          "paragraphs": [
+            "Aishah had not met Khadijah, but remembered how often she was mentioned.",
+            "Her question also preserved the Prophet’s ﷺ recollection of the hardest day."
+          ],
+          "aliases": [
+            "Aishah"
+          ]
+        },
+        {
+          "id": "halah",
+          "name": "Halah bint Khuwaylid",
+          "role": "A sister whose voice brought back a memory",
+          "relationship": "Khadijah’s sister",
+          "storyAnchor": "story-3",
+          "refs": [
+            "L6"
+          ],
+          "paragraphs": [
+            "Halah’s manner of asking permission to enter reminded him of Khadijah.",
+            "The scene is a later memory of loss, not an account of the funeral or the first days of grief."
+          ],
+          "aliases": [
+            "Halah bint Khuwaylid"
+          ]
+        },
+        {
+          "id": "zayd",
+          "name": "Zayd ibn Harithah",
+          "role": "The companion on the highland journey",
+          "relationship": "A trusted member of his household",
+          "storyAnchor": "story-5",
+          "refs": [
+            "L2"
+          ],
+          "paragraphs": [
+            "Zayd accompanies the Ta’if journey in the historical Seerah account.",
+            "His presence is not attributed to the shorter Sahih al-Bukhari account, which centres the rejection and the response."
+          ],
+          "aliases": [
+            "Zayd ibn Harithah"
+          ]
+        },
+        {
+          "id": "mutim",
+          "name": "Al-Mutim ibn Adi",
+          "role": "A man who offered safe entry",
+          "relationship": "A Makkan notable who also opposed the boycott",
+          "storyAnchor": "story-7",
+          "refs": [
+            "L9",
+            "L10"
+          ],
+          "paragraphs": [
+            "Al-Mutim granted protection for the return in the historical account.",
+            "A later sahih report records the Prophet’s ﷺ regard for him."
+          ],
+          "aliases": [
+            "Al-Mutim ibn Adi",
+            "al-Mutim ibn Adi",
+            "Al-Mutim",
+            "al-Mutim"
+          ]
+        },
+        {
+          "id": "sawdah",
+          "name": "Sawdah bint Zamah",
+          "role": "An early believer who entered the household",
+          "relationship": "A wife after Khadijah’s death",
+          "storyAnchor": "story-4",
+          "refs": [
+            "L12",
+            "L13"
+          ],
+          "paragraphs": [
+            "Sawdah had experienced the refuge in Abyssinia and widowhood before marrying the Prophet ﷺ.",
+            "Her life in the household continued into Madinah; the later arrangement narrated by Aishah belongs to that later period."
+          ],
+          "aliases": [
+            "Sawdah bint Zamah",
+            "Sawdah"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Khadijah",
+          "The wife whose care remained remembered"
+        ],
+        [
+          "Abu Talib",
+          "The uncle whose protection had sheltered him"
+        ],
+        [
+          "Aishah",
+          "The wife who preserved memories and questions"
+        ],
+        [
+          "Halah bint Khuwaylid",
+          "A sister whose voice brought back a memory"
+        ],
+        [
+          "Zayd ibn Harithah",
+          "The companion on the highland journey"
+        ],
+        [
+          "Al-Mutim ibn Adi",
+          "A man who offered safe entry"
+        ],
+        [
+          "Sawdah bint Zamah",
+          "An early believer who entered the household"
+        ]
+      ],
+      "glance": {
+        "summary": "Two close losses were followed by rejection at Ta’if. The account follows family memory, the search for protection, and hope that reached beyond one painful day.",
+        "when": "Around 619–620 CE; the order of the two deaths is disputed",
+        "where": "Makkah, Ta’if and the return journey",
+        "people": "Khadijah, Abu Talib, Sawdah, Zayd, al-Mutim, Halah and Aishah",
+        "remember": "Care, protection and guidance are distinct; sorrow does not erase hope",
+        "source": "Quran 28:56; Bukhari 3884, 3818, 3821 and 3231; historical Seerah"
+      },
+      "connection": {
+        "title": "Two losses, different kinds of support",
+        "note": "L1–L10 distinguish household care, clan protection and the later return.",
+        "steps": [
+          [
+            "Khadijah",
+            "A wife, mother and early believer whose friendships remained honoured."
+          ],
+          [
+            "Abu Talib",
+            "An uncle whose protection had restrained opponents."
+          ],
+          [
+            "Ta’if",
+            "A search for support that met rejection."
+          ],
+          [
+            "A return",
+            "Al-Mutim offered protection without sharing the faith."
+          ]
+        ]
+      },
+      "reflections": [
+        "Remembering someone can include caring for the people they loved.",
+        "Hope need not mean pretending that a day was easy."
+      ],
+      "question": "How can we honour someone’s place in our life without expecting another person to replace them?",
+      "deeper": [
+        {
+          "title": "Why not give the exact order of the deaths?",
+          "text": "Historical accounts differ over order and intervals. The chapter retains the broad period without assembling disputed dates into a single certain timeline."
+        },
+        {
+          "title": "What about the famous Ta’if supplication?",
+          "text": "Its wording is moving and widely circulated, but the transmitted routes have weaknesses. L11 identifies the assessment. The chapter centres Bukhari 3231 instead of presenting that long supplication as authenticated."
+        },
+        {
+          "title": "Is the al-Aqabah in the Ta’if narration the later pledge?",
+          "text": "No. The wording in the account of the rejection must not be confused with the pledges near Mina by the people of Yathrib in Chapter 19."
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "part": 5,
+      "slug": "the-night-journey-and-the-gift-of-prayer",
+      "title": "The Night Journey and the gift of prayer",
+      "lead": "From the Sacred Mosque to al-Aqsa, and through the ascent described in hadith, the story opens beyond the limits of Makkah. At its centre is a gift carried back into ordinary life: the five daily prayers.",
+      "period": "Before the Hijrah · the exact date is disputed",
+      "place": "Makkah and Jerusalem; the ascent described in hadith",
+      "art": "seerah-art/night-journey-setting-part5.png",
+      "artAlt": "An empty stone courtyard on a Jerusalem hillside under a natural night sky",
+      "sections": [
+        {
+          "title": "A night named in the Quran",
+          "paragraphs": [
+            "The Quran begins the account by glorifying Allah, who took His servant by night from the Sacred Mosque to the Farthest Mosque, whose surroundings He had blessed. The journey was to show him signs. [J1]",
+            "The servant is Muhammad ﷺ. The account begins with what Allah did, rather than with a traveller planning a route or gathering the means to cross it. The distance separating Makkah and Jerusalem was not the measure of Allah’s power. [J1]",
+            "Al-Isra names the Night Journey. Al-Miraj names the ascent described in the hadith accounts. The Quran’s brief announcement and those fuller narrations belong beside each other, while remaining distinct sources with different levels of detail. [J1, J2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/night-journey-setting-part5.png",
+            "alt": "An empty stone courtyard on a Jerusalem hillside under a natural night sky",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "J1",
+              "surah": 17,
+              "from": 1,
+              "to": 1,
+              "title": "Surah al-Isra · 17:1",
+              "context": "The Quran’s statement of the Night Journey. The fuller ascent narrative is read from the hadith, not inserted into this verse."
+            }
+          ],
+          "anchor": "story-1"
+        },
+        {
+          "title": "From Makkah to Bayt al-Maqdis",
+          "paragraphs": [
+            "Anas ibn Malik transmitted the account of al-Buraq being brought, the journey to Bayt al-Maqdis in Jerusalem, and two units of prayer there. Jibril accompanied Muhammad ﷺ. [J2]",
+            "The narration then tells of milk and wine being offered, and the choice of milk. The journey was not simply a movement between two cities: its encounters and choices belonged to what he was shown. [J2]",
+            "The places connect this mission with the history of revelation. Jerusalem enters the life story directly, while the sacred geography reaches beyond the town where Quraysh had tried to confine the message. [J1, J2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/western-arabia-road-story.jpg",
+            "alt": "A road between rocky hills, used as an illustration of earthly distance",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "J2",
+              "title": "Sahih Muslim 162a",
+              "meaning": "Anas’s narration describes al-Buraq, prayer at Bayt al-Maqdis, the choice of milk and the ascent with Jibril.",
+              "context": "Original summary of this narration. The artwork shows an earthly setting only, without depicting al-Buraq, angels or the unseen."
+            }
+          ],
+          "anchor": "story-2"
+        },
+        {
+          "title": "Welcomed among the prophets",
+          "paragraphs": [
+            "The ascent account transmitted by Malik ibn Sasaa describes Jibril requesting entry at the heavens and Muhammad ﷺ being welcomed. The prophets he encountered included Adam, Isa and Yahya, Yusuf, Idris, Harun, Musa and Ibrahim. [J3]",
+            "These were not the hostile gatherings of Makkah. The greeting of the earlier prophets placed him among the messengers whose lives were already part of the revelation he brought. The names heard in the Quran were met in a new way. [J3]",
+            "Ibrahim was encountered by al-Bayt al-Mamur, the much-frequented House described in the narration. The chapter follows the report’s words without trying to supply an artist’s map of the heavens or a physical reconstruction of what lay beyond ordinary sight. [J3]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "J3",
+              "title": "Sahih al-Bukhari 3207",
+              "meaning": "Malik ibn Sasaa’s narration describes the ascent, the welcoming prophets and al-Bayt al-Mamur.",
+              "context": "The chapter offers a concise account and does not fuse every variant report into an invented continuous transcript."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "At the Lote Tree",
+          "paragraphs": [
+            "Surah al-Najm speaks of a further seeing by the Lote Tree of the utmost boundary, with the Garden of Abode nearby. It describes the gaze remaining steady and great signs of the Lord being seen. [J4]",
+            "The passage belongs to the discussion of the great signs associated with this journey. Its words are allowed to stand without adding colours, structures or scenes that the text does not give. [J4]",
+            "What the reader meets here is a description received through revelation, not an invitation to imagine a landscape in the manner of the earthly illustrations. The paintings accompanying this chapter deliberately remain with night, stone, a lamp and places on earth. [J4]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "J4",
+              "surah": 53,
+              "from": 13,
+              "to": 18,
+              "title": "Surah al-Najm · 53:13–18",
+              "context": "The passage of the Lote Tree and the great signs. It is not used to settle the separate scholarly discussion over seeing Allah."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "Musa asks about the prayers",
+          "paragraphs": [
+            "Fifty prayers each day and night were first enjoined. On the descent, Musa asked what had been prescribed for the community. He urged Muhammad ﷺ to return and ask for it to be made lighter. [J5]",
+            "The requests continued until five daily prayers remained, with the reward of fifty. The obligation was lightened without the reward being reduced to the scale of that lighter burden. [J5]",
+            "Musa’s part in the account is practical and compassionate. He had experience of a community’s difficulties. His concern was for people who would live with the obligation, day after day, after this night had passed. [J5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/wrapped-covering-part3.png",
+            "alt": "A folded cloth in a quiet setting, suggesting the return to daily life",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "J5",
+              "title": "Sahih Muslim 163",
+              "meaning": "The ascent narration transmitted from Abu Dharr describes the prayers being prescribed and Musa urging requests for reduction until five remain with the reward of fifty.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "Back in the hearing of Quraysh",
+          "paragraphs": [
+            "The account did not return to a town ready to accept it without objection. Jabir ibn Abdullah related that Quraysh challenged Muhammad ﷺ over the Night Journey. In the Hijr, Jerusalem was displayed to him and he described its signs while looking at it. [J6]",
+            "The return therefore brought another test in the public life of Makkah. The journey had not removed the need to speak the truth among people who resisted it. [J6]",
+            "For the believers, the gift of prayer was not confined to the memory of a single night. It would become part of the rhythm of their lives, accompanying the remaining Makkan years, the migration and the new community in Madinah. [J5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/night-journey-setting-part5.png",
+            "alt": "An empty stone courtyard on a Jerusalem hillside under a natural night sky",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "J6",
+              "title": "Sahih al-Bukhari 3886",
+              "meaning": "Jabir transmitted the account of Jerusalem being displayed to the Prophet ﷺ as he answered Quraysh’s challenge.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "A gift carried into the day",
+          "paragraphs": [
+            "Five times a day, believers would turn from their immediate tasks to worship Allah. The account of the journey leads back into life on earth, with its work, families, danger and responsibilities. [J5]",
+            "The earlier chapters have followed people praying in exposed places and struggling for room to worship. That difficulty gives the gift a human setting: prayer would travel with them when their homes changed. [J5]",
+            "The next chapter returns to visitors and households, to people listening in Makkah and carrying the Quran north to Yathrib. A place of refuge was beginning to take shape through people’s choices. [J7]"
+          ],
+          "anchor": "story-7"
+        }
+      ],
+      "references": [
+        {
+          "id": "J1",
+          "title": "Quran 17:1",
+          "note": "The Night Journey from al-Masjid al-Haram to al-Masjid al-Aqsa; reproduced unchanged from the library.",
+          "url": "./quran.html#verse-17-1"
+        },
+        {
+          "id": "J2",
+          "title": "Sahih Muslim 162a",
+          "note": "Anas’s narration: al-Buraq, Bayt al-Maqdis, prayer, milk and the ascent. Different reports are not silently spliced into a verbatim transcript.",
+          "url": "https://sunnah.com/muslim:162a"
+        },
+        {
+          "id": "J3",
+          "title": "Sahih al-Bukhari 3207",
+          "note": "Malik ibn Sasaa’s narration of the ascent and the prophets. No image attempts to reconstruct the unseen.",
+          "url": "https://sunnah.com/bukhari:3207"
+        },
+        {
+          "id": "J4",
+          "title": "Quran 53:13–18",
+          "note": "The Lote Tree and signs. The chapter does not assert a resolution of the separate dispute concerning seeing Allah.",
+          "url": "./quran.html#verse-53-13"
+        },
+        {
+          "id": "J5",
+          "title": "Sahih Muslim 163",
+          "note": "Abu Dharr’s ascent account, transmitted by Anas, including the reduction of prayers and retained reward.",
+          "url": "https://sunnah.com/muslim:163"
+        },
+        {
+          "id": "J6",
+          "title": "Sahih al-Bukhari 3886",
+          "note": "Jabir’s account of the challenge in Makkah and the display of Jerusalem.",
+          "url": "https://sunnah.com/bukhari:3886"
+        },
+        {
+          "id": "J7",
+          "title": "The Sealed Nectar · al-Isra, al-Miraj and the pledges",
+          "note": "Broad pre-Hijrah setting. Multiple dates are discussed; the chapter does not assert 27 Rajab, an exact year or an undisputed order relative to every visit and pledge.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=89"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "jibril",
+          "name": "Jibril",
+          "role": "The angel who accompanied the journey",
+          "relationship": "An angel of revelation; not a human companion",
+          "storyAnchor": "story-2",
+          "refs": [
+            "J2",
+            "J3"
+          ],
+          "paragraphs": [
+            "Jibril accompanies the journey and requests entry in the ascent accounts.",
+            "He is introduced through the narrations; no artwork depicts him."
+          ],
+          "aliases": [
+            "Jibril"
+          ]
+        },
+        {
+          "id": "musa",
+          "name": "Musa",
+          "role": "The prophet who asked about the community’s burden",
+          "relationship": "Moses, an earlier messenger of Allah",
+          "storyAnchor": "story-3",
+          "refs": [
+            "J3",
+            "J5"
+          ],
+          "paragraphs": [
+            "Musa urged Muhammad ﷺ to seek a lighter obligation for the community.",
+            "His concern for those who would carry the duty is central to the prayer account."
+          ],
+          "aliases": [
+            "Musa"
+          ]
+        },
+        {
+          "id": "ibrahim",
+          "name": "Ibrahim",
+          "role": "A prophet encountered in the ascent",
+          "relationship": "Abraham, whose story is connected with Makkah",
+          "storyAnchor": "story-3",
+          "refs": [
+            "J3"
+          ],
+          "paragraphs": [
+            "The ascent narration places Ibrahim by al-Bayt al-Mamur.",
+            "His presence connects this account with a messenger already familiar from the earlier chapters."
+          ],
+          "aliases": [
+            "Ibrahim"
+          ]
+        },
+        {
+          "id": "anas",
+          "name": "Anas ibn Malik",
+          "role": "The companion who transmitted journey accounts",
+          "relationship": "A later narrator, not a traveller on the Night Journey",
+          "storyAnchor": "story-2",
+          "refs": [
+            "J2",
+            "J5"
+          ],
+          "paragraphs": [
+            "Anas transmitted the Night Journey account and also related the report from Abu Dharr.",
+            "His role is that of narrator; the chapter does not place him alongside the Prophet ﷺ on the journey."
+          ],
+          "aliases": [
+            "Anas ibn Malik"
+          ]
+        },
+        {
+          "id": "jabir",
+          "name": "Jabir ibn Abdullah",
+          "role": "The narrator of the challenge in Makkah",
+          "relationship": "A companion preserving the Prophet’s ﷺ account",
+          "storyAnchor": "story-6",
+          "refs": [
+            "J6"
+          ],
+          "paragraphs": [
+            "Jabir transmitted the description of answering Quraysh while Jerusalem was displayed.",
+            "The report concerns the response after the journey, distinct from the fuller ascent narratives."
+          ],
+          "aliases": [
+            "Jabir ibn Abdullah"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Jibril",
+          "The angel who accompanied the journey"
+        ],
+        [
+          "Musa",
+          "The prophet who asked about the community’s burden"
+        ],
+        [
+          "Ibrahim",
+          "A prophet encountered in the ascent"
+        ],
+        [
+          "Anas ibn Malik",
+          "The companion who transmitted journey accounts"
+        ],
+        [
+          "Jabir ibn Abdullah",
+          "The narrator of the challenge in Makkah"
+        ]
+      ],
+      "glance": {
+        "summary": "The Quran names the Night Journey; hadith describes the ascent and the gift of prayer. The return brings the story back to Makkah and the lives that prayer would shape.",
+        "when": "Before the Hijrah; the exact date is disputed",
+        "where": "Makkah, Jerusalem and the ascent described in revelation",
+        "people": "Jibril, Musa, Ibrahim; narrations through Anas, Malik ibn Sasaa and Jabir",
+        "remember": "Keep the Quranic statement, hadith details and disputed dating distinct",
+        "source": "Quran 17:1 and 53:13–18; Sahih Muslim 162a and 163; Bukhari 3207 and 3886"
+      },
+      "connection": {
+        "title": "From a night of signs to daily worship",
+        "note": "J1–J6 supply the source distinctions. The guide is not a map of the unseen.",
+        "steps": [
+          [
+            "Al-Isra",
+            "The Quran names the journey from the Sacred Mosque to al-Aqsa."
+          ],
+          [
+            "Al-Miraj",
+            "The hadith accounts describe the ascent and encounters."
+          ],
+          [
+            "The prayers",
+            "Five remain, with the reward of fifty."
+          ],
+          [
+            "The return",
+            "The gift accompanies life back on earth."
+          ]
+        ]
+      },
+      "reflections": [
+        "A daily act can carry the memory of a much larger gift.",
+        "Concern for another person’s burden is part of the prayer account."
+      ],
+      "question": "What would help you make room for prayer within the life you actually live?",
+      "deeper": [
+        {
+          "title": "Why no exact date?",
+          "text": "The historical chronology is disputed. Neither a particular anniversary nor an exact interval after Ta’if is presented as certain."
+        },
+        {
+          "title": "What do the images represent?",
+          "text": "They show conceptual earthly settings only. They do not depict the heavens, Allah, angels, prophets or al-Buraq. The Jerusalem setting avoids later monuments and is not an archaeological reconstruction."
+        },
+        {
+          "title": "Are these all one narration?",
+          "text": "No. The reference cards identify the particular reports used. Summaries are not presented as a single verbatim speech assembled from different narrations."
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "part": 5,
+      "slug": "the-people-of-yathrib",
+      "title": "The people of Yathrib",
+      "lead": "Hope arrived through people who would go home and keep speaking. Visitors from Yathrib listened in Makkah, a teacher followed them north, and a promise near Mina began to turn belief into a place of refuge.",
+      "period": "Around 620–622 CE · the encounters and pledges before the Hijrah",
+      "place": "Makkah, al-Aqabah near Mina, and Yathrib",
+      "art": "seerah-art/yathrib-garden-part5.png",
+      "artAlt": "Date palms and an open household doorway in a quiet oasis garden",
+      "sections": [
+        {
+          "title": "A town carrying its own wounds",
+          "paragraphs": [
+            "Yathrib lay to the north, among palms, gardens and settled households. Its two major Arab tribal groupings, Aws and Khazraj, had a history of conflict. The fighting at Buath had left leaders killed or wounded and the town divided. [Y1, Y2]",
+            "Aishah later described that broken situation as part of the preparation for the Prophet’s ﷺ arrival. The people who would offer refuge were not a community without troubles of their own. [Y1]",
+            "When men from Yathrib heard the message during a pilgrimage season, it offered something they could carry back to their people. The initial meeting grew into further visits and commitments. A welcome would have to be made, household by household. [Y2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/yathrib-garden-part5.png",
+            "alt": "Date palms and an open household doorway in a quiet oasis garden",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "A pledge about how to live",
+          "paragraphs": [
+            "At al-Aqabah, visitors pledged themselves to the worship of Allah alone and to a changed way of life. Ubadah ibn al-Samit preserved the terms: no theft, sexual wrongdoing, killing of children, slander or disobedience in what was right. [Y3]",
+            "These were obligations that reached beyond an impressive gathering. They would matter when the pilgrims went home: in money entrusted to them, in vulnerable lives, in the words spoken about another person and in the worship of their households. [Y3]",
+            "The historical account places this first pledge before the larger undertaking of protection the following year. Faith was taking root before the conditions for the migration had been completed. [Y2]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "Y3",
+              "title": "Sahih al-Bukhari 3892",
+              "meaning": "Ubadah transmitted the pledge to worship Allah alone and avoid grave wrongs.",
+              "context": "The moral terms are presented from the narration; the detailed chronology of successive gatherings is supplied separately by historical Seerah."
+            }
+          ],
+          "anchor": "story-2"
+        },
+        {
+          "title": "A teacher goes ahead",
+          "paragraphs": [
+            "Musab ibn Umayr went to Yathrib to teach. Asad ibn Zurarah helped him find a place among its people. A visitor’s brief account of Islam was becoming regular listening, learning and worship. [Y4]",
+            "The historical scene is one of partnership. Musab brought knowledge of the Quran; Asad knew the households and relationships around him. The work could move because a teacher arriving from elsewhere had someone willing to stand beside him locally. [Y4]",
+            "Al-Bara ibn Azib later remembered Musab and Ibn Umm Maktum among the first arrivals teaching the Quran, before the Prophet ﷺ came. He himself had learned surahs by the time of the arrival. The teaching had reached the people who would welcome him. [Y5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/early-learning-courtyard-part3.png",
+            "alt": "Woven mats in an empty shaded courtyard",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "Y5",
+              "title": "Sahih al-Bukhari 3925",
+              "meaning": "Al-Bara remembered Musab and Ibn Umm Maktum teaching the Quran before the Prophet’s ﷺ arrival.",
+              "context": "The narration recalls early arrivals; it is not forced into an exact schedule for every teaching visit."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "Usayd sits down to listen",
+          "paragraphs": [
+            "Usayd ibn Hudayr approached Musab and Asad with objections to what they were doing. In the historical account, Musab offered him a hearing before a judgement: he could listen, then decide what he thought of it. Usayd listened and accepted Islam. [Y6]",
+            "Sad ibn Muadh also came. His standing within Aws meant that his response mattered to those around him. He too listened and accepted the message. [Y6]",
+            "The change was spreading through existing relationships, including those that had first brought a challenge to the teacher. The account does not require us to say that every person in Yathrib converted at once, or that a precise surah is known to have been recited at both meetings. [Y6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/yathrib-garden-part5.png",
+            "alt": "Date palms and an open household doorway in a quiet oasis garden",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "reportLabel": "Historical Seerah account",
+          "reportRef": "Y6",
+          "anchor": "story-4"
+        },
+        {
+          "title": "A larger gathering by night",
+          "paragraphs": [
+            "A larger group returned for the pilgrimage season. The second pledge at al-Aqabah carried a commitment to protect Muhammad ﷺ if he came to them. The hope of a new home was now tied to people willing to bear its consequences. [Y2]",
+            "Kab ibn Malik later remembered being present that night and valued it deeply. Ubadah also remembered his place among the representatives who gave the pledge. Their later testimony keeps individual voices within the history of the gathering. [Y7, Y8]",
+            "For those returning north, the promise was not simply to welcome a visitor for a few days. It meant that the safety denied him in Makkah would become their responsibility. [Y2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/pact-gathering-story.jpg",
+            "alt": "Mats arranged for a gathering in a quiet courtyard",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "Y7",
+              "title": "Sahih al-Bukhari 4418",
+              "meaning": "Kab remembered witnessing the night of al-Aqabah and the commitment made there.",
+              "context": "This is a brief early passage in his much later account of Tabuk."
+            },
+            {
+              "kind": "hadith",
+              "ref": "Y8",
+              "title": "Sahih al-Bukhari 3893",
+              "meaning": "Ubadah remembered being among the representatives who gave the pledge.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "The women among those who pledged",
+          "paragraphs": [
+            "Nusaybah bint Kab and Asma bint Amr are named among the women present at the second pledge in the historical account. They had come within a wider group, but their names deserve to be heard rather than disappearing behind a total. [Y9, Y10]",
+            "Nusaybah is also known as Umm Ammarah. Asma is remembered as Umm Mani. She is not Asma bint Abi Bakr, who will appear in the preparations for departure in the next chapter. [Y9, Y10]",
+            "Their presence places women within the story of the promised refuge from its beginning. The new community was taking shape through households, and the commitment made that night would affect women and men together. [Y9, Y10]"
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "The welcome had to become real",
+          "paragraphs": [
+            "Yathrib was not transformed by the sound of one speech alone. People had listened, pledged, learned, invited others and returned to make a greater commitment. Musab’s teaching and the local believers’ help belonged to the same preparation. [Y3, Y4, Y5]",
+            "The Quran later describes those who provided shelter and help alongside the people who emigrated. That later description names a relationship already being prepared in these years: leaving would be possible because others had agreed to receive. [Y11]",
+            "The account is now close to the Hijrah. The people who would be known as the Ansar—the helpers—had offered more than admiration. A place could become a refuge when its people were willing to make room. [Y11]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "Y11",
+              "surah": 8,
+              "from": 74,
+              "to": 74,
+              "title": "Surah al-Anfal · 8:74",
+              "context": "A later Quranic description of emigrants and those who sheltered and helped them; not a verse dated to the pledge itself."
+            }
+          ],
+          "anchor": "story-7"
+        }
+      ],
+      "references": [
+        {
+          "id": "Y1",
+          "title": "Sahih al-Bukhari 3777",
+          "note": "Aishah’s retrospective account of Buath and the divided leadership before the arrival.",
+          "url": "https://sunnah.com/bukhari:3777"
+        },
+        {
+          "id": "Y2",
+          "title": "The Sealed Nectar · the people of Yathrib and the pledges, pp. 87–98",
+          "note": "Historical sequence of initial encounters, successive pledges and the undertaking of protection. Exact reconstructed speeches and comprehensive passenger counts are avoided.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=93"
+        },
+        {
+          "id": "Y3",
+          "title": "Sahih al-Bukhari 3892",
+          "note": "Ubadah’s account of the moral terms. The report is distinguished from every detail of the historical gathering chronology.",
+          "url": "https://sunnah.com/bukhari:3892"
+        },
+        {
+          "id": "Y4",
+          "title": "Ibn Hisham · the first pledge and Musab",
+          "note": "Historical teaching mission and the connection with Asad ibn Zurarah. The sahih corroboration of teaching before arrival is Y5.",
+          "url": "https://hadits.net/sirah/books/ibn-hisham/454",
+          "type": "Historical biography"
+        },
+        {
+          "id": "Y5",
+          "title": "Sahih al-Bukhari 3925",
+          "note": "Al-Bara’s memory of teachers arriving before the Prophet ﷺ and of learning Quran.",
+          "url": "https://sunnah.com/bukhari:3925"
+        },
+        {
+          "id": "Y6",
+          "title": "The historical account of Musab, Usayd and Sad",
+          "note": "The story of listening and acceptance is historical Seerah, not assigned an unqualified sahih grading. A precise recitation and instant conversion of every household are not asserted.",
+          "url": "https://www.islamweb.org/en/print.php?id=238288",
+          "type": "Historical biography"
+        },
+        {
+          "id": "Y7",
+          "title": "Sahih al-Bukhari 4418",
+          "note": "Kab’s memory of al-Aqabah at the start of the later Tabuk report.",
+          "url": "https://sunnah.com/bukhari:4418"
+        },
+        {
+          "id": "Y8",
+          "title": "Sahih al-Bukhari 3893",
+          "note": "Ubadah’s memory of serving as a representative at the pledge.",
+          "url": "https://sunnah.com/bukhari:3893"
+        },
+        {
+          "id": "Y9",
+          "title": "Nusaybah bint Kab · biographical account",
+          "note": "Historical identification of Nusaybah/Umm Ammarah at the second pledge. Later battle details are outside this chapter.",
+          "url": "https://www.islamweb.net/en/fatwa/84971/Biography-of-Nusaybah-bint-Kab",
+          "type": "Historical biography"
+        },
+        {
+          "id": "Y10",
+          "title": "Asma bint Amr · witness to the pledge",
+          "note": "Historical biographical identification as Umm Mani; distinguished from Asma bint Abi Bakr. No exact speech or handshake scene is reconstructed.",
+          "url": "https://www.arabnews.com/archive/392818",
+          "type": "Historical biography"
+        },
+        {
+          "id": "Y11",
+          "title": "Quran 8:74",
+          "note": "Later description of emigrants and those offering shelter and help; clearly retrospective here.",
+          "url": "./quran.html#verse-8-74"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "musab",
+          "name": "Musab ibn Umayr",
+          "role": "The teacher who went ahead",
+          "relationship": "An early Makkan believer teaching in Yathrib",
+          "storyAnchor": "story-3",
+          "refs": [
+            "Y4",
+            "Y5"
+          ],
+          "paragraphs": [
+            "Musab taught the Quran before the Prophet ﷺ arrived.",
+            "His mission worked alongside the support of people already rooted in the town."
+          ],
+          "aliases": [
+            "Musab ibn Umayr"
+          ]
+        },
+        {
+          "id": "asad",
+          "name": "Asad ibn Zurarah",
+          "role": "The local believer who supported the teaching",
+          "relationship": "A member of the Yathrib community",
+          "storyAnchor": "story-3",
+          "refs": [
+            "Y4",
+            "Y6"
+          ],
+          "paragraphs": [
+            "Asad helped Musab among the households of Yathrib.",
+            "His knowledge of the local people gave the arriving teacher a partner."
+          ],
+          "aliases": [
+            "Asad ibn Zurarah"
+          ]
+        },
+        {
+          "id": "usayd",
+          "name": "Usayd ibn Hudayr",
+          "role": "A challenger who became a listener",
+          "relationship": "A leader from Aws",
+          "storyAnchor": "story-4",
+          "refs": [
+            "Y6"
+          ],
+          "paragraphs": [
+            "Usayd’s encounter with Musab is described in the historical account.",
+            "He listened and accepted Islam, rather than ending the meeting with his first objection."
+          ],
+          "aliases": [
+            "Usayd ibn Hudayr"
+          ]
+        },
+        {
+          "id": "sad",
+          "name": "Sad ibn Muadh",
+          "role": "A leader whose response carried influence",
+          "relationship": "A prominent man among Aws",
+          "storyAnchor": "story-4",
+          "refs": [
+            "Y6"
+          ],
+          "paragraphs": [
+            "Sad also heard the message and accepted it.",
+            "The chapter does not claim that every person in the city converted with him."
+          ],
+          "aliases": [
+            "Sad ibn Muadh"
+          ]
+        },
+        {
+          "id": "ubadah",
+          "name": "Ubadah ibn al-Samit",
+          "role": "A witness to the terms and representation",
+          "relationship": "A participant in the pledges",
+          "storyAnchor": "story-2",
+          "refs": [
+            "Y3",
+            "Y8"
+          ],
+          "paragraphs": [
+            "Ubadah’s narrations preserve the obligations of the pledge and his role among its representatives.",
+            "The reports connect a remembered meeting to responsibilities in ordinary life."
+          ],
+          "aliases": [
+            "Ubadah ibn al-Samit"
+          ]
+        },
+        {
+          "id": "kab",
+          "name": "Kab ibn Malik",
+          "role": "A companion who treasured the pledge night",
+          "relationship": "A later narrator of his own experience",
+          "storyAnchor": "story-5",
+          "refs": [
+            "Y7"
+          ],
+          "paragraphs": [
+            "Kab remembered being present at al-Aqabah and valued that commitment.",
+            "His testimony appears in a later account; the chapter uses only the relevant remembrance."
+          ],
+          "aliases": [
+            "Kab ibn Malik"
+          ]
+        },
+        {
+          "id": "nusaybah",
+          "name": "Nusaybah bint Kab",
+          "role": "A woman named among those present",
+          "relationship": "Also known as Umm Ammarah",
+          "storyAnchor": "story-6",
+          "refs": [
+            "Y9"
+          ],
+          "paragraphs": [
+            "Nusaybah was among the women attending the second pledge in historical biography.",
+            "Her presence belongs within the founding story of refuge."
+          ],
+          "aliases": [
+            "Nusaybah bint Kab"
+          ]
+        },
+        {
+          "id": "asma-amr",
+          "name": "Asma bint Amr",
+          "role": "Another woman present at the pledge",
+          "relationship": "Also remembered as Umm Mani",
+          "storyAnchor": "story-6",
+          "refs": [
+            "Y10"
+          ],
+          "paragraphs": [
+            "Asma is named alongside Nusaybah in the historical accounts.",
+            "She is a different person from Asma bint Abi Bakr."
+          ],
+          "aliases": [
+            "Asma bint Amr"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Musab ibn Umayr",
+          "The teacher who went ahead"
+        ],
+        [
+          "Asad ibn Zurarah",
+          "The local believer who supported the teaching"
+        ],
+        [
+          "Usayd ibn Hudayr",
+          "A challenger who became a listener"
+        ],
+        [
+          "Sad ibn Muadh",
+          "A leader whose response carried influence"
+        ],
+        [
+          "Ubadah ibn al-Samit",
+          "A witness to the terms and representation"
+        ],
+        [
+          "Kab ibn Malik",
+          "A companion who treasured the pledge night"
+        ],
+        [
+          "Nusaybah bint Kab",
+          "A woman named among those present"
+        ],
+        [
+          "Asma bint Amr",
+          "Another woman present at the pledge"
+        ]
+      ],
+      "glance": {
+        "summary": "Visitors became believers; believers made promises; teaching prepared households to welcome emigrants. The refuge grew through relationships before the arrival.",
+        "when": "Around 620–622 CE; successive visits and pledges",
+        "where": "Yathrib, Makkah and al-Aqabah near Mina",
+        "people": "Musab, Asad, Usayd, Sad, Ubadah, Kab, Nusaybah and Asma",
+        "remember": "The later name Madinah must not hide the town’s earlier divisions",
+        "source": "Bukhari 3777, 3892–3893, 3925 and 4418; early Seerah; Quran 8:74"
+      },
+      "connection": {
+        "title": "How a hearing becomes a welcome",
+        "note": "The historical sequence is Y2; authenticated memories are Y3, Y5, Y7 and Y8.",
+        "steps": [
+          [
+            "Listening",
+            "Visitors hear the message in Makkah."
+          ],
+          [
+            "Learning",
+            "Musab teaches with local support."
+          ],
+          [
+            "Commitment",
+            "A larger group undertakes protection."
+          ],
+          [
+            "Making room",
+            "The town’s households prepare to receive emigrants."
+          ]
+        ]
+      },
+      "reflections": [
+        "A welcome takes preparation before the guest reaches the door.",
+        "Listening can change a meeting that began as a confrontation."
+      ],
+      "question": "What makes the difference between expressing support and becoming a place of safety for someone?",
+      "deeper": [
+        {
+          "title": "Were the pledges all one meeting?",
+          "text": "No. Historical biography distinguishes the early encounters, the first pledge and the larger later undertaking. The individual hadith accounts are not silently combined into one transcript."
+        },
+        {
+          "title": "Why introduce the women by name?",
+          "text": "The historical accounts name Nusaybah and Asma. Their presence belongs within the account of refuge, with source status made clear rather than invented speeches supplied."
+        },
+        {
+          "title": "Why Yathrib and Madinah?",
+          "text": "Yathrib is the town’s earlier name. Madinah is used in later recollections and for the community’s later life. The names do not refer to two separate destinations."
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "part": 5,
+      "slug": "preparing-to-leave-home",
+      "title": "Preparing to leave home",
+      "lead": "The promise of refuge became a series of departures. While believers made their way north, Abu Bakr waited. Then a visit at an unusual hour brought the news for which he had been preparing.",
+      "period": "The months leading to the Hijrah · 622 CE",
+      "place": "Makkah, with Yathrib as the destination",
+      "art": "seerah-art/departure-provisions-part5.png",
+      "artAlt": "Journey provisions and a waterskin beside an open Arabian household door",
+      "sections": [
+        {
+          "title": "Others go ahead",
+          "paragraphs": [
+            "The commitment made by the people of Yathrib changed what was possible for the believers in Makkah. Departures began. Those who had lived under pressure could seek a place where other households were prepared to receive them. [H1]",
+            "The arrivals came in stages. Al-Bara later remembered teachers first, then companions including Bilal, Sad, Ammar and Umar, before Muhammad ﷺ himself arrived. A community did not move in a single procession with every household together. [H2]",
+            "Each departure joined two kinds of work: leaving what was familiar and finding room among people already there. The pledge had prepared a welcome, but people still had to reach it. [H1, H2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/western-arabia-road-story.jpg",
+            "alt": "A rocky road through western Arabia",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "Abu Bakr waits",
+          "paragraphs": [
+            "Abu Bakr wanted to leave too. Muhammad ﷺ asked him to wait, in the hope that permission would come for his own departure. Abu Bakr stayed, looking towards the possibility of accompanying him. [H3]",
+            "Waiting did not mean doing nothing. Two riding camels were kept ready and fed. The hoped-for journey had practical needs long before the hour to set out was known. [H3]",
+            "The friendship had already appeared in acts of help and protection. Now its next task would be travel: being beside him on the road from the town where they had lived through the first years of the message. [H3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/departure-provisions-part5.png",
+            "alt": "Journey provisions and a waterskin beside an open Arabian household door",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-2"
+        },
+        {
+          "title": "A visitor at an unfamiliar hour",
+          "paragraphs": [
+            "One day Muhammad ﷺ came to Abu Bakr’s house at midday, with his head covered. It was not his usual time to visit. Aishah, who preserved the account, remembered the arrival and the sense that it concerned something important. [H3]",
+            "He said that permission to migrate had been given. Abu Bakr asked to accompany him, and the answer was yes. One of the prepared camels was offered; Muhammad ﷺ would take it with payment. The household began preparing the baggage. [H3]",
+            "The long-awaited change entered an ordinary home through a knock and a conversation. What had been hoped for now required work that could be done quickly and carefully. [H3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "alt": "An empty household courtyard and a timber doorway",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H3",
+              "title": "Sahih al-Bukhari 3905",
+              "meaning": "Aishah remembered the unusual midday visit, permission to migrate and Abu Bakr’s agreement to accompany the Prophet ﷺ.",
+              "context": "A concise selection from a longer report. Earlier and later scenes within that report are not all dated to the same day."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "Asma finds a way to tie the provisions",
+          "paragraphs": [
+            "Asma bint Abi Bakr prepared journey food in her father’s house. Food and a waterskin needed fastening, but she could find nothing suitable except her waist belt. She divided it and used it to tie the supplies. The act is connected with her title Dhat al-Nitaqayn, the woman of the two belts. [H4]",
+            "This was a small practical problem inside a great departure. It mattered because people travelling beyond the household would need what was being packed there. Preparing food was part of making the journey possible. [H4]",
+            "The account survives in Asma’s own narration. She is not a figure added to the edge of someone else’s adventure; the supplies carried into the journey had passed through her hands. [H4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/departure-provisions-part5.png",
+            "alt": "Journey provisions and a waterskin beside an open Arabian household door",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H4",
+              "title": "Sahih al-Bukhari 2979",
+              "meaning": "Asma prepared the journey food and used her divided belt to fasten the provisions and waterskin.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "People entrusted with different tasks",
+          "paragraphs": [
+            "Abdullah ibn Abi Bakr and Amir ibn Fuhayrah also appear in the preparations and the first shelter after departure. Abdullah would bring news from Makkah; Amir tended sheep and brought their milk. Those roles belong to the days at the cave, which the next part follows. [H5]",
+            "An expert guide from Banu al-Dil was hired and trusted with the riding animals. He did not share the travellers’ faith, but they relied on his skill and trusted him to meet them at the appointed time. [H6]",
+            "The historical biography names him as Abdullah ibn Urayqit. The shorter authenticated report identifies his tribe and expertise without giving that personal name. The distinction does not diminish the importance of his work. [H6, H7]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H6",
+              "title": "Sahih al-Bukhari 2264",
+              "meaning": "The Prophet ﷺ and Abu Bakr hired a skilled guide, entrusted him with their mounts, and arranged a meeting after three nights at Thawr.",
+              "context": "The report establishes the plan and the guide’s expertise. His personal name is supplied separately by historical biography."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "The danger was still real",
+          "paragraphs": [
+            "A place of refuge did not mean Quraysh would let the message leave without resistance. The Quran recalls the plotting of opponents: restraint, killing or expulsion were among the aims set against him. [H8]",
+            "The verse names the danger and Allah’s purpose beyond it. The preparations—companionship, supplies, a meeting and a guide—show that trust did not mean ignoring the need for care. [H6, H8]",
+            "The historical account gives a fuller story of the council in Makkah and the pressure surrounding the departure. Here the Quranic statement remains the firm reference, without making every dramatic detail in later retellings equally certain. [H1, H8]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "H8",
+              "surah": 8,
+              "from": 30,
+              "to": 30,
+              "title": "Surah al-Anfal · 8:30",
+              "context": "A later Quranic remembrance of the opponents’ plotting. It is not presented as a complete transcript of the council meeting."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "The threshold of another life",
+          "paragraphs": [
+            "People had already gone north. In Abu Bakr’s house, the supplies were ready and the companionship agreed. The journey would begin from a network of people carrying responsibilities that neither traveller could fulfil alone. [H2, H3, H4, H5]",
+            "The Quran speaks of those who emigrated for Allah after being wronged, and of patience and trust in their Lord. Leaving was not a sign that the earlier years had been wasted. It carried belief into a new setting. [H9]",
+            "Part 6 takes up the departure itself: the cave, the road, Quba and the welcome in Madinah. The preparations told here will become the people and provisions encountered along that road. [H3, H5]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "H9",
+              "surah": 16,
+              "from": 41,
+              "to": 42,
+              "title": "Surah al-Nahl · 16:41–42",
+              "context": "The Quran’s teaching about emigration after wrongdoing, patience and trust. No exact departure-day occasion is inferred."
+            }
+          ],
+          "anchor": "story-7"
+        }
+      ],
+      "references": [
+        {
+          "id": "H1",
+          "title": "The Sealed Nectar · the vanguard of migration and the council",
+          "note": "Historical sequence before the journey. Exact reconstructed speeches and popular escape details are not automatically treated as sahih.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=99"
+        },
+        {
+          "id": "H2",
+          "title": "Sahih al-Bukhari 3925",
+          "note": "Al-Bara’s remembered arrivals before the Prophet ﷺ. It does not imply a single shared departure.",
+          "url": "https://sunnah.com/bukhari:3925"
+        },
+        {
+          "id": "H3",
+          "title": "Sahih al-Bukhari 3905",
+          "note": "Aishah’s account of waiting, prepared mounts, the midday visit and the companionship. The full narration spans multiple stages.",
+          "url": "https://sunnah.com/bukhari:3905"
+        },
+        {
+          "id": "H4",
+          "title": "Sahih al-Bukhari 2979",
+          "note": "Asma’s own account of preparing and tying provisions with her belt.",
+          "url": "https://sunnah.com/bukhari:2979"
+        },
+        {
+          "id": "H5",
+          "title": "Sahih al-Bukhari 3905 · the cave arrangements",
+          "note": "Abdullah bringing news and Amir tending sheep belong to the cave days. This chapter introduces their assignments; the next part tells the journey.",
+          "url": "https://sunnah.com/bukhari:3905"
+        },
+        {
+          "id": "H6",
+          "title": "Sahih al-Bukhari 2264",
+          "note": "The expert non-Muslim guide and agreed meeting with the mounts. The short report does not give his personal name.",
+          "url": "https://sunnah.com/bukhari:2264"
+        },
+        {
+          "id": "H7",
+          "title": "The Sealed Nectar · the guide and departure arrangements",
+          "note": "The historical identification of Abdullah ibn Urayqit is distinguished from the personal-name-free wording of H6.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=104"
+        },
+        {
+          "id": "H8",
+          "title": "Quran 8:30",
+          "note": "The later Quranic recollection of plotting to restrain, kill or expel the Messenger ﷺ. The complete council scene is not read into the verse.",
+          "url": "./quran.html#verse-8-30"
+        },
+        {
+          "id": "H9",
+          "title": "Quran 16:41–42",
+          "note": "Emigration after wrongdoing, patience and trust; included without a forced exact dating.",
+          "url": "./quran.html#verse-16-41"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "abu-bakr",
+          "name": "Abu Bakr",
+          "role": "The companion who waited for the journey",
+          "relationship": "Prepared mounts and agreed to accompany him",
+          "storyAnchor": "story-2",
+          "refs": [
+            "H3"
+          ],
+          "paragraphs": [
+            "Abu Bakr stayed when asked to wait and prepared for the hoped-for companionship.",
+            "The midday visit brought permission and the agreement to travel together."
+          ],
+          "aliases": [
+            "Abu Bakr"
+          ]
+        },
+        {
+          "id": "aishah",
+          "name": "Aishah",
+          "role": "The narrator inside the household",
+          "relationship": "Daughter of Abu Bakr; later wife of the Prophet ﷺ",
+          "storyAnchor": "story-3",
+          "refs": [
+            "H3"
+          ],
+          "paragraphs": [
+            "Aishah preserved the account of the unusual visit and the preparations.",
+            "Her later title does not place every stage of married life in this Makkan scene."
+          ],
+          "aliases": [
+            "Aishah"
+          ]
+        },
+        {
+          "id": "asma",
+          "name": "Asma bint Abi Bakr",
+          "role": "The woman who prepared the supplies",
+          "relationship": "Daughter of Abu Bakr; Dhat al-Nitaqayn",
+          "storyAnchor": "story-4",
+          "refs": [
+            "H4"
+          ],
+          "paragraphs": [
+            "Asma divided her belt to fasten the provisions and waterskin.",
+            "She is distinct from Asma bint Amr of the pledge in the previous chapter."
+          ],
+          "aliases": [
+            "Asma bint Abi Bakr"
+          ]
+        },
+        {
+          "id": "abdullah",
+          "name": "Abdullah ibn Abi Bakr",
+          "role": "The son entrusted with news",
+          "relationship": "Son of Abu Bakr",
+          "storyAnchor": "story-5",
+          "refs": [
+            "H5"
+          ],
+          "paragraphs": [
+            "Abdullah’s role was to learn what was being said in Makkah and bring news to the travellers at their shelter.",
+            "The action itself belongs to the cave days told in Part 6."
+          ],
+          "aliases": [
+            "Abdullah ibn Abi Bakr"
+          ]
+        },
+        {
+          "id": "amir",
+          "name": "Amir ibn Fuhayrah",
+          "role": "A freedman whose work supported the travellers",
+          "relationship": "Associated with Abu Bakr’s household",
+          "storyAnchor": "story-5",
+          "refs": [
+            "H5"
+          ],
+          "paragraphs": [
+            "Amir tended sheep and brought milk during the cave days.",
+            "His work is part of the practical support behind the departure."
+          ],
+          "aliases": [
+            "Amir ibn Fuhayrah"
+          ]
+        },
+        {
+          "id": "guide",
+          "name": "Abdullah ibn Urayqit",
+          "role": "The guide trusted for his expertise",
+          "relationship": "The personal name comes from historical biography",
+          "storyAnchor": "story-5",
+          "refs": [
+            "H6",
+            "H7"
+          ],
+          "paragraphs": [
+            "The authenticated narration describes a skilled guide who did not share the travellers’ faith.",
+            "Historical biography supplies the familiar name; the two source claims are kept distinct."
+          ],
+          "aliases": [
+            "Abdullah ibn Urayqit"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Abu Bakr",
+          "The companion who waited for the journey"
+        ],
+        [
+          "Aishah",
+          "The narrator inside the household"
+        ],
+        [
+          "Asma bint Abi Bakr",
+          "The woman who prepared the supplies"
+        ],
+        [
+          "Abdullah ibn Abi Bakr",
+          "The son entrusted with news"
+        ],
+        [
+          "Amir ibn Fuhayrah",
+          "A freedman whose work supported the travellers"
+        ],
+        [
+          "Abdullah ibn Urayqit",
+          "The guide trusted for his expertise"
+        ]
+      ],
+      "glance": {
+        "summary": "The pledge became movement: believers left, Abu Bakr waited, and a household prepared food, mounts and support for the next journey.",
+        "when": "The months and days before the Hijrah, 622 CE",
+        "where": "Makkah; Yathrib as the destination",
+        "people": "Abu Bakr, Aishah, Asma, Abdullah, Amir and the guide",
+        "remember": "Trust and practical preparation appear together",
+        "source": "Bukhari 3905, 2979, 2264 and 3925; Quran 8:30 and 16:41–42"
+      },
+      "connection": {
+        "title": "A journey made possible by several people",
+        "note": "H3–H7 distinguish the immediate preparations from tasks carried out at the cave.",
+        "steps": [
+          [
+            "Companionship",
+            "Abu Bakr waits, then receives the agreement to go."
+          ],
+          [
+            "Provisions",
+            "Asma prepares and fastens the supplies."
+          ],
+          [
+            "Information and food",
+            "Abdullah and Amir support the first shelter."
+          ],
+          [
+            "Expertise",
+            "A trusted guide is appointed for the road."
+          ]
+        ]
+      },
+      "reflections": [
+        "Tasks that seem small from a distance can make another person’s safety possible.",
+        "Trust is strengthened, not diminished, by careful preparation."
+      ],
+      "question": "Whose quiet work makes an important journey in your life possible?",
+      "deeper": [
+        {
+          "title": "Why stop before the cave and the welcome?",
+          "text": "Part 5 follows the opening of refuge and the preparations. Part 6 continues with the departure, cave, route and arrival so those events have room of their own."
+        },
+        {
+          "title": "What about the spider and the birds?",
+          "text": "These popular cave details are not introduced here as established sahih facts. The journey will be told from the Quran and specific authenticated reports, with historical additions assessed separately."
+        },
+        {
+          "title": "Does the guide’s name occur in the short Bukhari report?",
+          "text": "No. Bukhari 2264 describes his tribe and skill. The personal name is a historical identification, explicitly noted rather than attributed to wording the narration does not contain."
         }
       ]
     }

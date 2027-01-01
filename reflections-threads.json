@@ -329,6 +329,11 @@
     "title": "Learning responsibility",
     "kind": "page"
   },
+  "page:seerah-loss-and-the-road-to-taif": {
+    "file": "seerah-loss-and-the-road-to-taif.html",
+    "title": "Loss and the road to Ta’if",
+    "kind": "page"
+  },
   "page:seerah-makkah-a-sanctuary-and-a-home": {
     "file": "seerah-makkah-a-sanctuary-and-a-home.html",
     "title": "Makkah: a sanctuary and a home",
@@ -337,6 +342,11 @@
   "page:seerah-new-strength-continuing-hardship": {
     "file": "seerah-new-strength-continuing-hardship.html",
     "title": "New strength, continuing hardship",
+    "kind": "page"
+  },
+  "page:seerah-preparing-to-leave-home": {
+    "file": "seerah-preparing-to-leave-home.html",
+    "title": "Preparing to leave home",
     "kind": "page"
   },
   "page:seerah-rebuilding-the-kaaba": {
@@ -362,6 +372,16 @@
   "page:seerah-the-first-revelation": {
     "file": "seerah-the-first-revelation.html",
     "title": "The first revelation",
+    "kind": "page"
+  },
+  "page:seerah-the-night-journey-and-the-gift-of-prayer": {
+    "file": "seerah-the-night-journey-and-the-gift-of-prayer.html",
+    "title": "The Night Journey and the gift of prayer",
+    "kind": "page"
+  },
+  "page:seerah-the-people-of-yathrib": {
+    "file": "seerah-the-people-of-yathrib.html",
+    "title": "The people of Yathrib",
     "kind": "page"
   },
   "page:seerah-the-quiet-before-revelation": {

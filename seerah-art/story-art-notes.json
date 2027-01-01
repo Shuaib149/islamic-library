@@ -128,6 +128,30 @@
       "format": "Original generated PNG; conceptual setting without people.",
       "method": "Built-in image generation",
       "prompt": "Warm painterly Stories-style oil/gouache illustration; golden natural light, sandstone, woven fibres, muted olive and ochre. Households in a rugged valley, nearly empty grain basket: endurance during the boycott. No people, sacred figures, text or supernatural imagery."
+    },
+    {
+      "file": "taif-orchard-part5.png",
+      "sourceGeneratedImage": "exec-59b8784e-0ee2-4e36-9f4a-6dfed8fad01f.png",
+      "format": "Original generated PNG; conceptual earthly setting without people.",
+      "method": "Built-in image generation"
+    },
+    {
+      "file": "night-journey-setting-part5.png",
+      "sourceGeneratedImage": "exec-d8665ee5-9183-492c-aaea-b3a32e883964.png",
+      "format": "Original generated PNG; conceptual earthly setting without people.",
+      "method": "Built-in image generation"
+    },
+    {
+      "file": "yathrib-garden-part5.png",
+      "sourceGeneratedImage": "exec-548f5e9a-f2f3-4399-b4e8-8d1023f475af.png",
+      "format": "Original generated PNG; conceptual earthly setting without people.",
+      "method": "Built-in image generation"
+    },
+    {
+      "file": "departure-provisions-part5.png",
+      "sourceGeneratedImage": "exec-4821b2d6-a98f-43c4-b9e4-8af70b5da7fd.png",
+      "format": "Original generated PNG; conceptual earthly setting without people.",
+      "method": "Built-in image generation"
     }
   ]
 }
