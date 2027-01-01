@@ -53,7 +53,10 @@
       "title": "Beginning again in Madinah",
       "period": "622 CE & early Madinah",
       "purpose": "Migration, welcome and the foundations of a community.",
-      "available": false
+      "available": true,
+      "art": "seerah-art/quba-oasis-part6.png",
+      "artAlt": "Date palms and a modest mudbrick courtyard on the edge of an oasis",
+      "artCaption": "A welcome and a new beginning among the palms"
     },
     {
       "number": 7,
@@ -7170,6 +7173,1688 @@
         {
           "title": "Does the guide’s name occur in the short Bukhari report?",
           "text": "No. Bukhari 2264 describes his tribe and skill. The personal name is a historical identification, explicitly noted rather than attributed to wording the narration does not contain."
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "part": 6,
+      "slug": "three-nights-at-thawr",
+      "title": "Three nights at Thawr",
+      "lead": "Madinah lay to the north. The first shelter lay to the south. With people searching for them, Muhammad ﷺ and Abu Bakr waited in a mountain cave while a few trusted people kept the way ahead open.",
+      "period": "The Hijrah · 622 CE",
+      "place": "Makkah and the cave of Thawr",
+      "art": "seerah-art/thawr-shelter-part6.png",
+      "artAlt": "An empty rocky cave entrance overlooking a barren Arabian hillside",
+      "sections": [
+        {
+          "title": "A shelter away from the northern road",
+          "paragraphs": [
+            "In Abu Bakr’s household, Aishah had witnessed the preparations. The provisions had been packed, the riding animals entrusted to a guide, and the companionship agreed. Now Muhammad ﷺ and Abu Bakr left Makkah. Before the long journey towards Yathrib, they took shelter at Thawr, a mountain south of the town. For three nights, the cave was their stopping place. [T1, T2]",
+            "Yathrib was in the opposite direction. Reaching it would take more than setting out along the obvious northern road. The first stage was concealment: time to wait, gather information and meet the guide before travelling on. [T1, T2]",
+            "The retreat was temporary. A destination and a plan still lay beyond it. For the people who had prepared the departure, the work was not finished when the two travellers disappeared from view. [T1, T3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/thawr-shelter-part6.png",
+            "alt": "An empty rocky cave entrance overlooking a barren Arabian hillside",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "The son who returned with news",
+          "paragraphs": [
+            "In Makkah, Abdullah ibn Abi Bakr listened closely. He was young, alert and able to remember what he heard. At night he brought the travellers news of the plans being made against them; before morning he was back among the people of the town. [T1]",
+            "His task joined two worlds that had to remain apart: public conversations in Makkah and a hidden shelter beyond it. What he learned helped those at the cave understand the danger outside. [T1]",
+            "His contribution here was attention, memory and reliability. A journey sometimes depends on the person who can bring the right information without drawing attention to himself. [T1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/departure-provisions-part5.png",
+            "alt": "A waterskin and tied journey provisions beside a household doorway",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-2"
+        },
+        {
+          "title": "Milk after nightfall",
+          "paragraphs": [
+            "Amir ibn Fuhayrah tended Abu Bakr’s sheep. After nightfall he brought the flock near the shelter, providing milk; he moved them away again before dawn. The routine continued through the three nights. [T1]",
+            "A freedman of Abu Bakr, Amir had a place in this undertaking through work that could easily be overlooked: tending animals and supplying food. The cave did not remove the ordinary needs of the people inside it. [T1]",
+            "News and nourishment reached the same shelter through different hands. Abdullah listened in the town. Amir worked with the flock. Neither task could stand in for the other. [T1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/thawr-shelter-part6.png",
+            "alt": "An empty rocky cave entrance overlooking a barren Arabian hillside",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-3"
+        },
+        {
+          "title": "The search comes close",
+          "paragraphs": [
+            "Then the search came so near that Abu Bakr could see the feet of the men outside. He feared that a downward glance would reveal them. The hiding place had not put them beyond reach. [T4]",
+            "Muhammad ﷺ answered his companion with reassurance grounded in Allah’s care. Abu Bakr saw how close the searchers were; the answer directed him to a protection greater than the small distance between the men and the cave. [T4]",
+            "The danger belongs at the centre of the scene. The reassurance was spoken while discovery seemed possible, not after every threat had passed. That is what gives Abu Bakr’s memory of the moment its force. [T4]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "T4",
+              "title": "Sahih al-Bukhari 3653",
+              "meaning": "Abu Bakr feared that the men outside would see them if they looked down. The Prophet ﷺ reassured him about Allah’s care for the two companions.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "The Quran looks back to the cave",
+          "paragraphs": [
+            "Years later, the Quran recalled the expulsion, the two in the cave and the reassurance given to the companion. Allah’s support was not dependent on the numbers standing beside His Messenger. [T5]",
+            "The verse speaks of tranquillity and help beyond what the believers saw. It brings the reader back to a moment when human support looked very small and the message still had a future. [T5]",
+            "Beside that Quranic remembrance stand the practical arrangements: news, milk, mounts and a guide. Careful action and reliance on Allah belonged to the same journey. [T1, T3, T5]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "T5",
+              "surah": 9,
+              "from": 40,
+              "to": 40,
+              "title": "Surah al-Tawbah · 9:40",
+              "context": "A later Quranic remembrance of the migration, not a verse presented as newly revealed inside the cave."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "The meeting after three nights",
+          "paragraphs": [
+            "The guide had kept the riding animals and agreed to bring them to Thawr after three nights. He arrived for the appointed meeting. Although he did not share the travellers’ faith, they had entrusted the animals to him because he was a skilled guide whom they trusted. [T3]",
+            "His familiar name, Abdullah ibn Urayqit, comes from the historical biography. The authenticated short report describes his tribe, skill and appointment without naming him. The task itself is clear: lead the party along the next stage of the road. [T2, T3]",
+            "Asma bint Abi Bakr had already prepared provisions before departure. Now that earlier household work travelled with the party. Those who packed the supplies and those who brought the mounts had each fulfilled a different part of the plan. [T3, T6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/departure-provisions-part5.png",
+            "alt": "A waterskin and tied journey provisions beside a household doorway",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "T3",
+              "title": "Sahih al-Bukhari 2264",
+              "meaning": "A skilled guide was entrusted with the riding animals and appointed to meet the travellers at Thawr after three nights.",
+              "context": "His personal name is supplied separately by historical biography, not by this short report."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "Out of shelter, towards the coast",
+          "paragraphs": [
+            "The next stage began with more than the two men who had waited in the cave. Amir joined them, and the guide led the way towards the coastal route. The time for hiding had given way to the work of travelling. [T1]",
+            "For those remaining in Makkah, the journey could no longer be followed simply by a nightly visit to one shelter. The party was moving. Ahead lay heat, exhaustion, the risk of pursuit and the hope of reaching the people who had offered refuge. [T1, T7]",
+            "The cave had been a pause, not the end of the Hijrah. Its story holds together a companion’s fear, the steady work of helpers and trust in Allah. Beyond it, the road still had to be crossed. [T1, T4, T5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hijrah-coastal-road-part6.png",
+            "alt": "A winding Arabian trail and a distant pack camel near the coastal foothills",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-7"
+        }
+      ],
+      "references": [
+        {
+          "id": "T1",
+          "title": "Sahih al-Bukhari 3905",
+          "note": "Aishah’s long account: three nights, Abdullah’s news, Amir’s flock and the coastal route. The routine is summarised without reconstructing additional conversations.",
+          "url": "https://sunnah.com/bukhari:3905"
+        },
+        {
+          "id": "T2",
+          "title": "The Sealed Nectar · departure and the guide",
+          "note": "Historical geography of Thawr south of Makkah and the identification of Abdullah ibn Urayqit. Precise modern dates and popular additions are not adopted.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=104"
+        },
+        {
+          "id": "T3",
+          "title": "Sahih al-Bukhari 2264",
+          "note": "The guide’s expertise, trusted mounts and appointment after three nights; his personal name is not stated here.",
+          "url": "https://sunnah.com/bukhari:2264"
+        },
+        {
+          "id": "T4",
+          "title": "Sahih al-Bukhari 3653",
+          "note": "Abu Bakr’s own recollection of the searchers and the reassurance. Allah’s care is not a claim that Allah physically occupied the cave.",
+          "url": "https://sunnah.com/bukhari:3653"
+        },
+        {
+          "id": "T5",
+          "title": "Quran 9:40",
+          "note": "A later Quranic remembrance of the two companions, expulsion, reassurance and divine support.",
+          "url": "./quran.html#verse-9-40"
+        },
+        {
+          "id": "T6",
+          "title": "Sahih al-Bukhari 2979",
+          "note": "Asma’s preparation of provisions before departure. No unsupported nightly delivery scene is added.",
+          "url": "https://sunnah.com/bukhari:2979"
+        },
+        {
+          "id": "T7",
+          "title": "Sahih al-Bukhari 3906",
+          "note": "The pursuit and reward discussed in Suraqah’s account; the next chapter follows the road.",
+          "url": "https://sunnah.com/bukhari:3906"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "abu-bakr",
+          "name": "Abu Bakr",
+          "role": "The companion beside him in danger",
+          "relationship": "Trusted friend and fellow emigrant",
+          "storyAnchor": "story-4",
+          "refs": [
+            "T4",
+            "T5"
+          ],
+          "paragraphs": [
+            "Abu Bakr had waited for permission to accompany Muhammad ﷺ. At Thawr he shared the danger of discovery and preserved the memory of the reassurance.",
+            "His place in the story is both personal and practical: companionship meant being present when the risk became immediate."
+          ],
+          "aliases": [
+            "Abu Bakr"
+          ]
+        },
+        {
+          "id": "abdullah-abi-bakr",
+          "name": "Abdullah ibn Abi Bakr",
+          "role": "The young man entrusted with news",
+          "relationship": "Son of Abu Bakr",
+          "storyAnchor": "story-2",
+          "refs": [
+            "T1"
+          ],
+          "paragraphs": [
+            "Abdullah moved between Makkah and the hidden shelter, bringing information after dark and returning before morning.",
+            "His alertness and memory made him useful in a situation where the travellers needed to know what was happening beyond their shelter."
+          ],
+          "aliases": [
+            "Abdullah ibn Abi Bakr"
+          ]
+        },
+        {
+          "id": "amir-fuhayrah",
+          "name": "Amir ibn Fuhayrah",
+          "role": "The shepherd who sustained the shelter",
+          "relationship": "Freedman of Abu Bakr; later a member of the travelling party",
+          "storyAnchor": "story-3",
+          "refs": [
+            "T1"
+          ],
+          "paragraphs": [
+            "Amir brought the milking flock after nightfall and moved it away before dawn. The travellers received nourishment through his work.",
+            "When the waiting ended, he went with the party. His role continued beyond the cave rather than ending with the last night there."
+          ],
+          "aliases": [
+            "Amir ibn Fuhayrah"
+          ]
+        },
+        {
+          "id": "aishah",
+          "name": "Aishah",
+          "role": "The narrator who preserved the arrangements",
+          "relationship": "Daughter of Abu Bakr",
+          "storyAnchor": "story-1",
+          "refs": [
+            "T1"
+          ],
+          "paragraphs": [
+            "Aishah’s account connects the household preparations with the cave and the first road arrangements.",
+            "She preserved the names and assignments that make the support behind the migration visible, rather than reducing it to two travellers alone."
+          ],
+          "aliases": [
+            "Aishah"
+          ]
+        },
+        {
+          "id": "asma",
+          "name": "Asma bint Abi Bakr",
+          "role": "The woman behind the journey provisions",
+          "relationship": "Daughter of Abu Bakr; known as Dhat al-Nitaqayn",
+          "storyAnchor": "story-6",
+          "refs": [
+            "T6"
+          ],
+          "paragraphs": [
+            "Asma’s own narration describes preparing food and using her divided belt to fasten supplies.",
+            "Her work belongs before departure. The story does not need an unverified scene of a nightly climb to recognise what those provisions meant."
+          ],
+          "aliases": [
+            "Asma bint Abi Bakr"
+          ]
+        },
+        {
+          "id": "guide",
+          "name": "Abdullah ibn Urayqit",
+          "role": "The expert appointed for the road",
+          "relationship": "Historically named guide from Banu al-Dil",
+          "storyAnchor": "story-6",
+          "refs": [
+            "T2",
+            "T3"
+          ],
+          "paragraphs": [
+            "The short authenticated report establishes his expertise and the trust placed in him, despite his different religion.",
+            "Historical biography supplies his personal name. He met the travellers with the mounts and guided the next stage."
+          ],
+          "aliases": [
+            "Abdullah ibn Urayqit"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Abu Bakr",
+          "The companion beside him in danger"
+        ],
+        [
+          "Abdullah ibn Abi Bakr",
+          "The young man entrusted with news"
+        ],
+        [
+          "Amir ibn Fuhayrah",
+          "The shepherd who sustained the shelter"
+        ],
+        [
+          "Aishah",
+          "The narrator who preserved the arrangements"
+        ],
+        [
+          "Asma bint Abi Bakr",
+          "The woman behind the journey provisions"
+        ],
+        [
+          "Abdullah ibn Urayqit",
+          "The expert appointed for the road"
+        ]
+      ],
+      "glance": {
+        "summary": "Before travelling north, the two companions sheltered at Thawr. News, milk and an appointed guide helped them wait, while a close search tested Abu Bakr’s courage.",
+        "when": "622 CE · the first shelter of the Hijrah",
+        "where": "Thawr, south of Makkah",
+        "people": "Abu Bakr, Abdullah, Amir, Aishah, Asma and the guide",
+        "remember": "Allah’s care and careful preparation belong together",
+        "source": "Quran 9:40; Bukhari 3905, 3653, 2264 and 2979"
+      },
+      "connection": {
+        "title": "Different hands, one protected departure",
+        "note": "T1, T3 and T6 identify the support roles; T4–T5 describe reassurance and divine care.",
+        "steps": [
+          [
+            "News",
+            "Abdullah listens in Makkah and brings information after dark."
+          ],
+          [
+            "Nourishment",
+            "Amir’s work with the flock supplies milk."
+          ],
+          [
+            "Provisions",
+            "Asma’s preparations go with the travellers."
+          ],
+          [
+            "The next road",
+            "A trusted guide brings the mounts for the appointed meeting."
+          ]
+        ]
+      },
+      "reflections": [
+        "Quiet support can be as necessary as a visible act of courage.",
+        "Being afraid in a dangerous moment does not cancel trust; reassurance can help a person continue."
+      ],
+      "question": "Who helps you make wise decisions when fear narrows what you can see?",
+      "deeper": [
+        {
+          "title": "What about a spider’s web, nesting birds or a snake?",
+          "text": "These familiar additions are not established by the Quran or the authenticated cave reports cited here. They are not used to explain how the travellers escaped discovery."
+        },
+        {
+          "title": "What is meant by Allah being with them?",
+          "text": "The narrative speaks of Allah’s knowledge, support and protection. It does not portray Him as a third person physically inside the cave."
+        },
+        {
+          "title": "Why not give an exact calendar date?",
+          "text": "The year and broad sequence are enough to follow the story. Disputed conversions between lunar dates and the modern calendar are not made more certain than the evidence allows."
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "part": 6,
+      "slug": "the-road-to-a-new-home",
+      "title": "The road to a new home",
+      "lead": "A guide led the party away from the expected road. Behind them, a reward drew pursuers; ahead lay people waiting among the palms. Between the two were long stretches of travel, a companion’s care and an unexpected change in one pursuer.",
+      "period": "The migration journey · 622 CE",
+      "place": "The western Arabian route towards Yathrib",
+      "art": "seerah-art/hijrah-coastal-road-part6.png",
+      "artAlt": "A winding Arabian trail and a distant pack camel near the coastal foothills",
+      "sections": [
+        {
+          "title": "Taking the less expected way",
+          "paragraphs": [
+            "The party left Thawr with the guide and Amir ibn Fuhayrah. Their way ran towards the coast rather than simply following the familiar route north. The guide’s knowledge now mattered at every stage: the mounts had arrived, but the travellers still needed someone who knew the way. [J1, J2]",
+            "Abdullah ibn Urayqit was doing the work for which he had been hired. He did not have to share their faith to be entrusted with a task he knew how to carry out. Judgement, skill and an agreed responsibility all had a place in this journey. [J2, J3]",
+            "A safer route was not a route without hardship. There would still be hours in the saddle and times when the party had to stop. Getting out of Makkah had been one difficulty; crossing the land beyond it was another. [J4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hijrah-coastal-road-part6.png",
+            "alt": "A winding Arabian trail and a distant pack camel near the coastal foothills",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "A little shade at midday",
+          "paragraphs": [
+            "After travelling through the night and into the following day, they stopped near a rock that offered shade. Abu Bakr prepared a place for Muhammad ﷺ to rest and kept watch while he slept. The road had become quiet in the heat. [J4]",
+            "A shepherd came towards the same shade with his flock. Abu Bakr obtained milk and brought it to the Messenger ﷺ when he was awake. He remembered the satisfaction of seeing his thirsty companion drink. [J4, J5]",
+            "The scene is small beside the scale of the migration: a place to lie down, a watch kept and something to drink. Yet this is what companionship looked like while the great journey was still a series of immediate needs. [J4, J5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/departure-provisions-part5.png",
+            "alt": "A waterskin and tied journey provisions beside a household doorway",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "J5",
+              "title": "Sahih Muslim 2009a",
+              "meaning": "Abu Bakr recalled bringing milk to the thirsty Prophet ﷺ during the migration and feeling happy when he drank.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-2"
+        },
+        {
+          "title": "The reward draws a rider",
+          "paragraphs": [
+            "News of a reward reached Suraqah ibn Malik of Banu Mudlij. When someone reported seeing a small party near the coast, he recognised the possibility before him. He concealed his interest, made his preparations and rode after them. [J6]",
+            "For Suraqah, the travellers first appeared as an opportunity. For the party on the road, another rider could mean discovery. The same stretch of land held very different intentions. [J6]",
+            "He closed the distance. The journey that had left the cave behind now faced danger in the open, where speed and the strength of a horse seemed to favour the pursuer. [J6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hijrah-coastal-road-part6.png",
+            "alt": "A winding Arabian trail and a distant pack camel near the coastal foothills",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-3"
+        },
+        {
+          "title": "Suraqah asks for safety",
+          "paragraphs": [
+            "The pursuit did not end as Suraqah expected. His horse stumbled; on a renewed approach its forelegs sank into the ground. He called out for safety. The rider who had come hoping to profit from capture was now asking the travellers for protection. [J6]",
+            "He told them about the reward and requested a written assurance. Amir wrote it for him. The encounter ended with an undertaking to leave them unharmed, rather than the arrest Suraqah had sought. [J6]",
+            "On his return, Suraqah turned other searchers away. His role on that road had changed from pursuing the party to helping prevent its discovery. The journey continued. [J7]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "J6",
+              "title": "Sahih al-Bukhari 3906 · Suraqah’s account",
+              "meaning": "Suraqah described his pursuit, the horse’s difficulty and his request for protection. A written assurance was prepared for him.",
+              "context": "This section summarises Suraqah’s own account. Later arrival and building passages on the same page have their own transmitted reports."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "A familiar face on the road",
+          "paragraphs": [
+            "Al-Zubayr ibn al-Awwam met Muhammad ﷺ and Abu Bakr with a group of Muslim merchants returning from Syria. He provided them with white clothing. After the pursuit, the road also brought an encounter with someone who wished them well. [J8]",
+            "Al-Zubayr belonged to the community that had already endured the Makkan years. Here his help was concrete and immediate. He had something the travellers could use, and he gave it. [J8]",
+            "The journey was not made only of moments of danger. A remembered gift of clothing belongs beside them: a reminder that support could meet the party on the road as well as at the place it had left. [J8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/departure-provisions-part5.png",
+            "alt": "A waterskin and tied journey provisions beside a household doorway",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-5"
+        },
+        {
+          "title": "What it meant to be an emigrant",
+          "paragraphs": [
+            "These travellers were heading towards a community that could offer refuge. They had left a town where the message had met opposition, but the purpose of the Hijrah reached beyond changing an address. Faith needed room in which people could live, gather and worship. [J1, J9]",
+            "The Quran speaks of the breadth of the earth for someone who emigrates for Allah, and of His reward even when death overtakes a person who has set out towards Him and His Messenger. It honours the purpose of the departure, not merely a successful arrival. [J9]",
+            "The teaching about intentions makes the same distinction from another direction. A journey is judged by what a person seeks through it. The outward distance alone does not tell the whole story. [J10]"
+          ],
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "J9",
+              "surah": 4,
+              "from": 100,
+              "to": 100,
+              "title": "Surah al-Nisa · 4:100",
+              "context": "A general Quranic teaching about emigration and reward; no claim that this verse was revealed on the coastal road."
+            },
+            {
+              "kind": "hadith",
+              "ref": "J10",
+              "title": "Sahih al-Bukhari 1",
+              "meaning": "The teaching on intentions uses emigration to show that the purpose behind an action matters.",
+              "context": "A general teaching, not dialogue placed inside this journey."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "Ahead, people were watching",
+          "paragraphs": [
+            "While the party travelled, believers in Yathrib had heard that Muhammad ﷺ had left Makkah. They went out to wait, returning when the heat became too strong. They knew he was on the way; they did not know which morning would bring him into view. [J8]",
+            "The waiting had a history. Teachers had already reached the town, and emigrants had arrived before him. Al-Bara ibn Azib was among those learning the Quran there. The people looking towards the road were waiting for someone whose message they had begun to learn. [J11]",
+            "Behind the travellers lay the shelter, the pursuit and the help received along the way. Ahead stood the promise made at Aqabah: a place where the Messenger ﷺ and the believers could begin a different chapter together. [J8, J11]"
+          ],
+          "illustration": {
+            "src": "seerah-art/quba-oasis-part6.png",
+            "alt": "Date palms and a modest mudbrick courtyard on the edge of an oasis",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-7"
+        }
+      ],
+      "references": [
+        {
+          "id": "J1",
+          "title": "Sahih al-Bukhari 3905",
+          "note": "The party, Amir and the coastal route after the cave.",
+          "url": "https://sunnah.com/bukhari:3905"
+        },
+        {
+          "id": "J2",
+          "title": "Sahih al-Bukhari 2264",
+          "note": "The expert guide’s different religion, trusted mounts and appointment.",
+          "url": "https://sunnah.com/bukhari:2264"
+        },
+        {
+          "id": "J3",
+          "title": "The Sealed Nectar · the migration route",
+          "note": "Historical identification of Abdullah ibn Urayqit. No complete modern route or exact daily itinerary is asserted.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=105"
+        },
+        {
+          "id": "J4",
+          "title": "Sahih al-Bukhari 3615",
+          "note": "Abu Bakr’s recollection, transmitted through al-Bara: night travel, shade, rest and care on the road.",
+          "url": "https://sunnah.com/bukhari:3615"
+        },
+        {
+          "id": "J5",
+          "title": "Sahih Muslim 2009a",
+          "note": "Abu Bakr’s short recollection of providing milk and his happiness when the Messenger ﷺ drank.",
+          "url": "https://sunnah.com/muslim:2009a"
+        },
+        {
+          "id": "J6",
+          "title": "Sahih al-Bukhari 3906",
+          "note": "Suraqah’s pursuit, the horse’s difficulty, safety request and written assurance. His later conversion is not moved into this encounter.",
+          "url": "https://sunnah.com/bukhari:3906"
+        },
+        {
+          "id": "J7",
+          "title": "Sahih al-Bukhari 3615",
+          "note": "Suraqah’s return and turning other searchers away.",
+          "url": "https://sunnah.com/bukhari:3615"
+        },
+        {
+          "id": "J8",
+          "title": "Sahih al-Bukhari 3906",
+          "note": "The separate Urwah passage about al-Zubayr’s gift and the people waiting in Yathrib.",
+          "url": "https://sunnah.com/bukhari:3906"
+        },
+        {
+          "id": "J9",
+          "title": "Quran 4:100",
+          "note": "General teaching on emigration, spaciousness and reward; not an invented road-day occasion of revelation.",
+          "url": "./quran.html#verse-4-100"
+        },
+        {
+          "id": "J10",
+          "title": "Sahih al-Bukhari 1",
+          "note": "Intentions and emigration. A general teaching, not a speech reconstructed on this road.",
+          "url": "https://sunnah.com/bukhari:1"
+        },
+        {
+          "id": "J11",
+          "title": "Sahih al-Bukhari 3925",
+          "note": "Al-Bara’s account of earlier teachers and emigrants arriving in Yathrib.",
+          "url": "https://sunnah.com/bukhari:3925"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "abu-bakr",
+          "name": "Abu Bakr",
+          "role": "The companion who kept watch and brought a drink",
+          "relationship": "Fellow emigrant and witness to the road",
+          "storyAnchor": "story-2",
+          "refs": [
+            "J4",
+            "J5"
+          ],
+          "paragraphs": [
+            "Abu Bakr’s memories preserve the needs of a tired traveller: a place to rest, someone to watch and a drink when thirsty.",
+            "His care gives the journey a human scale. He was not only present at famous moments; he attended to the ordinary needs between them."
+          ],
+          "aliases": [
+            "Abu Bakr"
+          ]
+        },
+        {
+          "id": "guide",
+          "name": "Abdullah ibn Urayqit",
+          "role": "The guide entrusted with the route",
+          "relationship": "The name is supplied by historical biography",
+          "storyAnchor": "story-1",
+          "refs": [
+            "J2",
+            "J3"
+          ],
+          "paragraphs": [
+            "He was hired for his skill, trusted with the mounts and appointed to lead the party. The short Bukhari report describes the role without giving his name.",
+            "Different belief did not prevent a carefully judged working trust. His task was expertise on the road."
+          ],
+          "aliases": [
+            "Abdullah ibn Urayqit"
+          ]
+        },
+        {
+          "id": "amir",
+          "name": "Amir ibn Fuhayrah",
+          "role": "The helper who became a fellow traveller",
+          "relationship": "Freedman of Abu Bakr",
+          "storyAnchor": "story-1",
+          "refs": [
+            "J1",
+            "J6"
+          ],
+          "paragraphs": [
+            "After supplying milk at Thawr, Amir joined the travelling party. Suraqah’s account names him in preparing the written assurance.",
+            "He connects the hidden shelter with the open road: practical help at one stage became continued responsibility at the next."
+          ],
+          "aliases": [
+            "Amir ibn Fuhayrah"
+          ]
+        },
+        {
+          "id": "suraqah",
+          "name": "Suraqah ibn Malik",
+          "role": "The pursuer who turned other pursuers away",
+          "relationship": "A man of Banu Mudlij",
+          "storyAnchor": "story-3",
+          "refs": [
+            "J6",
+            "J7"
+          ],
+          "paragraphs": [
+            "Suraqah set out in hope of the reward offered for the travellers. His pursuit ended in a request for safety and a written assurance.",
+            "He then diverted other searchers. This chapter does not turn that changed conduct into an unsupported claim that he embraced Islam on the road."
+          ],
+          "aliases": [
+            "Suraqah ibn Malik"
+          ]
+        },
+        {
+          "id": "zubayr",
+          "name": "Al-Zubayr ibn al-Awwam",
+          "role": "The merchant who offered clothing",
+          "relationship": "A Muslim companion travelling back from Syria",
+          "storyAnchor": "story-5",
+          "refs": [
+            "J8"
+          ],
+          "paragraphs": [
+            "Al-Zubayr met the travellers with a merchant party and supplied white clothing. The remembered gift is simple but useful.",
+            "His appearance is a brief road encounter, not a claim that he travelled the whole migration route beside the Prophet ﷺ."
+          ],
+          "aliases": [
+            "Al-Zubayr ibn al-Awwam",
+            "Al-Zubayr"
+          ]
+        },
+        {
+          "id": "bara",
+          "name": "Al-Bara ibn Azib",
+          "role": "The young listener who preserved a road memory",
+          "relationship": "A companion from Madinah",
+          "storyAnchor": "story-6",
+          "refs": [
+            "J4",
+            "J11"
+          ],
+          "paragraphs": [
+            "Al-Bara transmitted Abu Bakr’s recollection of the journey and separately described arrivals in his own town.",
+            "Those are different kinds of testimony. He was not being presented as a member of the party leaving Thawr."
+          ],
+          "aliases": [
+            "Al-Bara ibn Azib",
+            "Al-Bara"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Abu Bakr",
+          "The companion who kept watch and brought a drink"
+        ],
+        [
+          "Abdullah ibn Urayqit",
+          "The guide entrusted with the route"
+        ],
+        [
+          "Amir ibn Fuhayrah",
+          "The helper who became a fellow traveller"
+        ],
+        [
+          "Suraqah ibn Malik",
+          "The pursuer who turned other pursuers away"
+        ],
+        [
+          "Al-Zubayr ibn al-Awwam",
+          "The merchant who offered clothing"
+        ],
+        [
+          "Al-Bara ibn Azib",
+          "The young listener who preserved a road memory"
+        ]
+      ],
+      "glance": {
+        "summary": "Along the coastal route, Abu Bakr cared for his companion, Suraqah’s pursuit ended in a promise of safety, and a welcome was drawing closer.",
+        "when": "622 CE · between Thawr and the oasis",
+        "where": "Western Arabia, on the way to Yathrib",
+        "people": "Abu Bakr, Amir, the guide, Suraqah and al-Zubayr",
+        "remember": "The journey had dangers, ordinary needs and unexpected help",
+        "source": "Bukhari 3615, 3905–3906 and 2264; Muslim 2009a; Quran 4:100"
+      },
+      "connection": {
+        "title": "Encounters along the road",
+        "note": "A thematic guide, not a precise map or reconstruction of every day. Sources J1–J8.",
+        "steps": [
+          [
+            "Guidance",
+            "The appointed guide leads the party towards the coastal way."
+          ],
+          [
+            "Care",
+            "Abu Bakr finds rest and obtains a drink for his companion."
+          ],
+          [
+            "A changed pursuit",
+            "Suraqah asks for safety and turns searchers away."
+          ],
+          [
+            "Support",
+            "Al-Zubayr offers clothing as a community waits ahead."
+          ]
+        ]
+      },
+      "reflections": [
+        "Faithfulness is often expressed through useful, immediate care.",
+        "A person’s conduct can change; Suraqah’s final action on this road differed from the purpose with which he set out."
+      ],
+      "question": "What ordinary act of care might matter most to someone facing a difficult transition?",
+      "deeper": [
+        {
+          "title": "Did Suraqah become Muslim during this meeting?",
+          "text": "The cited encounter establishes his request for safety and change of conduct. It is not presented as the occasion of his conversion, which belongs to a later stage."
+        },
+        {
+          "title": "Why is there no exact modern route map?",
+          "text": "A coastal route is established by the account, but plotting every stop on a modern map would imply a level of precision this chapter does not claim."
+        },
+        {
+          "title": "What about other famous road stories?",
+          "text": "Accounts such as the detailed Umm Mabad scene and the bracelets of Persia require their own transmission assessment. They are not blended into these authenticated road scenes without that work."
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "part": 6,
+      "slug": "a-welcome-among-the-palms",
+      "title": "A welcome among the palms",
+      "lead": "Morning after morning, people watched the road. Then the waiting ended. At Quba and in the neighbourhoods of Madinah, a welcome became a place to pray, a doorway opened and a shared life began.",
+      "period": "The arrival and first weeks · 622 CE",
+      "place": "Quba and Madinah, previously known as Yathrib",
+      "art": "seerah-art/quba-oasis-part6.png",
+      "artAlt": "Date palms and a modest mudbrick courtyard on the edge of an oasis",
+      "sections": [
+        {
+          "title": "A town already learning his message",
+          "paragraphs": [
+            "The Messenger ﷺ was not arriving among people who knew nothing of him. Musab ibn Umayr and Ibn Umm Maktum had taught the Quran there before his arrival. Other emigrants had followed. Al-Bara ibn Azib had already learned surahs by the time the awaited traveller reached the town. [W1]",
+            "The welcome had therefore begun before the journey ended: in lessons, in conversations and in people making room for the faith they had accepted. Those looking towards the road were waiting for the teacher whose words they were already learning. [W1]",
+            "The Hijrah joined the Makkan community to believers whose homes and responsibilities were here. It did not erase the lives of those already in the oasis; it brought them into a new relationship with the people arriving. [W1, W2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/yathrib-garden-part5.png",
+            "alt": "A shaded oasis household and date palms",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "The morning the waiting ended",
+          "paragraphs": [
+            "Believers had been going out to look for Muhammad ﷺ until the heat sent them home. On the day the party finally appeared, a Jewish man on a high building saw them coming and called out. The waiting people hurried to meet them. [W2]",
+            "At first, some who had never met the Messenger ﷺ mistook Abu Bakr for him. When Abu Bakr shaded his seated companion from the sun, they understood. A small act of care revealed the person they had come to welcome. [W2]",
+            "The joy reached young people too. Al-Bara described an arrival unlike anything he had seen in the happiness it brought to the town. The message that had travelled ahead of its Messenger now had him among its listeners. [W1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/quba-oasis-part6.png",
+            "alt": "Date palms and a modest mudbrick courtyard on the edge of an oasis",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-2"
+        },
+        {
+          "title": "Quba: prayer before the next stage",
+          "paragraphs": [
+            "The first stay was among Banu Amr ibn Awf at Quba, on the edge of the oasis. A mosque was established there. Before the move into the neighbourhood of his permanent mosque, the community’s new beginning already had a place of prayer. [W2, W3]",
+            "Quba was not simply a pause to be forgotten once the main journey was over. Later, Muhammad ﷺ continued to visit its mosque, walking or riding. Abdullah ibn Umar remembered the visits and followed that practice himself. [W4]",
+            "The surviving arrival reports give different lengths for the stay. The sequence is clear enough without forcing them into one exact count: shelter among the people of Quba, a place of prayer, and then the move onward. [W2, W3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/quba-oasis-part6.png",
+            "alt": "Date palms and a modest mudbrick courtyard on the edge of an oasis",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "W4",
+              "title": "Sahih al-Bukhari 1193",
+              "meaning": "The Prophet ﷺ later visited Quba’s mosque regularly, sometimes walking and sometimes riding.",
+              "context": "This describes his later practice; it is not placed inside the first arrival day."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "Into the neighbourhood of Banu al-Najjar",
+          "paragraphs": [
+            "Then the move into Madinah continued. Members of Banu al-Najjar came to accompany the Messenger ﷺ. Anas ibn Malik kept a vivid memory of the mounted arrival and the people around him. [W3]",
+            "The journey brought him to the courtyard of Abu Ayyub al-Ansari. Welcome now needed more than excitement at the roadside. It needed a home in which a guest could stay while a more permanent place was prepared. [W3]",
+            "Abu Ayyub’s household would carry that responsibility. The migration had passed from hidden shelter and travelling provisions to the everyday arrangements of a host’s home. [W3, W5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "alt": "A modest Arabian household courtyard",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-4"
+        },
+        {
+          "title": "A host who worried about the floor above",
+          "paragraphs": [
+            "Muhammad ﷺ first stayed on the lower floor of Abu Ayyub’s house while the household occupied the upper floor. Abu Ayyub became troubled by the thought of walking above his guest. He spoke about it, and they eventually changed floors. [W5]",
+            "Food was also part of their daily care. On one occasion a dish containing garlic was returned untouched. Abu Ayyub asked whether it was forbidden; the answer distinguished personal dislike of its smell from prohibition. [W5]",
+            "The host’s concern appears in ordinary household matters: where to sleep, how to move about and what to serve. Reverence did not remain an abstract feeling. It shaped the care offered under one roof. [W5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "alt": "A modest Arabian household courtyard",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "W5",
+              "title": "Sahih Muslim 2053c",
+              "meaning": "Abu Ayyub’s account describes the two floors, the change in sleeping arrangements and his concern about food.",
+              "context": "These household memories do not supply a precise day-by-day calendar of the first stay."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "Another listener comes to meet him",
+          "paragraphs": [
+            "Abdullah ibn Salam came among those who went to see the new arrival. A Jewish scholar who accepted Islam, he became one of the people whose testimony connected the welcome with careful attention to the Messenger ﷺ and his teaching. [W6, W7]",
+            "He remembered an early call to spread greetings of peace, feed people and pray during the quiet of the night. The teaching placed kindness towards others beside worship that might be seen by no one else. [W6]",
+            "A welcome was becoming a way of living. Food, peaceful greetings and prayer could enter a household immediately; they did not have to wait for the community to become wealthy or powerful. [W6]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "W6",
+              "title": "Jami at-Tirmidhi 2485",
+              "meaning": "Abdullah ibn Salam remembered the arrival and the call to offer greetings of peace, feed others and pray at night.",
+              "context": "Graded sahih by Darussalam on the linked edition. An early teaching is summarised without inventing a full arrival sermon."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "The longing that travelled with them",
+          "paragraphs": [
+            "Joy at arrival did not make every difficulty disappear. Abu Bakr and Bilal fell ill with fever after coming to Madinah. Aishah visited them and heard how sharply the memory of Makkah remained with them. [W8]",
+            "She told Muhammad ﷺ what she had found. He prayed for Madinah to become as beloved to them as Makkah, or more so, and for health and blessing in its measures of provision. [W8]",
+            "The emigrants could believe they had done the right thing and still miss what they had left. Their attachment to the old home did not have to be denied before they could learn to love the new one. [W8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/yathrib-garden-part5.png",
+            "alt": "A shaded oasis household and date palms",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "W8",
+              "title": "Sahih al-Bukhari 3926",
+              "meaning": "Aishah visited the feverish Abu Bakr and Bilal. The Prophet ﷺ prayed for love of Madinah, health and blessing.",
+              "context": "This is after arrival, not a scene asserted to occur during the first roadside welcome."
+            }
+          ],
+          "anchor": "story-7"
+        },
+        {
+          "title": "A place in which to begin again",
+          "paragraphs": [
+            "Quba had offered a first stay and a place of prayer. Abu Ayyub had opened his home. Teachers and hosts, earlier emigrants and new listeners were now part of the same beginning. [W1, W3, W5, W6]",
+            "The Quran later honoured those who emigrated and those who gave shelter and help. Arrival was only one side of that meeting. The other was receiving people and helping them live after the road ended. [W9]",
+            "Next came work that could not be completed by a single day’s celebration: a mosque to build, livelihoods to restore and relationships to strengthen. Madinah was becoming home through what people did for one another. [W3, W9]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "Mud bricks and palm-trunk shade in a simple early Arabian community courtyard",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "W9",
+              "surah": 8,
+              "from": 74,
+              "to": 74,
+              "title": "Surah al-Anfal · 8:74",
+              "context": "A later Quranic description of the emigrants and those who sheltered and supported them; not dated to the arrival morning."
+            }
+          ],
+          "anchor": "story-8"
+        }
+      ],
+      "references": [
+        {
+          "id": "W1",
+          "title": "Sahih al-Bukhari 3925",
+          "note": "Al-Bara’s first-hand account of Quran teachers, earlier arrivals and the town’s joy.",
+          "url": "https://sunnah.com/bukhari:3925"
+        },
+        {
+          "id": "W2",
+          "title": "Sahih al-Bukhari 3906",
+          "note": "The separate Urwah arrival passage: waiting, the Jewish observer, Abu Bakr’s shade and Quba. Its ten-night stay differs from W3.",
+          "url": "https://sunnah.com/bukhari:3906"
+        },
+        {
+          "id": "W3",
+          "title": "Sahih al-Bukhari 428",
+          "note": "Anas’s arrival and construction report: Banu Amr ibn Awf, fourteen nights, Banu al-Najjar and Abu Ayyub. The text does not force W2 and W3 into one duration.",
+          "url": "https://sunnah.com/bukhari:428"
+        },
+        {
+          "id": "W4",
+          "title": "Sahih al-Bukhari 1193",
+          "note": "Ibn Umar’s recollection of later visits to Quba; not a first-arrival scene.",
+          "url": "https://sunnah.com/bukhari:1193"
+        },
+        {
+          "id": "W5",
+          "title": "Sahih Muslim 2053c",
+          "note": "Abu Ayyub’s hosting, the floors and food. The garlic exchange distinguishes dislike from prohibition.",
+          "url": "https://sunnah.com/muslim:2053c"
+        },
+        {
+          "id": "W6",
+          "title": "Jami at-Tirmidhi 2485",
+          "note": "Abdullah ibn Salam’s arrival memory and early teaching; sahih grading in the linked Darussalam edition.",
+          "url": "https://sunnah.com/tirmidhi:2485",
+          "type": "Hadith · sahih (Darussalam)"
+        },
+        {
+          "id": "W7",
+          "title": "Sahih al-Bukhari 3938",
+          "note": "Abdullah ibn Salam’s questions and acceptance of Islam. His individual story is not generalised to every Jewish resident.",
+          "url": "https://sunnah.com/bukhari:3938"
+        },
+        {
+          "id": "W8",
+          "title": "Sahih al-Bukhari 3926",
+          "note": "Aishah’s visit to the feverish Abu Bakr and Bilal and the supplication for Madinah.",
+          "url": "https://sunnah.com/bukhari:3926"
+        },
+        {
+          "id": "W9",
+          "title": "Quran 8:74",
+          "note": "Later Quranic praise of migration, shelter and support.",
+          "url": "./quran.html#verse-8-74"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "musab",
+          "name": "Musab ibn Umayr",
+          "role": "The teacher who helped prepare a welcome",
+          "relationship": "An earlier emigrant and Quran teacher",
+          "storyAnchor": "story-1",
+          "refs": [
+            "W1"
+          ],
+          "paragraphs": [
+            "Musab taught the Quran before the Messenger ﷺ arrived. The welcome grew among people who had already begun learning his message.",
+            "His role links the pledges and teaching of Part 5 with the people waiting in this chapter."
+          ],
+          "aliases": [
+            "Musab ibn Umayr"
+          ]
+        },
+        {
+          "id": "ibn-umm-maktum",
+          "name": "Ibn Umm Maktum",
+          "role": "A second Quran teacher before the arrival",
+          "relationship": "An early companion who taught in Yathrib",
+          "storyAnchor": "story-1",
+          "refs": [
+            "W1"
+          ],
+          "paragraphs": [
+            "Al-Bara names Ibn Umm Maktum alongside Musab among the first teachers to reach the town.",
+            "Remembering both makes the preparation visible as shared work rather than the achievement of one person alone."
+          ],
+          "aliases": [
+            "Ibn Umm Maktum"
+          ]
+        },
+        {
+          "id": "abu-bakr",
+          "name": "Abu Bakr",
+          "role": "The companion whose care continued at arrival",
+          "relationship": "Fellow emigrant; later treated for fever",
+          "storyAnchor": "story-2",
+          "refs": [
+            "W2",
+            "W8"
+          ],
+          "paragraphs": [
+            "Abu Bakr shaded the seated Messenger ﷺ when some of the welcoming people did not yet recognise him.",
+            "Later he was among the emigrants who became ill. The welcome did not make a difficult change effortless."
+          ],
+          "aliases": [
+            "Abu Bakr"
+          ]
+        },
+        {
+          "id": "anas",
+          "name": "Anas ibn Malik",
+          "role": "The young resident who remembered the arrival",
+          "relationship": "A companion from Madinah",
+          "storyAnchor": "story-4",
+          "refs": [
+            "W3"
+          ],
+          "paragraphs": [
+            "Anas preserved the arrival among Banu al-Najjar and the stay at Abu Ayyub’s home.",
+            "His testimony helps connect the roadside welcome with the practical beginnings of life in the city."
+          ],
+          "aliases": [
+            "Anas ibn Malik"
+          ]
+        },
+        {
+          "id": "abu-ayyub",
+          "name": "Abu Ayyub al-Ansari",
+          "role": "The host who made room at home",
+          "relationship": "A helper from Madinah",
+          "storyAnchor": "story-4",
+          "refs": [
+            "W3",
+            "W5"
+          ],
+          "paragraphs": [
+            "Abu Ayyub received the Messenger ﷺ in his household while the new community’s foundations were taking shape.",
+            "His concern over the floors and meals shows the care involved in hosting. Reverence became daily attention to another person’s comfort."
+          ],
+          "aliases": [
+            "Abu Ayyub al-Ansari"
+          ]
+        },
+        {
+          "id": "abdullah-salam",
+          "name": "Abdullah ibn Salam",
+          "role": "The scholar who came to listen",
+          "relationship": "A Jewish scholar who accepted Islam",
+          "storyAnchor": "story-6",
+          "refs": [
+            "W6",
+            "W7"
+          ],
+          "paragraphs": [
+            "Abdullah came to meet the new arrival and preserved an early teaching about peace, food and night prayer.",
+            "His acceptance of Islam is recorded separately in Bukhari. His response remains his own; it does not represent every person of his former community."
+          ],
+          "aliases": [
+            "Abdullah ibn Salam"
+          ]
+        },
+        {
+          "id": "aishah",
+          "name": "Aishah",
+          "role": "The visitor who noticed illness and longing",
+          "relationship": "Daughter of Abu Bakr; wife of the Prophet ﷺ",
+          "storyAnchor": "story-7",
+          "refs": [
+            "W8"
+          ],
+          "paragraphs": [
+            "Aishah visited Abu Bakr and Bilal when they had fever and reported what she saw and heard.",
+            "Her account preserves a human side of migration: even after finding refuge, people could be unwell and miss the home they had left."
+          ],
+          "aliases": [
+            "Aishah"
+          ]
+        },
+        {
+          "id": "bilal",
+          "name": "Bilal ibn Rabah",
+          "role": "The emigrant who missed the familiar valley",
+          "relationship": "A believer who had endured persecution in Makkah",
+          "storyAnchor": "story-7",
+          "refs": [
+            "W8"
+          ],
+          "paragraphs": [
+            "Bilal’s remembered longing for Makkah sits beside the joy of the welcome. His new home did not erase the landscape he knew.",
+            "This episode gives room to illness and homesickness without treating them as a failure of faith."
+          ],
+          "aliases": [
+            "Bilal ibn Rabah",
+            "Bilal"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Musab ibn Umayr",
+          "The teacher who helped prepare a welcome"
+        ],
+        [
+          "Ibn Umm Maktum",
+          "A second Quran teacher before the arrival"
+        ],
+        [
+          "Abu Bakr",
+          "The companion whose care continued at arrival"
+        ],
+        [
+          "Anas ibn Malik",
+          "The young resident who remembered the arrival"
+        ],
+        [
+          "Abu Ayyub al-Ansari",
+          "The host who made room at home"
+        ],
+        [
+          "Abdullah ibn Salam",
+          "The scholar who came to listen"
+        ],
+        [
+          "Aishah",
+          "The visitor who noticed illness and longing"
+        ],
+        [
+          "Bilal ibn Rabah",
+          "The emigrant who missed the familiar valley"
+        ]
+      ],
+      "glance": {
+        "summary": "The road ended in a welcome: teachers had prepared hearts, Quba offered prayer, Abu Ayyub offered a home, and a new city began to become beloved.",
+        "when": "622 CE · arrival and the following weeks",
+        "where": "Quba, then Madinah’s neighbourhoods",
+        "people": "The teachers, Abu Bakr, Abu Ayyub, Anas, Abdullah ibn Salam, Aishah and Bilal",
+        "remember": "Joy, hospitality and homesickness could exist together",
+        "source": "Bukhari 3925, 3906, 428 and 3926; Muslim 2053c; Tirmidhi 2485; Quran 8:74"
+      },
+      "connection": {
+        "title": "From a welcome to a home",
+        "note": "A guide to connected roles, not an exact daily timetable. Sources W1–W9.",
+        "steps": [
+          [
+            "Prepare",
+            "Quran teachers help people learn before the arrival."
+          ],
+          [
+            "Receive",
+            "The waiting community meets the travellers."
+          ],
+          [
+            "Make room",
+            "Quba offers a first stay; Abu Ayyub opens his household."
+          ],
+          [
+            "Care",
+            "Teaching, meals and attention to illness help people begin again."
+          ]
+        ]
+      },
+      "reflections": [
+        "Hospitality continues after the first enthusiastic greeting.",
+        "People can be grateful for safety while still grieving a home they have left."
+      ],
+      "question": "How could your welcome help someone feel at home after the first day has passed?",
+      "deeper": [
+        {
+          "title": "How long was the stay at Quba?",
+          "text": "Bukhari 3906 gives ten nights, while Anas’s report in 428 gives fourteen. The narrative preserves the broad sequence and identifies the difference instead of manufacturing an exact reconciliation."
+        },
+        {
+          "title": "What about Tala al-Badru Alayna?",
+          "text": "The familiar arrival song is not used as an authenticated transcript of this welcome. The cited reports establish joy without requiring that disputed addition."
+        },
+        {
+          "title": "Was every resident already Muslim?",
+          "text": "No. The town included different religious and tribal communities. A Jewish man announcing the arrival and Abdullah ibn Salam’s individual acceptance of Islam are distinct episodes, not evidence that everyone responded identically."
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "part": 6,
+      "slug": "building-a-place-for-one-another",
+      "title": "Building a place for one another",
+      "lead": "A welcome could open a door; a community needed more. Bricks had to be carried, prayer gathered, livelihoods rebuilt and neighbours protected. The first foundations of Madinah were made through shared work and responsibilities.",
+      "period": "The early Madinan period · from 622 CE",
+      "place": "Madinah’s mosque, households, gardens and market",
+      "art": "seerah-art/madinah-courtyard-part6.png",
+      "artAlt": "Mud bricks and palm-trunk shade in a simple early Arabian community courtyard",
+      "sections": [
+        {
+          "title": "A courtyard with owners",
+          "paragraphs": [
+            "The place chosen for the mosque was a date-drying yard associated with two orphan boys, Sahl and Suhayl, under the care of Asad ibn Zurarah. Muhammad ﷺ asked about its price; the boys offered it as a gift. The new place of worship began with people whose rights to the land had to be acknowledged. [M1]",
+            "Anas ibn Malik’s account also preserves the appeal to Banu al-Najjar and their wish to seek reward from Allah. The reports bring the owners and the wider neighbourhood into view. The courtyard was not an empty space without existing relationships. [M2]",
+            "Before it could hold a congregation, the ground had to be prepared. Making room for a community meant practical work on an actual piece of land, not only an announcement that a mosque would stand there. [M2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "Mud bricks and palm-trunk shade in a simple early Arabian community courtyard",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "Bricks carried by many hands",
+          "paragraphs": [
+            "The ground was cleared and levelled. Building materials were brought, and Muhammad ﷺ worked alongside the companions, carrying unbaked bricks. The shared labour brought emigrants and helpers into the same undertaking. [M1, M2]",
+            "The early mosque was simple: mudbrick, palm-leaf roofing and palm-trunk supports. Abdullah ibn Umar’s description lets us picture a modest working structure, very different from the great buildings visitors know today. [M3]",
+            "There were no later domes or minarets in that first courtyard. Its importance came from the worship and life taking shape there. The people building it were creating a place where they could return to stand together. [M2, M3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "Mud bricks and palm-trunk shade in a simple early Arabian community courtyard",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "M3",
+              "title": "Sahih al-Bukhari 446",
+              "meaning": "Ibn Umar described the mosque in the Prophet’s lifetime with mudbrick walls, date-palm leaves and palm-trunk supports.",
+              "context": "The conceptual illustration follows this modest material setting; it does not reconstruct the building’s exact plan."
+            }
+          ],
+          "anchor": "story-2"
+        },
+        {
+          "title": "A voice gathers people for prayer",
+          "paragraphs": [
+            "A shared place also needed a way to gather the worshippers. At first, people assembled while estimating the time. The question of a public call was discussed. Umar ibn al-Khattab suggested that someone should call, and Muhammad ﷺ instructed Bilal to do so. [M4]",
+            "Bilal ibn Rabah, who had endured the Makkan years and made the migration, now carried a public responsibility in the new community. His voice helped people turn from the work of the day towards prayer. [M4]",
+            "The call did not replace the market, the garden or the household. It gathered people out of those different settings into worship together. A daily rhythm was forming around the mosque. [M4]"
+          ],
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "M4",
+              "title": "Sahih al-Bukhari 604",
+              "meaning": "Ibn Umar describes the discussion about gathering people for prayer and the instruction to Bilal to call.",
+              "context": "This report is one account of the beginning of the call; it does not by itself narrate the separate dream report or date the first full formula."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "A brotherhood with practical consequences",
+          "paragraphs": [
+            "Abd al-Rahman ibn Awf arrived as an emigrant. Muhammad ﷺ joined him in a bond of brotherhood with Sad ibn al-Rabi, one of the helpers. Sad offered a large share of what he possessed. Abd al-Rahman thanked him and asked to be shown the market instead. [M5]",
+            "He began trading there and gradually established a livelihood. Welcome had opened a possibility for work. Sad’s generosity and Abd al-Rahman’s initiative could stand together without one cancelling the other. [M5]",
+            "The new bonds did not make everyone’s circumstances identical. They connected a person who had resources in the town with someone beginning again. The relationship was meant to do something in daily life. [M5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/merchant-market-story.png",
+            "alt": "Market goods and baskets in an Arabian trading setting",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "M5",
+              "title": "Sahih al-Bukhari 2048",
+              "meaning": "Sad ibn al-Rabi offered generous help to Abd al-Rahman ibn Awf, who asked for the market and began trading.",
+              "context": "A selected episode within a longer narration; not a claim that every emigrant was a merchant or could immediately support himself."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "Sharing the harvest without taking the land",
+          "paragraphs": [
+            "Other livelihoods grew among the palms. The helpers offered to divide their date groves with the emigrants. Muhammad ﷺ did not accept that division. An arrangement followed in which work in the gardens was shared and the produce was shared too. [M6]",
+            "The solution was more specific than a general call to be generous. It dealt with labour, fruit and the continued ownership of the trees. People had to find ways of helping that could actually work in the place where they lived. [M6]",
+            "The Quran later praised those who loved the people who migrated to them and could give them preference despite their own need. The praise honours a generous disposition; it does not tell us that every household was rich or that all hardship had ended. [M7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/yathrib-garden-part5.png",
+            "alt": "A shaded oasis household and date palms",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "M7",
+              "surah": 59,
+              "from": 8,
+              "to": 9,
+              "title": "Surah al-Hashr · 59:8–9",
+              "context": "Later Quranic praise of emigrants and helpers, read here as a remembrance of their relationship rather than an arrival-day revelation."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "Neighbours who did not all share one faith",
+          "paragraphs": [
+            "The oasis was home to different clans and religious communities. Building a shared life required arrangements for security, responsibility and disputes as well as bonds among the believers. The written agreements commonly called the Charter of Madinah belong to that setting. [M8]",
+            "The transmitted document addresses mutual obligations and relations with Jewish groups, including the retention of their religion. It was not a declaration that all the town’s residents had become Muslim. [M8]",
+            "The charter is important historical evidence, but its transmission and the dates of its components require care. It is introduced here as historical material, without claiming that every clause was a single fully authenticated speech delivered on arrival. [M8]"
+          ],
+          "anchor": "story-6",
+          "reportLabel": "Historical document · transmission and dating discussed",
+          "reportRef": "M8"
+        },
+        {
+          "title": "What peace looked like in a household",
+          "paragraphs": [
+            "Abdullah ibn Salam’s remembered early teaching gave this beginning a language people could act on: greet others with peace, feed them and pray at night. A community’s public life and the unseen worship of its members belonged together. [M9]",
+            "The same welcome that put a roof over a guest’s head could also become an invitation to a meal or an introduction to useful work. These were ways of making room for another person without waiting for every difficulty to disappear. [M5, M9]",
+            "Madinah’s beginning was not one finished achievement. Prayer, generosity and responsibility had to be practised again after the first courtyard was built and the first visitors had been greeted. [M4, M6, M9]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-courtyard-part2.png",
+            "alt": "A modest Arabian household courtyard",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-7"
+        },
+        {
+          "title": "The beginning by which years would be remembered",
+          "paragraphs": [
+            "Sahl ibn Sad later explained that the companions counted their era from the arrival in Madinah. The migration had become the turning point by which the community remembered its years. That later reckoning should not be confused with a calendar proclamation made on the arrival day. [M10]",
+            "By then, the story had moved a long way from the cave. The people who had needed hiding and safe passage were building a place where they could gather, work and receive others. The helpers’ welcome had become a continuing responsibility. [M2, M5, M6]",
+            "The foundations were real, but the future would bring new pressures. Part 7 continues into the households, worship and public trials of the growing community. For now, the shared courtyard, the call to prayer and the offered hand show what beginning again required. [M2, M4, M5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "Mud bricks and palm-trunk shade in a simple early Arabian community courtyard",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-8"
+        }
+      ],
+      "references": [
+        {
+          "id": "M1",
+          "title": "Sahih al-Bukhari 3906",
+          "note": "The separate building passage names Sahl, Suhayl and their guardian and describes the offer and brick-carrying. This wording does not establish a completed payment.",
+          "url": "https://sunnah.com/bukhari:3906"
+        },
+        {
+          "id": "M2",
+          "title": "Sahih al-Bukhari 428",
+          "note": "Anas: Banu al-Najjar’s response, preparing the ground and shared construction. No modern site plan is inferred.",
+          "url": "https://sunnah.com/bukhari:428"
+        },
+        {
+          "id": "M3",
+          "title": "Sahih al-Bukhari 446",
+          "note": "Ibn Umar’s retrospective description of the mosque’s modest materials; later expansions are not moved into this first building.",
+          "url": "https://sunnah.com/bukhari:446"
+        },
+        {
+          "id": "M4",
+          "title": "Sahih al-Bukhari 604",
+          "note": "The gathering-time discussion, Umar’s suggestion and Bilal’s call. The separate dream traditions are not attributed to this report.",
+          "url": "https://sunnah.com/bukhari:604"
+        },
+        {
+          "id": "M5",
+          "title": "Sahih al-Bukhari 2048",
+          "note": "The brotherhood of Abd al-Rahman and Sad, the offer of help and work at the market. The narrative selects this livelihood episode from the longer report.",
+          "url": "https://sunnah.com/bukhari:2048"
+        },
+        {
+          "id": "M6",
+          "title": "Sahih al-Bukhari 3782",
+          "note": "The proposal about date groves, its refusal, and the work-and-fruit arrangement; the chapter does not claim all property was divided.",
+          "url": "https://sunnah.com/bukhari:3782"
+        },
+        {
+          "id": "M7",
+          "title": "Quran 59:8",
+          "note": "Read together with 59:9: later praise of poor emigrants and the helpers who loved and preferred them.",
+          "url": "./quran.html#verse-59-8"
+        },
+        {
+          "id": "M8",
+          "title": "The Charter of Madinah · transmission and historical study",
+          "note": "Ovamir Anjum’s review discusses the document, its variants and the distinction between historical value and sahih-hadith standards. Component dates are debated.",
+          "url": "https://yaqeeninstitute.org/read/paper/the-constitution-of-medina-translation-commentary-and-meaning-today",
+          "type": "Historical document and source study"
+        },
+        {
+          "id": "M9",
+          "title": "Jami at-Tirmidhi 2485",
+          "note": "Abdullah ibn Salam’s arrival memory and the teaching about peace, food and night prayer; sahih grading in the linked edition.",
+          "url": "https://sunnah.com/tirmidhi:2485",
+          "type": "Hadith · sahih (Darussalam)"
+        },
+        {
+          "id": "M10",
+          "title": "Sahih al-Bukhari 3934",
+          "note": "Sahl ibn Sad’s later explanation of the community’s era. Not a claim that Muharram 1 was the arrival date or that a full calendar was announced on arrival.",
+          "url": "https://sunnah.com/bukhari:3934"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "sahl-suhayl",
+          "name": "Sahl and Suhayl",
+          "role": "The two young owners remembered with the mosque site",
+          "relationship": "Orphan boys under Asad ibn Zurarah’s guardianship",
+          "storyAnchor": "story-1",
+          "refs": [
+            "M1"
+          ],
+          "paragraphs": [
+            "The date-drying yard is associated with these two boys in the building account. They were asked about its price and offered it as a gift.",
+            "Their names matter: the place chosen for the community had owners, including children. The narration used here does not settle every detail of later accounts about payment."
+          ],
+          "aliases": [
+            "Sahl and Suhayl",
+            "Sahl",
+            "Suhayl"
+          ]
+        },
+        {
+          "id": "asad",
+          "name": "Asad ibn Zurarah",
+          "role": "The guardian connected with the courtyard",
+          "relationship": "A helper involved in the early community in Yathrib",
+          "storyAnchor": "story-1",
+          "refs": [
+            "M1"
+          ],
+          "paragraphs": [
+            "Asad appears as the guardian of Sahl and Suhayl in the mosque-site account.",
+            "His role joins household responsibility with a place that would serve the wider community. The boys’ rights are part of the story, not something erased by the building."
+          ],
+          "aliases": [
+            "Asad ibn Zurarah"
+          ]
+        },
+        {
+          "id": "anas",
+          "name": "Anas ibn Malik",
+          "role": "The resident who preserved the building work",
+          "relationship": "A companion from Madinah",
+          "storyAnchor": "story-1",
+          "refs": [
+            "M2"
+          ],
+          "paragraphs": [
+            "Anas described the ground, its preparation and the companions bringing materials.",
+            "His account keeps the first mosque close to ordinary work. The building was made ready by people carrying and arranging what it needed."
+          ],
+          "aliases": [
+            "Anas ibn Malik"
+          ]
+        },
+        {
+          "id": "bilal",
+          "name": "Bilal ibn Rabah",
+          "role": "The caller who gathered people for prayer",
+          "relationship": "An emigrant given a public responsibility",
+          "storyAnchor": "story-3",
+          "refs": [
+            "M4"
+          ],
+          "paragraphs": [
+            "Bilal was instructed to call the people to prayer as the community addressed how to gather.",
+            "The role gave a recurring public form to something at the heart of the new life: people leaving their separate tasks to stand together in worship."
+          ],
+          "aliases": [
+            "Bilal ibn Rabah",
+            "Bilal"
+          ]
+        },
+        {
+          "id": "umar",
+          "name": "Umar ibn al-Khattab",
+          "role": "The companion who joined the discussion about a call",
+          "relationship": "An emigrant helping shape shared routines",
+          "storyAnchor": "story-3",
+          "refs": [
+            "M4"
+          ],
+          "paragraphs": [
+            "Umar suggested that a person should call people to prayer during the discussion recorded by Ibn Umar.",
+            "His contribution is told within that account. The chapter does not attribute every detail from other adhan traditions to the same narration."
+          ],
+          "aliases": [
+            "Umar ibn al-Khattab"
+          ]
+        },
+        {
+          "id": "abd-rahman",
+          "name": "Abd al-Rahman ibn Awf",
+          "role": "The emigrant who asked for the market",
+          "relationship": "Joined in brotherhood with Sad ibn al-Rabi",
+          "storyAnchor": "story-4",
+          "refs": [
+            "M5"
+          ],
+          "paragraphs": [
+            "Abd al-Rahman received a generous offer from his new brother. He responded with thanks and sought a way to earn through trade.",
+            "His initiative is one person’s path, not a measure by which to judge every newcomer. Others needed different forms of help."
+          ],
+          "aliases": [
+            "Abd al-Rahman ibn Awf"
+          ]
+        },
+        {
+          "id": "sad-rabi",
+          "name": "Sad ibn al-Rabi",
+          "role": "The helper who offered a share of his resources",
+          "relationship": "A host-community companion paired with Abd al-Rahman",
+          "storyAnchor": "story-4",
+          "refs": [
+            "M5"
+          ],
+          "paragraphs": [
+            "Sad’s offer showed what brotherhood could mean in practical terms: making resources available to a person starting again.",
+            "The account honours his generosity even though Abd al-Rahman chose to begin with the market."
+          ],
+          "aliases": [
+            "Sad ibn al-Rabi"
+          ]
+        },
+        {
+          "id": "abdullah-salam",
+          "name": "Abdullah ibn Salam",
+          "role": "The listener who remembered a programme of care",
+          "relationship": "A companion who met the Messenger ﷺ at the arrival",
+          "storyAnchor": "story-7",
+          "refs": [
+            "M9"
+          ],
+          "paragraphs": [
+            "His remembered teaching brings together peaceful greetings, feeding others and prayer at night.",
+            "It helps the reader see that community begins with conduct ordinary people can practise, not only with buildings or public agreements."
+          ],
+          "aliases": [
+            "Abdullah ibn Salam"
+          ]
+        },
+        {
+          "id": "sahl-sad",
+          "name": "Sahl ibn Sad",
+          "role": "The later witness to how the years were counted",
+          "relationship": "A companion distinct from Sahl, the young courtyard owner",
+          "storyAnchor": "story-8",
+          "refs": [
+            "M10"
+          ],
+          "paragraphs": [
+            "Sahl ibn Sad explained that the community’s era was counted from the arrival at Madinah.",
+            "He must not be confused with the Sahl named alongside Suhayl in the mosque-site account. Similar names do not make them the same person."
+          ],
+          "aliases": [
+            "Sahl ibn Sad"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Sahl and Suhayl",
+          "The two young owners remembered with the mosque site"
+        ],
+        [
+          "Asad ibn Zurarah",
+          "The guardian connected with the courtyard"
+        ],
+        [
+          "Anas ibn Malik",
+          "The resident who preserved the building work"
+        ],
+        [
+          "Bilal ibn Rabah",
+          "The caller who gathered people for prayer"
+        ],
+        [
+          "Umar ibn al-Khattab",
+          "The companion who joined the discussion about a call"
+        ],
+        [
+          "Abd al-Rahman ibn Awf",
+          "The emigrant who asked for the market"
+        ],
+        [
+          "Sad ibn al-Rabi",
+          "The helper who offered a share of his resources"
+        ],
+        [
+          "Abdullah ibn Salam",
+          "The listener who remembered a programme of care"
+        ],
+        [
+          "Sahl ibn Sad",
+          "The later witness to how the years were counted"
+        ]
+      ],
+      "glance": {
+        "summary": "The first community took shape through a mosque, a call to prayer, generous brotherhood, shared livelihoods and responsibilities towards neighbours.",
+        "when": "Early Madinah · after the Hijrah in 622 CE",
+        "where": "The mosque, households, gardens and market",
+        "people": "Sahl and Suhayl, Asad, Anas, Bilal, Umar, Abd al-Rahman, Sad and Abdullah ibn Salam",
+        "remember": "A welcome becomes lasting through repeated responsibilities",
+        "source": "Bukhari 428, 446, 604, 2048, 3782 and 3934; Quran 59:8–9; historical charter study"
+      },
+      "connection": {
+        "title": "Foundations that supported one another",
+        "note": "Prayer, livelihoods and public obligations are connected themes, not a claim that every event occurred on one day.",
+        "steps": [
+          [
+            "A shared place",
+            "A courtyard becomes a modest mosque through collective work."
+          ],
+          [
+            "A shared rhythm",
+            "A call gathers people for prayer."
+          ],
+          [
+            "A place to earn",
+            "Brotherhood and garden arrangements help rebuild livelihoods."
+          ],
+          [
+            "A duty to neighbours",
+            "Agreements address security and responsibility in a diverse town."
+          ]
+        ]
+      },
+      "reflections": [
+        "A community is strengthened by arrangements that make generosity useful and sustainable.",
+        "Shared worship does not remove responsibility for livelihoods, hospitality and the rights of neighbours."
+      ],
+      "question": "Which small, repeated responsibility would make your own community easier for a newcomer to join?",
+      "deeper": [
+        {
+          "title": "Was the Charter one document signed on arrival day?",
+          "text": "Its transmitted form, component dates and interpretation are debated. This chapter introduces its historical importance without presenting every clause as a single sahih-hadith transcript or claiming a precise signing day."
+        },
+        {
+          "title": "Were all emigrants given half of someone’s property?",
+          "text": "No. One brotherhood account and the separate garden arrangement show different responses to need. They do not establish a universal division of everyone’s property."
+        },
+        {
+          "title": "Does 1 AH mean the arrival was on 1 Muharram?",
+          "text": "No. The later calendar takes the migration year as its era. Its first month is not a claim about the date of the arrival itself."
         }
       ]
     }

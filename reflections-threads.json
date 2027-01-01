@@ -319,6 +319,11 @@
     "title": "A household of care",
     "kind": "page"
   },
+  "page:seerah-a-welcome-among-the-palms": {
+    "file": "seerah-a-welcome-among-the-palms.html",
+    "title": "A welcome among the palms",
+    "kind": "page"
+  },
   "page:seerah-arabia-and-its-neighbours": {
     "file": "seerah-arabia-and-its-neighbours.html",
     "title": "Arabia and its neighbours",
@@ -327,6 +332,11 @@
   "page:seerah-arise-and-warn": {
     "file": "seerah-arise-and-warn.html",
     "title": "Arise and warn",
+    "kind": "page"
+  },
+  "page:seerah-building-a-place-for-one-another": {
+    "file": "seerah-building-a-place-for-one-another.html",
+    "title": "Building a place for one another",
     "kind": "page"
   },
   "page:seerah-learning-responsibility": {
@@ -394,9 +404,19 @@
     "title": "The quiet before revelation",
     "kind": "page"
   },
+  "page:seerah-the-road-to-a-new-home": {
+    "file": "seerah-the-road-to-a-new-home.html",
+    "title": "The road to a new home",
+    "kind": "page"
+  },
   "page:seerah-the-warning-at-safa": {
     "file": "seerah-the-warning-at-safa.html",
     "title": "The warning at Safa",
+    "kind": "page"
+  },
+  "page:seerah-three-nights-at-thawr": {
+    "file": "seerah-three-nights-at-thawr.html",
+    "title": "Three nights at Thawr",
     "kind": "page"
   },
   "page:seerah-trade-and-marriage-to-khadijah": {

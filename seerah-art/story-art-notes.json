@@ -152,6 +152,34 @@
       "sourceGeneratedImage": "exec-4821b2d6-a98f-43c4-b9e4-8af70b5da7fd.png",
       "format": "Original generated PNG; conceptual earthly setting without people.",
       "method": "Built-in image generation"
+    },
+    {
+      "file": "thawr-shelter-part6.png",
+      "sourceGeneratedImage": "exec-1c3480cc-bb4d-4c54-a0a1-d447176572f2.png",
+      "method": "Built-in image generation",
+      "format": "PNG; original retained",
+      "promptRecord": "sources/seerah-part6-review.md"
+    },
+    {
+      "file": "hijrah-coastal-road-part6.png",
+      "sourceGeneratedImage": "exec-ef35219f-797f-419e-8bc5-b1d5d9a8d647.png",
+      "method": "Built-in image generation",
+      "format": "PNG; original retained",
+      "promptRecord": "sources/seerah-part6-review.md"
+    },
+    {
+      "file": "quba-oasis-part6.png",
+      "sourceGeneratedImage": "exec-c8a95cc8-3184-4232-a916-462ba5bfffe9.png",
+      "method": "Built-in image generation",
+      "format": "PNG; original retained",
+      "promptRecord": "sources/seerah-part6-review.md"
+    },
+    {
+      "file": "madinah-courtyard-part6.png",
+      "sourceGeneratedImage": "exec-9074d351-81ba-4ce6-a236-e563e79b4b37.png",
+      "method": "Built-in image generation",
+      "format": "PNG; original retained",
+      "promptRecord": "sources/seerah-part6-review.md"
     }
   ]
 }
