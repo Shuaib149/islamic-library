@@ -15,14 +15,14 @@
   dialog.setAttribute('aria-labelledby', 'homeHadithTitle');
   dialog.setAttribute('aria-describedby', 'homeHadithMeaning');
   dialog.innerHTML = `<div class="hadith-card">
-    <button class="hadith-close-icon" type="button" aria-label="Close hadith popup" autofocus>×</button>
+    <button class="hadith-close-icon" data-card-export-ignore type="button" aria-label="Close hadith popup" autofocus>×</button>
     <h2 class="hadith-eyebrow" id="homeHadithTitle">HADITH OF THE DAY</h2>
     <div class="hadith-ornament" aria-hidden="true">✦</div>
     <p class="hadith-arabic" lang="ar" dir="rtl"></p>
     <p class="hadith-meaning" id="homeHadithMeaning"></p>
     <p class="hadith-reference"><span></span> · <a target="_blank" rel="noopener">Read the narration and reference ↗</a></p>
-    <div class="hadith-actions"><a>Explore remembrance →</a><button type="button">Continue reading</button></div>
-    <p class="hadith-footnote">A quiet moment of remembrance.<br>New message at noon and midnight GMT.</p>
+    <div class="hadith-actions" data-card-export-ignore><a>Explore remembrance →</a><button type="button">Continue reading</button></div>
+    <p class="hadith-footnote">A quiet moment of remembrance.<span data-card-export-ignore><br>New message at noon and midnight GMT.</span></p>
     <div class="hadith-brand" aria-label="MuslimDuas — muslimduas.com"><span class="hadith-brand-mark" aria-hidden="true">✧</span><span>MuslimDuas<small>muslimduas.com</small></span></div>
     </div><div class="hadith-gold-rule" aria-hidden="true"></div>`;
   document.body.append(dialog);
@@ -43,6 +43,8 @@
       // including name colouring, instead of redrawing the quotation with different fonts.
       clone=document.createElement('div');clone.id='homeHadithPopup';clone.className='hadith-export-copy';clone.setAttribute('aria-hidden','true');clone.inert=true;
       for(const child of dialog.children)if(!child.hasAttribute('data-card-export-ignore'))clone.append(child.cloneNode(true));
+      // Remove popup-only content before measuring, so both export paths have no empty gaps.
+      clone.querySelectorAll('[data-card-export-ignore]').forEach(node=>node.remove());
       const width=dialog.getBoundingClientRect().width;
       Object.assign(clone.style,{position:'fixed',left:'-10000px',top:'0',width:width+'px',height:'auto',maxHeight:'none',overflow:'visible',margin:'0',animation:'none',transform:'none',boxShadow:'none',scrollbarGutter:'auto'});
       for(const child of clone.children){const original=dialog.querySelector('.'+child.classList[0]);if(original)child.style.width=original.getBoundingClientRect().width+'px'}
