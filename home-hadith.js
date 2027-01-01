@@ -50,7 +50,7 @@
       for(const child of clone.children){const original=dialog.querySelector('.'+child.classList[0]);if(original)child.style.width=original.getBoundingClientRect().width+'px'}
       document.body.append(clone);await new Promise(requestAnimationFrame);
       const height=Math.ceil(clone.getBoundingClientRect().height);
-      const blob=await image.toBlob(clone,{width:Math.ceil(width),height,pixelRatio:Math.min(4,1080/width),backgroundColor:'#faf7ef',preferredFontFormat:'woff2',style:{position:'static',left:'auto',top:'auto',height:height+'px',maxHeight:'none',overflow:'visible',margin:'0',transform:'none'}});
+      const blob=await image.toBlob(clone,{width:Math.ceil(width),height,pixelRatio:Math.min(4,1080/width),backgroundColor:'#102f29',preferredFontFormat:'woff2',style:{position:'static',left:'auto',top:'auto',height:height+'px',maxHeight:'none',overflow:'visible',margin:'0',transform:'none'}});
       if(!blob)throw Error('The image could not be prepared.');
       if(run!==imageRun||!dialog.open)return;
       imageFile=new File([blob],'muslimduas-hadith-'+dialog.dataset.entry+'.png',{type:'image/png'});shareButton.disabled=downloadButton.disabled=false;shareStatus.textContent='Share the card as an image, or save it for your story or post.';
