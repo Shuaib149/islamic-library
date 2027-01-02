@@ -364,6 +364,16 @@
     "title": "Hudaybiyyah: a difficult peace",
     "kind": "page"
   },
+  "page:seerah-hunayn-taif-and-the-return-to-madinah": {
+    "file": "seerah-hunayn-taif-and-the-return-to-madinah.html",
+    "title": "Hunayn, Ta’if and the return to Madinah",
+    "kind": "page"
+  },
+  "page:seerah-khaybar-and-a-wider-horizon": {
+    "file": "seerah-khaybar-and-a-wider-horizon.html",
+    "title": "Khaybar and a wider horizon",
+    "kind": "page"
+  },
   "page:seerah-learning-responsibility": {
     "file": "seerah-learning-responsibility.html",
     "title": "Learning responsibility",
@@ -424,9 +434,19 @@
     "title": "The people of Yathrib",
     "kind": "page"
   },
+  "page:seerah-the-promised-visit-and-the-road-to-mutah": {
+    "file": "seerah-the-promised-visit-and-the-road-to-mutah.html",
+    "title": "The promised visit and the road to Mu’tah",
+    "kind": "page"
+  },
   "page:seerah-the-quiet-before-revelation": {
     "file": "seerah-the-quiet-before-revelation.html",
     "title": "The quiet before revelation",
+    "kind": "page"
+  },
+  "page:seerah-the-return-to-makkah": {
+    "file": "seerah-the-return-to-makkah.html",
+    "title": "The return to Makkah",
     "kind": "page"
   },
   "page:seerah-the-road-to-a-new-home": {
