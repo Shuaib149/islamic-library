@@ -93,7 +93,10 @@
       "title": "Final teaching and an enduring trust",
       "period": "c. 9–11 AH / 630–632 CE",
       "purpose": "Final teachings, farewell and the trust left with the community.",
-      "available": false
+      "available": true,
+      "art": "seerah-art/tabuk-road-part10.png",
+      "artAlt": "A stone-lined well and waterskin beside a long road across the northern Arabian plateau",
+      "artCaption": "The final journeys, and the trust carried forward"
     }
   ],
   "chapters": [
@@ -15133,7 +15136,2419 @@
         },
         {
           "title": "What comes next?",
-          "text": "Part 10 will follow the final period, delegations, teachings and the closing years. It remains planned; the available journey now reaches the return to Madinah in 8 AH."
+          "text": "Part 10 follows Tabuk, delegations and household life, the Farewell Pilgrimage, the final illness and the trust carried after the Prophet’s death. All ten parts are now available."
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "part": 10,
+      "slug": "tabuk-and-the-return-to-truth",
+      "title": "Tabuk and the return to truth",
+      "lead": "The fruit was ripening and the shade was inviting when the call came to travel north. Some people had no means to go. One man had everything he needed, delayed until the army had gone, and then had to decide what he would say when it returned.",
+      "period": "Rajab, 9 AH and the months after the return · c. 630 CE",
+      "place": "Madinah, the northern road and Tabuk",
+      "art": "seerah-art/tabuk-road-part10.png",
+      "artAlt": "A stone-lined well and waterskin beside a long road across the northern Arabian plateau",
+      "sections": [
+        {
+          "title": "The road beyond the familiar battles",
+          "paragraphs": [
+            "News of a threat from the Byzantine frontier reached Madinah. The northern journey would be long, the heat severe and provisions difficult to gather. This time Muhammad ﷺ made the destination clear so that people could prepare for what lay ahead. The expedition became known for its hardship. [T1]",
+            "The oasis offered the attractions of home just as the company was preparing to leave it: fruit, shade and the means to rest. The choice was not faced by people whose lives had stopped. Fields and households still needed attention. [T1]",
+            "Ka’b ibn Malik had the means to travel. Yet he went out to prepare, returned without doing so and kept delaying. The company finally left without him. [T2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/tabuk-road-part10.png",
+            "alt": "A stone-lined well and waterskin beside a long road across the northern Arabian plateau",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "Those who could not find a mount",
+          "paragraphs": [
+            "Not everyone who stayed behind had made Ka’b’s choice. Surah al-Tawbah distinguishes the weak, the ill and those without resources who were sincere towards Allah and His Messenger. It also remembers people who asked for mounts, were told none could be found, and turned away in tears. [T3]",
+            "Their absence had a different meaning from the refusal of someone able to go. Anas preserved the teaching that people held back by a genuine excuse shared in the company’s reward along its valleys and passes. Distance from the road did not erase their intention. [T4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/departure-provisions-part5.png",
+            "alt": "A waterskin and tied journey provisions beside a doorway",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "T3",
+              "surah": 9,
+              "from": 91,
+              "to": 92,
+              "title": "Surah al-Tawbah · 9:91–92",
+              "context": "The passage distinguishes sincere inability from blameworthy refusal; the two should not be collapsed into one account."
+            }
+          ],
+          "anchor": "story-2"
+        },
+        {
+          "title": "The responsibility left at home",
+          "paragraphs": [
+            "Ali ibn Abi Talib was left as deputy. He asked whether he was being left with the women and children. Muhammad ﷺ answered with the comparison of Aaron’s relationship to Moses, while making clear that there would be no prophet after him. [T5]",
+            "Remaining in Madinah was, for Ali, an appointment to serve the community. [T5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "T5",
+              "title": "Sahih al-Bukhari 4416",
+              "meaning": "Ali was appointed deputy for the Tabuk expedition and reassured through the comparison with Aaron and Moses, with the explicit exception concerning prophethood.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "Hardship without a great battlefield",
+          "paragraphs": [
+            "The company reached Tabuk, but no pitched battle with a Byzantine army took place there. Agreements with communities on the northern approaches extended Muslim influence. The history of the expedition includes negotiation and return, rather than a conquest of the Byzantine Empire. [T1]",
+            "Mu’adh ibn Jabal remembered the combining of the noon and afternoon prayers, and the sunset and night prayers, during the journey. Asked why, he explained the concern that the community should not be burdened with hardship. [T6]",
+            "Mu’adh also appears in Ka’b’s recollection. When someone at Tabuk spoke badly of the absent man, he objected that they knew good of him. Ka’b’s failure would still have to be answered for, but an absent companion did not need to be defended by pretending to know the worst about him. [T2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/tabuk-road-part10.png",
+            "alt": "A stone-lined well and waterskin beside a long road across the northern Arabian plateau",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-4"
+        },
+        {
+          "title": "What stood behind a new building",
+          "paragraphs": [
+            "On the return, another matter awaited attention near Madinah. A building presented as a mosque had been used for harm and division. Surah al-Tawbah describes its purpose and forbids Muhammad ﷺ from standing there in prayer. The historical account records its demolition. [T7, T1]",
+            "A name and an outward form were not enough to establish the purpose of the place. The passage contrasts that building with a mosque founded on reverence for Allah. The concern was what the people behind it were seeking to do. [T7]",
+            "Madinah’s trials had not all been on the northern road. Matters left unsettled at home now had to be faced, including the explanations of those who had not travelled. [T1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "An early Arabian courtyard with mudbrick walls and palm-trunk shade",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "T7",
+              "surah": 9,
+              "from": 107,
+              "to": 108,
+              "title": "Surah al-Tawbah · 9:107–108",
+              "context": "This passage concerns a particular building and its harmful purpose; it is not an invitation to assign hidden motives to other communities."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "Ka’b gave the answer he could not improve",
+          "paragraphs": [
+            "When Muhammad ﷺ returned, Ka’b considered excuses. He could speak persuasively, but he decided that a convincing lie would not save him. He admitted that he had no valid reason for staying behind. His truthfulness was acknowledged, and his case was left awaiting Allah’s decision. [T2]",
+            "Murarah ibn al-Rabi and Hilal ibn Umayyah had also told the truth. The three were placed apart from the community’s conversation. For Ka’b, familiar streets became strange; he attended prayer, but people did not speak to him. [T1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/delegations-courtyard-part10.png",
+            "alt": "Travel bags and mats in an empty shaded Madinan courtyard",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-6"
+        },
+        {
+          "title": "Fifty nights that did not pass quickly",
+          "paragraphs": [
+            "Ka’b asked his cousin Abu Qatadah for reassurance and left the garden weeping. A letter offering refuge with the ruler of Ghassan brought another temptation; he burnt it. [T8]",
+            "After forty nights, the three were instructed to remain apart from their wives. Hilal’s wife was allowed to continue caring for her elderly husband while observing that separation. Another ten nights passed. [T8]",
+            "The Quran describes the earth seeming narrow despite its breadth, and the knowledge that refuge from Allah could only be with Him. It then tells of mercy that made renewed repentance possible. [T9]"
+          ],
+          "illustration": {
+            "src": "seerah-art/yathrib-garden-part5.png",
+            "alt": "Date palms and a shaded oasis household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "T9",
+              "surah": 9,
+              "from": 118,
+              "to": 119,
+              "title": "Surah al-Tawbah · 9:118–119",
+              "context": "The three men’s case and the call to be with the truthful. The reported discipline belongs to this specific episode."
+            }
+          ],
+          "anchor": "story-7"
+        },
+        {
+          "title": "A voice from the hill",
+          "paragraphs": [
+            "After the fiftieth night, news came of accepted repentance. Ka’b prostrated, then walked among people congratulating him. Talhah ibn Ubaydullah stood to greet him; Ka’b never forgot it. [T8]",
+            "Ka’b wanted to give away his wealth, but was told to keep some. His return did not require leaving his household without means. [T11]",
+            "His lasting commitment was to speak truthfully. The failure he had admitted would become part of the account he passed to others. [T8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/delegations-courtyard-part10.png",
+            "alt": "Travel bags and mats in an empty shaded Madinan courtyard",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "T8",
+              "title": "Sahih Muslim 2769a–b",
+              "meaning": "Ka’b described the isolation, the announcement of accepted repentance, his welcome and his resolve to remain truthful.",
+              "context": "The narrative is condensed; the linked account preserves the full sequence and its witnesses."
+            }
+          ],
+          "anchor": "story-8"
+        },
+        {
+          "title": "The people who kept the memory",
+          "paragraphs": [
+            "Years later, Abdullah ibn Ka’b guided his father after Ka’b had lost his sight. He heard him tell this account. The failure and the mercy were not left out of the family’s memory. [T11]",
+            "Al-Saib ibn Yazid remembered another view of a return: going out with the boys to receive Muhammad ﷺ at Thaniyyat al-Wada. The community that welcomed its returning company contained children as well as commanders, and people whose part in the story was still beginning. [T10]",
+            "After Tabuk the visitors to Madinah increased. People came to ask, negotiate and learn, and people were sent out with responsibilities of their own. The next chapter follows those arrivals and departures into the life of the town. [T1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-enduring-trust-part10.png",
+            "alt": "A quiet early Madinan courtyard with a curtain, water bowl and plain tooth-cleaning twig",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-9"
+        }
+      ],
+      "references": [
+        {
+          "id": "T1",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "Tabuk’s setting, negotiations, return, the harmful mosque and later delegations, pp. 273–280. Reports of enemy preparations are distinguished from an independently established exact army strength. No pitched Byzantine battle or imperial conquest is asserted.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=273",
+          "type": "Historical biography · chronology and setting"
+        },
+        {
+          "id": "T2",
+          "title": "Sahih al-Bukhari 4418",
+          "note": "Ka’b’s recollection: means, delay, Mu’adh’s defence, truthful admission and his son’s transmission. Read the full account for the longer sequence.",
+          "url": "https://sunnah.com/bukhari:4418"
+        },
+        {
+          "id": "T3",
+          "title": "Quran 9:91",
+          "note": "Sincere inability and the people unable to obtain mounts, through 9:92.",
+          "url": "./quran.html#verse-9-91"
+        },
+        {
+          "id": "T4",
+          "title": "Sahih al-Bukhari 2839",
+          "note": "Anas: those genuinely held back share reward with the travellers. The report itself does not name every individual.",
+          "url": "https://sunnah.com/bukhari:2839"
+        },
+        {
+          "id": "T5",
+          "title": "Sahih al-Bukhari 4416",
+          "note": "Sad: Ali’s appointment and the Aaron/Moses comparison. The explicit exception concerning prophethood is retained.",
+          "url": "https://sunnah.com/bukhari:4416"
+        },
+        {
+          "id": "T6",
+          "title": "Sahih Muslim 706b",
+          "note": "Mu’adh: combined prayers on the Tabuk journey and avoiding hardship. This scene does not attempt to replace the website’s practical prayer guidance.",
+          "url": "https://sunnah.com/muslim:706b"
+        },
+        {
+          "id": "T7",
+          "title": "Quran 9:107",
+          "note": "The harmful mosque and its contrast with a mosque founded on reverence, through 9:108.",
+          "url": "./quran.html#verse-9-107"
+        },
+        {
+          "id": "T8",
+          "title": "Sahih Muslim 2769a",
+          "note": "The combined 2769a–b account of Ka’b and the two companions. The story is compressed without invented dialogue or inner thoughts.",
+          "url": "https://sunnah.com/muslim:2769a"
+        },
+        {
+          "id": "T9",
+          "title": "Quran 9:118",
+          "note": "The deferred case of the three, acceptance of repentance and the call to truthfulness through 9:119.",
+          "url": "./quran.html#verse-9-118"
+        },
+        {
+          "id": "T10",
+          "title": "Sahih al-Bukhari 4426",
+          "note": "Al-Saib’s childhood memory of going out to receive the Messenger at Thaniyyat al-Wada; no song is attached to this report.",
+          "url": "https://sunnah.com/bukhari:4426"
+        },
+        {
+          "id": "T11",
+          "title": "Sahih al-Bukhari 4676",
+          "note": "Abdullah ibn Ka’b’s report of the repentance, the advice to retain some wealth and his father’s later blindness.",
+          "url": "https://sunnah.com/bukhari:4676"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "kab",
+          "name": "Ka’b ibn Malik",
+          "role": "The companion who chose an honest admission",
+          "relationship": "An Ansari who had pledged at Aqabah",
+          "storyAnchor": "story-1",
+          "refs": [
+            "T2"
+          ],
+          "paragraphs": [
+            "His family preserved his admission without hiding the failure."
+          ],
+          "aliases": [
+            "Ka’b ibn Malik",
+            "Ka’b"
+          ]
+        },
+        {
+          "id": "ali",
+          "name": "Ali ibn Abi Talib",
+          "role": "The deputy entrusted with remaining behind",
+          "relationship": "Cousin and son-in-law of Muhammad ﷺ",
+          "storyAnchor": "story-3",
+          "refs": [
+            "T5"
+          ],
+          "paragraphs": [
+            "His absence from the northern journey followed an appointment. He was reassured of his standing when he questioned the responsibility."
+          ],
+          "aliases": [
+            "Ali ibn Abi Talib",
+            "Ali"
+          ]
+        },
+        {
+          "id": "muadh",
+          "name": "Mu’adh ibn Jabal",
+          "role": "The companion who defended an absent man",
+          "relationship": "Companion travelling to Tabuk",
+          "storyAnchor": "story-4",
+          "refs": [
+            "T2",
+            "T6"
+          ],
+          "paragraphs": [
+            "He challenged a harsh claim about Ka’b. He also preserved the prayer arrangement that eased hardship on the journey."
+          ],
+          "aliases": [
+            "Mu’adh ibn Jabal"
+          ]
+        },
+        {
+          "id": "murarah",
+          "name": "Murarah ibn al-Rabi",
+          "role": "One of the three whose decision was deferred",
+          "relationship": "Companion who admitted staying behind",
+          "storyAnchor": "story-6",
+          "refs": [
+            "T1"
+          ],
+          "paragraphs": [
+            "His case was considered with Ka’b’s and Hilal’s. The narrative does not invent a separate speech or private scene for him."
+          ],
+          "aliases": [
+            "Murarah ibn al-Rabi"
+          ]
+        },
+        {
+          "id": "hilal",
+          "name": "Hilal ibn Umayyah",
+          "role": "The elderly companion cared for during the waiting",
+          "relationship": "One of the three whose repentance was accepted",
+          "storyAnchor": "story-6",
+          "refs": [
+            "T8"
+          ],
+          "paragraphs": [
+            "His wife continued caring for him during the waiting."
+          ],
+          "aliases": [
+            "Hilal ibn Umayyah"
+          ]
+        },
+        {
+          "id": "hilal-wife",
+          "name": "Hilal’s wife",
+          "role": "The woman who asked to continue caring",
+          "relationship": "Caregiver in Hilal’s household",
+          "storyAnchor": "story-7",
+          "refs": [
+            "T8"
+          ],
+          "paragraphs": [
+            "She asked to keep caring for her elderly husband."
+          ],
+          "aliases": [
+            "Hilal’s wife"
+          ]
+        },
+        {
+          "id": "abu-qatadah",
+          "name": "Abu Qatadah",
+          "role": "The cousin approached in the garden",
+          "relationship": "Ka’b’s relative and close companion",
+          "storyAnchor": "story-7",
+          "refs": [
+            "T8"
+          ],
+          "paragraphs": [
+            "Ka’b approached him during the isolation."
+          ],
+          "aliases": [
+            "Abu Qatadah"
+          ]
+        },
+        {
+          "id": "talhah",
+          "name": "Talhah ibn Ubaydullah",
+          "role": "The man whose welcome was remembered",
+          "relationship": "Companion who stood to greet Ka’b",
+          "storyAnchor": "story-8",
+          "refs": [
+            "T8"
+          ],
+          "paragraphs": [
+            "Ka’b remembered his welcome."
+          ],
+          "aliases": [
+            "Talhah ibn Ubaydullah",
+            "Talhah"
+          ]
+        },
+        {
+          "id": "abdullah-kab",
+          "name": "Abdullah ibn Ka’b",
+          "role": "The son who heard and carried the account",
+          "relationship": "Son and later guide of Ka’b",
+          "storyAnchor": "story-9",
+          "refs": [
+            "T2"
+          ],
+          "paragraphs": [
+            "He guided his father after his sight failed and transmitted the story he heard from him."
+          ],
+          "aliases": [
+            "Abdullah ibn Ka’b"
+          ]
+        },
+        {
+          "id": "saib",
+          "name": "Al-Saib ibn Yazid",
+          "role": "The child who remembered going out to welcome",
+          "relationship": "A young witness in Madinah",
+          "storyAnchor": "story-9",
+          "refs": [
+            "T10"
+          ],
+          "paragraphs": [
+            "His brief memory preserves a child’s place among the people receiving a returning company."
+          ],
+          "aliases": [
+            "Al-Saib ibn Yazid"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Ka’b ibn Malik",
+          "The companion who chose an honest admission"
+        ],
+        [
+          "Ali ibn Abi Talib",
+          "The deputy entrusted with remaining behind"
+        ],
+        [
+          "Mu’adh ibn Jabal",
+          "The companion who defended an absent man"
+        ],
+        [
+          "Murarah ibn al-Rabi",
+          "One of the three whose decision was deferred"
+        ],
+        [
+          "Hilal ibn Umayyah",
+          "The elderly companion cared for during the waiting"
+        ],
+        [
+          "Hilal’s wife",
+          "The woman who asked to continue caring"
+        ],
+        [
+          "Abu Qatadah",
+          "The cousin approached in the garden"
+        ],
+        [
+          "Talhah ibn Ubaydullah",
+          "The man whose welcome was remembered"
+        ],
+        [
+          "Abdullah ibn Ka’b",
+          "The son who heard and carried the account"
+        ],
+        [
+          "Al-Saib ibn Yazid",
+          "The child who remembered going out to welcome"
+        ]
+      ],
+      "glance": {
+        "summary": "Tabuk tested means, intention and responsibility. After the northern journey, Ka’b and two companions faced their failure honestly and were finally welcomed back after accepted repentance.",
+        "when": "9 AH · c. 630 CE",
+        "where": "Madinah, the northern road and Tabuk",
+        "people": "Ali, Mu’adh, Ka’b, Murarah, Hilal, Hilal’s wife, Abu Qatadah and Talhah",
+        "remember": "Inability, appointed duty and avoidable delay are different things",
+        "source": "Quran 9:91–92, 107–108, 118–119; Bukhari 4416, 4418; Muslim 706b, 2769a–b"
+      },
+      "connection": {
+        "title": "Different reasons for remaining behind",
+        "note": "A relationship guide drawn from T1–T10, not a way to judge another person’s hidden intentions.",
+        "steps": [
+          [
+            "Unable",
+            "Some sincere people could not obtain the means to go."
+          ],
+          [
+            "Entrusted",
+            "Ali remained with an appointed responsibility."
+          ],
+          [
+            "Delayed",
+            "Ka’b admitted having no valid excuse."
+          ],
+          [
+            "Welcomed",
+            "Repentance was accepted and the three returned to the community."
+          ]
+        ]
+      },
+      "reflections": [
+        "Honesty may begin with admitting a failure without improving the explanation.",
+        "A small act of welcome can be remembered long after the day it was offered."
+      ],
+      "question": "What makes Talhah’s simple welcome important after the long account of waiting?",
+      "deeper": [
+        {
+          "title": "Was there a great Byzantine battle at Tabuk?",
+          "text": "No pitched battle took place there. The northern journey and its agreements are not the conquest of the Byzantine Empire. Reported enemy preparations should not become an unquestioned exact army census."
+        },
+        {
+          "title": "Did every person who stayed behind deserve blame?",
+          "text": "No. The Quran explicitly distinguishes inability, and Ali had an appointed responsibility. Ka’b himself acknowledged having no valid excuse."
+        },
+        {
+          "title": "Does 9:118 simply mean they were late leaving?",
+          "text": "Ka’b explains that the wording concerns the deferral of their case while awaiting Allah’s judgement. His account distinguishes them from those whose stated excuses were accepted."
+        },
+        {
+          "title": "Is the familiar welcome song in Al-Saib’s report?",
+          "text": "No. The brief narration remembers boys going out to receive Muhammad ﷺ. It does not supply a song or establish the words of one."
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "part": 10,
+      "slug": "visitors-teachers-and-a-household-in-madinah",
+      "title": "Visitors, teachers and a household in Madinah",
+      "lead": "The roads now brought visitors to Madinah, and carried teachers away from it. Between the meetings and new responsibilities, Muhammad ﷺ still went to see his little son. The life of a growing community and the grief of a father belonged to the same years.",
+      "period": "The closing Madinan years · mainly 9–10 AH · c. 630–632 CE",
+      "place": "Madinah, Ta’if, Najran, Yemen and the pilgrimage routes",
+      "art": "seerah-art/delegations-courtyard-part10.png",
+      "artAlt": "Travel bags and mats in an empty shaded Madinan courtyard",
+      "sections": [
+        {
+          "title": "A town receiving its neighbours",
+          "paragraphs": [
+            "People arrived in Madinah from communities that had once stood far outside its daily concerns. Some came already believing, some to learn what acceptance would require, and some to negotiate while retaining a different faith. The historical accounts gather many of these visits under the Year of Delegations. [D1]",
+            "That name does not mean every delegation arrived in the same year or for the same reason. Nor did an agreement remove the need for teaching. Prayer had to be led, questions answered, obligations understood and people trusted with authority beyond the town. [D1]",
+            "For Thaqif, the change followed the siege that had failed to take Ta’if. A delegation came in the following period. Uthman ibn Abi al-As returned with a responsibility to lead his people. [D1, D2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/delegations-courtyard-part10.png",
+            "alt": "Travel bags and mats in an empty shaded Madinan courtyard",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "The imam had to remember the weakest",
+          "paragraphs": [
+            "Uthman ibn Abi al-As was told to lead his people in prayer. He spoke of a difficulty within himself, and Muhammad ﷺ drew him near and reassured him. The responsibility remained his, with a clear instruction about the people behind him. [D2]",
+            "Among them would be the elderly, the ill, the weak and those with pressing needs. He was to keep the congregational prayer brief while completing it properly. When praying alone, he could pray at greater length. His own capacity was not the measure of everyone else’s. [D2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "An early Arabian courtyard with mudbrick walls and palm-trunk shade",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "D2",
+              "title": "Sahih Muslim 468a",
+              "meaning": "Uthman was instructed to lead and to consider the elderly, sick, weak and those with needs when determining the length of congregational prayer.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-2"
+        },
+        {
+          "title": "Najran asked for a trustworthy man",
+          "paragraphs": [
+            "Christian representatives came from Najran, including al-Aqib and al-Sayyid. Their discussions concerned belief as well as an agreement. The Quran’s account of Jesus compares his creation with Adam’s and affirms Allah’s command. The historical narrative connects these discussions with that passage. [D1, D3]",
+            "The Najran leaders did not proceed with the proposed mutual invocation of judgement. They reached an arrangement and asked for an honest man to be sent with them. Muhammad ﷺ selected Abu Ubaydah ibn al-Jarrah and affirmed his trustworthiness. [D4]",
+            "The agreement is not a story in which all the visitors immediately became Muslim. The responsibility given to Abu Ubaydah depended on dealing faithfully with people across an important religious difference. [D1, D4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/delegations-courtyard-part10.png",
+            "alt": "Travel bags and mats in an empty shaded Madinan courtyard",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "D3",
+              "surah": 3,
+              "from": 59,
+              "to": 60,
+              "title": "Surah Al Imran · 3:59–60",
+              "context": "Read with 3:61 for the proposed mutual invocation. The connection to the Najran visit is explained in the historical source note."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "Two teachers taking the road to Yemen",
+          "paragraphs": [
+            "Mu’adh ibn Jabal and Abu Musa al-Ashari were sent to Yemen. Before they left, Muhammad ﷺ instructed them to make things easier, give good news rather than drive people away, and cooperate with one another. Their work would require a relationship between the teachers as well as contact with those they taught. [D5]",
+            "They asked about the things people encountered in daily life, including local drinks. Their journeys also carried their own habits of worship. The report remembers them visiting one another and discussing how they recited the Quran and rested. [D5]",
+            "Teachers carried the community’s responsibilities to people who could not come to Madinah in person. Their preparation mattered beyond the town. [D1]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hijrah-coastal-road-part6.png",
+            "alt": "A winding western Arabian trail through barren hills",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-4"
+        },
+        {
+          "title": "An instruction about the person with less power",
+          "paragraphs": [
+            "Mu’adh was told that he would meet people of the Scripture. His teaching was to begin with the testimony of faith, then the five prayers, then zakat taken from the wealthy among them and returned to their poor. The sequence gave him a task more precise than simply asking people to join a growing community. [D6]",
+            "He was warned not to take the best of people’s possessions, and to fear the prayer of someone wronged, with no barrier between that appeal and Allah. Authority to collect did not make another person’s vulnerability unimportant. [D6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "D6",
+              "title": "Sahih al-Bukhari 1496",
+              "meaning": "Mu’adh’s instructions joined teaching and zakat with a warning against taking prized possessions and wronging people.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "The pilgrimage before the Farewell Pilgrimage",
+          "paragraphs": [
+            "In 9 AH, Abu Bakr led the pilgrimage. Abu Hurayrah was among those sent to make a public announcement: after that year, polytheists would not perform Hajj, and circumambulation would not be performed naked. [D7]",
+            "Ali ibn Abi Talib was also sent to proclaim Baraah. Abu Hurayrah remembered him making the announcement with them at Mina. Abu Bakr’s leadership and Ali’s proclamation are both part of the account; one should not be erased to make room for the other. [D8]",
+            "Surah al-Tawbah also explicitly protects agreements with those who had not broken their terms, requiring the covenant to be fulfilled until its appointed time. The changes announced at the pilgrimage must be read with those obligations, not as permission to betray every agreement. [D9]"
+          ],
+          "illustration": {
+            "src": "seerah-art/promised-pilgrimage-part9.png",
+            "alt": "An empty early sanctuary with a plain cubic Kaaba seen through a shaded doorway",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "D9",
+              "surah": 9,
+              "from": 4,
+              "to": 4,
+              "title": "Surah al-Tawbah · 9:4",
+              "context": "This verse preserves the term of agreements with those who had not breached them. Read the surrounding passage with its treaty distinctions."
+            }
+          ],
+          "anchor": "story-6"
+        },
+        {
+          "title": "A little boy in a craftsman’s household",
+          "paragraphs": [
+            "During these closing years there was a little son to visit. Ibrahim was the child of Mariyah, a Coptic woman from Egypt whose arrival in the household belongs to the historical accounts. She had been brought into Arabia in enslaved status; the story should not turn that circumstance into an invented royal romance. [D10]",
+            "Anas ibn Malik went with Muhammad ﷺ to the home of Abu Sayf, a blacksmith whose wife nursed Ibrahim. The father took his little boy, kissed him and held him close. The report remembers affection in a working household, away from public meetings. [D14]",
+            "The child’s care involved his mother and a nursing household. As in the early childhood chapters, those relationships belonged inside the story of a life, not outside it. [D10, D11]"
+          ],
+          "illustration": {
+            "src": "seerah-art/ibrahim-cradle-part10.png",
+            "alt": "An empty woven cradle and folded cloth in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-7"
+        },
+        {
+          "title": "The tears for Ibrahim",
+          "paragraphs": [
+            "On a later visit, Ibrahim was dying. Muhammad ﷺ wept. Abd al-Rahman ibn Awf expressed surprise at seeing his tears, and he explained them as mercy. His heart grieved, while his speech remained within what pleased Allah. [D11]",
+            "Ibrahim died as a small child. Grief did not disappear because his father was Allah’s Messenger. The account allows the loss to remain a loss, without adding words the family is not known to have spoken. [D10, D11]"
+          ],
+          "illustration": {
+            "src": "seerah-art/ibrahim-cradle-part10.png",
+            "alt": "An empty woven cradle and folded cloth in a modest Arabian household",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "D11",
+              "title": "Sahih al-Bukhari 1303",
+              "meaning": "Anas remembered affection for Ibrahim, the later visit during his dying, and the explanation that the father’s tears were mercy.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-8"
+        },
+        {
+          "title": "What the eclipse did not mean",
+          "paragraphs": [
+            "The sun was eclipsed on the day Ibrahim died. People connected the eclipse with his death. Muhammad ﷺ rejected that explanation: the sun and moon did not eclipse because someone died or was born. People were directed instead to prayer and supplication. [D12]",
+            "He did not use the sky to magnify his own bereavement. The correction stood beside the grief. Affection for his son did not require people to believe an untrue account of what they had seen. [D12]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-enduring-trust-part10.png",
+            "alt": "A quiet early Madinan courtyard with a curtain, water bowl and plain tooth-cleaning twig",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "D12",
+              "title": "Sahih al-Bukhari 1043",
+              "meaning": "The eclipse coincided with Ibrahim’s death. Muhammad ﷺ corrected the claim that the death caused it and directed people to prayer.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-9"
+        },
+        {
+          "title": "The call to make the pilgrimage with him",
+          "paragraphs": [
+            "In the tenth year after the Hijrah, Muhammad ﷺ announced that he would perform Hajj. People came to Madinah wanting to travel with him and learn by following what he did. A large company would take the road together. [D13]",
+            "Visitors had come to the town and teachers had left it. Now many would travel together towards the sanctuary. The next chapter follows that journey through the needs of individuals as well as the teachings heard by the gathering. [D1, D13]"
+          ],
+          "illustration": {
+            "src": "seerah-art/arafat-pilgrimage-part10.png",
+            "alt": "A wide Arabian plain, low granite hill and simple pilgrimage tents",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-10"
+        }
+      ],
+      "references": [
+        {
+          "id": "D1",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "Delegations, pp. 284–295, including Thaqif and Najran. Dates vary across visits; the chapter groups related responsibilities without putting every delegation in 9 AH.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=284",
+          "type": "Historical biography · chronology and setting"
+        },
+        {
+          "id": "D2",
+          "title": "Sahih Muslim 468a",
+          "note": "Uthman ibn Abi al-As: leadership in prayer and consideration for the elderly, sick, weak and people with needs.",
+          "url": "https://sunnah.com/muslim:468a"
+        },
+        {
+          "id": "D3",
+          "title": "Quran 3:59",
+          "note": "Jesus, Adam and Allah’s command through 3:60; the historical narrative connects the Najran discussion with this passage and 3:61.",
+          "url": "./quran.html#verse-3-59"
+        },
+        {
+          "id": "D4",
+          "title": "Sahih al-Bukhari 4380",
+          "note": "Hudhayfah: al-Aqib and al-Sayyid, their decision not to proceed with mutual invocation, and the appointment of Abu Ubaydah.",
+          "url": "https://sunnah.com/bukhari:4380"
+        },
+        {
+          "id": "D5",
+          "title": "Sahih al-Bukhari 4344",
+          "note": "Combined 4344–4345: Abu Musa and Mu’adh sent to Yemen, cooperation, teaching, questions and worship. This chapter summarises those elements rather than reproducing every later legal episode in the long report.",
+          "url": "https://sunnah.com/bukhari:4344"
+        },
+        {
+          "id": "D6",
+          "title": "Sahih al-Bukhari 1496",
+          "note": "Instructions to Mu’adh: sequence of teaching, zakat and the warning about injustice.",
+          "url": "https://sunnah.com/bukhari:1496"
+        },
+        {
+          "id": "D7",
+          "title": "Sahih al-Bukhari 4363",
+          "note": "Abu Hurayrah’s report of Abu Bakr’s pilgrimage leadership and the announcement in 9 AH.",
+          "url": "https://sunnah.com/bukhari:4363"
+        },
+        {
+          "id": "D8",
+          "title": "Sahih al-Bukhari 4655",
+          "note": "Ali sent to proclaim Baraah, joining the announcers at Mina.",
+          "url": "https://sunnah.com/bukhari:4655"
+        },
+        {
+          "id": "D9",
+          "title": "Quran 9:4",
+          "note": "Treaties with those who had not broken them were to be fulfilled to their term. The surrounding passage has distinctions that should not be removed.",
+          "url": "./quran.html#verse-9-4"
+        },
+        {
+          "id": "D10",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "Mariyah, Ibrahim and household context. Enslavement is acknowledged without invented conversion motives, romantic scenes or an assertion that she was a wife. Exact infant age and a disputed exact date are not forced.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=312",
+          "type": "Historical biography · chronology and setting"
+        },
+        {
+          "id": "D11",
+          "title": "Sahih al-Bukhari 1303",
+          "note": "Anas: Abu Sayf’s nursing household, affection, Ibrahim’s dying and the tears described as mercy.",
+          "url": "https://sunnah.com/bukhari:1303"
+        },
+        {
+          "id": "D12",
+          "title": "Sahih al-Bukhari 1043",
+          "note": "Al-Mughirah: eclipse on the day of the death and correction of the proposed causal connection.",
+          "url": "https://sunnah.com/bukhari:1043"
+        },
+        {
+          "id": "D13",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "Announcement of the Hajj and people gathering to follow, pp. 298–299; Jabir’s detailed account is linked in the following chapter.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=298",
+          "type": "Historical biography · chronology and setting"
+        },
+        {
+          "id": "D14",
+          "title": "Sahih Muslim 2315",
+          "note": "Anas: naming Ibrahim, Umm Sayf and Abu Sayf’s nursing household, visit and embrace.",
+          "url": "https://sunnah.com/muslim:2315"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "uthman-as",
+          "name": "Uthman ibn Abi al-As",
+          "role": "The man sent back to lead his people",
+          "relationship": "Companion of Thaqif",
+          "storyAnchor": "story-1",
+          "refs": [
+            "D1",
+            "D2"
+          ],
+          "paragraphs": [
+            "He was given a responsibility that required care for weaker worshippers. He is distinct from Uthman ibn Affan."
+          ],
+          "aliases": [
+            "Uthman ibn Abi al-As"
+          ]
+        },
+        {
+          "id": "aqib",
+          "name": "Al-Aqib",
+          "role": "A Najran leader who sought an agreement",
+          "relationship": "Christian representative from Najran",
+          "storyAnchor": "story-3",
+          "refs": [
+            "D4",
+            "D1"
+          ],
+          "paragraphs": [
+            "He came with al-Sayyid. Their request led to the appointment of a trusted representative, not a statement that all their people had converted."
+          ],
+          "aliases": [
+            "al-Aqib",
+            "Al-Aqib"
+          ]
+        },
+        {
+          "id": "sayyid",
+          "name": "Al-Sayyid",
+          "role": "A Najran leader in the discussions",
+          "relationship": "Christian representative alongside al-Aqib",
+          "storyAnchor": "story-3",
+          "refs": [
+            "D4",
+            "D1"
+          ],
+          "paragraphs": [
+            "He appears with al-Aqib in the authenticated account. The chapter does not invent a private conversion dialogue."
+          ],
+          "aliases": [
+            "al-Sayyid",
+            "Al-Sayyid"
+          ]
+        },
+        {
+          "id": "abu-ubaydah",
+          "name": "Abu Ubaydah ibn al-Jarrah",
+          "role": "The representative chosen for his trustworthiness",
+          "relationship": "Companion entrusted with the Najran mission",
+          "storyAnchor": "story-3",
+          "refs": [
+            "D4"
+          ],
+          "paragraphs": [
+            "The visitors specifically asked for an honest man. Muhammad ﷺ selected him and affirmed that quality."
+          ],
+          "aliases": [
+            "Abu Ubaydah ibn al-Jarrah"
+          ]
+        },
+        {
+          "id": "muadh",
+          "name": "Mu’adh ibn Jabal",
+          "role": "The teacher warned about injustice",
+          "relationship": "Companion sent to Yemen",
+          "storyAnchor": "story-4",
+          "refs": [
+            "D5",
+            "D6"
+          ],
+          "paragraphs": [
+            "His assignment joined teaching, worship and zakat. The warning about wronging people placed a limit on the way authority should be used."
+          ],
+          "aliases": [
+            "Mu’adh ibn Jabal",
+            "Mu’adh"
+          ]
+        },
+        {
+          "id": "abu-musa",
+          "name": "Abu Musa al-Ashari",
+          "role": "The teacher sent alongside Mu’adh",
+          "relationship": "Companion with a separate assignment in Yemen",
+          "storyAnchor": "story-4",
+          "refs": [
+            "D5"
+          ],
+          "paragraphs": [
+            "He and Mu’adh were instructed to cooperate. The account remembers their practical questions and visits to one another."
+          ],
+          "aliases": [
+            "Abu Musa al-Ashari"
+          ]
+        },
+        {
+          "id": "abu-bakr",
+          "name": "Abu Bakr",
+          "role": "The leader of the pilgrimage in 9 AH",
+          "relationship": "Companion entrusted with the earlier Hajj",
+          "storyAnchor": "story-6",
+          "refs": [
+            "D7"
+          ],
+          "paragraphs": [
+            "His leadership preceded the Farewell Pilgrimage. Abu Hurayrah remembered being sent to announce the new conditions to the gathering."
+          ],
+          "aliases": [
+            "Abu Bakr"
+          ]
+        },
+        {
+          "id": "ali",
+          "name": "Ali ibn Abi Talib",
+          "role": "The companion proclaiming Baraah",
+          "relationship": "Envoy sent after Abu Bakr",
+          "storyAnchor": "story-6",
+          "refs": [
+            "D8"
+          ],
+          "paragraphs": [
+            "He made the announcement with the other proclaimers at Mina. His mission did not remove Abu Bakr from the account."
+          ],
+          "aliases": [
+            "Ali ibn Abi Talib",
+            "Ali"
+          ]
+        },
+        {
+          "id": "abu-hurayrah",
+          "name": "Abu Hurayrah",
+          "role": "The witness who made the announcement",
+          "relationship": "Companion among the proclaimers at Mina",
+          "storyAnchor": "story-6",
+          "refs": [
+            "D7",
+            "D8"
+          ],
+          "paragraphs": [
+            "His report connects Abu Bakr’s leadership with the public announcement, and also records Ali’s part."
+          ],
+          "aliases": [
+            "Abu Hurayrah"
+          ]
+        },
+        {
+          "id": "mariyah",
+          "name": "Mariyah",
+          "role": "The mother of Ibrahim",
+          "relationship": "Coptic woman from Egypt in the Prophet’s household",
+          "storyAnchor": "story-7",
+          "refs": [
+            "D10"
+          ],
+          "paragraphs": [
+            "Her motherhood belongs in the account of Ibrahim’s life and loss. Her enslaved status is not concealed or replaced by invented courtship."
+          ],
+          "aliases": [
+            "Mariyah"
+          ]
+        },
+        {
+          "id": "ibrahim",
+          "name": "Ibrahim",
+          "role": "The little son loved and mourned",
+          "relationship": "Son of Muhammad ﷺ and Mariyah",
+          "storyAnchor": "story-7",
+          "refs": [
+            "D10",
+            "D11"
+          ],
+          "paragraphs": [
+            "His nursing household and his father’s affection are remembered alongside his death. His life is not reduced to the eclipse that coincided with that day."
+          ],
+          "aliases": [
+            "Ibrahim"
+          ]
+        },
+        {
+          "id": "abd-rahman-auf",
+          "name": "Abd al-Rahman ibn Awf",
+          "role": "The companion who asked about the tears",
+          "relationship": "Companion present during the loss of Ibrahim",
+          "storyAnchor": "story-8",
+          "refs": [
+            "D11"
+          ],
+          "paragraphs": [
+            "His question drew the explanation that the tears were mercy. He is not Abd al-Rahman ibn Abi Bakr, who appears in the final chapter."
+          ],
+          "aliases": [
+            "Abd al-Rahman ibn Awf"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Uthman ibn Abi al-As",
+          "The man sent back to lead his people"
+        ],
+        [
+          "Al-Aqib",
+          "A Najran leader who sought an agreement"
+        ],
+        [
+          "Al-Sayyid",
+          "A Najran leader in the discussions"
+        ],
+        [
+          "Abu Ubaydah ibn al-Jarrah",
+          "The representative chosen for his trustworthiness"
+        ],
+        [
+          "Mu’adh ibn Jabal",
+          "The teacher warned about injustice"
+        ],
+        [
+          "Abu Musa al-Ashari",
+          "The teacher sent alongside Mu’adh"
+        ],
+        [
+          "Abu Bakr",
+          "The leader of the pilgrimage in 9 AH"
+        ],
+        [
+          "Ali ibn Abi Talib",
+          "The companion proclaiming Baraah"
+        ],
+        [
+          "Abu Hurayrah",
+          "The witness who made the announcement"
+        ],
+        [
+          "Mariyah",
+          "The mother of Ibrahim"
+        ],
+        [
+          "Ibrahim",
+          "The little son loved and mourned"
+        ],
+        [
+          "Abd al-Rahman ibn Awf",
+          "The companion who asked about the tears"
+        ]
+      ],
+      "glance": {
+        "summary": "The closing years brought visitors, distant teaching responsibilities, the pilgrimage led by Abu Bakr and the loss of Ibrahim. Public authority and personal tenderness remained part of the same life.",
+        "when": "Mainly 9–10 AH · episodes grouped thematically",
+        "where": "Madinah, Ta’if, Najran, Yemen and Mina",
+        "people": "Uthman ibn Abi al-As, Abu Ubaydah, Mu’adh, Abu Musa, Abu Bakr, Ali, Mariyah and Ibrahim",
+        "remember": "Trustworthiness, care for the weak and truth even in grief",
+        "source": "Quran 3:59–60 and 9:4; Bukhari 4380, 4344–4345, 1496, 4655, 1303, 1043; Muslim 468a"
+      },
+      "connection": {
+        "title": "The responsibilities carried from Madinah",
+        "note": "A thematic connection guide based on D1–D13; not a single itinerary.",
+        "steps": [
+          [
+            "Receive",
+            "Visitors arrive with different questions and beliefs."
+          ],
+          [
+            "Teach",
+            "Those sent out are instructed to cooperate and consider people’s needs."
+          ],
+          [
+            "Protect",
+            "Authority is constrained by trust and the warning against injustice."
+          ],
+          [
+            "Care",
+            "The father who receives delegations also loves and mourns his son."
+          ]
+        ]
+      },
+      "reflections": [
+        "Responsibility should be measured partly by the needs of those with the least power.",
+        "Grief and truthful correction can exist together."
+      ],
+      "question": "Which of these quieter responsibilities most changes your picture of the closing years?",
+      "deeper": [
+        {
+          "title": "Did every delegation immediately accept Islam?",
+          "text": "No. The Najran agreement should not be turned into a claim of immediate universal conversion. Visits and agreements had different outcomes."
+        },
+        {
+          "title": "Did Ali replace Abu Bakr as leader of the Hajj?",
+          "text": "The cited reports preserve Abu Bakr’s pilgrimage leadership and Ali’s mission to proclaim Baraah. They are distinct roles in the same year."
+        },
+        {
+          "title": "Was Mariyah one of the wives?",
+          "text": "The historical source used here distinguishes her enslaved status and motherhood from the wives. The chapter does not invent a marriage or conceal that context."
+        },
+        {
+          "title": "Does the eclipse report give an exact calendar date?",
+          "text": "The narration establishes the coincidence with Ibrahim’s death and rejects the proposed causal link. The narrative does not make an exact disputed date or infant age necessary to understand it."
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "part": 10,
+      "slug": "the-farewell-pilgrimage",
+      "title": "The Farewell Pilgrimage",
+      "lead": "They came to travel with him and learn by watching. The road to Makkah held new mothers, anxious pilgrims and questions about ageing parents. Before the gathering returned home, Muhammad ﷺ would ask that what had been heard be carried to those who were absent.",
+      "period": "Dhul-Hijjah, 10 AH · c. 632 CE",
+      "place": "Madinah, Makkah, Mina, Arafat, Muzdalifah and the return road",
+      "art": "seerah-art/arafat-pilgrimage-part10.png",
+      "artAlt": "A wide Arabian plain, low granite hill and simple pilgrimage tents",
+      "sections": [
+        {
+          "title": "People gathered to follow",
+          "paragraphs": [
+            "The announcement drew people to Madinah. The journey began late in Dhul-Qadah, with the company moving towards Makkah for Hajj in the following month. It was the only Hajj Muhammad ﷺ performed after the Hijrah, and became known as the Farewell Pilgrimage. [H1]",
+            "Jabir ibn Abdullah later described the crowd of riders and walkers around him. People wanted to follow what Muhammad ﷺ did. Years afterwards, Jabir answered questions about that journey, passing its details to people who had not seen it. [H2]",
+            "The company was large, but its needs were individual. Before it had travelled far, a birth raised a question about how one mother could continue. [H3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/arafat-pilgrimage-part10.png",
+            "alt": "A wide Arabian plain, low granite hill and simple pilgrimage tents",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-1"
+        },
+        {
+          "title": "A birth, and a woman’s tears",
+          "paragraphs": [
+            "At Dhul-Hulayfah, Asma bint Umays gave birth to Muhammad ibn Abi Bakr. She was instructed to wash and enter ihram. The birth did not mean being removed from the pilgrimage company. [H3]",
+            "Farther along, at Sarif, Aishah was weeping because menstruation had begun. Muhammad ﷺ asked what was wrong and explained that this was something ordained for the daughters of Adam. She could perform the pilgrimage rites, with circumambulation of the House waiting until she was clear. [H4]",
+            "Both women received an answer to a real bodily circumstance. Their place in the journey was not reduced to whether they could do everything at the same moment as someone else. [H3, H4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H4",
+              "title": "Sahih al-Bukhari 305",
+              "meaning": "Aishah’s distress was answered with reassurance and a clear distinction concerning tawaf, rather than exclusion from the whole pilgrimage.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-2"
+        },
+        {
+          "title": "Towards the plain of Arafat",
+          "paragraphs": [
+            "The pilgrims entered Makkah and performed the rites connected with their different states of pilgrimage. Those who had not brought sacrificial animals ended their umrah ihram before beginning Hajj. Those who had brought them remained in ihram. The differences mattered to the instructions they received. [H1]",
+            "On the eighth of Dhul-Hijjah the company went to Mina, then moved to Arafat the following day. Muhammad ﷺ did not stop short at Muzdalifah according to the old privilege associated with Quraysh. He went on to the place where the pilgrims gathered. [H1, H5]",
+            "The Quran directs people to depart from where the people depart and seek Allah’s forgiveness. The pilgrimage did not preserve a separate standing place simply because a group claimed special status. [H5, H6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/arafat-pilgrimage-part10.png",
+            "alt": "A wide Arabian plain, low granite hill and simple pilgrimage tents",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "H6",
+              "surah": 2,
+              "from": 199,
+              "to": 199,
+              "title": "Surah al-Baqarah · 2:199",
+              "context": "Aishah’s explanation at Bukhari 1665 connects this instruction with the former practice of the Hums, associated with Quraysh."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "What he placed before the gathering",
+          "paragraphs": [
+            "At Arafat, Muhammad ﷺ declared life and property inviolable, abolished old blood-revenge claims and usury, and began with claims within his own extended family, including the interest due to al-Abbas. He spoke of responsibility towards wives and their right to suitable food and clothing. [H2]",
+            "He directed the people to hold to Allah’s Book. Asked what they would testify about him, they affirmed that he had conveyed the message and counselled them. He called on Allah to witness. The account makes the obligation to convey inseparable from what was being taught. [H2]"
+          ],
+          "illustration": {
+            "src": "seerah-art/arafat-pilgrimage-part10.png",
+            "alt": "A wide Arabian plain, low granite hill and simple pilgrimage tents",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H2",
+              "title": "Sahih Muslim 1218a",
+              "meaning": "Jabir’s account preserves the Arafat address concerning inviolability, old claims, household duties, Allah’s Book and witness to the message.",
+              "context": "A condensed summary of this address, not a reconstruction combining every reported farewell teaching into a single verbatim speech."
+            }
+          ],
+          "anchor": "story-4"
+        },
+        {
+          "title": "The day Umar remembered",
+          "paragraphs": [
+            "Years later, Umar ibn al-Khattab was asked about the verse declaring the perfection of the religion and completion of Allah’s favour. He remembered the day and place: it was Friday, while Muhammad ﷺ stood at Arafat. [H7]",
+            "The words belong within a longer verse in Surah al-Maidah. The report anchors their revelation to the pilgrimage, but does not say that no Quranic revelation followed. Perfection of the religion should not be turned into an unsupported claim about the last verse in chronological order. [H7, H8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/arafat-pilgrimage-part10.png",
+            "alt": "A wide Arabian plain, low granite hill and simple pilgrimage tents",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "H8",
+              "surah": 5,
+              "from": 3,
+              "to": 3,
+              "title": "Surah al-Maidah · 5:3",
+              "context": "The complete verse is retained unchanged. Umar’s narration specifically recalls the passage about perfection and completion at Arafat."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "No righteousness in the rush",
+          "paragraphs": [
+            "As the people moved away from Arafat, Ibn Abbas heard noise and the driving of camels. Muhammad ﷺ signalled for calm and told the company that haste was not righteousness. The journey’s worship did not require turning its movement into a race. [H9]",
+            "They reached Muzdalifah, prayed and spent the night before continuing towards Mina. The historical account follows the rites through these places, each with its own acts and times. The gathering had to travel as well as listen. [H1]",
+            "It is easy to remember a crowd through its largest moment. This account also remembers the instruction that reached people on a noisy road. [H9]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hijrah-coastal-road-part6.png",
+            "alt": "A winding western Arabian trail through barren hills",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-6"
+        },
+        {
+          "title": "Learn—and ask when you do not know",
+          "paragraphs": [
+            "Jabir remembered Muhammad ﷺ casting the pebbles while riding and telling the people to learn their rites from him. He did not know whether he would perform Hajj after that pilgrimage. Those watching had a responsibility to remember what they saw. [H10]",
+            "Abdullah ibn Amr remembered people asking about acts they had performed in a different order. One had shaved before sacrificing; another had sacrificed before casting. They were told to perform the remaining act, without blame for that mistake. Questions met guidance rather than an invented demand that every uncertainty become a disaster. [H11]"
+          ],
+          "illustration": {
+            "src": "seerah-art/departure-provisions-part5.png",
+            "alt": "A waterskin and tied journey provisions beside a doorway",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H10",
+              "title": "Sahih Muslim 1297",
+              "meaning": "Jabir remembered the instruction to learn the rites and the statement that Muhammad ﷺ might not perform another Hajj.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-7"
+        },
+        {
+          "title": "Those present were to tell those absent",
+          "paragraphs": [
+            "Abu Bakrah remembered an address on the Day of Sacrifice. Muhammad ﷺ asked about the day, month and sacred town, drawing the listeners’ attention to things whose sanctity they recognised. He then affirmed the sanctity of one another’s lives and property. [H12]",
+            "Those present were to convey the teaching to those absent; someone who received it later might understand it more deeply than the person who first heard it. He warned against turning on one another in bloodshed after him. The gathering was being addressed about the future, not simply praised for its size. [H12]"
+          ],
+          "illustration": {
+            "src": "seerah-art/arafat-pilgrimage-part10.png",
+            "alt": "A wide Arabian plain, low granite hill and simple pilgrimage tents",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H12",
+              "title": "Sahih al-Bukhari 1741",
+              "meaning": "The Day of Sacrifice address links the sanctity of life and property, the duty to convey and the warning against later bloodshed.",
+              "context": "This is a separately reported address; it is not silently merged into Jabir’s Arafat sermon."
+            }
+          ],
+          "anchor": "story-8"
+        },
+        {
+          "title": "The question about an ageing father",
+          "paragraphs": [
+            "A woman of Khatham asked about her elderly father, who could not sit firmly on a mount. Could she perform Hajj for him? She was told that she could. Al-Fadl ibn Abbas, riding behind Muhammad ﷺ, had been looking at her; the Messenger ﷺ turned his face aside while her question was answered. [H13]",
+            "Another need was attended to before departure. Aishah’s brother, Abd al-Rahman ibn Abi Bakr, was sent with her to al-Tanim for umrah. The company’s large journey still had room for the care required by a particular person’s circumstances. [H14]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-9"
+        },
+        {
+          "title": "An address on the road home",
+          "paragraphs": [
+            "At Khumm, a watering place between Makkah and Madinah, Muhammad ﷺ addressed the people. Zayd ibn Arqam later recalled his reminder of his human mortality, his urging them to hold to Allah’s Book, and his repeated reminder concerning the members of his household. [H15]",
+            "When Zayd told the account in old age, he asked his visitors to accept what he remembered and not press him for what he had forgotten. The memory was carried with an awareness of its limits. [H15]",
+            "The company returned to Madinah. The pilgrimage had joined worship with teaching, and had placed responsibilities in the hands of people who would live beyond the lifetime of the man they had followed. [H1, H12, H15]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-enduring-trust-part10.png",
+            "alt": "A quiet early Madinan courtyard with a curtain, water bowl and plain tooth-cleaning twig",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "H15",
+              "title": "Sahih Muslim 2408a",
+              "meaning": "Zayd recalled the address at Khumm: hold to Allah’s Book and remember the duties concerning the Prophet’s ﷺ household.",
+              "context": "This source is presented with its own wording and setting. It is not relocated to Arafat or made to resolve later political disputes."
+            }
+          ],
+          "anchor": "story-10"
+        }
+      ],
+      "references": [
+        {
+          "id": "H1",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "The Farewell Pilgrimage itinerary and return, pp. 298–302. Exact crowd estimates, reconstructed dialogue and a composite verbatim farewell sermon are not adopted.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=298",
+          "type": "Historical biography · chronology and setting"
+        },
+        {
+          "id": "H2",
+          "title": "Sahih Muslim 1218a",
+          "note": "Jabir’s detailed account: crowd, Arafat address and its specific teachings. The source’s own Book-of-Allah wording is retained in summary rather than replacing it with a different familiar formula.",
+          "url": "https://sunnah.com/muslim:1218a"
+        },
+        {
+          "id": "H3",
+          "title": "Sahih Muslim 1209",
+          "note": "Aishah: Asma’s birth near Dhul-Hulayfah and the instruction to wash and enter ihram.",
+          "url": "https://sunnah.com/muslim:1209"
+        },
+        {
+          "id": "H4",
+          "title": "Sahih al-Bukhari 305",
+          "note": "Aishah at Sarif: menstruation, reassurance and the distinction concerning tawaf.",
+          "url": "https://sunnah.com/bukhari:305"
+        },
+        {
+          "id": "H5",
+          "title": "Sahih al-Bukhari 1665",
+          "note": "Aishah’s explanation concerning the Hums and proceeding to Arafat.",
+          "url": "https://sunnah.com/bukhari:1665"
+        },
+        {
+          "id": "H6",
+          "title": "Quran 2:199",
+          "note": "Departure from where the people depart, and seeking forgiveness.",
+          "url": "./quran.html#verse-2-199"
+        },
+        {
+          "id": "H7",
+          "title": "Sahih al-Bukhari 45",
+          "note": "Umar’s later recollection: Friday at Arafat. It is not an assertion that 5:3 was the final revelation.",
+          "url": "https://sunnah.com/bukhari:45"
+        },
+        {
+          "id": "H8",
+          "title": "Quran 5:3",
+          "note": "Full verse retained unchanged, including its setting beyond the perfection passage.",
+          "url": "./quran.html#verse-5-3"
+        },
+        {
+          "id": "H9",
+          "title": "Sahih al-Bukhari 1671",
+          "note": "Ibn Abbas: calm on departing Arafat and correction of the rush.",
+          "url": "https://sunnah.com/bukhari:1671"
+        },
+        {
+          "id": "H10",
+          "title": "Sahih Muslim 1297",
+          "note": "Jabir: learning rites and the possibility that this would be the last Hajj.",
+          "url": "https://sunnah.com/muslim:1297"
+        },
+        {
+          "id": "H11",
+          "title": "Sahih al-Bukhari 1736",
+          "note": "Abdullah ibn Amr: questions concerning the order of sacrifice, shaving and casting. The historical scene is not a replacement for detailed Hajj guidance.",
+          "url": "https://sunnah.com/bukhari:1736"
+        },
+        {
+          "id": "H12",
+          "title": "Sahih al-Bukhari 1741",
+          "note": "Abu Bakrah: Day of Sacrifice address, life and property, conveying to the absent and warning against bloodshed.",
+          "url": "https://sunnah.com/bukhari:1741"
+        },
+        {
+          "id": "H13",
+          "title": "Sahih al-Bukhari 1513",
+          "note": "Ibn Abbas: Khathami woman’s question, al-Fadl and permission concerning her father.",
+          "url": "https://sunnah.com/bukhari:1513"
+        },
+        {
+          "id": "H14",
+          "title": "Sahih al-Bukhari 1784",
+          "note": "Abd al-Rahman: accompanying Aishah to al-Tanim for umrah.",
+          "url": "https://sunnah.com/bukhari:1784"
+        },
+        {
+          "id": "H15",
+          "title": "Sahih Muslim 2408a",
+          "note": "Zayd’s recollection of Khumm, Allah’s Book and the household; his own caution about memory is preserved. The report is not presented as a full survey of all Khumm narrations.",
+          "url": "https://sunnah.com/muslim:2408a"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "jabir",
+          "name": "Jabir ibn Abdullah",
+          "role": "The companion who preserved a detailed pilgrimage account",
+          "relationship": "Witness and later teacher",
+          "storyAnchor": "story-1",
+          "refs": [
+            "H2",
+            "H10"
+          ],
+          "paragraphs": [
+            "He described what he saw and later answered questions about the journey."
+          ],
+          "aliases": [
+            "Jabir ibn Abdullah",
+            "Jabir"
+          ]
+        },
+        {
+          "id": "asma",
+          "name": "Asma bint Umays",
+          "role": "The mother who gave birth near the start of the road",
+          "relationship": "Wife of Abu Bakr at this stage",
+          "storyAnchor": "story-2",
+          "refs": [
+            "H3"
+          ],
+          "paragraphs": [
+            "She gave birth to Muhammad ibn Abi Bakr and received instructions for continuing. Her earlier marriage to Ja’far belongs to the previous chapters."
+          ],
+          "aliases": [
+            "Asma bint Umays",
+            "Asma"
+          ]
+        },
+        {
+          "id": "aishah",
+          "name": "Aishah",
+          "role": "The pilgrim whose distress received an answer",
+          "relationship": "Wife of Muhammad ﷺ and transmitter",
+          "storyAnchor": "story-2",
+          "refs": [
+            "H4",
+            "H14"
+          ],
+          "paragraphs": [
+            "Her account preserves reassurance at Sarif, while her brother’s report records the later journey to al-Tanim."
+          ],
+          "aliases": [
+            "Aishah"
+          ]
+        },
+        {
+          "id": "umar",
+          "name": "Umar ibn al-Khattab",
+          "role": "The companion who remembered the day at Arafat",
+          "relationship": "Witness to the pilgrimage and later narrator",
+          "storyAnchor": "story-5",
+          "refs": [
+            "H7"
+          ],
+          "paragraphs": [
+            "Asked later about the perfection verse, he identified Friday and Arafat. The questioning took place after the pilgrimage."
+          ],
+          "aliases": [
+            "Umar ibn al-Khattab"
+          ]
+        },
+        {
+          "id": "abdullah-amr",
+          "name": "Abdullah ibn Amr",
+          "role": "The witness to questions about the order of rites",
+          "relationship": "Companion and transmitter",
+          "storyAnchor": "story-7",
+          "refs": [
+            "H11"
+          ],
+          "paragraphs": [
+            "He remembered answers that relieved people’s fear about acts performed out of order. He is distinct from Abdullah ibn Umar."
+          ],
+          "aliases": [
+            "Abdullah ibn Amr"
+          ]
+        },
+        {
+          "id": "abu-bakrah",
+          "name": "Abu Bakrah",
+          "role": "The witness to the Day of Sacrifice address",
+          "relationship": "Companion and transmitter",
+          "storyAnchor": "story-8",
+          "refs": [
+            "H12"
+          ],
+          "paragraphs": [
+            "He preserved the questions about the sacred day, month and town and the duty to convey. He is not Abu Bakr."
+          ],
+          "aliases": [
+            "Abu Bakrah"
+          ]
+        },
+        {
+          "id": "khathami-woman",
+          "name": "A woman of Khatham",
+          "role": "The pilgrim who asked for her father",
+          "relationship": "Daughter of an elderly man unable to sit firmly on a mount",
+          "storyAnchor": "story-9",
+          "refs": [
+            "H13"
+          ],
+          "paragraphs": [
+            "Her question was answered while al-Fadl’s gaze was redirected. The source does not name her."
+          ],
+          "aliases": [
+            "A woman of Khatham",
+            "A woman of Khatham",
+            "a woman of Khatham"
+          ]
+        },
+        {
+          "id": "fadl",
+          "name": "Al-Fadl ibn Abbas",
+          "role": "The companion whose gaze was redirected",
+          "relationship": "Son of al-Abbas and cousin of Muhammad ﷺ",
+          "storyAnchor": "story-9",
+          "refs": [
+            "H13"
+          ],
+          "paragraphs": [
+            "He was riding behind Muhammad ﷺ when the woman asked about her father."
+          ],
+          "aliases": [
+            "Al-Fadl ibn Abbas",
+            "Al-Fadl"
+          ]
+        },
+        {
+          "id": "abd-rahman-bakr",
+          "name": "Abd al-Rahman ibn Abi Bakr",
+          "role": "The brother sent to accompany Aishah",
+          "relationship": "Son of Abu Bakr",
+          "storyAnchor": "story-9",
+          "refs": [
+            "H14"
+          ],
+          "paragraphs": [
+            "He accompanied his sister to al-Tanim for umrah. He appears again in the final illness account."
+          ],
+          "aliases": [
+            "Abd al-Rahman ibn Abi Bakr"
+          ]
+        },
+        {
+          "id": "zayd-arqam",
+          "name": "Zayd ibn Arqam",
+          "role": "The older companion who remembered Khumm",
+          "relationship": "Witness and later transmitter",
+          "storyAnchor": "story-10",
+          "refs": [
+            "H15"
+          ],
+          "paragraphs": [
+            "He recounted the address while acknowledging that age had affected what he remembered. He is distinct from Zayd ibn Harithah."
+          ],
+          "aliases": [
+            "Zayd ibn Arqam"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Jabir ibn Abdullah",
+          "The companion who preserved a detailed pilgrimage account"
+        ],
+        [
+          "Asma bint Umays",
+          "The mother who gave birth near the start of the road"
+        ],
+        [
+          "Aishah",
+          "The pilgrim whose distress received an answer"
+        ],
+        [
+          "Umar ibn al-Khattab",
+          "The companion who remembered the day at Arafat"
+        ],
+        [
+          "Abdullah ibn Amr",
+          "The witness to questions about the order of rites"
+        ],
+        [
+          "Abu Bakrah",
+          "The witness to the Day of Sacrifice address"
+        ],
+        [
+          "A woman of Khatham",
+          "The pilgrim who asked for her father"
+        ],
+        [
+          "Al-Fadl ibn Abbas",
+          "The companion whose gaze was redirected"
+        ],
+        [
+          "Abd al-Rahman ibn Abi Bakr",
+          "The brother sent to accompany Aishah"
+        ],
+        [
+          "Zayd ibn Arqam",
+          "The older companion who remembered Khumm"
+        ]
+      ],
+      "glance": {
+        "summary": "The Farewell Pilgrimage joined worship, individual care and teachings about life, property and responsibility. Those who heard were asked to carry the message to those who had not.",
+        "when": "Dhul-Hijjah, 10 AH · c. 632 CE",
+        "where": "Makkah, Mina, Arafat, Muzdalifah and the return road",
+        "people": "Jabir, Asma, Aishah, Umar, Abu Bakrah, al-Fadl, a woman of Khatham and Zayd ibn Arqam",
+        "remember": "Learn faithfully, make room for people’s needs and convey with care",
+        "source": "Quran 2:199 and 5:3; Muslim 1218a, 1297, 2408a; Bukhari 305, 45, 1513, 1736, 1741"
+      },
+      "connection": {
+        "title": "What the pilgrims were asked to carry",
+        "note": "A thematic guide based on H1–H15; separately reported addresses keep their own settings.",
+        "steps": [
+          [
+            "Learn",
+            "People observe the rites and ask questions."
+          ],
+          [
+            "Consider",
+            "Birth, menstruation and an ageing parent receive particular answers."
+          ],
+          [
+            "Protect",
+            "The teachings affirm the sanctity of life and property."
+          ],
+          [
+            "Convey",
+            "Those present are to tell those absent, faithfully and with understanding."
+          ]
+        ]
+      },
+      "reflections": [
+        "Teaching can be clear while still making room for the learner’s circumstances.",
+        "Conveying a message requires care for its wording, context and limits."
+      ],
+      "question": "Which individual encounter helps you understand the character of this great gathering?",
+      "deeper": [
+        {
+          "title": "Is the familiar long Farewell Sermon one verbatim report?",
+          "text": "Common presentations often combine material from different narrations and occasions. This chapter keeps Jabir’s Arafat account, Abu Bakrah’s Day of Sacrifice account and the Khumm address distinguishable."
+        },
+        {
+          "title": "Was 5:3 the last verse revealed?",
+          "text": "Umar’s report establishes its revelation at Arafat on a Friday. It does not establish that no revelation followed. Different accounts of the last revelation should not be flattened into that claim."
+        },
+        {
+          "title": "Why is the complete verse of 5:3 shown?",
+          "text": "The perfection passage belongs to a longer verse. Keeping the library’s complete unchanged text avoids silently constructing a new excerpt or altering Quranic wording."
+        },
+        {
+          "title": "Does this replace a practical Hajj guide?",
+          "text": "No. It is a biographical narrative of this pilgrimage. The website’s Hajj and Umrah guide provides a separate place for practical study."
+        },
+        {
+          "title": "Why acknowledge Zayd’s memory limits?",
+          "text": "They are part of his own introduction in Muslim 2408a. Faithful transmission includes preserving what a narrator says about what he can and cannot remember."
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "part": 10,
+      "slug": "the-final-days-and-an-enduring-trust",
+      "title": "The final days and an enduring trust",
+      "lead": "The people were still receiving instructions and making plans when illness drew the life of Madinah towards one room. Those nearby remembered water, prayer, a curtain lifted and a tooth-cleaning twig. After his death, they would have to carry what he had taught without his living presence among them.",
+      "period": "The closing months and Rabi al-Awwal, 11 AH · 632 CE",
+      "place": "Madinah, the mosque and the Prophet’s household",
+      "art": "seerah-art/madinah-enduring-trust-part10.png",
+      "artAlt": "A quiet early Madinan courtyard with a curtain, water bowl and plain tooth-cleaning twig",
+      "sections": [
+        {
+          "title": "An opening that also spoke of an ending",
+          "paragraphs": [
+            "Surah al-Nasr speaks of Allah’s help, the opening and people entering the religion in groups, then directs praise and the seeking of forgiveness. Its response to success is worship and humility. [F1]",
+            "Years later, Umar asked a gathering what the surah meant. Ibn Abbas understood it also as a sign that the Prophet’s ﷺ life was drawing to its close, and Umar agreed with him. That later discussion helps explain the chapter’s meaning without placing the discussion in the final sickroom. [F2]",
+            "The remaining work still mattered. The community was receiving instruction, and another force was being prepared under a commander whose father had died at Mu’tah. [F3, F4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/delegations-courtyard-part10.png",
+            "alt": "Travel bags and mats in an empty shaded Madinan courtyard",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "F1",
+              "surah": 110,
+              "from": 1,
+              "to": 3,
+              "title": "Surah al-Nasr · 110:1–3",
+              "context": "Ibn Abbas’s interpretation of the surah is preserved in Bukhari 4970. This card does not fix a disputed precise date of revelation."
+            }
+          ],
+          "anchor": "story-1"
+        },
+        {
+          "title": "The command given to Usamah",
+          "paragraphs": [
+            "Usamah ibn Zayd was appointed to lead a force. Some people criticised his command. Muhammad ﷺ defended him, reminding them that his father’s leadership had also been criticised and affirming the father’s fitness and his love for both father and son. [F3]",
+            "Zayd had been killed at Mu’tah. Now his son carried a responsibility in the closing period of the Prophet’s ﷺ life. The mission’s departure and later course extended beyond the illness; the appointment should not be turned into a campaign already completed before his death. [F4, F3]"
+          ],
+          "illustration": {
+            "src": "seerah-art/mutah-road-part9.png",
+            "alt": "A folded banner, staff and travel bag beside a stony road through the Levant",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-2"
+        },
+        {
+          "title": "The permission to be cared for in one room",
+          "paragraphs": [
+            "The wives agreed that Muhammad ﷺ could be nursed in Aishah’s home. Al-Abbas and Ali supported him there, his feet dragging from weakness. [F5]",
+            "Water was poured over him in Hafsah’s basin so that he might gain strength to address the people. Aishah preserved both the permission and the practical care. [F5]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-enduring-trust-part10.png",
+            "alt": "A quiet early Madinan courtyard with a curtain, water bowl and plain tooth-cleaning twig",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "F5",
+              "title": "Sahih al-Bukhari 4442",
+              "meaning": "The wives agreed to care in Aishah’s room; al-Abbas and Ali helped him walk, and water was poured in Hafsah’s basin before he addressed the people.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-3"
+        },
+        {
+          "title": "Why Abu Bakr understood the tears",
+          "paragraphs": [
+            "Abu Said al-Khudri remembered Muhammad ﷺ speaking from the pulpit about a servant given a choice between this world and what was with Allah, who chose what was with Allah. Abu Bakr wept. Others did not at first understand why. [F6]",
+            "The servant was Muhammad ﷺ himself, and Abu Bakr understood him. The address also acknowledged the companionship and support Abu Bakr had given. The account lets the listeners’ slower understanding remain part of the memory. [F6]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "An early Arabian courtyard with mudbrick walls and palm-trunk shade",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-4"
+        },
+        {
+          "title": "The people waiting for prayer",
+          "paragraphs": [
+            "During the illness, Muhammad ﷺ repeatedly asked whether the people had prayed. They were waiting for him. He tried to rise after washing, but lost consciousness; when he recovered, the question returned. At last Abu Bakr was instructed to lead them. [F7]",
+            "When Muhammad ﷺ later had enough strength to come out, he was helped to a place beside Abu Bakr and prayed seated. The daily prayer continued through weakness, and the community began to follow without his standing in front of them as before. [F7]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "An early Arabian courtyard with mudbrick walls and palm-trunk shade",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "F7",
+              "title": "Sahih al-Bukhari 687",
+              "meaning": "Aishah’s account remembers the waiting congregation, repeated weakness, Abu Bakr’s appointment to lead and a later seated prayer.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-5"
+        },
+        {
+          "title": "What Fatimah kept private",
+          "paragraphs": [
+            "Fatimah came, and her father welcomed her and drew her close. He spoke privately; she wept. He spoke again, and she smiled. Aishah asked what had been said, but Fatimah did not disclose it while he lived. [F8]",
+            "After his death, she explained that he had told her of Jibril reviewing the Quran twice that year, and of his expectation that death was near. She would be the first of his household to follow him. He also gave her the glad news of her standing among believing women. [F8]",
+            "The report preserves the daughter’s grief, the reassurance and her care for a confidence. It does not require the reader to imagine the unwritten words of the rest of that visit. [F8]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-6"
+        },
+        {
+          "title": "A disagreement beside the sickbed",
+          "paragraphs": [
+            "During the final illness, Muhammad ﷺ asked for a written statement that would keep the people from going astray. Those present disagreed. Umar spoke of the severity of the illness and of the Quran; others wanted the writing brought. The noise grew, and Muhammad ﷺ told them to leave. [F9]",
+            "Ibn Abbas later grieved over the disagreement that had prevented the writing. The report does not disclose the text that was not written. Assigning a complete imagined document to that moment would go beyond the narration. [F9]",
+            "Aishah also preserved a warning from the illness against taking prophets’ graves as places of worship. His approaching death did not alter the direction of worship towards Allah alone. [F10]"
+          ],
+          "illustration": {
+            "src": "seerah-art/hudaybiyyah-camp-part8.png",
+            "alt": "Blank parchment and a reed pen beside a quiet camp, tree and well",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-7"
+        },
+        {
+          "title": "The curtain lifted on Monday",
+          "paragraphs": [
+            "Anas ibn Malik was among the people in prayer when Muhammad ﷺ lifted the curtain and looked at them. He smiled. The sight brought such happiness that the congregation was nearly distracted, and Abu Bakr began to step back, thinking he would come out to lead. [F11]",
+            "Muhammad ﷺ signalled for them to complete their prayer and let the curtain fall. Anas said that he died that same day. The remembered smile was real; it was not a promise that the illness had ended. [F11]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-enduring-trust-part10.png",
+            "alt": "A quiet early Madinan courtyard with a curtain, water bowl and plain tooth-cleaning twig",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "F11",
+              "title": "Sahih al-Bukhari 680",
+              "meaning": "Anas remembered Monday’s lifted curtain, the smile, the instruction to finish prayer and the death later that day.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-8"
+        },
+        {
+          "title": "The last small acts of care",
+          "paragraphs": [
+            "Abd al-Rahman ibn Abi Bakr entered carrying a siwak. Aishah saw Muhammad ﷺ looking towards it and offered to take it for him. She softened it so that he could use it. Nearby was a vessel of water; he wiped his face and spoke of death’s difficulty. [F12]",
+            "Supported against Aishah, he turned towards the highest companionship and died. The narration remembers a wife’s attention to a look, a softened twig and water. It does not turn the dying into a scene untouched by pain. [F12]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-enduring-trust-part10.png",
+            "alt": "A quiet early Madinan courtyard with a curtain, water bowl and plain tooth-cleaning twig",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "hadith",
+              "ref": "F12",
+              "title": "Sahih al-Bukhari 4449",
+              "meaning": "Aishah remembered the siwak, her care, the water, the difficulty of dying and the final turning towards the highest companionship.",
+              "context": "Original summary of the linked narration; not a verbatim quotation."
+            }
+          ],
+          "anchor": "story-9"
+        },
+        {
+          "title": "The words that met the shock",
+          "paragraphs": [
+            "Abu Bakr came from al-Sunh, entered Aishah’s room, uncovered Muhammad’s ﷺ face, kissed him and wept. Outside, Umar was speaking to the people and struggling to accept the death. Abu Bakr then addressed the gathering. [F13]",
+            "He distinguished the death of Muhammad ﷺ from the life of Allah, who does not die, and recited the verse declaring Muhammad a messenger after whom other messengers had already passed. Umar said that hearing it brought the reality upon him until his legs could not support him. [F13]",
+            "The verse had been revealed before this day. Its truth now met a grief the people had not known how to carry. Their worship and obedience could not end with the death of the Messenger ﷺ. [F14]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-courtyard-part6.png",
+            "alt": "An early Arabian courtyard with mudbrick walls and palm-trunk shade",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "F14",
+              "surah": 3,
+              "from": 144,
+              "to": 144,
+              "title": "Surah Al Imran · 3:144",
+              "context": "Abu Bakr recited an already revealed verse. It was not a new revelation on the day of the death."
+            }
+          ],
+          "anchor": "story-10"
+        },
+        {
+          "title": "The farewell within the household",
+          "paragraphs": [
+            "Aishah reported that he died aged sixty-three. The death was on a Monday, in Rabi al-Awwal of 11 AH. The exact date within the month is disputed; the familiar date is not necessary to make the grief or the testimony more certain. [F15, F16]",
+            "His body was prepared and shrouded in three white cotton cloths. The historical account places his burial in the room where he died, after people came to offer the funeral prayer. Family members and companions carried the final practical duties. [F17, F4]",
+            "The community also faced urgent disagreement and decisions about leadership. Abu Bakr was acknowledged as caliph. That history would continue beyond this biography; the loss and the responsibilities did not end together. [F4]"
+          ],
+          "illustration": {
+            "src": "seerah-art/household-care-part7.png",
+            "alt": "A hand-mill, grain basket and water jug in a modest Arabian household",
+            "side": "right",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "anchor": "story-11"
+        },
+        {
+          "title": "The trust carried into ordinary life",
+          "paragraphs": [
+            "After his death, people still came to Aishah to ask how he had lived. Asked about his character, she directed the questioner to the Quran: his character had embodied it. The life remembered in the household remained a source of teaching. [F18]",
+            "The Quran calls the Messenger ﷺ an example for those who hope in Allah and the Last Day and remember Allah often. Reading his life returns us to that purpose: learning how worship, patience, truth and care can shape a life. [F19]",
+            "This reading journey began with a child cared for by others and ends with a community carrying what it had received. The chapters can be returned to, the sources read more closely and their lessons considered in the work of each day. [F19]"
+          ],
+          "illustration": {
+            "src": "seerah-art/madinah-enduring-trust-part10.png",
+            "alt": "A quiet early Madinan courtyard with a curtain, water bowl and plain tooth-cleaning twig",
+            "side": "left",
+            "caption": "Conceptual Stories-style illustration; not a reconstruction of a named place or person."
+          },
+          "evidence": [
+            {
+              "kind": "quran",
+              "ref": "F19",
+              "surah": 33,
+              "from": 21,
+              "to": 21,
+              "title": "Surah al-Ahzab · 33:21",
+              "context": "A concluding source for reflection on the example of the Messenger ﷺ, not a verse newly revealed at the end of his life."
+            }
+          ],
+          "timeLabel": "Closing reflection · source teaching and editorial application",
+          "anchor": "story-12"
+        }
+      ],
+      "references": [
+        {
+          "id": "F1",
+          "title": "Quran 110:1",
+          "note": "Surah al-Nasr, complete: help, opening, praise and seeking forgiveness.",
+          "url": "./quran.html#verse-110-1"
+        },
+        {
+          "id": "F2",
+          "title": "Sahih al-Bukhari 4970",
+          "note": "Ibn Abbas’s later interpretation in Umar’s gathering. The gathering is not placed during the Prophet’s final illness.",
+          "url": "https://sunnah.com/bukhari:4970"
+        },
+        {
+          "id": "F3",
+          "title": "Sahih al-Bukhari 4469",
+          "note": "Ibn Umar: Usamah’s appointment and the defence of his and his father’s standing.",
+          "url": "https://sunnah.com/bukhari:4469"
+        },
+        {
+          "id": "F4",
+          "title": "The Sealed Nectar · historical setting",
+          "note": "Final expedition preparations; final illness and burial context pp. 304–310. The later leadership decisions and burial details are historical biography, not all independently established by a single hadith. No exact day-by-day harmonisation is forced.",
+          "url": "https://ashabulhadeeth.com/wp-content/uploads/2012/03/sealed_nectar.pdf#page=303",
+          "type": "Historical biography · chronology and setting"
+        },
+        {
+          "id": "F5",
+          "title": "Sahih al-Bukhari 4442",
+          "note": "Aishah: wives’ permission, supported walking, Hafsah’s basin and water. Ibn Abbas identifies Ali as the second supporter.",
+          "url": "https://sunnah.com/bukhari:4442"
+        },
+        {
+          "id": "F6",
+          "title": "Sahih al-Bukhari 3904",
+          "note": "Abu Said: the servant’s choice, Abu Bakr’s tears, companionship and support. This report does not supply an exact calendar date for the address.",
+          "url": "https://sunnah.com/bukhari:3904"
+        },
+        {
+          "id": "F7",
+          "title": "Sahih al-Bukhari 687",
+          "note": "Aishah: weakness, waiting, Abu Bakr leading and the seated prayer. The scene is not made into a complete chronology of every prayer during the illness.",
+          "url": "https://sunnah.com/bukhari:687"
+        },
+        {
+          "id": "F8",
+          "title": "Sahih al-Bukhari 3624",
+          "note": "Combined 3623–3624: Fatimah’s confidence and its explanation after the death. Variants concerning her distinction are reflected without inventing a long private conversation.",
+          "url": "https://sunnah.com/bukhari:3624"
+        },
+        {
+          "id": "F9",
+          "title": "Sahih al-Bukhari 5669",
+          "note": "Ibn Abbas: disagreement over the requested writing. The unwritten text is not reconstructed or assigned a complete imagined political programme.",
+          "url": "https://sunnah.com/bukhari:5669"
+        },
+        {
+          "id": "F10",
+          "title": "Sahih al-Bukhari 4441",
+          "note": "Aishah: warning against making prophets’ graves places of worship, and her explanation concerning the grave.",
+          "url": "https://sunnah.com/bukhari:4441"
+        },
+        {
+          "id": "F11",
+          "title": "Sahih al-Bukhari 680",
+          "note": "Anas: Monday’s curtain, smile, prayer and death that day.",
+          "url": "https://sunnah.com/bukhari:680"
+        },
+        {
+          "id": "F12",
+          "title": "Sahih al-Bukhari 4449",
+          "note": "Aishah: siwak, Abd al-Rahman, water and the final moments. The narrative summarises the report rather than adding an unseen scene.",
+          "url": "https://sunnah.com/bukhari:4449"
+        },
+        {
+          "id": "F13",
+          "title": "Sahih al-Bukhari 4454",
+          "note": "Combined 4452–4454: Abu Bakr’s return, private farewell, public address, recitation and Umar’s reaction.",
+          "url": "https://sunnah.com/bukhari:4454"
+        },
+        {
+          "id": "F14",
+          "title": "Quran 3:144",
+          "note": "A previously revealed verse recalled after the death.",
+          "url": "./quran.html#verse-3-144"
+        },
+        {
+          "id": "F15",
+          "title": "Sahih al-Bukhari 4466",
+          "note": "Aishah: age sixty-three. Other age reckonings exist; this is the specific account used.",
+          "url": "https://sunnah.com/bukhari:4466"
+        },
+        {
+          "id": "F16",
+          "title": "Sahih al-Bukhari 1387",
+          "note": "Aishah’s later answer to Abu Bakr confirms Monday. His later illness in that report is not relocated to this day.",
+          "url": "https://sunnah.com/bukhari:1387"
+        },
+        {
+          "id": "F17",
+          "title": "Sahih al-Bukhari 1264",
+          "note": "Aishah: three white cotton cloths, without shirt or turban.",
+          "url": "https://sunnah.com/bukhari:1264"
+        },
+        {
+          "id": "F18",
+          "title": "Sahih Muslim 746a",
+          "note": "Aishah’s later answer about character directs the questioner to the Quran. The much longer report’s other episodes are not moved into the death day.",
+          "url": "https://sunnah.com/muslim:746a"
+        },
+        {
+          "id": "F19",
+          "title": "Quran 33:21",
+          "note": "The example of the Messenger for those who hope in Allah and the Last Day and remember Allah.",
+          "url": "./quran.html#verse-33-21"
+        }
+      ],
+      "profiles": [
+        {
+          "id": "ibn-abbas",
+          "name": "Ibn Abbas",
+          "role": "The companion whose interpretations and memories were preserved",
+          "relationship": "Abdullah ibn Abbas, cousin of Muhammad ﷺ",
+          "storyAnchor": "story-1",
+          "refs": [
+            "F2",
+            "F9"
+          ],
+          "paragraphs": [
+            "He understood Surah al-Nasr as also signalling an approaching end, and grieved over the disputed writing. Those recollections have different settings."
+          ],
+          "aliases": [
+            "Ibn Abbas",
+            "Abdullah ibn Abbas"
+          ]
+        },
+        {
+          "id": "usamah",
+          "name": "Usamah ibn Zayd",
+          "role": "The commander defended in the closing period",
+          "relationship": "Son of Zayd ibn Harithah",
+          "storyAnchor": "story-2",
+          "refs": [
+            "F3",
+            "F4"
+          ],
+          "paragraphs": [
+            "His father had died at Mu’tah. His appointment shows work and trust continuing while the Prophet’s ﷺ life approached its end."
+          ],
+          "aliases": [
+            "Usamah ibn Zayd",
+            "Usamah"
+          ]
+        },
+        {
+          "id": "aishah",
+          "name": "Aishah",
+          "role": "The wife who cared and preserved the account",
+          "relationship": "Wife of Muhammad ﷺ and eyewitness",
+          "storyAnchor": "story-3",
+          "refs": [
+            "F5",
+            "F12",
+            "F18"
+          ],
+          "paragraphs": [
+            "Her testimony remembers care in the room and later taught people about his character. She was both a participant and a transmitter."
+          ],
+          "aliases": [
+            "Aishah"
+          ]
+        },
+        {
+          "id": "abbas",
+          "name": "Al-Abbas",
+          "role": "The uncle who helped him walk",
+          "relationship": "Paternal uncle of Muhammad ﷺ",
+          "storyAnchor": "story-3",
+          "refs": [
+            "F5"
+          ],
+          "paragraphs": [
+            "He was one of the two men supporting him as weakness made walking difficult."
+          ],
+          "aliases": [
+            "al-Abbas",
+            "Al-Abbas"
+          ]
+        },
+        {
+          "id": "ali",
+          "name": "Ali ibn Abi Talib",
+          "role": "The companion identified as the other supporter",
+          "relationship": "Cousin and son-in-law of Muhammad ﷺ",
+          "storyAnchor": "story-3",
+          "refs": [
+            "F5",
+            "F4"
+          ],
+          "paragraphs": [
+            "Ibn Abbas identifies him in the report of supported walking. Biography also places him among those preparing the body."
+          ],
+          "aliases": [
+            "Ali ibn Abi Talib",
+            "Ali"
+          ]
+        },
+        {
+          "id": "hafsah",
+          "name": "Hafsah",
+          "role": "The wife whose basin was used for care",
+          "relationship": "Wife of Muhammad ﷺ",
+          "storyAnchor": "story-3",
+          "refs": [
+            "F5"
+          ],
+          "paragraphs": [
+            "Her basin was used during the illness."
+          ],
+          "aliases": [
+            "Hafsah"
+          ]
+        },
+        {
+          "id": "abu-said",
+          "name": "Abu Said al-Khudri",
+          "role": "The narrator who remembered the listeners’ surprise",
+          "relationship": "Companion and transmitter",
+          "storyAnchor": "story-4",
+          "refs": [
+            "F6"
+          ],
+          "paragraphs": [
+            "He preserved how Abu Bakr understood the servant’s choice before other listeners did."
+          ],
+          "aliases": [
+            "Abu Said al-Khudri"
+          ]
+        },
+        {
+          "id": "abu-bakr",
+          "name": "Abu Bakr",
+          "role": "The companion who led prayer and addressed the bereaved",
+          "relationship": "Close companion and fellow emigrant",
+          "storyAnchor": "story-4",
+          "refs": [
+            "F6",
+            "F7",
+            "F13"
+          ],
+          "paragraphs": [
+            "His tears did not prevent him from accepting the death and recalling the Quran to the gathering."
+          ],
+          "aliases": [
+            "Abu Bakr"
+          ]
+        },
+        {
+          "id": "fatimah",
+          "name": "Fatimah",
+          "role": "The daughter who kept her father’s confidence",
+          "relationship": "Daughter of Muhammad ﷺ",
+          "storyAnchor": "story-6",
+          "refs": [
+            "F8"
+          ],
+          "paragraphs": [
+            "She disclosed the private words to Aishah only after his death. The account preserves grief and reassurance together."
+          ],
+          "aliases": [
+            "Fatimah"
+          ]
+        },
+        {
+          "id": "umar",
+          "name": "Umar",
+          "role": "The companion overtaken by the reality of loss",
+          "relationship": "Umar ibn al-Khattab",
+          "storyAnchor": "story-7",
+          "refs": [
+            "F9",
+            "F13"
+          ],
+          "paragraphs": [
+            "He appears in the disagreement over writing and in the shock after death. Abu Bakr’s recitation brought the reality home to him."
+          ],
+          "aliases": [
+            "Umar ibn al-Khattab",
+            "Umar"
+          ]
+        },
+        {
+          "id": "anas",
+          "name": "Anas ibn Malik",
+          "role": "The witness to the curtain and the smile",
+          "relationship": "Companion in the praying congregation",
+          "storyAnchor": "story-8",
+          "refs": [
+            "F11"
+          ],
+          "paragraphs": [
+            "He remembered the people’s joy, the instruction to finish prayer and the death later that day."
+          ],
+          "aliases": [
+            "Anas ibn Malik"
+          ]
+        },
+        {
+          "id": "abd-rahman-bakr",
+          "name": "Abd al-Rahman ibn Abi Bakr",
+          "role": "The brother whose siwak was noticed",
+          "relationship": "Aishah’s brother",
+          "storyAnchor": "story-9",
+          "refs": [
+            "F12"
+          ],
+          "paragraphs": [
+            "He entered carrying the siwak that Aishah then prepared. He is distinct from Abd al-Rahman ibn Awf in the account of Ibrahim."
+          ],
+          "aliases": [
+            "Abd al-Rahman ibn Abi Bakr"
+          ]
+        }
+      ],
+      "people": [
+        [
+          "Ibn Abbas",
+          "The companion whose interpretations and memories were preserved"
+        ],
+        [
+          "Usamah ibn Zayd",
+          "The commander defended in the closing period"
+        ],
+        [
+          "Aishah",
+          "The wife who cared and preserved the account"
+        ],
+        [
+          "Al-Abbas",
+          "The uncle who helped him walk"
+        ],
+        [
+          "Ali ibn Abi Talib",
+          "The companion identified as the other supporter"
+        ],
+        [
+          "Hafsah",
+          "The wife whose basin was used for care"
+        ],
+        [
+          "Abu Said al-Khudri",
+          "The narrator who remembered the listeners’ surprise"
+        ],
+        [
+          "Abu Bakr",
+          "The companion who led prayer and addressed the bereaved"
+        ],
+        [
+          "Fatimah",
+          "The daughter who kept her father’s confidence"
+        ],
+        [
+          "Umar",
+          "The companion overtaken by the reality of loss"
+        ],
+        [
+          "Anas ibn Malik",
+          "The witness to the curtain and the smile"
+        ],
+        [
+          "Abd al-Rahman ibn Abi Bakr",
+          "The brother whose siwak was noticed"
+        ]
+      ],
+      "glance": {
+        "summary": "The final illness brought care within the household and prayer in the mosque. After Muhammad’s ﷺ death, grief was met with the Quran and the responsibility to carry the message forward.",
+        "when": "Rabi al-Awwal, 11 AH · 632 CE; exact date within the month disputed",
+        "where": "Madinah and the Prophet’s household",
+        "people": "Aishah, Fatimah, Abu Bakr, Umar, Ali, al-Abbas, Hafsah, Usamah and Anas",
+        "remember": "The Messenger died; worship of Allah and the trust he conveyed continued",
+        "source": "Quran 110, 3:144 and 33:21; Bukhari 4442, 687, 3623–3624, 680, 4449, 4452–4454; Muslim 746a"
+      },
+      "connection": {
+        "title": "From presence to a trust carried forward",
+        "note": "A thematic guide based on F1–F19. It does not claim an exact sequence for every report within the illness.",
+        "steps": [
+          [
+            "Care",
+            "The household and companions provide practical help."
+          ],
+          [
+            "Pray",
+            "The congregation continues through illness and change."
+          ],
+          [
+            "Grieve",
+            "Those who loved him meet a real death and loss."
+          ],
+          [
+            "Carry",
+            "The Quran and the remembered example remain a responsibility."
+          ]
+        ]
+      },
+      "reflections": [
+        "Attention to a small need is part of care even in the largest moments of loss.",
+        "Love and grief can lead us back to the truth we must live by."
+      ],
+      "question": "Which part of this life will you return to—and what will you try to carry into daily life?",
+      "deeper": [
+        {
+          "title": "Was the exact date of death universally agreed?",
+          "text": "No. Monday is supported by the cited reports, while the exact date within Rabi al-Awwal is disputed. This chapter does not make the familiar twelfth an unquestioned fact."
+        },
+        {
+          "title": "Are these all one continuous deathbed speech?",
+          "text": "No. The reports come from different witnesses and moments. The section order is a readable account, not a claim that every address can be fixed to an exact hour."
+        },
+        {
+          "title": "What would the unwritten statement have said?",
+          "text": "The cited report does not disclose a completed text. It preserves the request and disagreement. A full document, dialogue or political conclusion should not be invented to fill that gap."
+        },
+        {
+          "title": "Was 3:144 revealed that day?",
+          "text": "No. Abu Bakr recalled an already revealed verse. The account describes how its meaning met the gathering’s shock."
+        },
+        {
+          "title": "What ends here?",
+          "text": "The ten-part, forty-chapter reading journey ends with the Prophet’s death and the trust carried by the community. The later history of the caliphate continues beyond this biography. Returning to the chapters, people and sources remains part of learning his example."
         }
       ]
     }

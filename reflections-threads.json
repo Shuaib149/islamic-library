@@ -409,9 +409,24 @@
     "title": "Refuge across the sea",
     "kind": "page"
   },
+  "page:seerah-tabuk-and-the-return-to-truth": {
+    "file": "seerah-tabuk-and-the-return-to-truth.html",
+    "title": "Tabuk and the return to truth",
+    "kind": "page"
+  },
   "page:seerah-the-boycott-and-the-people-who-endured-it": {
     "file": "seerah-the-boycott-and-the-people-who-endured-it.html",
     "title": "The boycott and the people who endured it",
+    "kind": "page"
+  },
+  "page:seerah-the-farewell-pilgrimage": {
+    "file": "seerah-the-farewell-pilgrimage.html",
+    "title": "The Farewell Pilgrimage",
+    "kind": "page"
+  },
+  "page:seerah-the-final-days-and-an-enduring-trust": {
+    "file": "seerah-the-final-days-and-an-enduring-trust.html",
+    "title": "The final days and an enduring trust",
     "kind": "page"
   },
   "page:seerah-the-first-believers": {
@@ -477,6 +492,11 @@
   "page:seerah-uhud-loss-and-steadfastness": {
     "file": "seerah-uhud-loss-and-steadfastness.html",
     "title": "Uhud: loss and steadfastness",
+    "kind": "page"
+  },
+  "page:seerah-visitors-teachers-and-a-household-in-madinah": {
+    "file": "seerah-visitors-teachers-and-a-household-in-madinah.html",
+    "title": "Visitors, teachers and a household in Madinah",
     "kind": "page"
   },
   "page:seerah-when-belief-became-costly": {

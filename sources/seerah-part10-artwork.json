@@ -1,0 +1,35 @@
+{
+  "method": "Built-in image generation",
+  "artifacts": [
+    {
+      "name": "tabuk-road-part10",
+      "prompt": "Create one original 1536 by 1024 landscape illustration for MuslimDuas Seerah, matching the established Stories-style painterly oil and gouache paintings: tactile sandstone, brushwork, warm ochre and terracotta, muted olive foliage, parchment highlights, believable natural light, dignified contemplative composition. Conceptual early seventh-century Arabian setting, not an archaeological reconstruction. No people whatsoever, no human silhouettes, no Prophet or companion or family depictions, no angels, no divine or supernatural light, no bodies, tombs or grave markers. No modern objects or architecture, no domes or minarets, no lettering or inscriptions, no borders, collages or watermarks. Scene: A long dusty caravan track across the arid north Arabian plateau under hot clear late afternoon sun, a modest ancient stone-lined well and a worn leather waterskin with a simple rope in the foreground, distant barren ridges, sparse scrub and date palm at far edge. The distance, heat and water supply carry the story. No camels or animals required.",
+      "source": "/Users/khan/.codex/generated_images/01a289cc-2dbf-7730-98c5-b86f1f58b49a/exec-f31797a0-8981-46aa-b9fe-a4652740ec66.png",
+      "destination": "seerah-art/tabuk-road-part10.png"
+    },
+    {
+      "name": "delegations-courtyard-part10",
+      "prompt": "Create one original 1536 by 1024 landscape illustration for MuslimDuas Seerah, matching the established Stories-style painterly oil and gouache paintings: tactile sandstone, brushwork, warm ochre and terracotta, muted olive foliage, parchment highlights, believable natural light, dignified contemplative composition. Conceptual early seventh-century Arabian setting, not an archaeological reconstruction. No people whatsoever, no human silhouettes, no Prophet or companion or family depictions, no angels, no divine or supernatural light, no bodies, tombs or grave markers. No modern objects or architecture, no domes or minarets, no lettering or inscriptions, no borders, collages or watermarks. Scene: An empty modest early Madinan mudbrick courtyard prepared to receive travellers, a palm trunk supporting a woven shade roof, simple low woven mats and a clay water jug, two travel bags and rolled blankets at a doorway. Warm welcome through practical objects, date palms beyond low walls. No throne, palace ornament or modern mosque features.",
+      "source": "/Users/khan/.codex/generated_images/01a289cc-2dbf-7730-98c5-b86f1f58b49a/exec-3c4269c7-31b3-411c-a6f4-2b54fe1ac1ac.png",
+      "destination": "seerah-art/delegations-courtyard-part10.png"
+    },
+    {
+      "name": "ibrahim-cradle-part10",
+      "prompt": "Create one original 1536 by 1024 landscape illustration for MuslimDuas Seerah, matching the established Stories-style painterly oil and gouache paintings: tactile sandstone, brushwork, warm ochre and terracotta, muted olive foliage, parchment highlights, believable natural light, dignified contemplative composition. Conceptual early seventh-century Arabian setting, not an archaeological reconstruction. No people whatsoever, no human silhouettes, no Prophet or companion or family depictions, no angels, no divine or supernatural light, no bodies, tombs or grave markers. No modern objects or architecture, no domes or minarets, no lettering or inscriptions, no borders, collages or watermarks. Scene: An empty simple woven infant cradle and a folded coarse linen cloth in a humble seventh-century Arabian household, a small clay water vessel nearby, warm gentle afternoon sunlight entering a plain doorway. Quiet dignified still life to accompany an account of parental love and bereavement. No baby, person, body, shroud, grave, supernatural light or melodramatic imagery.",
+      "source": "/Users/khan/.codex/generated_images/01a289cc-2dbf-7730-98c5-b86f1f58b49a/exec-5abcc8d3-9a03-4424-b10c-6ade2d6a9f31.png",
+      "destination": "seerah-art/ibrahim-cradle-part10.png"
+    },
+    {
+      "name": "arafat-pilgrimage-part10",
+      "prompt": "Create one original 1536 by 1024 landscape illustration for MuslimDuas Seerah, matching the established Stories-style painterly oil and gouache paintings: tactile sandstone, brushwork, warm ochre and terracotta, muted olive foliage, parchment highlights, believable natural light, dignified contemplative composition. Conceptual early seventh-century Arabian setting, not an archaeological reconstruction. No people whatsoever, no human silhouettes, no Prophet or companion or family depictions, no angels, no divine or supernatural light, no bodies, tombs or grave markers. No modern objects or architecture, no domes or minarets, no lettering or inscriptions, no borders, collages or watermarks. Scene: A broad unoccupied plain near a low granite Arabian hill, a few very simple small early Arabian canvas tents set widely apart, coarse white travel cloth, a waterskin and sandals placed beside a rock in foreground. Natural afternoon light with a vast open sky, a sense of the pilgrimage landscape without representing actual named pilgrims. No crowds, modern Arafat column, fences, roads, painted markings, calligraphy or modern equipment.",
+      "source": "/Users/khan/.codex/generated_images/01a289cc-2dbf-7730-98c5-b86f1f58b49a/exec-9ff18b17-de44-4452-9246-7f2c0eac3094.png",
+      "destination": "seerah-art/arafat-pilgrimage-part10.png"
+    },
+    {
+      "name": "madinah-enduring-trust-part10",
+      "prompt": "Create one original 1536 by 1024 landscape illustration for MuslimDuas Seerah, matching the established Stories-style painterly oil and gouache paintings: tactile sandstone, brushwork, warm ochre and terracotta, muted olive foliage, parchment highlights, believable natural light, dignified contemplative composition. Conceptual early seventh-century Arabian setting, not an archaeological reconstruction. No people whatsoever, no human silhouettes, no Prophet or companion or family depictions, no angels, no divine or supernatural light, no bodies, tombs or grave markers. No modern objects or architecture, no domes or minarets, no lettering or inscriptions, no borders, collages or watermarks. Scene: A quiet empty early Madinan courtyard at morning, palm-trunk shade roof, mudbrick walls, an open plain wooden doorway with a simple hanging woven curtain, small clay water bowl and unused plain miswak twig on a low rough wooden ledge. Warm ordinary daylight and delicate palm shadows. Dignified scene of household care and a community's continuing daily life. Not a tomb, deathbed, shrine, relic display or representation of any named person's possessions.",
+      "source": "/Users/khan/.codex/generated_images/01a289cc-2dbf-7730-98c5-b86f1f58b49a/exec-7f3587a6-7f29-421b-b059-b242c017b839.png",
+      "destination": "seerah-art/madinah-enduring-trust-part10.png"
+    }
+  ]
+}

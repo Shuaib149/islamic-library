@@ -1,5 +1,7 @@
 # Comments activation status
 
+Latest registration update: Part 10, Worker version `b544b83f-6a53-4f1d-9aa8-4ea096f8c876`. Four new chapter threads and private page contexts bring the service to 110 discussion threads. All nine local test groups passed. Read-only live checks confirmed HTTP 200 for the four discussions, comments/private submissions enabled and HTTP 302 to sign-in for unauthenticated moderator session/inbox requests. No database migration, website publication, real submission or notification was performed for this update.
+
 Latest registration update: Part 9, Worker version `92dc645d-3e3b-4e5b-91e6-161795d74f62`. Four new Seerah chapter threads and private page contexts are registered, bringing the service to 106 discussion threads. All nine local test groups passed. Read-only live checks confirmed the four discussions respond with HTTP 200, comments/private submissions remain enabled, and unauthenticated moderator session/inbox requests redirect to sign-in (HTTP 302). No database migration, website publication, real submission or notification was performed for this update.
 
 - Cloudflare sign-in approved with limited Worker Scripts, Worker Routes, D1 and read-only account/zone scopes.
